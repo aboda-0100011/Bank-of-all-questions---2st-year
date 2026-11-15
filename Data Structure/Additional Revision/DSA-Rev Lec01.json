@@ -1,0 +1,352 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev01_0001",
+      "q": "______ is a systematic way to organize data in order to use it efficiently.",
+      "t": ["Data Structures Basics"],
+      "c": [
+        {"i": "1", "x": "Databases"},
+        {"i": "2", "x": "Data structures"},
+        {"i": "3", "x": "Data search"},
+        {"i": "4", "x": "Algorithms"}
+      ],
+      "a": "2",
+      "e": "الـ Data Structure هو أسلوب لتنظيم وتخزين البيانات بحيث يمكن الوصول إليها وتعديلها بكفاءة. أما الـ Algorithm فهو مجموعة خطوات (step-by-step procedure) لحل مشكلة أو لمعالجة هذه البيانات."
+    },
+    {
+      "id": "DSA_rev01_0002",
+      "q": "______ is a data organization, management and storage format that enables efficient access and modification.",
+      "t": ["Data Structures Basics"],
+      "c": [
+        {"i": "1", "x": "Data management"},
+        {"i": "2", "x": "Data search"},
+        {"i": "3", "x": "Data structures"},
+        {"i": "4", "x": "Data mining"}
+      ],
+      "a": "3",
+      "e": "هذا هو تعريف الـ Data Structures: صيغة لتنظيم وإدارة وتخزين البيانات تتيح الوصول إليها وتعديلها بكفاءة."
+    },
+    {
+      "id": "DSA_rev01_0003",
+      "q": "______ is a collection of data values, the relationships among them, and the functions or operations that can be applied to the data.",
+      "t": ["Data Structures Basics"],
+      "c": [
+        {"i": "1", "x": "Database"},
+        {"i": "2", "x": "Data structure"},
+        {"i": "3", "x": "Information"},
+        {"i": "4", "x": "Algorithm"}
+      ],
+      "a": "2",
+      "e": "الـ Data Structure هو مجموعة قيم بيانات مع العلاقات بينها والعمليات (operations) التي يمكن تطبيقها عليها. الـ Algorithm هو خطوات الحل، والـ Information هي بيانات بعد معالجتها."
+    },
+    {
+      "id": "DSA_rev01_0004",
+      "q": "A data structure is a concrete implementation of the specification provided by a(n) ______.",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "Tool"},
+        {"i": "2", "x": "Graph"},
+        {"i": "3", "x": "ADT"},
+        {"i": "4", "x": "Compiler"}
+      ],
+      "a": "3",
+      "e": "الـ ADT (Abstract Data Type) يحدد العمليات المسموحة (interface) من غير ما يحدد طريقة التنفيذ. والـ Data Structure هو التنفيذ الفعلي لها؛ مثلًا الـ Stack ADT ممكن يتنفذ باستخدام Python list أو linked list."
+    },
+    {
+      "id": "DSA_rev01_0005",
+      "q": "______ is a well-specified collection of data and a group of operations that can be performed upon the data.",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "Data"},
+        {"i": "2", "x": "ADT"},
+        {"i": "3", "x": "Operation"},
+        {"i": "4", "x": "Algorithm"}
+      ],
+      "a": "2",
+      "e": "الـ ADT هو مجموعة بيانات محددة بدقة مع مجموعة العمليات التي يمكن تنفيذها عليها، مثل الـ Stack ADT بعملياته push و pop و top."
+    },
+    {
+      "id": "DSA_rev01_0006",
+      "q": "The ADT describes <b>what</b> data can be stored and <b>how</b> it can be used (its operations).",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الـ ADT بيوصف ما هي البيانات المخزنة وما هي العمليات المتاحة عليها، لكن لا يحدد طريقة تمثيلها أو تنفيذها داخل البرنامج."
+    },
+    {
+      "id": "DSA_rev01_0007",
+      "q": "The ADT describes <b>how</b> the data is implemented or represented inside the program.",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": "خطأ. الـ ADT يحدد الـ interface فقط (ماذا تفعل العمليات)، أما طريقة التنفيذ (array أو linked list مثلًا) فهي من مسؤولية الـ data structure التي تنفذه."
+    },
+    {
+      "id": "DSA_rev01_0008",
+      "q": "The data structure used to implement recursive function calls is the:",
+      "t": ["Stack Applications"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Tree"},
+        {"i": "3", "x": "Stack"},
+        {"i": "4", "x": "Queue"}
+      ],
+      "a": "3",
+      "e": "الـ function call stack: كل استدعاء لدالة يضيف (push) stack frame جديد، وعند انتهاء الدالة يُزال (pop) آخر frame تمت إضافته، وده بالظبط سلوك LIFO."
+    },
+    {
+      "id": "DSA_rev01_0009",
+      "q": "Which stack operation adds an element to the top of the stack?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "S.push(e)"},
+        {"i": "2", "x": "S.pop()"},
+        {"i": "3", "x": "S.top()"},
+        {"i": "4", "x": "S.is_empty()"}
+      ],
+      "a": "1",
+      "e": "عملية push(e) تضيف العنصر e أعلى الـ stack. أما pop() فتحذف العنصر العلوي وترجعه، و top() تطلع عليه فقط."
+    },
+    {
+      "id": "DSA_rev01_0010",
+      "q": "Which stack operation returns the top element <b>without</b> removing it?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "S.push(e)"},
+        {"i": "2", "x": "S.pop()"},
+        {"i": "3", "x": "S.is_empty()"},
+        {"i": "4", "x": "S.top() (also called peek)"}
+      ],
+      "a": "4",
+      "e": "الدالة top() (وتسمى peek كذلك) ترجع مرجع للعنصر العلوي من غير ما تحذفه، بعكس pop() اللي تحذفه وترجعه."
+    },
+    {
+      "id": "DSA_rev01_0011",
+      "q": "Which stack operation <b>removes</b> and returns the top element of the stack?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "S.pop()"},
+        {"i": "2", "x": "S.top()"},
+        {"i": "3", "x": "S.push(e)"},
+        {"i": "4", "x": "len(S)"}
+      ],
+      "a": "1",
+      "e": "عملية pop() تحذف آخر عنصر تم إدخاله (الموجود في الـ top) وترجعه، وفي حالة stack فاضية تحدث خطأ (Empty exception)."
+    },
+    {
+      "id": "DSA_rev01_0012",
+      "q": "Which of the following correctly describes the underlying structures that can be used to implement a stack?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "Only an array"},
+        {"i": "2", "x": "Only a binary tree"},
+        {"i": "3", "x": "An array (Python list) or a linked list"},
+        {"i": "4", "x": "Only a linked list"}
+      ],
+      "a": "3",
+      "e": "الـ stack معرّف أساسًا بالـ interface الخاص به، فالآلية الداخلية ممكن تكون array (مثل ArrayStack باستخدام Python list) أو linked list (مثل LinkedStack)."
+    },
+    {
+      "id": "DSA_rev01_0013",
+      "q": "Initially (when it is created), the size of a stack is:",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "1"},
+        {"i": "2", "x": "0"},
+        {"i": "3", "x": "5"},
+        {"i": "4", "x": "-1"}
+      ],
+      "a": "2",
+      "e": "الـ stack عند إنشائه بيكون فاضي، فعدد عناصره صفر (len(S) = 0 و is_empty() ترجع True)."
+    },
+    {
+      "id": "DSA_rev01_0014",
+      "q": "Which term refers to the <b>set of operations</b> that a data structure supports (their names, parameters and return types)?",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "Interface"},
+        {"i": "2", "x": "Implementation"}
+      ],
+      "a": "1",
+      "e": "الـ Interface هو قائمة العمليات المدعومة مع أنواع المدخلات والمخرجات، بدون أي تفاصيل عن كيفية تنفيذها."
+    },
+    {
+      "id": "DSA_rev01_0015",
+      "q": "Which term refers to the <b>internal representation</b> of a data structure and the algorithms used inside its operations?",
+      "t": ["ADT"],
+      "c": [
+        {"i": "1", "x": "Interface"},
+        {"i": "2", "x": "Implementation"}
+      ],
+      "a": "2",
+      "e": "الـ Implementation هو التمثيل الداخلي للـ data structure (مثل array أو linked list) والخوارزميات المستخدمة في تنفيذ العمليات."
+    },
+    {
+      "id": "DSA_rev01_0016",
+      "q": "Stacks and queues are classified as ______ linear lists because access to their elements is limited to specific positions.",
+      "t": ["Data Structures Basics"],
+      "c": [
+        {"i": "1", "x": "restricted"},
+        {"i": "2", "x": "general"},
+        {"i": "3", "x": "ordered"},
+        {"i": "4", "x": "unordered"}
+      ],
+      "a": "1",
+      "e": "في الـ stack والـ queue الوصول مقيد: في الـ stack يتم الوصول للـ top فقط، وفي الـ queue الإدخال من الخلف والحذف من الأمام فقط، لذلك تسمى restricted linear lists."
+    },
+    {
+      "id": "DSA_rev01_0017",
+      "q": "A stack is open at both of its ends.",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": "خطأ. الـ stack مفتوح من طرف واحد فقط وهو الـ top، وكل من push و pop يتم عنده (مبدأ LIFO)."
+    },
+    {
+      "id": "DSA_rev01_0018",
+      "q": "Which of the following is a <b>linear</b> data structure?",
+      "t": ["Data Structures Basics"],
+      "c": [
+        {"i": "1", "x": "Tree"},
+        {"i": "2", "x": "Binary search tree"},
+        {"i": "3", "x": "Stack"},
+        {"i": "4", "x": "Binary tree"}
+      ],
+      "a": "3",
+      "e": "الـ Stack ينظّم عناصره بشكل تتابعي (linear)، بينما الـ Tree والـ Binary tree والـ BST هياكل هرمية غير خطية (non-linear)."
+    },
+    {
+      "id": "DSA_rev01_0019",
+      "q": "A ______ is a collection of objects that are inserted and removed according to the last-in, first-out (LIFO) principle.",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "queue"},
+        {"i": "2", "x": "stack"},
+        {"i": "3", "x": "array"},
+        {"i": "4", "x": "linked list"}
+      ],
+      "a": "2",
+      "e": "الـ Stack يعمل بمبدأ LIFO: آخر عنصر يدخل هو أول عنصر يخرج، ولا يمكن الوصول إلا لأحدث عنصر تم إدخاله (الـ top)."
+    },
+    {
+      "id": "DSA_rev01_0020",
+      "q": "Which data structure is used for the history of an Internet web browser and for the 'undo' mechanism in text editors?",
+      "t": ["Stack Applications"],
+      "c": [
+        {"i": "1", "x": "Queue"},
+        {"i": "2", "x": "Array"},
+        {"i": "3", "x": "Linked list"},
+        {"i": "4", "x": "Stack"}
+      ],
+      "a": "4",
+      "e": "الإجراءات (أو الصفحات) تتخزن في stack، وعند الـ undo (أو زر Back) يتم عمل pop لآخر إجراء تم تنفيذه."
+    },
+    {
+      "id": "DSA_rev01_0021",
+      "q": "In delimiter matching, ______ means that each opening symbol has a corresponding closing symbol and the pairs of delimiters are properly nested.",
+      "t": ["Stack Applications"],
+      "c": [
+        {"i": "1", "x": "Balanced parentheses"},
+        {"i": "2", "x": "Unbalanced parentheses"},
+        {"i": "3", "x": "Skewed parentheses"},
+        {"i": "4", "x": "Augmented parentheses"}
+      ],
+      "a": "1",
+      "e": "الـ Balanced parentheses معناها أن كل رمز فتح له رمز غلق مناسب وأن الأزواج متداخلة بشكل صحيح. وتُفحص بالـ stack: كل رمز فتح يُدفع (push)، وكل رمز غلق يُسحب (pop) ويُقارن معه."
+    },
+    {
+      "id": "DSA_rev01_0022",
+      "q": "Which stack operation returns True if the stack does not contain any elements?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "S.push(e)"},
+        {"i": "2", "x": "S.pop()"},
+        {"i": "3", "x": "S.top()"},
+        {"i": "4", "x": "S.is_empty()"}
+      ],
+      "a": "4",
+      "e": "الدالة is_empty() ترجع True عندما لا يحتوي الـ stack على أي عناصر (أي len(S) == 0)."
+    },
+    {
+      "id": "DSA_rev01_0023",
+      "q": "In a stack, items are popped in the reverse order in which they were pushed.",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح، بسبب مبدأ LIFO. وده سبب استخدام الـ stack في عكس البيانات (Reversing data) كما في مثال reverse_file."
+    },
+    {
+      "id": "DSA_rev01_0024",
+      "q": "In a stack, the push and pop operations occur only at one end of the structure, called the top of the stack.",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الإضافة والحذف في الـ stack يتمان من نفس الطرف وهو الـ top، ولا يمكن الوصول لأي عنصر في المنتصف أو القاع."
+    },
+    {
+      "id": "DSA_rev01_0025",
+      "q": "The pop operation removes an item from the <b>bottom</b> of the stack.",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": "خطأ. عملية pop تحذف العنصر الموجود في الـ top (أحدث عنصر تم إدخاله) وليس من القاع."
+    },
+    {
+      "id": "DSA_rev01_0026",
+      "q": "What is the running time of the push operation in the array-based stack implementation (ArrayStack)?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(log n)"},
+        {"i": "3", "x": "O(1) (amortized)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "3",
+      "e": "الـ push بيستخدم append على Python list، وتكلفتها O(1) amortized (لأن الـ list ممكن تحتاج resize أحيانًا). وفي LinkedStack تكون O(1) في أسوأ حالة."
+    },
+    {
+      "id": "DSA_rev01_0027",
+      "q": "What is the running time of the pop operation in the array-based stack implementation (ArrayStack)?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "O(1) (amortized)"},
+        {"i": "2", "x": "O(n)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "1",
+      "e": "الـ pop بتحذف آخر عنصر في الـ list (L.pop()) فتكلفتها O(1) amortized، ولا يوجد shifting للعناصر لأن الـ top في أقصى يمين الـ list."
+    },
+    {
+      "id": "DSA_rev01_0028",
+      "q": "What is the running time of the top operation of a stack?",
+      "t": ["Stack Operations"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(1)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "2",
+      "e": "الـ top بتقرأ العنصر الموجود في الـ top مباشرة (L[-1] في ArrayStack أو head في LinkedStack) فتكلفتها O(1) في أسوأ حالة."
+    }
+  ]
+}

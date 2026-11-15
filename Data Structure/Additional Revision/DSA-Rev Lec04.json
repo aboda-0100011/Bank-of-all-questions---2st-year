@@ -1,0 +1,54 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev04_0001",
+      "q": "A doubly linked list can be traversed in:",
+      "t": ["Doubly Linked List"],
+      "c": [
+        {"i": "1", "x": "the forward direction only"},
+        {"i": "2", "x": "both the forward and the backward directions"},
+        {"i": "3", "x": "the backward direction only"},
+        {"i": "4", "x": "a circular direction only"}
+      ],
+      "a": "2",
+      "e": "كل node في الـ Doubly Linked List تحتوي على reference للـ node السابقة (prev) وreference للـ node التالية (next)، فيمكن التحرك في الاتجاهين."
+    },
+    {
+      "id": "DSA_rev04_0002",
+      "q": "How many fields does each node in a doubly linked list have?",
+      "t": ["Doubly Linked List"],
+      "c": [
+        {"i": "1", "x": "1"},
+        {"i": "2", "x": "2"},
+        {"i": "3", "x": "3"},
+        {"i": "4", "x": "4"}
+      ],
+      "a": "3",
+      "e": "كل node فيها ثلاثة حقول: العنصر (_element) والمرجع للـ node السابقة (_prev) والمرجع للـ node التالية (_next)."
+    },
+    {
+      "id": "DSA_rev04_0003",
+      "q": "A doubly linked list (with sentinel header and trailer nodes) provides O(1) insertion and deletion at both ends, which makes it a natural choice for implementing a deque.",
+      "t": ["Doubly Linked List", "Deque"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. بسبب وجود prev و next في كل node يمكن إضافة أو حذف أي node بتعديل عدد ثابت من الـ references، حتى الـ node الأخيرة، ولذلك يُنفَّذ LinkedDeque فوق الـ doubly linked list."
+    },
+    {
+      "id": "DSA_rev04_0004",
+      "q": "Which list has two references in each node: one to the next node and another to the previous node?",
+      "t": ["Doubly Linked List"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Singly linked list"},
+        {"i": "3", "x": "Doubly linked list"},
+        {"i": "4", "x": "Circularly linked list"}
+      ],
+      "a": "3",
+      "e": "الـ Doubly Linked List تحتفظ في كل node بمرجعين (next و prev)، وهذا يحل مشكلة الـ singly linked list التي لا تستطيع حذف node في النهاية أو في الوسط بكفاءة لأنها لا تعرف الـ node السابقة."
+    }
+  ]
+}

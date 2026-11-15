@@ -1,0 +1,323 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev06_0001",
+      "q": "The memory usage of a data structure operation should be as little as possible. This requirement is called:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Correctness"},
+        {"i": "2", "x": "Time complexity"},
+        {"i": "3", "x": "Space complexity"},
+        {"i": "4", "x": "Scalability"}
+      ],
+      "a": "3",
+      "e": "الـ Space Complexity هي كمية الذاكرة التي تحتاجها الخوارزمية لتنتهي. وتتكون من جزء ثابت (fixed part) وجزء متغير يعتمد على حجم المشكلة (variable part)."
+    },
+    {
+      "id": "DSA_rev06_0002",
+      "q": "The scenario in which a particular operation takes the <b>maximum</b> time it can take is called the:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Best case"},
+        {"i": "2", "x": "Average case"},
+        {"i": "3", "x": "Amortized case"},
+        {"i": "4", "x": "Worst case"}
+      ],
+      "a": "4",
+      "e": "الـ Worst case هو أسوأ سيناريو أي أقصى وقت ممكن لتنفيذ العملية، وهو يعطي upper bound وضمانًا بأن الخوارزمية لن تأخذ وقتًا أطول منه."
+    },
+    {
+      "id": "DSA_rev06_0003",
+      "q": "The scenario depicting the <b>average</b> execution time of an operation is called the:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Best case"},
+        {"i": "2", "x": "Average case"},
+        {"i": "3", "x": "Worst case"},
+        {"i": "4", "x": "Amortized case"}
+      ],
+      "a": "2",
+      "e": "الـ Average case هو متوسط زمن التنفيذ على كل المدخلات الممكنة، ولكن حسابه صعب في الغالب، لذلك نركز عادة على الـ worst case."
+    },
+    {
+      "id": "DSA_rev06_0004",
+      "q": "The scenario depicting the <b>least</b> possible execution time of an operation is called the:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Worst case"},
+        {"i": "2", "x": "Average case"},
+        {"i": "3", "x": "Best case"},
+        {"i": "4", "x": "Amortized case"}
+      ],
+      "a": "3",
+      "e": "الـ Best case هو أفضل سيناريو، أي أقل وقت ممكن لتنفيذ العملية (مثل أن يكون العنصر المطلوب هو أول عنصر في الـ linear search)."
+    },
+    {
+      "id": "DSA_rev06_0005",
+      "q": "Which notation indicates <b>constant</b> time complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(1)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "2",
+      "e": "الـ O(1) هو الزمن الثابت: لا يعتمد على حجم المدخلات n."
+    },
+    {
+      "id": "DSA_rev06_0006",
+      "q": "Which notation indicates <b>exponential</b> time complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n<sup>2</sup>)"},
+        {"i": "3", "x": "O(2<sup>n</sup>)"},
+        {"i": "4", "x": "O(log n)"}
+      ],
+      "a": "3",
+      "e": "الـ O(2<sup>n</sup>) هو النمو الأسي (exponential)، ويتضاعف الزمن مع كل زيادة بمقدار واحد في n، لذلك لا يصلح إلا للمدخلات الصغيرة."
+    },
+    {
+      "id": "DSA_rev06_0007",
+      "q": "Which of the following complexities has the <b>fastest growth</b> (i.e. is the slowest algorithm) for large n?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n<sup>2</sup>)"},
+        {"i": "3", "x": "O(n!)"},
+        {"i": "4", "x": "O(2<sup>n</sup>)"}
+      ],
+      "a": "3",
+      "e": "ترتيب النمو من الأبطأ للأسرع: O(1) ثم O(log n) ثم O(n) ثم O(n log n) ثم O(n<sup>2</sup>) ثم O(n<sup>3</sup>) ثم O(2<sup>n</sup>) ثم O(n!). لذلك الـ O(n!) (Factorial) هو الأسرع نموًا."
+    },
+    {
+      "id": "DSA_rev06_0008",
+      "q": "The two main measures for the efficiency of an algorithm are:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Time and space"},
+        {"i": "2", "x": "Processor and memory"},
+        {"i": "3", "x": "Complexity and capacity"},
+        {"i": "4", "x": "Data and space"}
+      ],
+      "a": "1",
+      "e": "نقيس كفاءة الخوارزمية بـ Time Complexity (كم زمن التنفيذ) و Space Complexity (كم ذاكرة تحتاج)، وغالبًا الزمن هو الأهم."
+    },
+    {
+      "id": "DSA_rev06_0009",
+      "q": "<b>O(n)</b> is called:",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "Constant"},
+        {"i": "2", "x": "Linear"},
+        {"i": "3", "x": "Logarithmic"},
+        {"i": "4", "x": "Quadratic"}
+      ],
+      "a": "2",
+      "e": "الـ O(n) يسمى Linear: يزداد الزمن بشكل متناسب مع حجم المدخلات n."
+    },
+    {
+      "id": "DSA_rev06_0010",
+      "q": "<b>O(log n)</b> is called:",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "Constant"},
+        {"i": "2", "x": "Linear"},
+        {"i": "3", "x": "Logarithmic"},
+        {"i": "4", "x": "Quadratic"}
+      ],
+      "a": "3",
+      "e": "الـ O(log n) يسمى Logarithmic، مثل Binary Search الذي يقسم مساحة البحث إلى النصف في كل خطوة."
+    },
+    {
+      "id": "DSA_rev06_0011",
+      "q": "<b>O(1)</b> is called:",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "Constant"},
+        {"i": "2", "x": "Linear"},
+        {"i": "3", "x": "Logarithmic"},
+        {"i": "4", "x": "Quadratic"}
+      ],
+      "a": "1",
+      "e": "الـ O(1) يسمى Constant، أي أن زمن التنفيذ ثابت مهما كان حجم المدخلات."
+    },
+    {
+      "id": "DSA_rev06_0012",
+      "q": "An algorithm whose running time grows proportionally to the input size n has ______ complexity.",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "constant"},
+        {"i": "2", "x": "linear"},
+        {"i": "3", "x": "logarithmic"},
+        {"i": "4", "x": "exponential"}
+      ],
+      "a": "2",
+      "e": "عندما يتناسب زمن التنفيذ طرديًا مع n تكون التعقيدة Linear أي O(n)، مثل حلقة for تمر على n عنصر."
+    },
+    {
+      "id": "DSA_rev06_0013",
+      "q": "An operation whose running time does <b>not</b> depend on the size of its input has ______ complexity.",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "linear"},
+        {"i": "2", "x": "constant"},
+        {"i": "3", "x": "logarithmic"},
+        {"i": "4", "x": "quadratic"}
+      ],
+      "a": "2",
+      "e": "العملية التي لا يتأثر زمنها بحجم المدخلات تكون Constant أي O(1)، مثل الوصول لعنصر في array بالـ index."
+    },
+    {
+      "id": "DSA_rev06_0014",
+      "q": "Which notation represents <b>quadratic</b> complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n<sup>3</sup>)"},
+        {"i": "3", "x": "O(n log n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "4",
+      "e": "الـ Quadratic هو O(n<sup>2</sup>)، ويظهر عادة مع حلقتين متداخلتين تعمل كل منهما على n عنصر."
+    },
+    {
+      "id": "DSA_rev06_0015",
+      "q": "Which notation represents <b>cubic</b> complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n<sup>2</sup>)"},
+        {"i": "2", "x": "O(n log n)"},
+        {"i": "3", "x": "O(n<sup>3</sup>)"},
+        {"i": "4", "x": "O(2<sup>n</sup>)"}
+      ],
+      "a": "3",
+      "e": "الـ Cubic هو O(n<sup>3</sup>)، ويظهر مع ثلاث حلقات متداخلة."
+    },
+    {
+      "id": "DSA_rev06_0016",
+      "q": "An algorithm with a quadratic running time grows more slowly than one with a logarithmic running time.",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": "خطأ. الـ O(n<sup>2</sup>) أسرع نموًا بكثير من الـ O(log n)، أي أن الخوارزمية التربيعية أبطأ من اللوغاريتمية للمدخلات الكبيرة."
+    },
+    {
+      "id": "DSA_rev06_0017",
+      "q": "Which ordering of the common complexity classes, from <b>slowest</b> growth to <b>fastest</b> growth, is correct?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(1) < O(log n) < O(n) < O(n log n) < O(n<sup>2</sup>) < O(2<sup>n</sup>) < O(n!)"},
+        {"i": "2", "x": "O(1) < O(n) < O(log n) < O(n log n) < O(n<sup>2</sup>) < O(2<sup>n</sup>) < O(n!)"},
+        {"i": "3", "x": "O(1) < O(log n) < O(n log n) < O(n) < O(n<sup>2</sup>) < O(n!) < O(2<sup>n</sup>)"},
+        {"i": "4", "x": "O(log n) < O(1) < O(n) < O(n<sup>2</sup>) < O(n log n) < O(2<sup>n</sup>) < O(n!)"}
+      ],
+      "a": "1",
+      "e": "الترتيب الصحيح: Constant ثم Logarithmic ثم Linear ثم Linearithmic ثم Quadratic ثم Exponential ثم Factorial. الاختيارات الأخرى تخلط ترتيب log n مع n، أو n log n مع n، أو n! مع 2<sup>n</sup>."
+    },
+    {
+      "id": "DSA_rev06_0018",
+      "q": "Which notation represents <b>polynomial</b> complexity (k is a constant)?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(c<sup>n</sup>)"},
+        {"i": "2", "x": "O(n!)"},
+        {"i": "3", "x": "O(n<sup>n</sup>)"},
+        {"i": "4", "x": "O(n<sup>k</sup>)"}
+      ],
+      "a": "4",
+      "e": "التعقيد Polynomial هو O(n<sup>k</sup>) حيث k ثابت. المسائل التي تُحل بتعقيد polynomial في أسوأ حالة تسمى tractable، وما فوقها (exponential, factorial) يسمى intractable."
+    },
+    {
+      "id": "DSA_rev06_0019",
+      "q": "Which notation represents <b>factorial</b> complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(n<sup>k</sup>)"},
+        {"i": "2", "x": "O(c<sup>n</sup>)"},
+        {"i": "3", "x": "O(n!)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "3",
+      "e": "الـ Factorial هو O(n!)، وهو أسرع الأنواع نموًا في قائمة التعقيدات الشائعة."
+    },
+    {
+      "id": "DSA_rev06_0020",
+      "q": "Which notation represents <b>linear logarithmic</b> (linearithmic) complexity?",
+      "t": ["Big-O Notation"],
+      "c": [
+        {"i": "1", "x": "O(1)"},
+        {"i": "2", "x": "O(n)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "4",
+      "e": "الـ Linearithmic هو O(n log n)، ويقع بين O(n) و O(n<sup>2</sup>) في ترتيب النمو."
+    },
+    {
+      "id": "DSA_rev06_0021",
+      "q": "A(n) ______ is a sequence of unambiguous instructions for solving a problem.",
+      "t": ["Algorithm Basics"],
+      "c": [
+        {"i": "1", "x": "data structure"},
+        {"i": "2", "x": "algorithm"},
+        {"i": "3", "x": "compiler"},
+        {"i": "4", "x": "variable"}
+      ],
+      "a": "2",
+      "e": "الـ Algorithm هو سلسلة خطوات محددة وواضحة (computational steps) تحول المدخلات (input) إلى مخرجات (output) لحل مشكلة معينة."
+    },
+    {
+      "id": "DSA_rev06_0022",
+      "q": "There may exist several algorithms for solving the same problem.",
+      "t": ["Algorithm Basics"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. مثلًا يمكن إيجاد أكبر فرق بين عنصرين في تتابع بخوارزمية O(n<sup>2</sup>) (من خلال مقارنة كل زوج) أو بخوارزمية O(n) (من خلال إيجاد min و max)، ولهذا نحلل الخوارزميات لاختيار الأكفأ."
+    },
+    {
+      "id": "DSA_rev06_0023",
+      "q": "The requirement that the running time of an operation be as small as possible is called:",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "Correctness"},
+        {"i": "2", "x": "Time complexity"},
+        {"i": "3", "x": "Space complexity"},
+        {"i": "4", "x": "Portability"}
+      ],
+      "a": "2",
+      "e": "الـ Time Complexity تقيس كم يستغرق تنفيذ الخوارزمية كدالة في حجم المدخلات. وهي غالبًا أهم من الـ space complexity لأن المساحة المتاحة تزداد باستمرار بينما الزمن ما زال مشكلة."
+    },
+    {
+      "id": "DSA_rev06_0024",
+      "q": "If the worst-case time of an operation is f(n), then this operation will never take more than f(n) time.",
+      "t": ["Time & Space Complexity"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الـ worst-case running time يعطي حدًا أعلى (upper bound) لزمن التنفيذ على أي مدخل، ويضمن أن الخوارزمية لن تتجاوزه."
+    },
+    {
+      "id": "DSA_rev06_0025",
+      "q": "A(n) ______ is a step-by-step procedure for performing some task in a finite amount of time.",
+      "t": ["Algorithm Basics"],
+      "c": [
+        {"i": "1", "x": "data structure"},
+        {"i": "2", "x": "algorithm"},
+        {"i": "3", "x": "array"},
+        {"i": "4", "x": "queue"}
+      ],
+      "a": "2",
+      "e": "الخوارزمية إجراء محدد خطوة بخطوة، يبدأ من حالة ابتدائية وينتهي بعد عدد منتهٍ من الخطوات (Finiteness) إلى حالة نهائية معروفة."
+    }
+  ]
+}

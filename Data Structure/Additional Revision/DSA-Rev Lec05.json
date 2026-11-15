@@ -1,0 +1,43 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev05_0001",
+      "q": "Searching in a <b>balanced</b> binary search tree (BST) takes:",
+      "t": ["Binary Search Tree"],
+      "c": [
+        {"i": "1", "x": "O(1)"},
+        {"i": "2", "x": "O(n)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "3",
+      "e": "في كل خطوة نقارن بالـ node الحالية ونتجاهل subtree كاملة (يمين أو يسار)، وارتفاع الشجرة المتوازنة تقريبًا log n، فالبحث O(log n). أما في الشجرة المنحرفة (degenerate / skewed) فتتصرف مثل الـ linked list ويصبح البحث O(n)."
+    },
+    {
+      "id": "DSA_rev05_0002",
+      "q": "Which of the following is a <b>non-linear</b> data structure?",
+      "t": ["Trees", "Linear vs Non-linear"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Linked list"},
+        {"i": "3", "x": "Queue"},
+        {"i": "4", "x": "Tree"}
+      ],
+      "a": "4",
+      "e": "الـ Tree هيكل غير خطي (non-linear) يمثل علاقات هرمية. أما الـ Array والـ Linked list والـ Queue (والـ Stack) فتنظم البيانات بشكل تتابعي."
+    },
+    {
+      "id": "DSA_rev05_0003",
+      "q": "A tree organizes its data in a ______ structure.",
+      "t": ["Trees"],
+      "c": [
+        {"i": "1", "x": "sequential"},
+        {"i": "2", "x": "hierarchical"},
+        {"i": "3", "x": "LIFO"},
+        {"i": "4", "x": "FIFO"}
+      ],
+      "a": "2",
+      "e": "الـ Tree ينظم العناصر في مستويات (levels): الـ root في الأعلى وتحته الـ children، وهذا يناسب تمثيل العلاقات الهرمية مثل نظام الملفات والمجلدات."
+    }
+  ]
+}

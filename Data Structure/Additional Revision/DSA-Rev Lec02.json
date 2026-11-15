@@ -1,0 +1,165 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev02_0001",
+      "q": "In which data structure are insertion and deletion performed at two <b>different</b> ends?",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "Stack"},
+        {"i": "2", "x": "Queue"}
+      ],
+      "a": "2",
+      "e": "في الـ Queue يتم الإدخال (enqueue) من الخلف (rear) والحذف (dequeue) من الأمام (front)، أي من طرفين مختلفين. أما الـ Stack فالإدخال والحذف يتمان من نفس الطرف (top)."
+    },
+    {
+      "id": "DSA_rev02_0002",
+      "q": "In a queue data structure, insertion (enqueue) is performed at the position known as the ______.",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "front (head)"},
+        {"i": "2", "x": "rear (back / tail)"},
+        {"i": "3", "x": "middle"},
+        {"i": "4", "x": "any position"}
+      ],
+      "a": "2",
+      "e": "العنصر الجديد يُضاف دائمًا في نهاية الـ queue (rear / back / tail) وفقًا لمبدأ FIFO."
+    },
+    {
+      "id": "DSA_rev02_0003",
+      "q": "In a queue data structure, deletion (dequeue) is performed at the position known as the ______.",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "front (head)"},
+        {"i": "2", "x": "rear (back / tail)"},
+        {"i": "3", "x": "middle"},
+        {"i": "4", "x": "any position"}
+      ],
+      "a": "1",
+      "e": "الحذف يتم من مقدمة الـ queue (front / head) لأن أول عنصر دخل هو أول عنصر يخرج (FIFO)."
+    },
+    {
+      "id": "DSA_rev02_0004",
+      "q": "A queue is open at both ends: elements are inserted at one end (rear) and removed from the other end (front).",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الـ queue له طرفان مفتوحان: طرف للإدخال (rear) وطرف للحذف (front)، بعكس الـ stack الذي له طرف واحد هو الـ top."
+    },
+    {
+      "id": "DSA_rev02_0005",
+      "q": "In a queue, the term <b>head</b> refers to the ______ of the queue.",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "rear"},
+        {"i": "2", "x": "front"},
+        {"i": "3", "x": "size"},
+        {"i": "4", "x": "middle element"}
+      ],
+      "a": "2",
+      "e": "الـ Head هو الـ Front: بداية الـ queue، وهو العنصر الذي سيتم حذفه (dequeue) أولًا."
+    },
+    {
+      "id": "DSA_rev02_0006",
+      "q": "In a queue, the term <b>tail</b> refers to the ______ of the queue.",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "front"},
+        {"i": "2", "x": "size"},
+        {"i": "3", "x": "rear"},
+        {"i": "4", "x": "middle element"}
+      ],
+      "a": "3",
+      "e": "الـ Tail هو الـ Rear / Back: نهاية الـ queue، وهو المكان الذي تُضاف عنده العناصر الجديدة (enqueue)."
+    },
+    {
+      "id": "DSA_rev02_0007",
+      "q": "Which queue operation removes and returns the element at the front of the queue?",
+      "t": ["Queue Operations"],
+      "c": [
+        {"i": "1", "x": "Q.enqueue(e)"},
+        {"i": "2", "x": "Q.dequeue()"},
+        {"i": "3", "x": "Q.first()"},
+        {"i": "4", "x": "Q.is_empty()"}
+      ],
+      "a": "2",
+      "e": "الدالة dequeue() تحذف وترجع أول عنصر في الـ queue (يحدث error لو كانت فاضية). أما first() فترجع العنصر الأمامي من غير ما تحذفه."
+    },
+    {
+      "id": "DSA_rev02_0008",
+      "q": "Which queue operation adds an element to the back of the queue?",
+      "t": ["Queue Operations"],
+      "c": [
+        {"i": "1", "x": "Q.dequeue()"},
+        {"i": "2", "x": "Q.first()"},
+        {"i": "3", "x": "Q.enqueue(e)"},
+        {"i": "4", "x": "len(Q)"}
+      ],
+      "a": "3",
+      "e": "الدالة enqueue(e) تضيف العنصر e إلى خلف (rear) الـ queue."
+    },
+    {
+      "id": "DSA_rev02_0009",
+      "q": "An efficient implementation of a queue performs both enqueue and dequeue in O(1) time.",
+      "t": ["Queue Operations"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. في ArrayQueue (circular array) تكون O(1) amortized بسبب الـ resize أحيانًا، وفي LinkedQueue تكون O(1) في أسوأ حالة. أما استخدام pop(0) على Python list فيكلف Θ(n) لأنه يزحزح كل العناصر لليسار."
+    },
+    {
+      "id": "DSA_rev02_0010",
+      "q": "A double-ended queue (deque) supports insertion and deletion at both the front and the back.",
+      "t": ["Deque"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الـ Deque (double-ended queue) يسمح بالإدخال والحذف من الطرفين، وهو متاح في Python ضمن الـ collections.deque بعمليات O(1) عند الطرفين."
+    },
+    {
+      "id": "DSA_rev02_0011",
+      "q": "First-In First-Out (FIFO) is the principle of which data structure?",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "Stack"},
+        {"i": "2", "x": "Tree"},
+        {"i": "3", "x": "Queue"},
+        {"i": "4", "x": "Array"}
+      ],
+      "a": "3",
+      "e": "الـ Queue يعمل بمبدأ FIFO: أول عنصر يدخل هو أول عنصر يخرج، مثل صف من الناس ينتظرون دورهم."
+    },
+    {
+      "id": "DSA_rev02_0012",
+      "q": "A network printer that serves print jobs in the order they arrive is an example of a(n):",
+      "t": ["Queue"],
+      "c": [
+        {"i": "1", "x": "Stack"},
+        {"i": "2", "x": "Queue"},
+        {"i": "3", "x": "Linked list"},
+        {"i": "4", "x": "Array"}
+      ],
+      "a": "2",
+      "e": "الطابعة الشبكية تنفذ الطلبات بنفس ترتيب وصولها (first come, first served) وهذا هو مبدأ الـ FIFO، فهي مثال على الـ Queue."
+    },
+    {
+      "id": "DSA_rev02_0013",
+      "q": "In which data structure can new items be added at either the front or the rear, and existing items be removed from either end?",
+      "t": ["Deque"],
+      "c": [
+        {"i": "1", "x": "Stack"},
+        {"i": "2", "x": "Queue"},
+        {"i": "3", "x": "Deque"},
+        {"i": "4", "x": "Array"}
+      ],
+      "a": "3",
+      "e": "الـ Deque لا يفرض ترتيب LIFO ولا FIFO، ويسمح بالإضافة والحذف من الطرفين (appendleft / append / popleft / pop)."
+    }
+  ]
+}

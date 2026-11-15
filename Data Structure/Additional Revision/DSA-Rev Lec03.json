@@ -1,0 +1,211 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev03_0001",
+      "q": "A linear collection of data elements where the linear order is given by means of pointers is called a:",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Linked list"},
+        {"i": "3", "x": "Node list"},
+        {"i": "4", "x": "Primitive list"}
+      ],
+      "a": "2",
+      "e": "الـ Linked List هي بنية خطية (linear) تتكون من nodes موجودة في أماكن غير متجاورة في الذاكرة، وكل node تشير للتي بعدها عن طريق reference (pointer)."
+    },
+    {
+      "id": "DSA_rev03_0002",
+      "q": "In a linked list implementation, each node carries information regarding:",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "Data only"},
+        {"i": "2", "x": "Link (reference to the next node) only"},
+        {"i": "3", "x": "Both data and link"},
+        {"i": "4", "x": "Its index only"}
+      ],
+      "a": "3",
+      "e": "كل node في الـ singly linked list تحتوي على عنصر البيانات (element) وعلى reference للـ node التالية (next)."
+    },
+    {
+      "id": "DSA_rev03_0003",
+      "q": "Adding a node at the tail of a singly linked list that maintains a tail reference takes:",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(1)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "2",
+      "e": "في add_last ننشئ node جديدة، ونجعل next للـ tail القديمة تشير إليها، ثم نحدّث الـ tail. كل ذلك عدد ثابت من الخطوات فالتكلفة O(1) (بشرط وجود مرجع للـ tail)."
+    },
+    {
+      "id": "DSA_rev03_0004",
+      "q": "Which structure allows inserting or removing an element at the head <b>without</b> shifting the other elements?",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Linked list"}
+      ],
+      "a": "2",
+      "e": "في الـ Linked List الإضافة أو الحذف عند الـ head تتم بتغيير reference فقط (O(1)). أما في الـ Array فيجب تحريك (shifting) باقي العناصر."
+    },
+    {
+      "id": "DSA_rev03_0005",
+      "q": "Which structure typically allocates <b>contiguous</b> memory for its elements?",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Linked list"}
+      ],
+      "a": "1",
+      "e": "الـ Array يحتاج لكتلة ذاكرة متجاورة (contiguous)، بينما عناصر الـ Linked List (nodes) تكون في أماكن غير متجاورة وتُربط بالـ pointers."
+    },
+    {
+      "id": "DSA_rev03_0006",
+      "q": "In a linked list, each element is stored inside a structure called a:",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "Node"},
+        {"i": "2", "x": "Index"},
+        {"i": "3", "x": "Bucket"},
+        {"i": "4", "x": "Frame"}
+      ],
+      "a": "1",
+      "e": "عناصر الـ Linked List تُخزَّن داخل كائنات تسمى nodes، وكل node تحمل البيانات ومرجعًا للـ node التالية."
+    },
+    {
+      "id": "DSA_rev03_0007",
+      "q": "Linked lists are ______ in size, whereas arrays are ______ (in most languages).",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "fixed – dynamic"},
+        {"i": "2", "x": "fixed – fixed"},
+        {"i": "3", "x": "dynamic – fixed"},
+        {"i": "4", "x": "dynamic – dynamic"}
+      ],
+      "a": "3",
+      "e": "الـ Linked List حجمها ديناميكي (تكبر وتصغر حسب الحاجة)، أما الـ Array فحجمه ثابت بمجرد تخصيصه في معظم اللغات."
+    },
+    {
+      "id": "DSA_rev03_0008",
+      "q": "In the worst case, accessing an element takes ______ in a linked list and ______ in an array.",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "O(1) – O(n)"},
+        {"i": "2", "x": "O(n) – O(1)"},
+        {"i": "3", "x": "O(1) – O(1)"},
+        {"i": "4", "x": "O(n) – O(n)"}
+      ],
+      "a": "2",
+      "e": "الـ Array يدعم random access بالـ index فيكون الوصول O(1). أما الـ Linked List فالوصول sequential: نبدأ من الـ head ونتبع next حتى نصل للعنصر، فيكون O(n)."
+    },
+    {
+      "id": "DSA_rev03_0009",
+      "q": "Compared with an array, a linked list needs extra memory because every node stores a reference to the next node.",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. كل node في الـ Linked List تخزن (data + reference)، فيوجد مساحة إضافية للـ pointers لكل عنصر."
+    },
+    {
+      "id": "DSA_rev03_0010",
+      "q": "Arrays can waste memory because a large amount of space may be allocated initially and left unused.",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. بسبب الحجم الثابت للـ Array قد نخصص مساحة أكبر مما نحتاج فتضيع الذاكرة، بينما الـ Linked List تُخصص node لكل عنصر عند الحاجة فقط."
+    },
+    {
+      "id": "DSA_rev03_0011",
+      "q": "In a linked list, the ______ refers to the first node, which contains the first item of the list.",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "tail"},
+        {"i": "2", "x": "head"},
+        {"i": "3", "x": "size"},
+        {"i": "4", "x": "next"}
+      ],
+      "a": "2",
+      "e": "الـ head هو مرجع لأول node في الـ list، والـ tail هو آخر node (التي تكون قيمة next فيها None)."
+    },
+    {
+      "id": "DSA_rev03_0012",
+      "q": "In a linked list implementation, an empty list is represented by the head referring to `None`.",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. عند إنشاء list فاضية نضع self._head = None للدلالة على أن الـ head لا تشير إلى أي node، وكذلك تكون قيمة next للـ node الأخيرة None."
+    },
+    {
+      "id": "DSA_rev03_0013",
+      "q": "The process of systematically visiting each node of a linked list, one by one, is called:",
+      "t": ["Linked List"],
+      "c": [
+        {"i": "1", "x": "Branching"},
+        {"i": "2", "x": "Switching"},
+        {"i": "3", "x": "Traversal"},
+        {"i": "4", "x": "Hashing"}
+      ],
+      "a": "3",
+      "e": "الـ Traversal هو المرور على عناصر الـ list واحدًا تلو الآخر بدءًا من الـ head ومتابعة next حتى الوصول للـ tail."
+    },
+    {
+      "id": "DSA_rev03_0014",
+      "q": "Which statement about access in arrays and linked lists is correct?",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "Arrays allow direct (random) access, whereas a linked list allows only sequential access"},
+        {"i": "2", "x": "A linked list allows random access to any element in O(1)"},
+        {"i": "3", "x": "Arrays allow only sequential access"},
+        {"i": "4", "x": "Both structures allow only sequential access"}
+      ],
+      "a": "1",
+      "e": "الـ Array يدعم random access عن طريق الـ index، أما الـ Linked List فلا بد من البدء من الـ head والمرور على الـ nodes بالتتابع (sequential access)."
+    },
+    {
+      "id": "DSA_rev03_0015",
+      "q": "Which structure cannot be easily extended or reduced to fit the data set?",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "Array"},
+        {"i": "2", "x": "Linked list"}
+      ],
+      "a": "1",
+      "e": "الـ Array حجمه ثابت (Fixed Size) بعد تخصيصه، فلا يمكن زيادته أو تقليله بسهولة، بعكس الـ Linked List."
+    },
+    {
+      "id": "DSA_rev03_0016",
+      "q": "Arrays are expensive to maintain when elements are frequently inserted or deleted, because other elements must be shifted.",
+      "t": ["Array vs Linked List"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": "صحيح. الإدخال أو الحذف في بداية أو وسط الـ Array يستلزم تحريك (shifting) عناصر كثيرة، وهذا مكلف مقارنة بالـ Linked List."
+    },
+    {
+      "id": "DSA_rev03_0017",
+      "q": "In which type of linked list does the last node point back to the first node (the head)?",
+      "t": ["Circular Linked List"],
+      "c": [
+        {"i": "1", "x": "Singly linked list"},
+        {"i": "2", "x": "Doubly linked list"},
+        {"i": "3", "x": "Circular linked list"},
+        {"i": "4", "x": "Array-based list"}
+      ],
+      "a": "3",
+      "e": "في الـ Circularly Linked List تستخدم الـ tail مرجع next للإشارة إلى الـ head، فتتكون حلقة مغلقة. تُستخدم مثلًا في الـ round-robin scheduling."
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "qs": [
+    {
+      "id": "DSA_rev07_0001",
+      "q": "An algorithm that discards about half of the remaining input at every step (such as binary search) has complexity:",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(log n)"},
+        {"i": "3", "x": "O(n log n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "2",
+      "e": "عندما يُقسَّم حجم المشكلة إلى النصف في كل خطوة يكون عدد الخطوات k حيث n / 2<sup>k</sup> ≤ 1، أي k ≈ log<sub>2</sub> n، فالتعقيد O(log n)."
+    },
+    {
+      "id": "DSA_rev07_0002",
+      "q": "Which operation is easy (O(1)) for an array because the new element is simply placed in the first free position at the rear?",
+      "t": ["Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "Adding (appending) a new element at the end"},
+        {"i": "2", "x": "Inserting a new element at the beginning"},
+        {"i": "3", "x": "Deleting the first element"},
+        {"i": "4", "x": "Searching for an arbitrary value"}
+      ],
+      "a": "1",
+      "e": "إضافة عنصر في نهاية الـ array (بافتراض وجود سعة كافية) تكلف O(1). أما الإدخال في البداية أو حذف أول عنصر فيحتاجان shifting، أي O(n)، والبحث عن قيمة عشوائية O(n)."
+    },
+    {
+      "id": "DSA_rev07_0003",
+      "q": "Inserting an element at the beginning (or in the middle) of an array is <b>not</b> efficient because:",
+      "t": ["Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "the array must be sorted first"},
+        {"i": "2", "x": "elements must be shifted to make room for the new element"},
+        {"i": "3", "x": "the array loses its index"},
+        {"i": "4", "x": "random access becomes O(n)"}
+      ],
+      "a": "2",
+      "e": "يجب تحريك (shifting) العناصر التالية خطوة للأمام لعمل مكان للعنصر الجديد، وفي أسوأ حالة يعني ذلك تحريك n عنصر، فالتكلفة O(n)."
+    },
+    {
+      "id": "DSA_rev07_0004",
+      "q": "Linked lists are not suitable for implementing which of the following?",
+      "t": ["Searching", "Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "Insertion sort"},
+        {"i": "2", "x": "Radix sort"},
+        {"i": "3", "x": "Polynomial manipulation"},
+        {"i": "4", "x": "Binary search"}
+      ],
+      "a": "4",
+      "e": "الـ Binary Search يحتاج الوصول المباشر (random access) للعنصر الأوسط في O(1)، وهذا متوفر في الـ array فقط. في الـ linked list نحتاج المرور على عدد كبير من الـ nodes للوصول للمنتصف، فلا نستفيد من كفاءة O(log n)."
+    },
+    {
+      "id": "DSA_rev07_0005",
+      "q": "A process that determines whether an element is a member of a certain data set is called:",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "Searching"},
+        {"i": "2", "x": "Sorting"},
+        {"i": "3", "x": "Recursion"},
+        {"i": "4", "x": "Traversal"}
+      ],
+      "a": "1",
+      "e": "الـ Searching هي عملية تحديد ما إذا كان عنصر معين موجودًا في مجموعة بيانات، وإذا كان موجودًا يتم تحديد مكانه."
+    },
+    {
+      "id": "DSA_rev07_0006",
+      "q": "The process of finding the location of an element with a specific value within a collection of elements is:",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "ADT"},
+        {"i": "2", "x": "Sorting"},
+        {"i": "3", "x": "Searching"},
+        {"i": "4", "x": "Data structure"}
+      ],
+      "a": "3",
+      "e": "الـ Searching هو إيجاد موقع (index) عنصر له قيمة محددة، ويُرجع -1 (أو ما يدل على عدم وجوده) إذا لم يكن العنصر موجودًا."
+    },
+    {
+      "id": "DSA_rev07_0007",
+      "q": "Which pair lists two classic searching techniques?",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "Push and pop"},
+        {"i": "2", "x": "Enqueue and dequeue"},
+        {"i": "3", "x": "Linear (sequential) search and binary search"},
+        {"i": "4", "x": "Heapify and heapsort"}
+      ],
+      "a": "3",
+      "e": "الـ Linear Search (يفحص العناصر واحدًا تلو الآخر) والـ Binary Search (يقسّم مساحة البحث في مصفوفة مرتبة) هما أشهر تقنيات البحث. أما push/pop فعمليات stack، وenqueue/dequeue عمليات queue."
+    },
+    {
+      "id": "DSA_rev07_0008",
+      "q": "Searching in data that is entirely stored in main memory (for example an array or a linked list) is called:",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "External search"},
+        {"i": "2", "x": "Internal search"},
+        {"i": "3", "x": "Hash search"},
+        {"i": "4", "x": "Jump search"}
+      ],
+      "a": "2",
+      "e": "الـ Internal Search هو البحث في بيانات مخزنة بالكامل في الذاكرة الرئيسية (main memory)، مثل البحث في array أو linked list."
+    },
+    {
+      "id": "DSA_rev07_0009",
+      "q": "Which type of search is used when the data resides in secondary storage such as disks (for example very large databases)?",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "Internal search"},
+        {"i": "2", "x": "Sequential search"},
+        {"i": "3", "x": "External search"},
+        {"i": "4", "x": "Divide-and-conquer search"}
+      ],
+      "a": "3",
+      "e": "الـ External Search يُستخدم عندما تكون البيانات على وسائط التخزين الثانوية (disks) مثل قواعد البيانات الضخمة، وغالبًا يعتمد على هياكل خاصة مثل B-Trees و B+ Trees و Hash indexes."
+    },
+    {
+      "id": "DSA_rev07_0010",
+      "q": "When is linear search a suitable choice?",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "Millions of searches on a large sorted array"},
+        {"i": "2", "x": "A single search in a small or unsorted list"},
+        {"i": "3", "x": "A very large sorted array that supports random access"},
+        {"i": "4", "x": "Whenever guaranteed O(log n) time is required"}
+      ],
+      "a": "2",
+      "e": "الـ Linear Search بسيط ولا يتطلب بيانات مرتبة، لذلك يناسب القوائم الصغيرة أو عمل بحث واحد في قائمة غير مرتبة. أما مع البيانات الكبيرة المرتبة أو عند تكرار البحث ملايين المرات فيكون الـ Binary Search أفضل."
+    },
+    {
+      "id": "DSA_rev07_0011",
+      "q": "Compared with other searching techniques (such as binary search) on large data, linear search has ______ efficiency.",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "high"},
+        {"i": "2", "x": "constant"},
+        {"i": "3", "x": "low"},
+        {"i": "4", "x": "logarithmic"}
+      ],
+      "a": "3",
+      "e": "في أسوأ حالة يفحص الـ Linear Search كل العناصر (n مقارنة) أي O(n)، فهو ضعيف الـ scalability مع البيانات الكبيرة مقارنة بـ Binary Search ذي التعقيد O(log n)."
+    },
+    {
+      "id": "DSA_rev07_0012",
+      "q": "Which type of loop is it when the controlling variable is <b>multiplied or divided</b> in each iteration?",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "Linear loop"},
+        {"i": "2", "x": "Logarithmic loop"},
+        {"i": "3", "x": "Quadratic loop"},
+        {"i": "4", "x": "Dependent loop"}
+      ],
+      "a": "2",
+      "e": "عند ضرب (أو قسمة) المتغير المتحكم في كل دورة تكون الـ Logarithmic Loop، لأن قيمته تتضاعف فيصل للحد بعد حوالي log n دورة."
+    },
+    {
+      "id": "DSA_rev07_0013",
+      "q": "What is the time complexity of the following loop?\n```c\nfor (i = 0; i < n; i += 2) {\n    operation();\n}\n```",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "O(1)"},
+        {"i": "2", "x": "O(log n)"},
+        {"i": "3", "x": "O(n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "3",
+      "e": "الحلقة تنفذ تقريبًا n/2 مرة، والثابت 1/2 لا يؤثر في الـ Big-O، فالتعقيد O(n) (Linear loop)."
+    },
+    {
+      "id": "DSA_rev07_0014",
+      "q": "What is the time complexity of the following code?\n```c\ni = 1;\nwhile (i < n) {\n    operation();\n    i = i * 2;\n}\n```",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(1)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "3",
+      "e": [
+        "قيم i تكون: 1, 2, 4, 8, 16, ... أي أنه بعد k دورة تصبح i = 2<sup>k</sup>.",
+        "تتوقف الحلقة عندما يكون 2<sup>k</sup> ≥ n، أي k ≥ log<sub>2</sub> n.",
+        "إذن عدد الدورات يساوي تقريبًا log n والتعقيد O(log n)."
+      ]
+    },
+    {
+      "id": "DSA_rev07_0015",
+      "q": "For two <b>independent</b> nested loops, where the outer loop runs N times and the inner loop runs M times, the total number of iterations equals:",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "N + M"},
+        {"i": "2", "x": "N × M"},
+        {"i": "3", "x": "max(N, M)"},
+        {"i": "4", "x": "N"}
+      ],
+      "a": "2",
+      "e": "في كل مرة تنفذ فيها الحلقة الخارجية (N مرة) تنفذ الحلقة الداخلية M مرة، فالمجموع N × M والتعقيد O(N × M)."
+    },
+    {
+      "id": "DSA_rev07_0016",
+      "q": "What is the time complexity of the following code?\n```c\nfor (i = 1; i <= n; i++)\n    for (j = 1; j <= n; j *= 2)\n        operation();\n```",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n log n)"},
+        {"i": "3", "x": "O(n<sup>2</sup>)"},
+        {"i": "4", "x": "O(log n)"}
+      ],
+      "a": "2",
+      "e": "الحلقة الخارجية تنفذ n مرة (linear)، والداخلية تضاعف j في كل مرة فتنفذ log n مرة (logarithmic). المجموع n × log n، أي O(n log n)."
+    },
+    {
+      "id": "DSA_rev07_0017",
+      "q": "What is the time complexity of the following code?\n```c\nfor (i = 1; i <= n; i++)\n    for (j = 1; j <= n; j++)\n        operation();\n```",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n log n)"},
+        {"i": "3", "x": "O(2n)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "4",
+      "e": "الحلقة الخارجية تنفذ n مرة، وفي كل مرة تنفذ الحلقة الداخلية n مرة، فالمجموع n × n = n<sup>2</sup> أي O(n<sup>2</sup>) (Quadratic)."
+    },
+    {
+      "id": "DSA_rev07_0018",
+      "q": "What is the time complexity of the following code (the inner loop depends on the outer loop)?\n```c\nfor (i = 1; i <= n; i++)\n    for (j = 1; j <= i; j++)\n        operation();\n```",
+      "t": ["Loops Complexity"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(n log n)"},
+        {"i": "3", "x": "O(n<sup>2</sup>)"},
+        {"i": "4", "x": "O(2<sup>n</sup>)"}
+      ],
+      "a": "3",
+      "e": [
+        "عدد مرات تنفيذ العملية: 1 + 2 + 3 + ... + n.",
+        "مجموع المتسلسلة الحسابية = n(n + 1) / 2 = 0.5n<sup>2</sup> + 0.5n.",
+        "نهمل الثوابت والحد الأصغر فيكون التعقيد O(n<sup>2</sup>) (dependent nested loops)."
+      ]
+    },
+    {
+      "id": "DSA_rev07_0019",
+      "q": "Which statement about the space complexity of binary search is correct?",
+      "t": ["Searching"],
+      "c": [
+        {"i": "1", "x": "Iterative: O(n); recursive: O(1)"},
+        {"i": "2", "x": "Iterative: O(1); recursive: O(log n)"},
+        {"i": "3", "x": "Both versions: O(n)"},
+        {"i": "4", "x": "Iterative: O(log n); recursive: O(1)"}
+      ],
+      "a": "2",
+      "e": "النسخة الـ iterative تستخدم عددًا ثابتًا من المتغيرات (low, high, mid) فالمساحة O(1). أما النسخة الـ recursive فكل استدعاء يحتاج stack frame، وعدد الاستدعاءات المتداخلة حوالي log n، فالمساحة O(log n)."
+    },
+    {
+      "id": "DSA_rev07_0020",
+      "q": "Deleting the <b>last</b> element of an array takes:",
+      "t": ["Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "O(n)"},
+        {"i": "2", "x": "O(log n)"},
+        {"i": "3", "x": "O(1)"},
+        {"i": "4", "x": "O(n<sup>2</sup>)"}
+      ],
+      "a": "3",
+      "e": "حذف آخر عنصر لا يتطلب تحريك أي عنصر آخر، فيتم مباشرة في O(1)."
+    },
+    {
+      "id": "DSA_rev07_0021",
+      "q": "Deleting the <b>first</b> element of an array takes:",
+      "t": ["Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "O(1)"},
+        {"i": "2", "x": "O(n)"},
+        {"i": "3", "x": "O(log n)"},
+        {"i": "4", "x": "O(n log n)"}
+      ],
+      "a": "2",
+      "e": "بعد حذف أول عنصر يجب تحريك كل العناصر المتبقية خطوة للخلف لملء الفراغ (حتى تظل العناصر متجاورة)، أي n - 1 عملية، فالتعقيد O(n)."
+    },
+    {
+      "id": "DSA_rev07_0022",
+      "q": "Searching for a given value in a stack (without changing its contents permanently) takes:",
+      "t": ["Data Structures Complexity"],
+      "c": [
+        {"i": "1", "x": "O(1)"},
+        {"i": "2", "x": "O(log n)"},
+        {"i": "3", "x": "O(n log n)"},
+        {"i": "4", "x": "O(n)"}
+      ],
+      "a": "4",
+      "e": "الـ Stack يسمح بالوصول للـ top فقط، لذلك للبحث عن قيمة قد نحتاج فحص كل العناصر واحدًا تلو الآخر، أي O(n). بينما push و pop و peek كلها O(1)."
+    }
+  ]
+}
