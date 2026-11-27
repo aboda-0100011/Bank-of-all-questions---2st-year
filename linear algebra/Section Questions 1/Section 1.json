@@ -1,0 +1,152 @@
+{
+  "qs": [
+    {
+      "id": "la_s1_0001",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & d \\end{bmatrix}$ is in the Row-Echelon Form, then $d = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$1$"},
+        {"i": "2", "x": "$0$"},
+        {"i": "3", "x": "$0$ or $1$"}
+      ],
+      "a": "3",
+      "e": [
+        "In <b>Row-Echelon Form (REF)</b>, every nonzero row must begin with a <b>Leading 1</b>, and any all-zero row must be at the bottom.",
+        "Row 1 ($\\begin{bmatrix} 1 & 2 \\end{bmatrix}$) already has a Leading 1 in column 1.",
+        "If $d = 0$, Row 2 is a zero row at the bottom (valid REF); if $d = 1$, Row 2 starts with a Leading 1 to the right of Row 1's Leading 1 (also valid REF).",
+        "Any other value $d \\notin \\{0, 1\\}$ fails the Leading 1 condition, so $d = 0$ or $1$."
+      ]
+    },
+    {
+      "id": "la_s1_0002",
+      "q": "If $A = \\begin{bmatrix} 1 & 0 & b \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ is in the Reduced Row-Echelon Form, then $b = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$0$"},
+        {"i": "2", "x": "$1$"},
+        {"i": "3", "x": "$0$ or $1$"}
+      ],
+      "a": "1",
+      "e": [
+        "In <b>Reduced Row-Echelon Form (RREF)</b>, every column containing a Leading 1 must have zeros in all other positions (above and below it).",
+        "Row 3 ($\\begin{bmatrix} 0 & 0 & 1 \\end{bmatrix}$) has a Leading 1 in column 3 at $a_{33}$.",
+        "Therefore, every entry above $a_{33}$ in column 3 must be zero, which forces $b = 0$."
+      ]
+    },
+    {
+      "id": "la_s1_0003",
+      "q": "The matrix $B = \\begin{bmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\end{bmatrix}$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Row-Echelon Form"},
+        {"i": "2", "x": "Reduced Row-Echelon Form"},
+        {"i": "3", "x": "Not Row-Echelon Form and not Reduced Row-Echelon Form"}
+      ],
+      "a": "3",
+      "e": [
+        "For Row-Echelon Form, any all-zero row must appear at the <b>bottom</b> of the matrix.",
+        "In $B$, Row 1 is an all-zero row placed above the nonzero Row 2, so $B$ is not in Row-Echelon Form.",
+        "Since every RREF matrix must first be in REF, $B$ is neither REF nor RREF."
+      ]
+    },
+    {
+      "id": "la_s1_0004",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then which matrix is obtained in <b>step 3</b>?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ 1 & 1 & 2 & 3 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$"}
+      ],
+      "a": "2",
+      "e": [
+        "<b>Step 1:</b> The leftmost nonzero column is column 1.",
+        "<b>Step 2:</b> Swap $R_1 \\leftrightarrow R_2$ to place a nonzero entry at the top: $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "<b>Step 3:</b> Make the top entry a Leading 1. Since $a_{11} = 1$ already, the matrix stays unchanged.",
+        "Note that the third choice only appears later in Step 4 (after $R_1 + R_3 \\to R_3$)."
+      ]
+    },
+    {
+      "id": "la_s1_0005",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system in $x_1, x_2, x_3$. If the system is solved by Gaussian Elimination, then $x_2 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$2$"},
+        {"i": "2", "x": "$-4$"},
+        {"i": "3", "x": "$-5$"}
+      ],
+      "a": "3",
+      "e": [
+        "Swap $R_1 \\leftrightarrow R_2$ and apply $R_1 + R_3 \\to R_3$ to get $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$.",
+        "Divide Row 2 by $2$ ($\\frac{1}{2}R_2 \\to R_2$): $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 1 & 1/2 & -4 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$.",
+        "Apply $R_2 + R_3 \\to R_3$ to get Row 3 $= \\begin{bmatrix} 0 & 0 & -1/2 & -1 \\end{bmatrix}$, then multiply by $-2$ so $x_3 = 2$.",
+        "Back-substitute into Row 2 ($x_2 + \\frac{1}{2}x_3 = -4$): $x_2 + 1 = -4 \\implies x_2 = -5$."
+      ]
+    },
+    {
+      "id": "la_s1_0006",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then the elementary row operation in <b>step 4</b> is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$R_1 + R_3 \\to R_3$"},
+        {"i": "2", "x": "$-R_1 + R_3 \\to R_3$"},
+        {"i": "3", "x": "$R_3 - R_1 \\to R_1$"}
+      ],
+      "a": "1",
+      "e": [
+        "After Step 2 ($R_1 \\leftrightarrow R_2$) and Step 3 ($a_{11} = 1$), the matrix is $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "Step 4 eliminates all nonzero entries below the Leading 1 in column 1.",
+        "Since $a_{21} = 0$ already and $a_{31} = -1$, we add Row 1 to Row 3: $R_1 + R_3 \\to R_3$."
+      ]
+    },
+    {
+      "id": "la_s1_0007",
+      "q": "$A = \\begin{bmatrix} 1 & 2 & 5 \\\\ -3 & 1 & 6 \\end{bmatrix}$ is an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then in <b>step 3</b> the second row of the matrix is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} -3 & 1 & 6 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} -3 & 7 & 21 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} 0 & 7 & 21 \\end{bmatrix}$"}
+      ],
+      "a": "1",
+      "e": [
+        "<b>Steps 1–3:</b> Column 1 is nonzero and $a_{11} = 1$ is already a Leading 1, so no row swap or scaling occurs.",
+        "Row 2 is not modified until Step 4 (when $3R_1 + R_2 \\to R_2$ produces $\\begin{bmatrix} 0 & 7 & 21 \\end{bmatrix}$).",
+        "Therefore, in Step 3 the second row remains $\\begin{bmatrix} -3 & 1 & 6 \\end{bmatrix}$."
+      ]
+    },
+    {
+      "id": "la_s1_0008",
+      "q": "$A = \\begin{bmatrix} 1 & a \\\\ 0 & b \\end{bmatrix}$ is in the Reduced Row-Echelon Form, then which of the following is <b>NOT</b> possible?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$a = b = 0$"},
+        {"i": "2", "x": "$a = 0$ and $b \\neq 0$"},
+        {"i": "3", "x": "$a \\neq 0$ and $b = 0$"}
+      ],
+      "a": "2",
+      "e": [
+        "If $a = b = 0$, $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}$ is valid RREF; if $a \\neq 0$ and $b = 0$, $A = \\begin{bmatrix} 1 & a \\\\ 0 & 0 \\end{bmatrix}$ is also valid RREF since column 2 has no Leading 1.",
+        "If $a = 0$ and $b \\neq 0$, then for any $b \\notin \\{0, 1\\}$ Row 2 starts with $b \\neq 1$, violating RREF (so Choice 2 is the sheet's intended answer).",
+        "<b>Erratum Alert:</b> Strictly speaking, $a = 0$ and $b \\neq 0$ <b>is</b> possible when $b = 1$ (giving $I_2$). What is truly impossible is $a = 0, b \\notin \\{0, 1\\}$ or $a \\neq 0, b = 1$."
+      ]
+    },
+    {
+      "id": "la_s1_0009",
+      "q": "$A = \\begin{bmatrix} 2 & 2 & 5 \\\\ 1 & 3 & 4 \\end{bmatrix}$ is an augmented matrix for a linear system. If the system is solved by Gaussian Elimination (starting by interchanging $R_1$ and $R_2$), then in <b>step 4</b> the entry $a_{23} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$-1$"},
+        {"i": "2", "x": "$-2$"},
+        {"i": "3", "x": "$-3$"}
+      ],
+      "a": "3",
+      "e": [
+        "Swap $R_1 \\leftrightarrow R_2$ to place a Leading 1 at $a_{11}$: $\\begin{bmatrix} 1 & 3 & 4 \\\\ 2 & 2 & 5 \\end{bmatrix}$.",
+        "In Step 4, apply $-2R_1 + R_2 \\to R_2$: the new Row 2 is $\\begin{bmatrix} 0 & -4 & -3 \\end{bmatrix}$.",
+        "Thus $a_{23} = -2(4) + 5 = -3$.",
+        "<b>Note:</b> Without swapping first, $\\frac{1}{2}R_1$ followed by $-R_1 + R_2$ would yield $a_{23} = 3/2$ (not among the choices)."
+      ]
+    }
+  ]
+}
