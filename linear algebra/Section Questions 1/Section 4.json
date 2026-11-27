@@ -1,0 +1,222 @@
+{
+  "qs": [
+    {
+      "id": "la_s4_0001",
+      "q": "The linear system $\\begin{cases} (\\mu^2 - 3)x + y = 3 \\\\ x + y = 5 \\end{cases}$ has only one trivial solution when $\\mu = 2$.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": [
+        "The trivial solution $(0, 0)$ only satisfies homogeneous systems ($AX = 0$), whereas here the right-hand constants are $3$ and $5$.",
+        "Moreover, substituting $\\mu = 2$ yields $x + y = 3$ and $x + y = 5$, which are contradictory (no solution).",
+        "Therefore, the statement is <b>False</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0002",
+      "q": "If $A$ is a square matrix and the linear system $AX = b$ has exactly one solution, then the system $A^T A X = b$ has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "1",
+      "e": [
+        "By the Equivalent Statements Theorem, since $A$ is square and $AX = b$ has a unique solution, $A$ is invertible.",
+        "If $A$ is invertible, then $A^T$ is invertible, and the product $A^T A$ is also invertible.",
+        "Hence $A^T A X = b$ has the unique solution $X = (A^T A)^{-1} b$ (<b>Only one solution</b>)."
+      ]
+    },
+    {
+      "id": "la_s4_0003",
+      "q": "If the linear system $AX = b$ has exactly one solution, then the system $A^T X = b$ has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "1",
+      "e": [
+        "Both $AX = b$ and $A^T X = b$ share the same $b$, so $A$ must be a square matrix.",
+        "Since $AX = b$ has exactly one solution, $A$ is invertible, which implies $A^T$ is also invertible.",
+        "Therefore, $A^T X = b$ has the unique solution $X = (A^T)^{-1} b$ (<b>Only one solution</b>)."
+      ]
+    },
+    {
+      "id": "la_s4_0004",
+      "q": "If $A$ and $B$ are invertible matrices of the same size, then the system $ABX = b$ has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "1",
+      "e": [
+        "Since $A$ and $B$ are invertible matrices of the same size, their product $AB$ is also invertible with $(AB)^{-1} = B^{-1} A^{-1}$.",
+        "Multiplying both sides of $ABX = b$ on the left by $(AB)^{-1}$ gives the unique solution $X = B^{-1} A^{-1} b$.",
+        "Therefore, the system has <b>Only one solution</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0005",
+      "q": "If $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} = I_2$, then $AX = B$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Consistent"},
+        {"i": "2", "x": "Inconsistent"}
+      ],
+      "a": "1",
+      "e": [
+        "Substitute $A = I_2$ into $AX = B$ to get $I_2 X = B$, which directly gives $X = B$.",
+        "Since a unique solution always exists ($I_2$ is invertible), the system is <b>Consistent</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0006",
+      "q": "If $A^T$ is invertible, then the linear system $AX = b$ has one solution.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": [
+        "Since $A^T$ is invertible, it is square, and therefore $A = (A^T)^T$ is also square and invertible.",
+        "For any invertible matrix $A$, the system $AX = b$ has the unique solution $X = A^{-1} b$.",
+        "Therefore, the statement is <b>True</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0007",
+      "q": "If the Reduced Row-Echelon Form for $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ is $I_2$, then $AX = B$ is <b>consistent</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": [
+        "By the Equivalent Statements Theorem for a square matrix $A$, $\\text{RREF}(A) = I_2$ implies $A$ is invertible.",
+        "An invertible coefficient matrix guarantees that $AX = B$ has the unique solution $X = A^{-1} B$ (hence consistent).",
+        "Therefore, the statement is <b>True</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0008",
+      "q": "If $A = \\begin{bmatrix} 1 & 3 \\\\ 3 & 9 \\end{bmatrix}$ and $AX = 0$ is a linear system, then this system has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "Infinitely many solutions"},
+        {"i": "3", "x": "No solution"}
+      ],
+      "a": "2",
+      "e": [
+        "A homogeneous system $AX = 0$ is always consistent (it has either only $X = 0$ or infinitely many solutions).",
+        "Check invertibility of $A$: $ad - bc = (1)(9) - (3)(3) = 0$, so $A$ is singular (not invertible).",
+        "Equivalently, $-3R_1 + R_2 \\to R_2$ produces a zero row and a free variable, so the system has <b>Infinitely many solutions</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0009",
+      "q": "If $A = \\begin{bmatrix} 2 & 1 \\\\ 3 & 6 \\end{bmatrix}$, then the system $A^T A X = b$ has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "One solution"},
+        {"i": "2", "x": "Infinitely many solutions"},
+        {"i": "3", "x": "No solution"}
+      ],
+      "a": "1",
+      "e": [
+        "Test invertibility of $A$: $ad - bc = (2)(6) - (1)(3) = 9 \\neq 0$, so $A$ is invertible.",
+        "Since $A$ is invertible, both $A^T$ and the product $A^T A$ are invertible.",
+        "Therefore, $A^T A X = b$ has the unique solution $X = (A^T A)^{-1} b$ (<b>One solution</b>)."
+      ]
+    },
+    {
+      "id": "la_s4_0010",
+      "q": "If $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ is invertible, then the Reduced Row-Echelon Form of $A$ $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is $I_2$"},
+        {"i": "2", "x": "is not $I_2$"},
+        {"i": "3", "x": "may be $I_2$"}
+      ],
+      "a": "1",
+      "e": [
+        "By the Equivalent Statements Theorem, an $n \\times n$ matrix $A$ is invertible if and only if its RREF is $I_n$.",
+        "Since $A$ is $2 \\times 2$ and invertible, its Reduced Row-Echelon Form <b>is $I_2$</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0011",
+      "q": "If $A = \\begin{bmatrix} 1 & 3 & b_1 \\\\ 2 & 5 & b_2 \\end{bmatrix}$ is an augmented matrix for a linear system and $\\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$ is a solution for it, then $\\begin{bmatrix} b_1 \\\\ b_2 \\end{bmatrix} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} 1 \\\\ -2 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} -1 \\\\ 2 \\end{bmatrix}$"}
+      ],
+      "a": "2",
+      "e": [
+        "Write the system as $\\begin{bmatrix} 1 & 3 \\\\ 2 & 5 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} = \\begin{bmatrix} b_1 \\\\ b_2 \\end{bmatrix}$.",
+        "Substitute the given solution $X = \\begin{bmatrix} 1 \\\\ 0 \\end{bmatrix}$: $b_1 = (1)(1) + (3)(0) = 1$ and $b_2 = (2)(1) + (5)(0) = 2$.",
+        "Thus $\\begin{bmatrix} b_1 \\\\ b_2 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$."
+      ]
+    },
+    {
+      "id": "la_s4_0012",
+      "q": "If $A_{n \\times n}$ is a square matrix and the homogeneous system $A^T X = 0$ has only the trivial solution, then $A$ is exactly $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Symmetric"},
+        {"i": "2", "x": "Invertible"},
+        {"i": "3", "x": "Symmetric and invertible"}
+      ],
+      "a": "2",
+      "e": [
+        "Because $A^T$ is $n \\times n$ and $A^T X = 0$ has only the trivial solution, the Equivalent Statements Theorem implies $A^T$ is invertible.",
+        "Since $A^T$ is invertible, $A = (A^T)^T$ is also invertible.",
+        "Symmetry is not required (e.g., $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & 1 \\end{bmatrix}$ works), so $A$ is guaranteed to be <b>Invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s4_0013",
+      "q": "Let $A = \\begin{bmatrix} 2 & 5 \\\\ 1 & 3 \\end{bmatrix}$, $b = \\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$ and $X = \\begin{bmatrix} x \\\\ y \\end{bmatrix}$. If $AX = b$, then $3x + 8y = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$1$"},
+        {"i": "2", "x": "$2$"},
+        {"i": "3", "x": "$3$"}
+      ],
+      "a": "3",
+      "e": [
+        "<b>Method 1 (Inverse):</b> $ad - bc = 6 - 5 = 1$, so $A^{-1} = \\begin{bmatrix} 3 & -5 \\\\ -1 & 2 \\end{bmatrix}$ and $X = A^{-1}b = \\begin{bmatrix} -7 \\\\ 3 \\end{bmatrix}$.",
+        "Substitute $x = -7, y = 3$: $3(-7) + 8(3) = -21 + 24 = 3$.",
+        "<b>Method 2 (Shortcut):</b> Adding the two equations $2x + 5y = 1$ and $x + 3y = 2$ directly gives $3x + 8y = 3$."
+      ]
+    },
+    {
+      "id": "la_s4_0014",
+      "q": "If $A_{2 \\times 2}$ and $B_{2 \\times 2}$ are matrices such that $AX = b$ has exactly one solution and $B$ is invertible, then the solution of the linear system $ABX = b$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A^{-1} B^{-1} b$"},
+        {"i": "2", "x": "$B^{-1} A^{-1} b$"},
+        {"i": "3", "x": "Does not exist"}
+      ],
+      "a": "2",
+      "e": [
+        "Since $A$ is square and $AX = b$ has one solution, $A$ is invertible; since $B$ is also invertible, $(AB)^{-1} = B^{-1} A^{-1}$.",
+        "Multiply both sides of $ABX = b$ on the left by $(AB)^{-1}$: $X = (AB)^{-1} b$.",
+        "Therefore, $X = B^{-1} A^{-1} b$."
+      ]
+    }
+  ]
+}

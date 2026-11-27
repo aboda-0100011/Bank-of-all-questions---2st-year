@@ -1,0 +1,100 @@
+{
+  "qs": [
+    {
+      "id": "la_s5_0001",
+      "q": "If $\\det(A) = \\det(B)$, then $A = B$.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": [
+        "Different matrices can easily share the exact same determinant value.",
+        "Counterexample: $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 5 \\\\ 0 & 1 \\end{bmatrix}$ both satisfy $\\det(A) = \\det(B) = 1$, yet $A \\neq B$.",
+        "Therefore, the statement is <b>False</b>."
+      ]
+    },
+    {
+      "id": "la_s5_0002",
+      "q": "If $A = \\begin{bmatrix} 1 & 3 & 0 \\\\ 2 & 5 & 3 \\end{bmatrix}$, then $\\det(A) = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$-1$"},
+        {"i": "2", "x": "$1$"},
+        {"i": "3", "x": "Does not exist (undefined)"}
+      ],
+      "a": "3",
+      "e": [
+        "The size of $A$ is $2 \\times 3$, so it is not a square matrix.",
+        "Determinants are defined <b>only for square matrices</b> ($n \\times n$).",
+        "Therefore, $\\det(A)$ <b>Does not exist (undefined)</b>."
+      ]
+    },
+    {
+      "id": "la_s5_0003",
+      "q": "If $A^{-1} = \\begin{bmatrix} 1 & 3 & 5 \\\\ 0 & 8 & 2 \\\\ 1 & 2 & 2 \\end{bmatrix}$ and $\\det(A) = 2$, then the matrix of cofactors $C = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} 2 & 6 & 10 \\\\ 0 & 16 & 4 \\\\ 2 & 4 & 4 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} 2 & 0 & 2 \\\\ 6 & 16 & 4 \\\\ 10 & 4 & 4 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} 1 & 3 & 5 \\\\ 0 & 8 & 2 \\\\ 1 & 2 & 2 \\end{bmatrix}$"}
+      ],
+      "a": "2",
+      "e": [
+        "From $A^{-1} = \\frac{1}{\\det(A)} \\operatorname{adj}(A)$, we get $\\operatorname{adj}(A) = \\det(A) A^{-1} = 2 A^{-1} = \\begin{bmatrix} 2 & 6 & 10 \\\\ 0 & 16 & 4 \\\\ 2 & 4 & 4 \\end{bmatrix}$.",
+        "Since $\\operatorname{adj}(A) = C^T$, the cofactor matrix is $C = (\\operatorname{adj}(A))^T$.",
+        "Transposing rows into columns yields $C = \\begin{bmatrix} 2 & 0 & 2 \\\\ 6 & 16 & 4 \\\\ 10 & 4 & 4 \\end{bmatrix}$.",
+        "<b>Consistency Alert:</b> Numerically $\\det(A^{-1}) = -22$ (so $\\det(A)$ should be $-1/22$, not $2$), though applying $C = (\\det(A)A^{-1})^T$ gives Choice 2."
+      ]
+    },
+    {
+      "id": "la_s5_0004",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 & 1 \\\\ 4 & 8 & 4 \\end{bmatrix}$ is an augmented matrix for a linear system, then this system <b>can't</b> be solved by $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Gaussian elimination"},
+        {"i": "2", "x": "Gauss-Jordan elimination"},
+        {"i": "3", "x": "Cramer's rule"}
+      ],
+      "a": "3",
+      "e": [
+        "The coefficient matrix is $M = \\begin{bmatrix} 1 & 2 \\\\ 4 & 8 \\end{bmatrix}$, whose determinant is $\\det(M) = (1)(8) - (2)(4) = 0$.",
+        "Cramer's rule computes $x_i = \\frac{\\det(M_i)}{\\det(M)}$, which requires $\\det(M) \\neq 0$ to avoid division by zero.",
+        "Gaussian and Gauss-Jordan elimination work even when $\\det(M) = 0$, so the system <b>can't</b> be solved by <b>Cramer's rule</b>."
+      ]
+    },
+    {
+      "id": "la_s5_0005",
+      "q": "If $A = \\begin{bmatrix} 3 & 2 & c \\\\ 12 & 8 & d \\end{bmatrix}$ is an augmented matrix for a linear system, then this system <b>can't</b> be solved by $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Gaussian elimination"},
+        {"i": "2", "x": "Gauss-Jordan elimination"},
+        {"i": "3", "x": "Cramer's rule"}
+      ],
+      "a": "3",
+      "e": [
+        "The coefficient matrix is $M = \\begin{bmatrix} 3 & 2 \\\\ 12 & 8 \\end{bmatrix}$, giving $\\det(M) = (3)(8) - (2)(12) = 0$.",
+        "Because Cramer's rule requires $\\det(M) \\neq 0$, it fails whenever the coefficient determinant is zero.",
+        "Gaussian and Gauss-Jordan elimination still apply, so the answer is <b>Cramer's rule</b>."
+      ]
+    },
+    {
+      "id": "la_s5_0006",
+      "q": "If $A = \\begin{bmatrix} a & 2 & 1 \\\\ 12 & 8 & 4 \\end{bmatrix}$ is an augmented matrix for a linear system and this system <b>can't</b> be solved by Cramer's rule, then $a = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$3$"},
+        {"i": "2", "x": "$2$"},
+        {"i": "3", "x": "$1$"}
+      ],
+      "a": "1",
+      "e": [
+        "Cramer's rule fails if and only if the determinant of the coefficient matrix $M = \\begin{bmatrix} a & 2 \\\\ 12 & 8 \\end{bmatrix}$ is zero.",
+        "Set $\\det(M) = 0$: $(a)(8) - (2)(12) = 0 \\implies 8a - 24 = 0$.",
+        "Solving gives $8a = 24 \\implies a = 3$."
+      ]
+    }
+  ]
+}

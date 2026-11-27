@@ -1,0 +1,151 @@
+{
+  "qs": [
+    {
+      "id": "la_s2_0001",
+      "q": "If $A = \\begin{bmatrix} 1 & 3 & 1 \\\\ 2 & 7 & 3 \\end{bmatrix}$ is an augmented matrix for a linear system, then the system has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "One solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "1",
+      "e": [
+        "Apply $-2R_1 + R_2 \\to R_2$ to eliminate column 1 below the Leading 1.",
+        "The matrix reduces to Row-Echelon Form: $\\begin{bmatrix} 1 & 3 & 1 \\\\ 0 & 1 & 1 \\end{bmatrix}$.",
+        "Back-substitution gives $x_2 = 1$ and $x_1 = 1 - 3(1) = -2$.",
+        "Every unknown has a Leading 1 with no contradictions, so the system has <b>One solution</b>."
+      ]
+    },
+    {
+      "id": "la_s2_0002",
+      "q": "Let $A = \\begin{bmatrix} 2 & 1 & 1 \\\\ 4 & 2 & 2 \\end{bmatrix}$ be an augmented matrix for a linear system. This system has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "3",
+      "e": [
+        "Scale Row 1 via $\\frac{1}{2}R_1 \\to R_1$ to get $\\begin{bmatrix} 1 & 1/2 & 1/2 \\\\ 4 & 2 & 2 \\end{bmatrix}$.",
+        "Apply $-4R_1 + R_2 \\to R_2$ to obtain $\\begin{bmatrix} 1 & 1/2 & 1/2 \\\\ 0 & 0 & 0 \\end{bmatrix}$.",
+        "Row 2 is an all-zero row ($0 = 0$) leaving $x_2$ as a free variable, so the system has <b>Infinitely many solutions</b>."
+      ]
+    },
+    {
+      "id": "la_s2_0003",
+      "q": "If $\\begin{bmatrix} a & 3 & 6 \\\\ 4 & 2 & 2 \\end{bmatrix}$ is an augmented matrix for a linear system, then the system has <b>no solution</b> when $a = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$2$"},
+        {"i": "2", "x": "$4$"},
+        {"i": "3", "x": "$6$"}
+      ],
+      "a": "3",
+      "e": [
+        "Swap $R_1 \\leftrightarrow R_2$ and divide Row 1 by $4$: $\\begin{bmatrix} 1 & 1/2 & 1/2 \\\\ a & 3 & 6 \\end{bmatrix}$.",
+        "Apply $-aR_1 + R_2 \\to R_2$: $\\begin{bmatrix} 1 & 1/2 & 1/2 \\\\ 0 & 3 - \\frac{a}{2} & 6 - \\frac{a}{2} \\end{bmatrix}$.",
+        "For no solution, the variable coefficient must be $0$ while the constant is nonzero: $3 - \\frac{a}{2} = 0 \\implies a = 6$.",
+        "Check at $a = 6$: the constant is $6 - 3 = 3 \\neq 0$ (giving $0 = 3$). Thus $a = 6$."
+      ]
+    },
+    {
+      "id": "la_s2_0004",
+      "q": "The system of equations $2x + 3y = 5$ and $6x + 9y = a$ has <b>infinitely many solutions</b> if $a$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$10$"},
+        {"i": "2", "x": "$2$"},
+        {"i": "3", "x": "$15$"}
+      ],
+      "a": "3",
+      "e": [
+        "Form the augmented matrix $\\begin{bmatrix} 2 & 3 & 5 \\\\ 6 & 9 & a \\end{bmatrix}$.",
+        "Apply $-3R_1 + R_2 \\to R_2$ to obtain $\\begin{bmatrix} 2 & 3 & 5 \\\\ 0 & 0 & a - 15 \\end{bmatrix}$.",
+        "For infinitely many solutions, Row 2 must be all zeros ($0 = 0$), so $a - 15 = 0 \\implies a = 15$."
+      ]
+    },
+    {
+      "id": "la_s2_0005",
+      "q": "If $A = \\begin{bmatrix} 2 & -3 & 1 \\\\ b & 6 & 3 \\end{bmatrix}$ is an augmented matrix for a <b>consistent</b> system, then $b \\neq \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$12$"},
+        {"i": "2", "x": "$4$"},
+        {"i": "3", "x": "$-4$"}
+      ],
+      "a": "3",
+      "e": [
+        "Divide Row 1 by $2$ ($\\frac{1}{2}R_1 \\to R_1$): $\\begin{bmatrix} 1 & -3/2 & 1/2 \\\\ b & 6 & 3 \\end{bmatrix}$.",
+        "Apply $-bR_1 + R_2 \\to R_2$: $\\begin{bmatrix} 1 & -3/2 & 1/2 \\\\ 0 & 6 + \\frac{3b}{2} & 3 - \\frac{b}{2} \\end{bmatrix}$.",
+        "The second coefficient vanishes when $6 + \\frac{3b}{2} = 0 \\implies b = -4$.",
+        "At $b = -4$, the right-hand side is $3 - (-2) = 5 \\neq 0$ (no solution), so consistency requires $b \\neq -4$."
+      ]
+    },
+    {
+      "id": "la_s2_0006",
+      "q": "The linear system $\\begin{cases} (\\mu^2 - 3)x + y = 3 \\\\ x + y = 5 \\end{cases}$ has <b>one solution</b> when $\\mu = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$2$"},
+        {"i": "2", "x": "$0$"},
+        {"i": "3", "x": "$-2$"}
+      ],
+      "a": "2",
+      "e": [
+        "Write the augmented matrix with $x + y = 5$ on top: $\\begin{bmatrix} 1 & 1 & 5 \\\\ \\mu^2 - 3 & 1 & 3 \\end{bmatrix}$.",
+        "Apply $-(\\mu^2 - 3)R_1 + R_2 \\to R_2$: the new $y$-coefficient in Row 2 is $1 - (\\mu^2 - 3) = 4 - \\mu^2$.",
+        "A unique solution exists iff $4 - \\mu^2 \\neq 0 \\implies \\mu \\neq \\pm 2$.",
+        "Among the choices $\\{2, 0, -2\\}$, only $\\mu = 0$ gives one solution."
+      ]
+    },
+    {
+      "id": "la_s2_0007",
+      "q": "$\\begin{bmatrix} a & 3 & 6 \\\\ 4 & 2 & 2 \\end{bmatrix}$ is an augmented matrix for a linear system. If $a = 6$, then the system has <b>no solution</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": [
+        "Substitute $a = 6$: $\\begin{bmatrix} 6 & 3 & 6 \\\\ 4 & 2 & 2 \\end{bmatrix}$, then divide Row 1 by $6$ to get $\\begin{bmatrix} 1 & 1/2 & 1 \\\\ 4 & 2 & 2 \\end{bmatrix}$.",
+        "Apply $-4R_1 + R_2 \\to R_2$: $\\begin{bmatrix} 1 & 1/2 & 1 \\\\ 0 & 0 & -2 \\end{bmatrix}$.",
+        "Row 2 gives the contradiction $0 = -2$, so the system has no solution. The statement is <b>True</b>."
+      ]
+    },
+    {
+      "id": "la_s2_0008",
+      "q": "Let $A = \\begin{bmatrix} -2 & 3 & -4 \\\\ -1 & -2 & 2 \\\\ 3 & 6 & 6 \\end{bmatrix}$ be an augmented matrix for a linear system. This system has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "No solution"},
+        {"i": "3", "x": "Infinitely many solutions"}
+      ],
+      "a": "2",
+      "e": [
+        "Compare Row 2 ($\\begin{bmatrix} -1 & -2 & 2 \\end{bmatrix}$) and Row 3 ($\\begin{bmatrix} 3 & 6 & 6 \\end{bmatrix}$).",
+        "Apply $3R_2 + R_3 \\to R_3$ to get Row 3 $= \\begin{bmatrix} 0 & 0 & 12 \\end{bmatrix}$.",
+        "This yields the contradiction $0x_1 + 0x_2 = 12$, so the system has <b>No solution</b>."
+      ]
+    },
+    {
+      "id": "la_s2_0009",
+      "q": "Let $A = \\begin{bmatrix} -1 & 3 & -2 & 1 \\\\ 2 & 5 & 1 & 4 \\\\ 2 & -6 & 4 & 5 \\end{bmatrix}$ be an augmented matrix for a linear system. This system has $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Only one solution"},
+        {"i": "2", "x": "Infinitely many solutions"},
+        {"i": "3", "x": "No solution"}
+      ],
+      "a": "3",
+      "e": [
+        "Compare Row 1 ($\\begin{bmatrix} -1 & 3 & -2 & 1 \\end{bmatrix}$) and Row 3 ($\\begin{bmatrix} 2 & -6 & 4 & 5 \\end{bmatrix}$).",
+        "Apply $2R_1 + R_3 \\to R_3$ to obtain Row 3 $= \\begin{bmatrix} 0 & 0 & 0 & 7 \\end{bmatrix}$.",
+        "This represents the contradiction $0 = 7$, so the system has <b>No solution</b>."
+      ]
+    }
+  ]
+}

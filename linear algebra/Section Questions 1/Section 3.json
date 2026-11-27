@@ -1,0 +1,844 @@
+{
+  "qs": [
+    {
+      "id": "la_s3_0001",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$, $B = \\begin{bmatrix} 1 & 0 \\\\ 2 & 3 \\end{bmatrix}$ and $AB = \\begin{bmatrix} c_1 & c_2 \\\\ c_3 & c_4 \\end{bmatrix}$, then $c_1 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$5$"},
+        {"i": "2", "x": "$6$"},
+        {"i": "3", "x": "$1$"}
+      ],
+      "a": "1",
+      "e": [
+        "The entry $c_1$ is in Row 1, Column 1 of $AB$.",
+        "Multiply Row 1 of $A$ ($\\begin{bmatrix} 1 & 2 \\end{bmatrix}$) by Column 1 of $B$ ($\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$).",
+        "Compute the dot product: $c_1 = (1)(1) + (2)(2) = 1 + 4 = 5$."
+      ]
+    },
+    {
+      "id": "la_s3_0002",
+      "q": "Suppose that $A_{3 \\times 2}$ and $B_{2 \\times 3}$ are two matrices. Determine which of the following expressions is <b>defined</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$AB$"},
+        {"i": "2", "x": "$A + B$"},
+        {"i": "3", "x": "$A - B$"}
+      ],
+      "a": "1",
+      "e": [
+        "Addition and subtraction require identical sizes, so $A + B$ and $A - B$ are undefined ($3 \\times 2 \\neq 2 \\times 3$).",
+        "For multiplication $AB$, the columns of $A$ ($2$) must equal the rows of $B$ ($2$).",
+        "Since $2 = 2$, $AB$ is defined (with size $3 \\times 3$)."
+      ]
+    },
+    {
+      "id": "la_s3_0003",
+      "q": "Suppose that $A_{1 \\times 2}$, $B_{2 \\times 3}$, and $C_{3 \\times 2}$ are three matrices. Determine which of the following expressions is <b>defined</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$ABC$"},
+        {"i": "2", "x": "$ACB$"},
+        {"i": "3", "x": "$CAB$"}
+      ],
+      "a": "1",
+      "e": [
+        "For $ABC$: $A_{1 \\times 2} B_{2 \\times 3} = (AB)_{1 \\times 3}$ ($2 = 2$), then $(AB)_{1 \\times 3} C_{3 \\times 2} = (ABC)_{1 \\times 2}$ ($3 = 3$).",
+        "For $ACB$, $A_{1 \\times 2} C_{3 \\times 2}$ is undefined ($2 \\neq 3$).",
+        "For $CAB$, $C_{3 \\times 2} A_{1 \\times 2}$ is undefined ($2 \\neq 1$). Thus only $ABC$ is defined."
+      ]
+    },
+    {
+      "id": "la_s3_0004",
+      "q": "Suppose that $A_{3 \\times 2}$, $B_{2 \\times 3}$, and $C_{3 \\times 2}$ are three matrices. Determine which of the following expressions is <b>not defined</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$ABC$"},
+        {"i": "2", "x": "$(A + B)C$"},
+        {"i": "3", "x": "$(A + C)B$"}
+      ],
+      "a": "2",
+      "e": [
+        "$ABC$ is defined: $A_{3 \\times 2} B_{2 \\times 3} C_{3 \\times 2}$ gives a $3 \\times 2$ matrix.",
+        "$(A + C)B$ is defined: $A$ and $C$ are both $3 \\times 2$, and $(A + C)_{3 \\times 2} B_{2 \\times 3}$ gives a $3 \\times 3$ matrix.",
+        "$(A + B)C$ is <b>not defined</b> because $A_{3 \\times 2} + B_{2 \\times 3}$ cannot be added (different sizes)."
+      ]
+    },
+    {
+      "id": "la_s3_0005",
+      "q": "Suppose that $A$, $B$, and $C$ are three matrices such that $AB = AC$. Determine which of the following statements is <b>true</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$B$ may be equal to $C$"},
+        {"i": "2", "x": "$B = C$"},
+        {"i": "3", "x": "$B \\neq C$"}
+      ],
+      "a": "1",
+      "e": [
+        "Matrix cancellation ($AB = AC \\implies B = C$) does not hold in general unless $A$ is invertible.",
+        "If $A = B = C = I_2$, then $AB = AC$ with $B = C$.",
+        "If $A = O_2$, $B = I_2$, and $C = 2I_2$, then $AB = AC = O_2$ with $B \\neq C$.",
+        "Therefore, $B$ <b>may be equal to</b> $C$."
+      ]
+    },
+    {
+      "id": "la_s3_0006",
+      "q": "Suppose that $A_{3 \\times 2}$, $B_{2 \\times 5}$, and $C_{5 \\times 2}$ are three matrices. Which of the following expressions is <b>defined</b>?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(A + B)C$"},
+        {"i": "2", "x": "$ABC$"},
+        {"i": "3", "x": "$(B + C)A$"},
+        {"i": "4", "x": "$BA$"}
+      ],
+      "a": "2",
+      "e": [
+        "$A + B$ ($3 \\times 2$ vs. $2 \\times 5$) and $B + C$ ($2 \\times 5$ vs. $5 \\times 2$) are undefined because their sizes differ.",
+        "$BA = B_{2 \\times 5} A_{3 \\times 2}$ is undefined because $5 \\neq 3$.",
+        "$ABC = (A_{3 \\times 2} B_{2 \\times 5}) C_{5 \\times 2} = (AB)_{3 \\times 5} C_{5 \\times 2}$ is defined (size $3 \\times 2$)."
+      ]
+    },
+    {
+      "id": "la_s3_0007",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$, $B = \\begin{bmatrix} 1 & 0 \\\\ 2 & 3 \\end{bmatrix}$ and $A - 3B = \\begin{bmatrix} c_1 & c_2 \\\\ c_3 & c_4 \\end{bmatrix}$, then $c_2 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$5$"},
+        {"i": "2", "x": "$2$"},
+        {"i": "3", "x": "$0$"}
+      ],
+      "a": "2",
+      "e": [
+        "Multiply $B$ by $3$: $3B = \\begin{bmatrix} 3 & 0 \\\\ 6 & 9 \\end{bmatrix}$.",
+        "Subtract entrywise: $A - 3B = \\begin{bmatrix} 1 - 3 & 2 - 0 \\\\ 0 - 6 & 3 - 9 \\end{bmatrix} = \\begin{bmatrix} -2 & 2 \\\\ -6 & -6 \\end{bmatrix}$.",
+        "Reading the Row 1, Column 2 entry gives $c_2 = 2$."
+      ]
+    },
+    {
+      "id": "la_s3_0008",
+      "q": "If $A = \\begin{bmatrix} 1 & 3 \\\\ 2 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} b_1 & b_2 \\\\ b_3 & b_4 \\end{bmatrix} = 3A^T$, then $b_1 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$3$"},
+        {"i": "2", "x": "$12$"},
+        {"i": "3", "x": "$6$"}
+      ],
+      "a": "1",
+      "e": [
+        "Transpose $A$ (rows become columns): $A^T = \\begin{bmatrix} 1 & 2 \\\\ 3 & 4 \\end{bmatrix}$.",
+        "Multiply every entry by $3$: $B = 3A^T = \\begin{bmatrix} 3 & 6 \\\\ 9 & 12 \\end{bmatrix}$.",
+        "Comparing entries gives $b_1 = 3$."
+      ]
+    },
+    {
+      "id": "la_s3_0009",
+      "q": "If $A$ is an invertible matrix and $k A^{-1} = (4A)^{-1}$, then $k = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$0.25$"},
+        {"i": "2", "x": "$4$"},
+        {"i": "3", "x": "$0.4$"}
+      ],
+      "a": "1",
+      "e": [
+        "Use the scalar-inverse rule $(cA)^{-1} = \\frac{1}{c} A^{-1}$ for $c \\neq 0$.",
+        "Substitute $c = 4$: $(4A)^{-1} = \\frac{1}{4} A^{-1} = 0.25 A^{-1}$.",
+        "Since $A^{-1} \\neq O$, equating $k A^{-1} = 0.25 A^{-1}$ gives $k = 0.25$."
+      ]
+    },
+    {
+      "id": "la_s3_0010",
+      "q": "If $AB$ is an invertible matrix, then $BA$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "3",
+      "e": [
+        "Notice $A$ and $B$ are not assumed to be square matrices.",
+        "If $A = B = I_2$, then $AB = I_2$ and $BA = I_2$ (invertible).",
+        "If $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\\\ 0 & 0 \\end{bmatrix}$, then $AB = I_2$ (invertible), while $BA = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 0 \\end{bmatrix}$ is singular.",
+        "Therefore, $BA$ <b>may be</b> invertible."
+      ]
+    },
+    {
+      "id": "la_s3_0011",
+      "q": "If $A$ is an invertible matrix, then $A^2$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "1",
+      "e": [
+        "The product of two invertible matrices of the same size is always invertible.",
+        "Writing $A^2 = A \\cdot A$, both factors are invertible.",
+        "Thus $A^2$ <b>is</b> invertible, with $(A^2)^{-1} = (A^{-1})^2$."
+      ]
+    },
+    {
+      "id": "la_s3_0012",
+      "q": "If $A$, $B$, and $C$ are matrices such that $C = AB$, then $C^T = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A^T B^T$"},
+        {"i": "2", "x": "$B^T A^T$"},
+        {"i": "3", "x": "$A^T + B^T$"}
+      ],
+      "a": "2",
+      "e": [
+        "Recall the transpose of a product reverses the order of the factors: $(AB)^T = B^T A^T$.",
+        "Since $C = AB$, taking the transpose of both sides yields $C^T = B^T A^T$."
+      ]
+    },
+    {
+      "id": "la_s3_0013",
+      "q": "If $A A^T$ is an invertible matrix, then $A$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "3",
+      "e": [
+        "The problem does not require $A$ to be square.",
+        "If $A = I_2$, then $AA^T = I_2$ is invertible and $A$ is invertible.",
+        "If $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{bmatrix}$, then $AA^T = I_2$ is invertible, yet $A$ is $2 \\times 3$ (not square, so not invertible).",
+        "Therefore, $A$ <b>may be</b> invertible."
+      ]
+    },
+    {
+      "id": "la_s3_0014",
+      "q": "If $A$ is <b>not</b> a symmetric matrix, then $A A^T$ $\\dots$ symmetric.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "1",
+      "e": [
+        "To test whether $AA^T$ is symmetric, take its transpose.",
+        "$(A A^T)^T = (A^T)^T A^T = A A^T$.",
+        "This identity holds for <b>every</b> matrix $A$ (whether symmetric or not), so $AA^T$ <b>is</b> always symmetric."
+      ]
+    },
+    {
+      "id": "la_s3_0015",
+      "q": "If $A^T$ is a $2 \\times 3$ matrix, then $A$ $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is invertible"},
+        {"i": "2", "x": "is not invertible"},
+        {"i": "3", "x": "may be invertible"}
+      ],
+      "a": "2",
+      "e": [
+        "Since $A^T$ has size $2 \\times 3$, the original matrix $A$ has size $3 \\times 2$.",
+        "Only square ($n \\times n$) matrices can have an inverse.",
+        "Because $A$ is not square, it <b>is not invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0016",
+      "q": "If $A$ is a square matrix, then $\\dots$ is <b>not</b> symmetric (in general).",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A A^T$"},
+        {"i": "2", "x": "$A^T + A$"},
+        {"i": "3", "x": "$A^T - A$"}
+      ],
+      "a": "3",
+      "e": [
+        "Check each option by taking its transpose: $(AA^T)^T = AA^T$ and $(A^T + A)^T = A + A^T = A^T + A$ (both always symmetric).",
+        "For the third option: $(A^T - A)^T = A - A^T = -(A^T - A)$, which is skew-symmetric rather than symmetric in general.",
+        "<b>Note:</b> In the special case where $A$ itself is symmetric, $A^T - A = O$ (which is symmetric), so the statement means not symmetric in general."
+      ]
+    },
+    {
+      "id": "la_s3_0017",
+      "q": "If $A$ and $B$ are symmetric matrices of the same size, then $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(AB)^T = AB$"},
+        {"i": "2", "x": "$AB = BA$"},
+        {"i": "3", "x": "$(AB)^T = BA$"}
+      ],
+      "a": "3",
+      "e": [
+        "Since $A$ and $B$ are symmetric, $A^T = A$ and $B^T = B$.",
+        "Apply the transpose product rule: $(AB)^T = B^T A^T$.",
+        "Substituting $B^T = B$ and $A^T = A$ yields $(AB)^T = BA$."
+      ]
+    },
+    {
+      "id": "la_s3_0018",
+      "q": "If $A$ and $B$ are invertible matrices of the same size, then $(AB)^{-1} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(A^T)^{-1}(B^T)^{-1}$"},
+        {"i": "2", "x": "$\\left((A^T B^T)^T\\right)^{-1}$"},
+        {"i": "3", "x": "$\\left((B^T A^T)^T\\right)^{-1}$"}
+      ],
+      "a": "3",
+      "e": [
+        "Simplify the inside of Choice 3 using $(XY)^T = Y^T X^T$: $(B^T A^T)^T = (A^T)^T (B^T)^T = AB$.",
+        "Taking the inverse gives $\\left((B^T A^T)^T\\right)^{-1} = (AB)^{-1}$.",
+        "By contrast, Choice 1 gives $((AB)^T)^{-1}$ and Choice 2 gives $(BA)^{-1}$."
+      ]
+    },
+    {
+      "id": "la_s3_0019",
+      "q": "The sum of two invertible matrices of the same size $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "may be invertible"},
+        {"i": "2", "x": "is invertible"},
+        {"i": "3", "x": "is not invertible"}
+      ],
+      "a": "1",
+      "e": [
+        "Example where $A + B$ is invertible: $A = I_2$ and $B = I_2 \\implies A + B = 2I_2$ (invertible).",
+        "Example where $A + B$ is not invertible: $A = I_2$ and $B = -I_2 \\implies A + B = O_2$ (singular).",
+        "Therefore, the sum <b>may be invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0020",
+      "q": "If $A$, $B$, and $C$ are symmetric matrices of the same size, then $(ABC)^T = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A(CB)^T$"},
+        {"i": "2", "x": "$C(AB)^T$"},
+        {"i": "3", "x": "$(AC)^T B$"}
+      ],
+      "a": "2",
+      "e": [
+        "Reverse the order when taking the transpose: $(ABC)^T = C^T B^T A^T$.",
+        "Since $C$ is symmetric, $C^T = C$, and by the product rule $B^T A^T = (AB)^T$.",
+        "Substituting both gives $(ABC)^T = C(AB)^T$."
+      ]
+    },
+    {
+      "id": "la_s3_0021",
+      "q": "If $A_{3 \\times 3}$ is an invertible matrix, then $(3A)^{-1} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\frac{1}{27} A^{-1}$"},
+        {"i": "2", "x": "$27 A^{-1}$"},
+        {"i": "3", "x": "$\\frac{1}{3} A^{-1}$"}
+      ],
+      "a": "3",
+      "e": [
+        "Apply the scalar-inverse property $(kA)^{-1} = \\frac{1}{k} A^{-1}$ (unlike determinants, the scalar is <b>not</b> raised to the power $n$).",
+        "For $k = 3$, this gives $(3A)^{-1} = \\frac{1}{3} A^{-1}$.",
+        "Check: $(3A)\\left(\\frac{1}{3}A^{-1}\\right) = I_3$."
+      ]
+    },
+    {
+      "id": "la_s3_0022",
+      "q": "If $A$ and $B$ are invertible matrices of the same size, then $\\left((AB)^T\\right)^{-1} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(A^T)^{-1}(B^T)^{-1}$"},
+        {"i": "2", "x": "$(A^T B^T)^{-1}$"},
+        {"i": "3", "x": "$\\left((B^T A^T)^T\\right)^{-1}$"}
+      ],
+      "a": "1",
+      "e": [
+        "First expand the inner transpose: $(AB)^T = B^T A^T$.",
+        "Now take the inverse using $(XY)^{-1} = Y^{-1} X^{-1}$ (reversing order again).",
+        "This gives $\\left((AB)^T\\right)^{-1} = (B^T A^T)^{-1} = (A^T)^{-1}(B^T)^{-1}$."
+      ]
+    },
+    {
+      "id": "la_s3_0023",
+      "q": "If $A$ is a square matrix, then $A^T$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "may be"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "is"}
+      ],
+      "a": "1",
+      "e": [
+        "$A^T$ is invertible if and only if $A$ is invertible.",
+        "Not every square matrix is invertible ($I_2$ is invertible, while $O_2$ is not).",
+        "Since invertibility of $A$ is not given, $A^T$ <b>may be</b> invertible."
+      ]
+    },
+    {
+      "id": "la_s3_0024",
+      "q": "If $A = \\begin{bmatrix} 2 & 4 \\\\ 5 & 6 \\end{bmatrix}$, then $8A^{-1} = \\begin{bmatrix} 6 & -4 \\\\ -5 & 2 \\end{bmatrix}$.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": [
+        "Compute $ad - bc = (2)(6) - (4)(5) = 12 - 20 = -8$.",
+        "Thus $A^{-1} = \\frac{1}{-8} \\begin{bmatrix} 6 & -4 \\\\ -5 & 2 \\end{bmatrix}$.",
+        "Multiplying by $8$ gives $8A^{-1} = -\\begin{bmatrix} 6 & -4 \\\\ -5 & 2 \\end{bmatrix} = \\begin{bmatrix} -6 & 4 \\\\ 5 & -2 \\end{bmatrix}$, which has the opposite sign. Hence <b>False</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0025",
+      "q": "If $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} = I_2$, then $A$ is <b>not</b> invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": [
+        "The identity matrix $I_2 = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$ satisfies $I_2 \\cdot I_2 = I_2$ (and $ad - bc = 1 \\neq 0$).",
+        "Hence $I_2$ is always invertible with $I_2^{-1} = I_2$, so the statement is <b>False</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0026",
+      "q": "If $A$ is symmetric, then $A^2$ <b>may be</b> symmetric.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "2",
+      "e": [
+        "Since $A$ is symmetric, $A^T = A$.",
+        "Compute $(A^2)^T = (A \\cdot A)^T = A^T A^T = A \\cdot A = A^2$.",
+        "Because $A^2$ is <b>always</b> symmetric (not merely 'may be'), the statement is <b>False</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0027",
+      "q": "If $(AB)^{-1} = C$, then the number of columns in $A$ equals the number of rows in $B$.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": [
+        "For $(AB)^{-1}$ to exist, the product $AB$ must first be defined (and square).",
+        "The product $AB$ is defined if and only if the number of columns of $A$ equals the number of rows of $B$.",
+        "Therefore, the statement is <b>True</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0028",
+      "q": "What is the value of $a$ if $B = \\begin{bmatrix} 1 & 4 \\\\ 2 & a \\end{bmatrix}$ is a <b>singular</b> matrix?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$5$"},
+        {"i": "2", "x": "$8$"},
+        {"i": "3", "x": "$6$"}
+      ],
+      "a": "2",
+      "e": [
+        "A $2 \\times 2$ matrix is singular (non-invertible) iff $ad - bc = 0$.",
+        "Substitute the entries of $B$: $(1)(a) - (4)(2) = 0 \\implies a - 8 = 0$.",
+        "Solving gives $a = 8$."
+      ]
+    },
+    {
+      "id": "la_s3_0029",
+      "q": "If $A$ and $B$ are both invertible $n \\times n$ matrices, then $AB$ is invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "True"},
+        {"i": "2", "x": "False"}
+      ],
+      "a": "1",
+      "e": [
+        "The product of two invertible $n \\times n$ matrices is always invertible.",
+        "Its inverse is $B^{-1} A^{-1}$, since $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = I_n$.",
+        "Therefore, the statement is <b>True</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0030",
+      "q": "If $A^{-1}$ is a symmetric matrix, then $A$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Symmetric"},
+        {"i": "2", "x": "Not symmetric"},
+        {"i": "3", "x": "May be symmetric"}
+      ],
+      "a": "1",
+      "e": [
+        "Since $A^{-1}$ is symmetric, $(A^{-1})^T = A^{-1}$.",
+        "Use the property $(A^{-1})^T = (A^T)^{-1}$ to get $(A^T)^{-1} = A^{-1}$.",
+        "Taking the inverse of both sides gives $A^T = A$, so $A$ is always <b>Symmetric</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0031",
+      "q": "If $A$ and $B$ are invertible matrices of the same size, then $(A - B)$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Invertible"},
+        {"i": "2", "x": "Not invertible"},
+        {"i": "3", "x": "May be invertible"}
+      ],
+      "a": "3",
+      "e": [
+        "If $A = 2I_2$ and $B = I_2$, then $A - B = I_2$ (invertible).",
+        "If $A = I_2$ and $B = I_2$, then $A - B = O_2$ (not invertible).",
+        "Therefore, $(A - B)$ <b>May be invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0032",
+      "q": "If $A^{-1} = B$, then the <b>inverse</b> of $A^2$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$B^2$"},
+        {"i": "2", "x": "$B^{-2}$"},
+        {"i": "3", "x": "$(B^{-1})^2$"}
+      ],
+      "a": "1",
+      "e": [
+        "Apply the inverse-of-product property to $A^2 = A \\cdot A$: $(A^2)^{-1} = A^{-1} A^{-1} = (A^{-1})^2$.",
+        "Substitute $A^{-1} = B$ to obtain $(A^2)^{-1} = B^2$."
+      ]
+    },
+    {
+      "id": "la_s3_0033",
+      "q": "If $A^{-1} = B$, then $A^2 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$B^2$"},
+        {"i": "2", "x": "$B^{-2}$"}
+      ],
+      "a": "2",
+      "e": [
+        "Take the inverse of both sides of $A^{-1} = B$: $A = (A^{-1})^{-1} = B^{-1}$.",
+        "Square both sides to get $A^2 = (B^{-1})^2 = B^{-2}$."
+      ]
+    },
+    {
+      "id": "la_s3_0034",
+      "q": "If $A$ is any matrix, then $A A^T$ $\\dots$ symmetric.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "1",
+      "e": [
+        "For any $m \\times n$ matrix $A$, the product $A_{m \\times n} (A^T)_{n \\times m}$ is always an $m \\times m$ square matrix.",
+        "Taking the transpose gives $(AA^T)^T = (A^T)^T A^T = AA^T$.",
+        "Therefore, $AA^T$ <b>is</b> always symmetric."
+      ]
+    },
+    {
+      "id": "la_s3_0035",
+      "q": "If $A$ is a symmetric matrix, then $A^T$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Invertible"},
+        {"i": "2", "x": "Not invertible"},
+        {"i": "3", "x": "May be invertible"}
+      ],
+      "a": "3",
+      "e": [
+        "Since $A$ is symmetric, $A^T = A$, but symmetry alone does not determine invertibility.",
+        "For $A = I_2$, $A^T = I_2$ is invertible; for $A = O_2$, $A^T = O_2$ is not invertible.",
+        "Therefore, $A^T$ <b>May be invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0036",
+      "q": "If $A = [a_{ij}]$ is an $n \\times n$ matrix ($n \\ge 2$) such that $a_{ij} = i - j$, then $A$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Symmetric"},
+        {"i": "2", "x": "Not symmetric"},
+        {"i": "3", "x": "May be symmetric"}
+      ],
+      "a": "2",
+      "e": [
+        "For $n \\ge 2$, compare $a_{12}$ and $a_{21}$ using $a_{ij} = i - j$: $a_{12} = 1 - 2 = -1$ while $a_{21} = 2 - 1 = 1$.",
+        "Since $a_{12} \\neq a_{21}$ (in fact $A^T = -A$), the matrix is <b>Not symmetric</b>.",
+        "<b>Note:</b> The original sheet omitted $n \\ge 2$ (for $n = 1$, $A = [0]$ would be symmetric)."
+      ]
+    },
+    {
+      "id": "la_s3_0037",
+      "q": "The product of two invertible matrices of the same size is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Invertible"},
+        {"i": "2", "x": "Not invertible"},
+        {"i": "3", "x": "May be invertible"}
+      ],
+      "a": "1",
+      "e": [
+        "If $A$ and $B$ are invertible $n \\times n$ matrices, then $AB$ is always invertible.",
+        "Its explicit inverse is $(AB)^{-1} = B^{-1} A^{-1}$, so the answer is <b>Invertible</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0038",
+      "q": "If $A = [a_{ij}]$ is an $n \\times n$ matrix ($n \\ge 2$) such that $a_{ij} = i \\cdot j$, then $A$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Invertible"},
+        {"i": "2", "x": "Not invertible"},
+        {"i": "3", "x": "May be invertible"}
+      ],
+      "a": "2",
+      "e": [
+        "For $n = 2$, $A = \\begin{bmatrix} 1 & 2 \\\\ 2 & 4 \\end{bmatrix}$, where $ad - bc = 4 - 4 = 0$ (singular).",
+        "In general for any $n \\ge 2$, Row 2 is $2$ times Row 1 ($a_{2j} = 2j = 2a_{1j}$), so row reduction produces a zero row and $A$ is <b>Not invertible</b>.",
+        "<b>Note:</b> The original sheet omitted $n \\ge 2$ (for $n = 1$, $A = [1]$ would be invertible)."
+      ]
+    },
+    {
+      "id": "la_s3_0039",
+      "q": "If $A = \\begin{bmatrix} 2 & 4 \\\\ 1 & 3 \\end{bmatrix}$, then $\\begin{bmatrix} -6 & 8 \\\\ 2 & -4 \\end{bmatrix} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$-8A^{-1}$"},
+        {"i": "2", "x": "$-6A^{-1}$"},
+        {"i": "3", "x": "$-4A^{-1}$"}
+      ],
+      "a": "3",
+      "e": [
+        "Compute $ad - bc = (2)(3) - (4)(1) = 2$, so $A^{-1} = \\frac{1}{2} \\begin{bmatrix} 3 & -4 \\\\ -1 & 2 \\end{bmatrix} = \\begin{bmatrix} 3/2 & -2 \\\\ -1/2 & 1 \\end{bmatrix}$.",
+        "Compare the $(1, 1)$ entries: $k(3/2) = -6 \\implies k = -4$.",
+        "Verify all entries: $-4A^{-1} = \\begin{bmatrix} -6 & 8 \\\\ 2 & -4 \\end{bmatrix}$. Thus the answer is $-4A^{-1}$."
+      ]
+    },
+    {
+      "id": "la_s3_0040",
+      "q": "If $AB$ is an invertible matrix (for square matrices $A, B$), then $B + A$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "3",
+      "e": [
+        "Take $A = I_2, B = I_2$: $AB = I_2$ (invertible) and $B + A = 2I_2$ (invertible).",
+        "Take $A = I_2, B = -I_2$: $AB = -I_2$ (invertible), yet $B + A = O_2$ (not invertible).",
+        "Therefore, $B + A$ <b>may be</b> invertible."
+      ]
+    },
+    {
+      "id": "la_s3_0041",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$ and $(A A^T)^T = \\begin{bmatrix} b_1 & b_2 \\\\ b_3 & b_4 \\end{bmatrix}$, then $b_2 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$3$"},
+        {"i": "2", "x": "$5$"},
+        {"i": "3", "x": "$6$"}
+      ],
+      "a": "2",
+      "e": [
+        "Simplify first: $(A A^T)^T = (A^T)^T A^T = A A^T$.",
+        "Find $A^T = \\begin{bmatrix} 1 & -1 \\\\ 2 & 3 \\end{bmatrix}$.",
+        "Compute the $(1, 2)$ entry $b_2$ by multiplying Row 1 of $A$ by Column 2 of $A^T$: $b_2 = (1)(-1) + (2)(3) = 5$."
+      ]
+    },
+    {
+      "id": "la_s3_0042",
+      "q": "Suppose that $A_{3 \\times 2}$ and $B_{2 \\times 3}$ are two matrices. Determine which of the following expressions is <b>defined</b>.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(AB)^3$"},
+        {"i": "2", "x": "$A^3 B$"},
+        {"i": "3", "x": "$A B^3$"}
+      ],
+      "a": "1",
+      "e": [
+        "Matrix powers $M^3$ are defined only when $M$ is a square matrix.",
+        "$A_{3 \\times 2}$ and $B_{2 \\times 3}$ are not square, so $A^3$ and $B^3$ are undefined.",
+        "However, $AB$ has size $3 \\times 3$ (square), so $(AB)^3$ is defined."
+      ]
+    },
+    {
+      "id": "la_s3_0043",
+      "q": "If $A^2$ is an invertible matrix, then $A$ $\\dots$ invertible.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "1",
+      "e": [
+        "For $A^2$ to exist, $A$ must be a square matrix.",
+        "Let $C = (A^2)^{-1}$, so $A^2 C = I$ and $C A^2 = I$.",
+        "Regrouping gives $A(AC) = I$ and $(CA)A = I$, proving $A$ <b>is</b> invertible with $A^{-1} = A(A^2)^{-1}$."
+      ]
+    },
+    {
+      "id": "la_s3_0044",
+      "q": "If $A$, $B$, and $C$ are three matrices such that $C = (\\mu A)B$ and $\\mu \\neq 0$, then $C^T = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$(\\mu B)^T A^T$"},
+        {"i": "2", "x": "$\\frac{1}{\\mu} B^T A^T$"},
+        {"i": "3", "x": "$\\mu A^T B^T$"}
+      ],
+      "a": "1",
+      "e": [
+        "Take the transpose using $(XY)^T = Y^T X^T$: $C^T = ((\\mu A)B)^T = B^T (\\mu A)^T$.",
+        "Pull out the scalar: $C^T = B^T (\\mu A^T) = \\mu B^T A^T$.",
+        "Group the scalar with $B^T$: $\\mu B^T A^T = (\\mu B)^T A^T$."
+      ]
+    },
+    {
+      "id": "la_s3_0045",
+      "q": "If $A$, $B$, and $AB$ are symmetric matrices, then $AB$ $\\dots$ $BA$.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is equal to"},
+        {"i": "2", "x": "is not equal to"},
+        {"i": "3", "x": "may be equal to"}
+      ],
+      "a": "1",
+      "e": [
+        "Symmetry gives $A^T = A$, $B^T = B$, and $(AB)^T = AB$.",
+        "Apply the transpose product rule: $AB = (AB)^T = B^T A^T$.",
+        "Substituting $B^T = B$ and $A^T = A$ yields $AB = BA$ (<b>is equal to</b>)."
+      ]
+    },
+    {
+      "id": "la_s3_0046",
+      "q": "If $A_{2 \\times 2}$ is <b>not</b> a symmetric matrix, then $A + A^T$ $\\dots$ symmetric.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "is"},
+        {"i": "2", "x": "is not"},
+        {"i": "3", "x": "may be"}
+      ],
+      "a": "1",
+      "e": [
+        "Take the transpose of $A + A^T$: $(A + A^T)^T = A^T + (A^T)^T = A^T + A$.",
+        "By commutativity of matrix addition, $A^T + A = A + A^T$.",
+        "Thus $A + A^T$ <b>is</b> symmetric for every square matrix $A$."
+      ]
+    },
+    {
+      "id": "la_s3_0047",
+      "q": "If $A$ is an invertible matrix and $k A^T = (5A)^T$, then $k = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$0.5$"},
+        {"i": "2", "x": "$5$"},
+        {"i": "3", "x": "$0.2$"}
+      ],
+      "a": "2",
+      "e": [
+        "Use the scalar-transpose property $(cA)^T = cA^T$ to write $(5A)^T = 5A^T$.",
+        "Since $A$ is invertible, $A^T \\neq O$, so $k A^T = 5 A^T \\implies k = 5$."
+      ]
+    },
+    {
+      "id": "la_s3_0048",
+      "q": "If $A$, $B$, and $C$ are three matrices such that $AB = AC$, then $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A$ is invertible"},
+        {"i": "2", "x": "$B = C$"},
+        {"i": "3", "x": "$B$ and $C$ have the same size"}
+      ],
+      "a": "3",
+      "e": [
+        "Suppose $A$ has size $n \\times m$; for both $AB$ and $AC$ to be defined, both $B$ and $C$ must have $m$ rows.",
+        "Since $AB = AC$, the two product matrices have the same size $n \\times t$, so both $B$ and $C$ must have $t$ columns.",
+        "Thus $B$ and $C$ both have size $m \\times t$ (<b>have the same size</b>), whereas $A$ need not be invertible and $B$ need not equal $C$."
+      ]
+    },
+    {
+      "id": "la_s3_0049",
+      "q": "If $A$ is a square matrix, then $\\dots$ is symmetric.",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$A + 2A^T$"},
+        {"i": "2", "x": "$A^T - A$"},
+        {"i": "3", "x": "$A^T + A$"}
+      ],
+      "a": "3",
+      "e": [
+        "Test transposes: $(A + 2A^T)^T = A^T + 2A$ (not equal in general) and $(A^T - A)^T = -(A^T - A)$ (skew-symmetric).",
+        "For the third option: $(A^T + A)^T = A + A^T = A^T + A$.",
+        "Therefore, $A^T + A$ is always symmetric."
+      ]
+    },
+    {
+      "id": "la_s3_0050",
+      "q": "If $A$ and $B$ are two matrices such that $B = \\begin{bmatrix} 4 & 10 \\\\ 2 & 6 \\end{bmatrix} = 2A^{-1}$, then $a_{12} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$3$"},
+        {"i": "2", "x": "$-1$"},
+        {"i": "3", "x": "$-5$"}
+      ],
+      "a": "3",
+      "e": [
+        "Divide by $2$ to get $A^{-1} = \\begin{bmatrix} 2 & 5 \\\\ 1 & 3 \\end{bmatrix}$.",
+        "Invert $A^{-1}$ to recover $A = (A^{-1})^{-1}$: since $(2)(3) - (5)(1) = 1$, $A = \\begin{bmatrix} 3 & -5 \\\\ -1 & 2 \\end{bmatrix}$.",
+        "Reading the Row 1, Column 2 entry gives $a_{12} = -5$."
+      ]
+    },
+    {
+      "id": "la_s3_0051",
+      "q": "If $AB$ is defined where $A$ is symmetric and $B$ is <b>not</b> symmetric, then $AB$ $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "may be symmetric"},
+        {"i": "2", "x": "is symmetric"},
+        {"i": "3", "x": "is not symmetric"}
+      ],
+      "a": "1",
+      "e": [
+        "Let $B = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$ (not symmetric).",
+        "If $A = O_2$ (symmetric), then $AB = O_2$ (symmetric).",
+        "If $A = I_2$ (symmetric), then $AB = B$ (not symmetric). Thus $AB$ <b>may be symmetric</b>."
+      ]
+    },
+    {
+      "id": "la_s3_0052",
+      "q": "If $A = \\begin{bmatrix} x & 2 \\\\ 9 & 3 \\end{bmatrix}$ is <b>not</b> an invertible matrix, then $x = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$9$"},
+        {"i": "2", "x": "$6$"},
+        {"i": "3", "x": "$3$"}
+      ],
+      "a": "2",
+      "e": [
+        "A $2 \\times 2$ matrix is not invertible iff $ad - bc = 0$.",
+        "Substitute the entries: $(x)(3) - (2)(9) = 0 \\implies 3x - 18 = 0$.",
+        "Solving gives $3x = 18 \\implies x = 6$."
+      ]
+    },
+    {
+      "id": "la_s3_0053",
+      "q": "If $A$ is a square matrix, then $(3A)^T = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\frac{1}{3} A^T$"},
+        {"i": "2", "x": "$\\frac{1}{9} A^T$"},
+        {"i": "3", "x": "$3 A^T$"},
+        {"i": "4", "x": "$\\frac{1}{6} A^T$"}
+      ],
+      "a": "3",
+      "e": [
+        "By the scalar property of the transpose, $(kA)^T = k A^T$ for any scalar $k$.",
+        "Substituting $k = 3$ directly gives $(3A)^T = 3 A^T$."
+      ]
+    }
+  ]
+}
