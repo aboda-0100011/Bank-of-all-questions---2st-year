@@ -1,0 +1,196 @@
+{
+  "qs": [
+    {
+      "id": "la_s1_0001",
+      "q": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 0 & d \\end{bmatrix}$ is in the Row-Echelon Form, then $d = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$1$"},
+        {"i": "2", "x": "$0$"},
+        {"i": "3", "x": "$0$ or $1$"}
+      ],
+      "a": "3",
+      "e": [
+        "Recall the three defining conditions for a matrix to be in <b>Row-Echelon Form (REF)</b>.",
+        "Condition 1: Any row consisting entirely of zeros must be positioned at the bottom of the matrix.",
+        "Condition 2: In every nonzero row, the first nonzero entry from the left must be $1$ (called a <b>Leading 1</b>).",
+        "Condition 3: For any two successive nonzero rows, the Leading 1 in the lower row must appear strictly to the right of the Leading 1 in the upper row.",
+        "Inspect the first row $\\begin{bmatrix} 1 & 2 \\end{bmatrix}$: its first nonzero entry is $1$ in column 1, so it already satisfies the Leading 1 requirement.",
+        "Now test the second row $\\begin{bmatrix} 0 & d \\end{bmatrix}$ for Case 1 ($d = 0$): the row becomes $\\begin{bmatrix} 0 & 0 \\end{bmatrix}$, which is a zero row at the bottom of the matrix, so $A$ is in REF.",
+        "Test Case 2 ($d = 1$): the first nonzero entry of row 2 is $1$ in column 2, which lies strictly to the right of the Leading 1 in row 1 (column 1), so $A$ is also in REF.",
+        "Test Case 3 ($d \\notin \\{0, 1\\}$): row 2 is nonzero, yet its first nonzero entry is $d \\neq 1$, violating Condition 2.",
+        "Therefore, $A$ is in Row-Echelon Form if and only if $d = 0$ or $d = 1$."
+      ]
+    },
+    {
+      "id": "la_s1_0002",
+      "q": "If $A = \\begin{bmatrix} 1 & 0 & b \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ is in the Reduced Row-Echelon Form, then $b = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$0$"},
+        {"i": "2", "x": "$1$"},
+        {"i": "3", "x": "$0$ or $1$"}
+      ],
+      "a": "1",
+      "e": [
+        "Recall the definition of <b>Reduced Row-Echelon Form (RREF)</b>: the matrix must satisfy all Row-Echelon Form conditions plus one additional column condition.",
+        "The extra RREF condition states that every column containing a Leading 1 must have <b>zeros everywhere else</b> (both above and below the Leading 1).",
+        "Check Row 1: it has a Leading 1 at position $a_{11}$, and all other entries in column 1 are $0$.",
+        "Check Row 2: it has a Leading 1 at position $a_{22}$, and all other entries in column 2 are $0$.",
+        "Check Row 3: $\\begin{bmatrix} 0 & 0 & 1 \\end{bmatrix}$ has a Leading 1 in column 3 at position $a_{33}$.",
+        "Because column 3 contains a Leading 1 at $a_{33}$, every entry above it in column 3 ($a_{13}$ and $a_{23}$) must be equal to $0$.",
+        "We already have $a_{23} = 0$, and the remaining entry above the Leading 1 is $a_{13} = b$.",
+        "Therefore, for $A$ to be in Reduced Row-Echelon Form, we must have $b = 0$."
+      ]
+    },
+    {
+      "id": "la_s1_0003",
+      "q": "The matrix $B = \\begin{bmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\end{bmatrix}$ is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "Row-Echelon Form"},
+        {"i": "2", "x": "Reduced Row-Echelon Form"},
+        {"i": "3", "x": "Not Row-Echelon Form and not Reduced Row-Echelon Form"}
+      ],
+      "a": "3",
+      "e": [
+        "Examine the rows of the given $2 \\times 4$ matrix $B = \\begin{bmatrix} 0 & 0 & 0 & 0 \\\\ 0 & 1 & 0 & 0 \\end{bmatrix}$.",
+        "Row 1 is $\\begin{bmatrix} 0 & 0 & 0 & 0 \\end{bmatrix}$, which is a row consisting entirely of zeros (a zero row).",
+        "Row 2 is $\\begin{bmatrix} 0 & 1 & 0 & 0 \\end{bmatrix}$, which is a nonzero row.",
+        "Recall the zero-row rule for Row-Echelon Form: all zero rows must be grouped together at the <b>bottom</b> of the matrix, below every nonzero row.",
+        "In matrix $B$, a zero row appears above a nonzero row, which directly violates the Row-Echelon Form definition.",
+        "Hence, $B$ is <b>not</b> in Row-Echelon Form.",
+        "Recall also that every matrix in Reduced Row-Echelon Form must first be in Row-Echelon Form.",
+        "Since $B$ fails to be in Row-Echelon Form, it cannot be in Reduced Row-Echelon Form either. Therefore, $B$ is neither REF nor RREF."
+      ]
+    },
+    {
+      "id": "la_s1_0004",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then which matrix is obtained in <b>step 3</b>?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ 1 & 1 & 2 & 3 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$"}
+      ],
+      "a": "2",
+      "e": [
+        "Recall the standard 5-step Gaussian Elimination algorithm from Section 1.",
+        "Start with the given augmented matrix $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "<b>Step 1 (Locate leftmost nonzero column):</b> The first column $\\begin{bmatrix} 0 \\\\ 1 \\\\ -1 \\end{bmatrix}$ contains nonzero entries, so column 1 is the leftmost nonzero column.",
+        "<b>Step 2 (Make the top entry nonzero):</b> The top entry of column 1 is $0$, so we interchange Row 1 and Row 2 ($R_1 \\leftrightarrow R_2$).",
+        "After $R_1 \\leftrightarrow R_2$, the matrix becomes $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "<b>Step 3 (Create a Leading 1):</b> If the top entry of this column is $a \\neq 0$, multiply Row 1 by $\\frac{1}{a}$ so that it becomes $1$.",
+        "Here the top entry $a_{11}$ is already $1$, so multiplying by $\\frac{1}{1}$ leaves the matrix completely unchanged.",
+        "Note that the third choice is obtained later in <b>Step 4</b> (after applying $R_1 + R_3 \\to R_3$ to eliminate the $-1$ below the Leading 1).",
+        "Therefore, the matrix at <b>step 3</b> is $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$."
+      ]
+    },
+    {
+      "id": "la_s1_0005",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system in $x_1, x_2, x_3$. If the system is solved by Gaussian Elimination, then $x_2 = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$2$"},
+        {"i": "2", "x": "$-4$"},
+        {"i": "3", "x": "$-5$"}
+      ],
+      "a": "3",
+      "e": [
+        "Start with the augmented matrix $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "Interchange Row 1 and Row 2 ($R_1 \\leftrightarrow R_2$) to place a Leading 1 at $a_{11}$: $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "Eliminate the $-1$ below the first Leading 1 using $R_1 + R_3 \\to R_3$: the new Row 3 is $[1+(-1), \\; -2+1, \\; -3+2, \\; 0+3] = [0, -1, -1, 3]$.",
+        "The matrix is now $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$.",
+        "Cover Row 1 and focus on the remaining submatrix; create a Leading 1 in Row 2 via $\\frac{1}{2}R_2 \\to R_2$: $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 1 & 1/2 & -4 \\\\ 0 & -1 & -1 & 3 \\end{bmatrix}$.",
+        "Eliminate the $-1$ below the second Leading 1 using $R_2 + R_3 \\to R_3$: the new Row 3 is $[0, \\; 1-1, \\; \\frac{1}{2}-1, \\; -4+3] = [0, 0, -\\frac{1}{2}, -1]$.",
+        "Create a Leading 1 in Row 3 via $-2R_3 \\to R_3$: the matrix reaches Row-Echelon Form $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 1 & 1/2 & -4 \\\\ 0 & 0 & 1 & 2 \\end{bmatrix}$.",
+        "Read the equation from Row 3 directly: $x_3 = 2$.",
+        "Use back-substitution in Row 2 ($x_2 + \\frac{1}{2}x_3 = -4$): $x_2 + \\frac{1}{2}(2) = -4 \\implies x_2 + 1 = -4 \\implies x_2 = -5$."
+      ]
+    },
+    {
+      "id": "la_s1_0006",
+      "q": "Let $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$ be an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then the elementary row operation in <b>step 4</b> is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$R_1 + R_3 \\to R_3$"},
+        {"i": "2", "x": "$-R_1 + R_3 \\to R_3$"},
+        {"i": "3", "x": "$R_3 - R_1 \\to R_1$"}
+      ],
+      "a": "1",
+      "e": [
+        "Begin with $A = \\begin{bmatrix} 0 & 2 & 1 & -8 \\\\ 1 & -2 & -3 & 0 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "<b>Step 1:</b> Identify the leftmost nonzero column, which is column 1.",
+        "<b>Step 2:</b> Since $a_{11} = 0$, swap Row 1 and Row 2 ($R_1 \\leftrightarrow R_2$) to get $\\begin{bmatrix} 1 & -2 & -3 & 0 \\\\ 0 & 2 & 1 & -8 \\\\ -1 & 1 & 2 & 3 \\end{bmatrix}$.",
+        "<b>Step 3:</b> The top entry $a_{11} = 1$ is already a Leading 1, so no scaling is needed.",
+        "<b>Step 4:</b> Eliminate all nonzero entries <b>below</b> the Leading 1 in column 1 by adding suitable multiples of Row 1 to the rows below it.",
+        "Check the entries below $a_{11} = 1$: in Row 2 we already have $a_{21} = 0$, while in Row 3 we have $a_{31} = -1$.",
+        "To turn $-1$ into $0$ using the Leading 1 in Row 1, we add $1 \\cdot R_1$ to $R_3$ and replace $R_3$ (since $1 + (-1) = 0$).",
+        "Notice that $-R_1 + R_3 \\to R_3$ would give $-1 + (-1) = -2 \\neq 0$, and $R_3 - R_1 \\to R_1$ modifies Row 1 instead of Row 3.",
+        "Therefore, the elementary row operation in step 4 is $R_1 + R_3 \\to R_3$."
+      ]
+    },
+    {
+      "id": "la_s1_0007",
+      "q": "$A = \\begin{bmatrix} 1 & 2 & 5 \\\\ -3 & 1 & 6 \\end{bmatrix}$ is an augmented matrix for a linear system. If the system is solved by Gaussian Elimination, then in <b>step 3</b> the second row of the matrix is $\\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$\\begin{bmatrix} -3 & 1 & 6 \\end{bmatrix}$"},
+        {"i": "2", "x": "$\\begin{bmatrix} -3 & 7 & 21 \\end{bmatrix}$"},
+        {"i": "3", "x": "$\\begin{bmatrix} 0 & 7 & 21 \\end{bmatrix}$"}
+      ],
+      "a": "1",
+      "e": [
+        "Follow the exact sequence of steps in the Gaussian Elimination algorithm on $A = \\begin{bmatrix} 1 & 2 & 5 \\\\ -3 & 1 & 6 \\end{bmatrix}$.",
+        "<b>Step 1 (Leftmost nonzero column):</b> Column 1 is $\\begin{bmatrix} 1 \\\\ -3 \\end{bmatrix}$, which is nonzero.",
+        "<b>Step 2 (Ensure nonzero top entry):</b> The top entry is $a_{11} = 1 \\neq 0$, so no row interchange is needed.",
+        "<b>Step 3 (Make top entry a Leading 1):</b> Since $a_{11}$ is already equal to $1$, no scaling of Row 1 is needed either.",
+        "Observe that through Steps 1, 2, and 3, Row 2 has not been altered by any elementary row operation.",
+        "Only in <b>Step 4</b> do we apply $3R_1 + R_2 \\to R_2$ to eliminate $-3$, which later turns Row 2 into $\\begin{bmatrix} 0 & 7 & 21 \\end{bmatrix}$.",
+        "Therefore, at <b>step 3</b>, the second row is still $\\begin{bmatrix} -3 & 1 & 6 \\end{bmatrix}$."
+      ]
+    },
+    {
+      "id": "la_s1_0008",
+      "q": "$A = \\begin{bmatrix} 1 & a \\\\ 0 & b \\end{bmatrix}$ is in the Reduced Row-Echelon Form, then which of the following is <b>NOT</b> possible?",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$a = b = 0$"},
+        {"i": "2", "x": "$a = 0$ and $b \\neq 0$"},
+        {"i": "3", "x": "$a \\neq 0$ and $b = 0$"}
+      ],
+      "a": "2",
+      "e": [
+        "Check each of the three choices against the conditions for <b>Reduced Row-Echelon Form (RREF)</b> on $A = \\begin{bmatrix} 1 & a \\\\ 0 & b \\end{bmatrix}$.",
+        "First, recall that for $A$ to be in RREF: (i) every nonzero row must start with a Leading 1, and (ii) every column with a Leading 1 must have zeros in all other positions.",
+        "<b>Test Choice 1 ($a = b = 0$):</b> Substituting gives $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}$. Row 1 has a Leading 1 at $a_{11}$, Row 2 is a zero row at the bottom, and column 1 has $0$ below its Leading 1. Thus this is always valid RREF.",
+        "<b>Test Choice 3 ($a \\neq 0$ and $b = 0$):</b> Substituting gives $A = \\begin{bmatrix} 1 & a \\\\ 0 & 0 \\end{bmatrix}$. Row 2 is a zero row at the bottom, and column 2 does <b>not</b> contain a Leading 1, so $a$ can be any nonzero number. Thus this is also always valid RREF.",
+        "<b>Test Choice 2 ($a = 0$ and $b \\neq 0$):</b> Substituting gives $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & b \\end{bmatrix}$. For any $b \\notin \\{0, 1\\}$ (such as $b = 2$ or $b = -3$), Row 2 is a nonzero row whose first nonzero entry is $b \\neq 1$, violating the Leading 1 condition.",
+        "Thus, among the three options, Choice 2 is the only condition that fails RREF in general (so it is the intended answer key from the sheet).",
+        "<b>Important Mathematical Erratum Alert:</b> Strictly speaking, Choice 2 ($a = 0$ and $b \\neq 0$) <b>IS possible</b> in the single case $b = 1$, because then $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I_2$, which is in RREF! What is truly impossible is either ($a = 0$ and $b \\notin \\{0, 1\\}$) or ($a \\neq 0$ and $b = 1$)."
+      ]
+    },
+    {
+      "id": "la_s1_0009",
+      "q": "$A = \\begin{bmatrix} 2 & 2 & 5 \\\\ 1 & 3 & 4 \\end{bmatrix}$ is an augmented matrix for a linear system. If the system is solved by Gaussian Elimination (starting by interchanging $R_1$ and $R_2$), then in <b>step 4</b> the entry $a_{23} = \\dots$",
+      "t": ["0"],
+      "c": [
+        {"i": "1", "x": "$-1$"},
+        {"i": "2", "x": "$-2$"},
+        {"i": "3", "x": "$-3$"}
+      ],
+      "a": "3",
+      "e": [
+        "Start with the augmented matrix $A = \\begin{bmatrix} 2 & 2 & 5 \\\\ 1 & 3 & 4 \\end{bmatrix}$.",
+        "To obtain a Leading 1 in position $a_{11}$ without introducing fractions, interchange Row 1 and Row 2 ($R_1 \\leftrightarrow R_2$).",
+        "After the swap, the matrix becomes $\\begin{bmatrix} 1 & 3 & 4 \\\\ 2 & 2 & 5 \\end{bmatrix}$, which already has a Leading 1 at $a_{11}$ (completing Step 3).",
+        "Now perform <b>Step 4</b>: eliminate the entry $2$ below the Leading 1 in column 1 using the row operation $-2R_1 + R_2 \\to R_2$.",
+        "Compute the first entry of the new Row 2: $a_{21} = -2(1) + 2 = 0$.",
+        "Compute the second entry of the new Row 2: $a_{22} = -2(3) + 2 = -6 + 2 = -4$.",
+        "Compute the third entry of the new Row 2: $a_{23} = -2(4) + 5 = -8 + 5 = -3$.",
+        "Thus, at Step 4 the matrix is $\\begin{bmatrix} 1 & 3 & 4 \\\\ 0 & -4 & -3 \\end{bmatrix}$, giving $a_{23} = -3$.",
+        "<b>Mathematical Clarification Note:</b> Without the initial swap $R_1 \\leftrightarrow R_2$, dividing Row 1 by $2$ ($\\frac{1}{2}R_1 \\to R_1$) and applying $-R_1 + R_2 \\to R_2$ would yield $a_{23} = 4 - \\frac{5}{2} = \\frac{3}{2}$, which does not appear among the choices; hence interchanging $R_1$ and $R_2$ first is required."
+      ]
+    }
+  ]
+}
