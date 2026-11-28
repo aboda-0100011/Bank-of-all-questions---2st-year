@@ -1,0 +1,708 @@
+{
+  "qs": [
+    {
+      "id": "arc_sec05_0001",
+      "q": "In Windows Forms basic graphics, inside which Form event should you place drawing code using `Graphics g = e.Graphics;`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Load` (`Form1_Load`)"
+        },
+        {
+          "i": "2",
+          "x": "`FormClosed` (`Form1_FormClosed`)"
+        },
+        {
+          "i": "3",
+          "x": "`KeyPress` (`Form1_KeyPress`)"
+        },
+        {
+          "i": "4",
+          "x": "`Paint` (`Form1_Paint`)"
+        }
+      ],
+      "a": "4",
+      "e": "Drawing inside `Form1_Paint(object sender, PaintEventArgs e)` ensures graphics are rendered whenever the form first appears, is uncovered, resized, or invalidated via `Invalidate()`."
+    },
+    {
+      "id": "arc_sec05_0002",
+      "q": "In Windows Forms 2D coordinates, where is the origin `(0, 0)` located, and in which directions do `X` and `Y` increase?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Origin `(0, 0)` is at the <b>top-left</b> corner; `X` increases to the <b>right</b> and `Y` increases <b>downward</b>."
+        },
+        {
+          "i": "2",
+          "x": "Origin `(0, 0)` is at the <b>top-right</b> corner; `X` increases to the left and `Y` increases downward."
+        },
+        {
+          "i": "3",
+          "x": "Origin `(0, 0)` is at the <b>center</b> of the form; `X` and `Y` increase outward."
+        },
+        {
+          "i": "4",
+          "x": "Origin `(0, 0)` is at the <b>bottom-left</b> corner; `X` increases to the right and `Y` increases upward."
+        }
+      ],
+      "a": "1",
+      "e": "Windows Forms uses screen coordinates: `(0, 0)` is the top-left corner of the client area, moving right adds to `X`, and moving down adds to `Y`."
+    },
+    {
+      "id": "arc_sec05_0003",
+      "q": "Inside `Form1`'s constructor, what do `this.Width = 500; this.Height = 500;` accomplish?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "They draw a 500×500 square on the form immediately."
+        },
+        {
+          "i": "2",
+          "x": "They set the pen thickness to 500 pixels."
+        },
+        {
+          "i": "3",
+          "x": "They set the initial width and height of the current `Form1` window to 500×500 pixels."
+        },
+        {
+          "i": "4",
+          "x": "They resize the user's entire monitor resolution to 500×500."
+        }
+      ],
+      "a": "3",
+      "e": "Here `this` refers to the current `Form1` instance, so assigning `this.Width` and `this.Height` resizes the form window itself."
+    },
+    {
+      "id": "arc_sec05_0004",
+      "q": "What is the fundamental visual difference between a `Pen` and a `Brush` in `System.Drawing`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A `Pen` only supports black, whereas a `Brush` supports colors."
+        },
+        {
+          "i": "2",
+          "x": "A `Pen` fills solid shapes, whereas a `Brush` only draws dashed lines."
+        },
+        {
+          "i": "3",
+          "x": "A `Pen` draws the <b>exterior</b> (lines and outlines), whereas a `Brush` fills the <b>interior</b> of shapes (and draws text)."
+        },
+        {
+          "i": "4",
+          "x": "Both `Pen` and `Brush` are interchangeable in `DrawRectangle` and `FillRectangle`."
+        }
+      ],
+      "a": "3",
+      "e": "`Draw*` outline methods (`DrawLine`, `DrawRectangle`, `DrawEllipse`, `DrawArc`) require a `Pen` for the exterior stroke, while `Fill*` methods (`FillRectangle`) and `DrawString` require a `Brush` for filling the interior."
+    },
+    {
+      "id": "arc_sec05_0005",
+      "q": "Why does `Brush myBrush = new Brush(Color.Blue);` fail to compile, whereas `Brush myBrush = new SolidBrush(Color.Blue);` compiles?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Color.Blue` is not supported by `Brush`."
+        },
+        {
+          "i": "2",
+          "x": "`Brush` requires two colors while `SolidBrush` requires one."
+        },
+        {
+          "i": "3",
+          "x": "`Brush` can only be instantiated inside `Form1_Load`."
+        },
+        {
+          "i": "4",
+          "x": "`Brush` is an <b>abstract</b> base class and cannot be instantiated directly; `SolidBrush` is a concrete derived class."
+        }
+      ],
+      "a": "4",
+      "e": "Because `Brush` is abstract, you instantiate a concrete subclass such as `SolidBrush` (which can be assigned to a `Brush` or `SolidBrush` variable)."
+    },
+    {
+      "id": "arc_sec05_0006",
+      "q": "What does `g.DrawLine(myPen, 2, 2, 200, 200);` draw on the form?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A diagonal line starting near the top-left at `(2, 2)` and ending down-and-right at `(200, 200)`."
+        },
+        {
+          "i": "2",
+          "x": "A diagonal line going upward from bottom-left `(2, 2)` to top-right `(200, 200)`."
+        },
+        {
+          "i": "3",
+          "x": "A rectangle of width 200 and height 200."
+        },
+        {
+          "i": "4",
+          "x": "A horizontal line of length 200 starting at `(2, 2)`."
+        }
+      ],
+      "a": "1",
+      "e": "`DrawLine(pen, x1, y1, x2, y2)` connects start point `(2, 2)` to end point `(200, 200)`. Since `+X` goes right and `+Y` goes down, the line slopes diagonally downward to the right."
+    },
+    {
+      "id": "arc_sec05_0007",
+      "q": "Consider `g.DrawRectangle(myPen, 10, 20, 100, 150);`. What do the four numbers `10, 20, 100, 150` represent?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Top-left corner `(10, 20)` and bottom-right corner `(100, 150)`."
+        },
+        {
+          "i": "2",
+          "x": "Top-left corner `(x = 10, y = 20)`, `width = 100`, and `height = 150`."
+        },
+        {
+          "i": "3",
+          "x": "Width `10`, height `20`, and bottom-right corner `(100, 150)`."
+        },
+        {
+          "i": "4",
+          "x": "Center point `(10, 20)`, `width = 100`, and `height = 150`."
+        }
+      ],
+      "a": "2",
+      "e": "Unlike `DrawLine` (which takes two endpoint pairs), `DrawRectangle` and `FillRectangle` take `(x, y, width, height)`. Thus the bottom-right corner ends at `(110, 170)`."
+    },
+    {
+      "id": "arc_sec05_0008",
+      "q": "How do you draw a <b>filled blue square</b> of side length `80` at position `(50, 50)`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`g.FillRectangle(new Pen(Color.Blue), 50, 50, 80, 80);`"
+        },
+        {
+          "i": "2",
+          "x": "`g.DrawRectangle(new Pen(Color.Blue), 50, 50, 80, 80);`"
+        },
+        {
+          "i": "3",
+          "x": "`g.FillRectangle(new SolidBrush(Color.Blue), 50, 50, 80, 80);`"
+        },
+        {
+          "i": "4",
+          "x": "`g.FillSquare(new SolidBrush(Color.Blue), 50, 50, 80);`"
+        }
+      ],
+      "a": "3",
+      "e": "There is no separate `FillSquare` method; a square is drawn with `FillRectangle` using equal `width` and `height` (`80, 80`) and a `Brush` (`SolidBrush`)."
+    },
+    {
+      "id": "arc_sec05_0009",
+      "q": "When you call `g.DrawEllipse(myPen, 10, 10, 100, 150);`, what is the role of the rectangle defined by `(10, 10, 100, 150)`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It draws both a visible rectangle and an ellipse inside it."
+        },
+        {
+          "i": "2",
+          "x": "It clips the form window to `100×150` pixels."
+        },
+        {
+          "i": "3",
+          "x": "`(10, 10)` is the ellipse's center and `100, 150` are its two radii."
+        },
+        {
+          "i": "4",
+          "x": "It acts as an <b>imaginary bounding rectangle</b> that frames the ellipse's position and dimensions, without drawing the rectangle itself."
+        }
+      ],
+      "a": "4",
+      "e": "`DrawEllipse` fits the curve inside the invisible bounding box at `(x, y)` with the given `width` and `height`. To draw a <b>circle</b>, simply set `width == height`."
+    },
+    {
+      "id": "arc_sec05_0010",
+      "q": "Which call draws a <b>circle</b> (not a stretched oval) with a diameter of `120` pixels?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`g.DrawEllipse(myPen, 40, 40, 120, 60);`"
+        },
+        {
+          "i": "2",
+          "x": "`g.DrawRectangle(myPen, 40, 40, 120, 120);`"
+        },
+        {
+          "i": "3",
+          "x": "`g.DrawEllipse(myPen, 40, 40, 120, 120);`"
+        },
+        {
+          "i": "4",
+          "x": "`g.DrawEllipse(myPen, 120, 120, 40, 80);`"
+        }
+      ],
+      "a": "3",
+      "e": "An ellipse becomes a perfect circle whenever its bounding box has equal width and height (`width == height == 120`, giving a diameter of 120)."
+    },
+    {
+      "id": "arc_sec05_0011",
+      "q": "In `g.DrawArc(myPen, 10, 10, 100, 100, startAngle, sweepAngle);`, where is `0°` located and which way does a <b>positive</b> `sweepAngle` travel?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`0°` is at the <b>right</b> (3 o'clock), and a positive `sweepAngle` sweeps <b>clockwise</b> (downward toward 90° at the bottom)."
+        },
+        {
+          "i": "2",
+          "x": "`0°` is at the <b>left</b> (9 o'clock), and a positive `sweepAngle` sweeps counter-clockwise."
+        },
+        {
+          "i": "3",
+          "x": "`0°` is at the <b>top</b> (12 o'clock), and a positive `sweepAngle` sweeps clockwise."
+        },
+        {
+          "i": "4",
+          "x": "`0°` is at the <b>right</b> (3 o'clock), and a positive `sweepAngle` sweeps <b>counter-clockwise</b> (upward)."
+        }
+      ],
+      "a": "1",
+      "e": "Because `+Y` points downward in Windows Forms, angles increase <b>clockwise</b> starting from `0°` at the right (`90°` = bottom, `180°` = left, `270°` = top)."
+    },
+    {
+      "id": "arc_sec05_0012",
+      "q": "Which quarter of a circle does `g.DrawArc(myPen, 50, 50, 100, 100, 0, -90);` draw?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The <b>bottom-right</b> quarter, sweeping clockwise from 3 o'clock (`0°`) down to 6 o'clock (`90°`)."
+        },
+        {
+          "i": "2",
+          "x": "The <b>bottom-left</b> quarter."
+        },
+        {
+          "i": "3",
+          "x": "Nothing, because negative `sweepAngle` values are invalid."
+        },
+        {
+          "i": "4",
+          "x": "The <b>top-right</b> quarter, sweeping counter-clockwise from 3 o'clock (`0°`) up to 12 o'clock (`270°`)."
+        }
+      ],
+      "a": "4",
+      "e": "Starting at `0°` (right), a <b>negative</b> sweep of `-90°` moves counter-clockwise upward to the top (`-90°` / `270°`), drawing the top-right quarter arc."
+    },
+    {
+      "id": "arc_sec05_0013",
+      "q": "Why does `g.DrawString(\"Hello\", drawFont, myBrush, drawPoint);` take a <b>`Brush`</b> instead of a <b>`Pen`</b> as its third parameter?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Because `DrawString` automatically fills the entire form background behind the text."
+        },
+        {
+          "i": "2",
+          "x": "Because `Pen` cannot represent colors."
+        },
+        {
+          "i": "3",
+          "x": "Because rendered font characters are filled interior glyphs, not single-pixel wireframe outlines."
+        },
+        {
+          "i": "4",
+          "x": "Because `DrawString` only works with `PointF` and `Brush` is a subclass of `PointF`."
+        }
+      ],
+      "a": "3",
+      "e": "Typography glyphs are closed filled shapes (their interiors are painted solid), so `DrawString` requires a `Brush` (such as `SolidBrush`) rather than a `Pen`."
+    },
+    {
+      "id": "arc_sec05_0014",
+      "q": "Which code snippet correctly draws `\"Sample Text\"` in Arial size 20 using a blue brush at `(150, 150)`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "```cs\nFont drawFont = new Font(\"Arial\", 20);\nPen myPen = new Pen(Color.Blue);\nPointF drawPoint = new PointF(150, 150);\ng.DrawString(\"Sample Text\", drawFont, myPen, drawPoint);\n```"
+        },
+        {
+          "i": "2",
+          "x": "```cs\nFont drawFont = new Font(20, \"Arial\");\ng.DrawString(\"Sample Text\", drawFont, Color.Blue, 150, 150);\n```"
+        },
+        {
+          "i": "3",
+          "x": "```cs\nFont drawFont = new Font(\"Arial\", 20);\nBrush myBrush = new SolidBrush(Color.Blue);\nPointF drawPoint = new PointF(150, 150);\ng.DrawString(\"Sample Text\", drawFont, myBrush, drawPoint);\n```"
+        },
+        {
+          "i": "4",
+          "x": "```cs\ng.DrawString(new SolidBrush(Color.Blue), \"Sample Text\", 150, 150);\n```"
+        }
+      ],
+      "a": "3",
+      "e": "`DrawString` requires `(string s, Font font, Brush brush, PointF point)`—specifically `new Font(\"Arial\", 20)`, a `Brush` (`SolidBrush`), and `new PointF(150, 150)`."
+    },
+    {
+      "id": "arc_sec05_0015",
+      "q": "You drag a `Timer` (`tmrMoving`) onto `Form1` and write movement logic inside `tmrMoving_Tick`, but when you run the app, `tmrMoving_Tick` <b>never executes</b>. What is the most likely cause?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Timer` only works after you press an arrow key."
+        },
+        {
+          "i": "2",
+          "x": "The `Tick` event only fires once per minute by default."
+        },
+        {
+          "i": "3",
+          "x": "A `Timer`'s `Enabled` property defaults to `false`, so it must be set to `true` (or started with `tmrMoving.Start()`)."
+        },
+        {
+          "i": "4",
+          "x": "The `Timer` must be visible on the form surface to run."
+        }
+      ],
+      "a": "3",
+      "e": "A newly added Windows Forms `Timer` has `Enabled = false` by default. Setting `Enabled = true` in Properties (or calling `tmrMoving.Start()`) is required for `Tick` to start firing."
+    },
+    {
+      "id": "arc_sec05_0016",
+      "q": "In a timer-animated form, `tmrMoving_Tick` increments `x += 10;` on every tick, <b>without</b> calling `Invalidate();`. What will the user observe on screen?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The shape moves smoothly at double speed."
+        },
+        {
+          "i": "2",
+          "x": "A `NullReferenceException` is thrown on the first tick."
+        },
+        {
+          "i": "3",
+          "x": "The shape disappears completely on the first tick."
+        },
+        {
+          "i": "4",
+          "x": "`x` increases in memory, but the drawn shape stays frozen at its initial position until something else forces a repaint."
+        }
+      ],
+      "a": "4",
+      "e": "Updating `x` and `y` only changes integers in memory. Calling `Invalidate();` marks the form surface as stale so Windows raises `Form1_Paint` again and redraws the shape at the new `(x, y)`."
+    },
+    {
+      "id": "arc_sec05_0017",
+      "q": "Why must the animated shape's coordinates `x` and `y` be declared as <b>class-level fields</b> (`private int x, y;`) rather than local variables inside `Form1_Paint`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Because `Form1_Paint` cannot declare any local variables."
+        },
+        {
+          "i": "2",
+          "x": "Because local `int` variables cannot be passed to `FillRectangle`."
+        },
+        {
+          "i": "3",
+          "x": "So `tmrMoving_Tick` can modify `x` and `y` and `Form1_Paint` can read their updated values across frames instead of resetting them every repaint."
+        },
+        {
+          "i": "4",
+          "x": "Because `Invalidate()` resets all local variables in the constructor."
+        }
+      ],
+      "a": "3",
+      "e": "Class-level fields share persistent state across `Form1()` (initialization), `tmrMoving_Tick` (updating `x`/`y`), and `Form1_Paint` (rendering at `(x, y)`)."
+    },
+    {
+      "id": "arc_sec05_0018",
+      "q": "In the animated box example:\n```cs\nenum Position { Right, Left, Up, Down }\nprivate Position objPosition;\n```\nIf `objPosition` is <b>not</b> explicitly assigned in the constructor, which direction does the box move first when the timer starts?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It stays completely motionless because `objPosition` defaults to `null`."
+        },
+        {
+          "i": "2",
+          "x": "`Position.Right` (because an enum field defaults to `0`, which is its first member)."
+        },
+        {
+          "i": "3",
+          "x": "It throws a `NullReferenceException` on the first `Tick`."
+        },
+        {
+          "i": "4",
+          "x": "`Position.Down`."
+        }
+      ],
+      "a": "2",
+      "e": "Enums are value types in C# whose default value is `0`. Since `Right` is the first member (`0`), `objPosition` automatically starts as `Position.Right`."
+    },
+    {
+      "id": "arc_sec05_0019",
+      "q": "To move a drawn box <b>upward</b> by 10 pixels on each timer tick, which coordinate update is correct?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`y -= 10;`"
+        },
+        {
+          "i": "2",
+          "x": "`x += 10;`"
+        },
+        {
+          "i": "3",
+          "x": "`x -= 10;`"
+        },
+        {
+          "i": "4",
+          "x": "`y += 10;`"
+        }
+      ],
+      "a": "1",
+      "e": "Because `Y = 0` is at the <b>top</b> of the form and increases downward, moving <b>up</b> requires subtracting from `y` (`y -= 10`), while moving <b>down</b> requires adding (`y += 10`)."
+    },
+    {
+      "id": "arc_sec05_0020",
+      "q": "Look at this movement code inside `tmrMoving_Tick`:\n```cs\nif (objPosition == Position.Right) x += 10;\nelse if (objPosition == Position.Left) x -= 10;\nelse if (objPosition == Position.Up) y -= 10;\nelse if (objPosition == Position.Down) y += 10;\nInvalidate();\n```\nSuppose the box starts at `(10, 10)`. It ticks <b>3 times</b> moving `Right`, then the user presses <kbd>Down</kbd> and it ticks <b>2 times</b>. What is its new position `(x, y)`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`(40, 30)`"
+        },
+        {
+          "i": "2",
+          "x": "`(40, -10)`"
+        },
+        {
+          "i": "3",
+          "x": "`(30, 40)`"
+        },
+        {
+          "i": "4",
+          "x": "`(30, 20)`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Start at `(10, 10)`.",
+        "3 ticks `Right` add `3 × 10 = 30` to `x`: `(10 + 30, 10) = (40, 10)`.",
+        "2 ticks `Down` add `2 × 10 = 20` to `y`: `(40, 10 + 20) = (40, 30)`."
+      ]
+    },
+    {
+      "id": "arc_sec05_0021",
+      "q": "Why does the keyboard-controlled box use `Form1_KeyDown` with `e.KeyCode == Keys.Up` (and `Down`/`Left`/`Right`) instead of `Form1_KeyPress`?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`KeyDown` automatically calls `Invalidate()` while `KeyPress` does not."
+        },
+        {
+          "i": "2",
+          "x": "Arrow keys are non-ASCII navigation keys, so `KeyPress` does not fire for them—only `KeyDown` detects `Keys.Up`, `Keys.Down`, `Keys.Left`, and `Keys.Right`."
+        },
+        {
+          "i": "3",
+          "x": "`KeyPress` cannot change enum variables."
+        },
+        {
+          "i": "4",
+          "x": "`Form1` does not support the `KeyPress` event."
+        }
+      ],
+      "a": "2",
+      "e": "Arrow keys produce no ASCII character, so `KeyPress` never receives them. `KeyDown` (`KeyEventArgs.KeyCode`) handles all physical keys including the four arrow keys."
+    },
+    {
+      "id": "arc_sec05_0022",
+      "q": "What does reducing a `Timer`'s `Interval` property from `100` to `25` (while keeping `x += 10` per tick) do to the moving rectangle?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The rectangle moves <b>4 times faster</b> because `Tick` fires every 25 milliseconds instead of every 100 milliseconds."
+        },
+        {
+          "i": "2",
+          "x": "The rectangle moves <b>4 times slower</b>."
+        },
+        {
+          "i": "3",
+          "x": "The rectangle shrinks to 25 pixels wide."
+        },
+        {
+          "i": "4",
+          "x": "The rectangle stops moving after 25 ticks."
+        }
+      ],
+      "a": "1",
+      "e": "`Timer.Interval` is measured in milliseconds between ticks. Lowering it from `100` ms (10 ticks/sec) to `25` ms (40 ticks/sec) triggers 4× as many `x += 10` updates per second."
+    },
+    {
+      "id": "arc_sec05_0023",
+      "q": "In the arrow-key animation design, why does `Form1_KeyDown` only update `objPosition` (e.g., `objPosition = Position.Left;`) instead of updating `x` and `y` directly?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Because `Form1_KeyDown` is not allowed to modify `int` fields."
+        },
+        {
+          "i": "2",
+          "x": "So the rectangle teleports straight to the edge of the form."
+        },
+        {
+          "i": "3",
+          "x": "Because `x` and `y` can only be changed inside `Form1_Paint`."
+        },
+        {
+          "i": "4",
+          "x": "So the rectangle keeps moving <b>continuously</b> in the chosen direction on every timer tick—even after the user releases the arrow key."
+        }
+      ],
+      "a": "4",
+      "e": "Decoupling direction state (`objPosition`, set by `KeyDown`) from motion (`x`/`y` updated inside `tmrMoving_Tick`) produces continuous Snake-like movement driven by the `Timer`."
+    },
+    {
+      "id": "arc_sec05_0024",
+      "q": "Look at this `Form1_Paint` handler:\n```cs\nprivate void Form1_Paint(object sender, PaintEventArgs e)\n{\n    Graphics g = e.Graphics;\n    g.FillRectangle(new SolidBrush(Color.Blue), 10, 10, 100, 100);\n    g.DrawRectangle(new Pen(Color.Black), 10, 10, 100, 100);\n}\n```\nWhat is drawn on screen?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Two separate squares placed side by side."
+        },
+        {
+          "i": "2",
+          "x": "A compile error because `g` can only draw one shape per `Paint` call."
+        },
+        {
+          "i": "3",
+          "x": "A solid blue `100×100` square with a crisp black border outline around its edges."
+        },
+        {
+          "i": "4",
+          "x": "Only a black border because `DrawRectangle` erases the blue interior."
+        }
+      ],
+      "a": "3",
+      "e": "Drawing commands paint in order: first `FillRectangle` fills the interior with blue, then `DrawRectangle` strokes only the 1-pixel exterior outline in black over the edges."
+    },
+    {
+      "id": "arc_sec05_0025",
+      "q": "What is the <b>only</b> event provided by the Windows Forms `Timer` component for executing repeating code?",
+      "t": [
+        "1",
+        "Section 5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Paint`"
+        },
+        {
+          "i": "2",
+          "x": "`Load`"
+        },
+        {
+          "i": "3",
+          "x": "`Tick`"
+        },
+        {
+          "i": "4",
+          "x": "`Click`"
+        }
+      ],
+      "a": "3",
+      "e": "A Windows Forms `Timer` has a single core event—`Tick`—which fires repeatedly every `Interval` milliseconds while `Enabled` is `true`."
+    }
+  ]
+}

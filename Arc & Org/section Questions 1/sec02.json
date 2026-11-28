@@ -1,0 +1,716 @@
+{
+  "qs": [
+    {
+      "id": "arc_sec02_0001",
+      "q": "In Visual Studio's Form Designer, what happens when you double-click a `Button` named `btnSubmit`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Visual Studio generates and wires its default `Click` event handler (`btnSubmit_Click`) in `Form1.cs`."
+        },
+        {
+          "i": "2",
+          "x": "Visual Studio deletes the button from the form."
+        },
+        {
+          "i": "3",
+          "x": "Visual Studio switches the button's `Text` property to `\"btnSubmit\"`."
+        },
+        {
+          "i": "4",
+          "x": "Visual Studio opens `Program.cs` and runs the project immediately."
+        }
+      ],
+      "a": "1",
+      "e": "Double-clicking any control in the Form Designer automatically creates and attaches a handler for that control's <b>default event</b>—for a `Button`, that default event is `Click`."
+    },
+    {
+      "id": "arc_sec02_0002",
+      "q": "Look at this generated event handler signature:\n```cs\nprivate void btnSave_Click(object sender, EventArgs e)\n```\nWhat does the `sender` parameter represent at runtime?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The string text currently displayed on the button."
+        },
+        {
+          "i": "2",
+          "x": "The name of the Windows Forms project."
+        },
+        {
+          "i": "3",
+          "x": "A reference to the control object that raised the event (`btnSave`)."
+        },
+        {
+          "i": "4",
+          "x": "The X and Y coordinates of the mouse cursor."
+        }
+      ],
+      "a": "3",
+      "e": "In .NET event handlers, `sender` holds a reference to the object that fired the event (here `btnSave`), while `e` carries additional event data."
+    },
+    {
+      "id": "arc_sec02_0003",
+      "q": "What does the following statement display when executed?\n```cs\nMessageBox.Show(\"Welcome\", \"Login\");\n```",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A dialog box with body message `Welcome` and title bar caption `Login`."
+        },
+        {
+          "i": "2",
+          "x": "Two separate message boxes displayed one after the other."
+        },
+        {
+          "i": "3",
+          "x": "A dialog box with body message `WelcomeLogin` and an empty title bar."
+        },
+        {
+          "i": "4",
+          "x": "A dialog box with body message `Login` and title bar caption `Welcome`."
+        }
+      ],
+      "a": "1",
+      "e": "In the two-argument overload `MessageBox.Show(text, caption)`, the first argument is the message body and the second argument is the dialog window's header/title."
+    },
+    {
+      "id": "arc_sec02_0004",
+      "q": "Compare these two calls:\n```cs\n// Call A\nMessageBox.Show(\"Hello \" + name);\n\n// Call B\nMessageBox.Show(\"Hello \", name);\n```\nIf `name` is `\"Ali\"`, how do the two dialogs differ?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Both calls produce the exact same dialog box."
+        },
+        {
+          "i": "2",
+          "x": "Call B shows `Hello Ali` in the body and `MessageBox` in the title bar."
+        },
+        {
+          "i": "3",
+          "x": "Call A causes a compile error because `+` cannot join strings."
+        },
+        {
+          "i": "4",
+          "x": "Call A shows `Hello Ali` as the body text; Call B shows `Hello ` as the body text and `Ali` in the title bar."
+        }
+      ],
+      "a": "4",
+      "e": "Using `+` concatenates both strings into a single first argument (the body), whereas a comma `,` separates two distinct arguments: `(bodyText, titleCaption)`."
+    },
+    {
+      "id": "arc_sec02_0005",
+      "q": "Which statement shows a message box asking `\"Delete file?\"` with title `\"Confirm\"` and <b>Yes</b> / <b>No</b> buttons?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`MessageBox.Show(\"Delete file?\", \"Confirm\", MessageBoxButtons.YesNo);`"
+        },
+        {
+          "i": "2",
+          "x": "`MessageBox.Show(\"Delete file?\", MessageBoxButtons.YesNo);`"
+        },
+        {
+          "i": "3",
+          "x": "`MessageBox.Show(\"Confirm\", \"Delete file?\", MessageBoxButtons.YesNo);`"
+        },
+        {
+          "i": "4",
+          "x": "`MessageBox.Show(\"Delete file?\" + \"Confirm\" + \"YesNo\");`"
+        }
+      ],
+      "a": "1",
+      "e": "The three-argument overload signature is `MessageBox.Show(string text, string caption, MessageBoxButtons buttons)`, so the message body comes first, then the caption, then `MessageBoxButtons.YesNo`."
+    },
+    {
+      "id": "arc_sec02_0006",
+      "q": "Why does the following line fail to compile?\n```cs\nint age = txtAge.Text;\n```",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`TextBox` does not have a `Text` property."
+        },
+        {
+          "i": "2",
+          "x": "`txtAge.Text` returns a `double` instead of an `int`."
+        },
+        {
+          "i": "3",
+          "x": "`txtAge.Text` is always a `string`, so it cannot be implicitly assigned to an `int` without conversion such as `int.Parse(txtAge.Text)`."
+        },
+        {
+          "i": "4",
+          "x": "Variables of type `int` cannot be declared inside a button's `Click` handler."
+        }
+      ],
+      "a": "3",
+      "e": "Even when the user types digits like `21`, a `TextBox`'s `.Text` property always returns a `string`. You must explicitly parse or convert it (e.g., `int.Parse(txtAge.Text)` or `Convert.ToInt32(txtAge.Text)`)."
+    },
+    {
+      "id": "arc_sec02_0007",
+      "q": "What happens at runtime if the user types `\"twenty\"` into `txtAge` and clicks the button running `int age = int.Parse(txtAge.Text);`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`age` is automatically set to `0`."
+        },
+        {
+          "i": "2",
+          "x": "`age` is assigned `20`."
+        },
+        {
+          "i": "3",
+          "x": "The `TextBox` silently clears itself without an error."
+        },
+        {
+          "i": "4",
+          "x": "A `FormatException` is thrown because `\"twenty\"` is not a valid integer string."
+        }
+      ],
+      "a": "4",
+      "e": "`int.Parse` expects a valid numeric string. Non-numeric input (or an empty string) throws a `FormatException` at runtime unless validated or handled with `int.TryParse` / `try-catch`."
+    },
+    {
+      "id": "arc_sec02_0008",
+      "q": "A student writes `string userName = txtName;` instead of `string userName = txtName.Text;`. What is the cause of the compiler error?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`userName` is a reserved C# keyword."
+        },
+        {
+          "i": "2",
+          "x": "`txtName` must be converted using `int.Parse` first."
+        },
+        {
+          "i": "3",
+          "x": "`string` variables cannot store values from controls."
+        },
+        {
+          "i": "4",
+          "x": "`txtName` is a `TextBox` control object, not a `string`; accessing its text requires `.Text`."
+        }
+      ],
+      "a": "4",
+      "e": "Omitting `.Text` attempts to assign the entire `TextBox` object reference to a `string` variable, causing a type mismatch error."
+    },
+    {
+      "id": "arc_sec02_0009",
+      "q": "Consider this code reading gender selection:\n```cs\nstring gender = \"\";\nif (rdMale.Checked)\n    gender = \"Male\";\nelse if (rdFemale.Checked)\n    gender = \"Female\";\n```\nWhy is `else if (rdFemale.Checked)` safer here than a plain `else`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "If neither radio button is selected yet, a plain `else` would falsely report `\"Female\"`, whereas `else if` leaves `gender` empty."
+        },
+        {
+          "i": "2",
+          "x": "C# does not allow `else` after checking a `bool` property."
+        },
+        {
+          "i": "3",
+          "x": "Because both `rdMale` and `rdFemale` can be checked simultaneously."
+        },
+        {
+          "i": "4",
+          "x": "Because `rdFemale.Checked` returns a `string` instead of a `bool`."
+        }
+      ],
+      "a": "1",
+      "e": "When a form first loads, neither `RadioButton` might be checked. Using `else if (rdFemale.Checked)` avoids misclassifying an unselected state as `\"Female\"`."
+    },
+    {
+      "id": "arc_sec02_0010",
+      "q": "To read the currently selected city text from a `ComboBox` named `cmbCity`, which expression is correct?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`cmbCity.Text`"
+        },
+        {
+          "i": "2",
+          "x": "`cmbCity.Value`"
+        },
+        {
+          "i": "3",
+          "x": "`cmbCity.Name`"
+        },
+        {
+          "i": "4",
+          "x": "`cmbCity.Checked`"
+        }
+      ],
+      "a": "1",
+      "e": "`cmbCity.Text` returns the text currently displayed/selected in the `ComboBox` (while `cmbCity.Name` only returns the control's code identifier `\"cmbCity\"`)."
+    },
+    {
+      "id": "arc_sec02_0011",
+      "q": "What is the bug in this loop intended to collect all checked courses from `chlbCourses`?\n```cs\nstring t = \"\";\nforeach (var item in chlbCourses.CheckedItems)\n{\n    t = item + \"\\t\";\n}\nMessageBox.Show(t);\n```",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`CheckedItems` cannot be iterated with `foreach`."
+        },
+        {
+          "i": "2",
+          "x": "`t` will display every unchecked course instead of checked ones."
+        },
+        {
+          "i": "3",
+          "x": "Using `=` instead of `+=` overwrites `t` on every iteration, so only the <b>last</b> checked course is displayed."
+        },
+        {
+          "i": "4",
+          "x": "`\"\\t\"` causes a syntax error in C# strings."
+        }
+      ],
+      "a": "3",
+      "e": [
+        "On each loop iteration, `t = item + \"\\t\"` replaces the entire previous value of `t`.",
+        "If the user checks `OS`, `Networks`, and `DB`, `t` ends up holding only `\"DB\\t\"`.",
+        "Changing `=` to `+=` appends each checked item so all selected courses are preserved."
+      ]
+    },
+    {
+      "id": "arc_sec02_0012",
+      "q": "Look carefully at this common `CheckedListBox` snippet:\n```cs\nstring t = \"\";\nif (chlbCourses.CheckedItems.Count > 1)\n{\n    foreach (var item in chlbCourses.CheckedItems)\n        t += item + \"\\t\";\n}\nelse\n{\n    t = chlbCourses.SelectedItem.ToString();\n}\n```\nSuppose the user checks <b>OS</b>, then clicks (highlights without checking) <b>DB</b>. What does `t` become?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`\"OS\"`"
+        },
+        {
+          "i": "2",
+          "x": "`\"OS\\tDB\\t\"`"
+        },
+        {
+          "i": "3",
+          "x": "`\"DB\"`"
+        },
+        {
+          "i": "4",
+          "x": "An empty string `\"\"`"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Only 1 item (`OS`) is checked, so `CheckedItems.Count > 1` is `false` and execution enters the `else` branch.",
+        "The `else` branch reads `SelectedItem` (the highlighted row, which is `DB`) rather than `CheckedItems[0]` (`OS`).",
+        "That is why relying on `SelectedItem` instead of `CheckedItems` is a classic `CheckedListBox` bug."
+      ]
+    },
+    {
+      "id": "arc_sec02_0013",
+      "q": "In the same `CheckedListBox` code from the previous question, what happens if the user clicks Submit <b>without selecting or checking any item at all</b>?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`t` safely becomes `\"None\"`."
+        },
+        {
+          "i": "2",
+          "x": "The form closes automatically."
+        },
+        {
+          "i": "3",
+          "x": "The `if` branch runs and displays all items in the list."
+        },
+        {
+          "i": "4",
+          "x": "`chlbCourses.SelectedItem.ToString()` throws a `NullReferenceException` because `SelectedItem` is `null`."
+        }
+      ],
+      "a": "4",
+      "e": "When nothing is checked (`Count == 0`), the `else` branch runs. Since no item is highlighted, `SelectedItem` is `null`, and calling `.ToString()` on `null` throws a `NullReferenceException`. Iterating `foreach (var item in chlbCourses.CheckedItems)` directly works cleanly for 0, 1, or many checked items."
+    },
+    {
+      "id": "arc_sec02_0014",
+      "q": "In a `CheckedListBox`, what is the difference between `Items` and `CheckedItems`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`CheckedItems` holds only the single highlighted row."
+        },
+        {
+          "i": "2",
+          "x": "Both collections always contain the exact same elements."
+        },
+        {
+          "i": "3",
+          "x": "`Items` contains every entry in the list, while `CheckedItems` contains only the entries whose checkbox is ticked."
+        },
+        {
+          "i": "4",
+          "x": "`Items` contains only checked entries, while `CheckedItems` contains unchecked entries."
+        }
+      ],
+      "a": "3",
+      "e": "`Items` is the full catalog displayed in the control, whereas `CheckedItems` is the filtered subset of items currently checked by the user."
+    },
+    {
+      "id": "arc_sec02_0015",
+      "q": "How does `f.ShowDialog()` differ from `f.Show()` when opening `Form2` from `Form1`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Show()` permanently closes `Form1`, while `ShowDialog()` keeps `Form1` active."
+        },
+        {
+          "i": "2",
+          "x": "`ShowDialog()` opens `Form2` modally, blocking interaction with `Form1` until `Form2` is closed; `Show()` lets the user interact with both forms simultaneously."
+        },
+        {
+          "i": "3",
+          "x": "`Show()` passes constructor parameters automatically, while `ShowDialog()` cannot."
+        },
+        {
+          "i": "4",
+          "x": "`ShowDialog()` only displays a plain text alert and cannot open a custom `Form2`."
+        }
+      ],
+      "a": "2",
+      "e": "`ShowDialog()` opens a modal window that pauses the caller's code and prevents switching back to `Form1` until `Form2` closes. `Show()` opens a modeless window so both forms remain interactive."
+    },
+    {
+      "id": "arc_sec02_0016",
+      "q": "Consider this code in `Form1`:\n```cs\nForm2 f = new Form2();\nf.ShowDialog();\nMessageBox.Show(\"Done\");\n```\nWhen does the `\"Done\"` message box appear?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Only <b>after</b> the user closes `Form2`."
+        },
+        {
+          "i": "2",
+          "x": "Before `Form2` is displayed on screen."
+        },
+        {
+          "i": "3",
+          "x": "Immediately at the same instant `Form2` opens."
+        },
+        {
+          "i": "4",
+          "x": "It never appears because `ShowDialog()` terminates the application."
+        }
+      ],
+      "a": "1",
+      "e": "Because `ShowDialog()` is a blocking (modal) call, execution pauses on that line until `Form2` closes; only then does `MessageBox.Show(\"Done\")` execute."
+    },
+    {
+      "id": "arc_sec02_0017",
+      "q": "You want to send `name` (`string`) and `age` (`int`) from `Form1` to `Form2` when creating `Form2`. Which `Form2` constructor matches `new Form2(name, age)`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`public Form2(int age, string name)`"
+        },
+        {
+          "i": "2",
+          "x": "`private Form2(string name, int age)`"
+        },
+        {
+          "i": "3",
+          "x": "`public void Form2(string name, int age)`"
+        },
+        {
+          "i": "4",
+          "x": "`public Form2(string name, int age)`"
+        }
+      ],
+      "a": "4",
+      "e": "A constructor has no return type (not even `void`), must be `public` to be called from `Form1`, and must match the parameter types in the exact same order (`string`, then `int`)."
+    },
+    {
+      "id": "arc_sec02_0018",
+      "q": "A student writes a custom constructor for `Form2` and forgets to keep `InitializeComponent();` inside it:\n```cs\npublic Form2(string name)\n{\n    this.name = name;\n}\n```\nWhat happens when `Form2` is shown?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Form2` appears completely blank (and accessing any designer control throws a `NullReferenceException`), because designer controls are created inside `InitializeComponent()`."
+        },
+        {
+          "i": "2",
+          "x": "`this.name` cannot be assigned without `InitializeComponent()`."
+        },
+        {
+          "i": "3",
+          "x": "Only `TextBox` controls disappear while `Label` controls still render."
+        },
+        {
+          "i": "4",
+          "x": "Visual Studio automatically injects `InitializeComponent()` at the end of the constructor."
+        }
+      ],
+      "a": "1",
+      "e": "`InitializeComponent()` instantiates and positions every control added in the Form Designer and hooks up their events. Omitting it leaves all designer controls uninitialized (`null`)."
+    },
+    {
+      "id": "arc_sec02_0019",
+      "q": "Inside `Form2`'s constructor:\n```cs\nprivate string name;\npublic Form2(string name)\n{\n    InitializeComponent();\n    name = name;\n}\n```\nWhy does `this.name` remain `null` after the constructor finishes?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Because `private` fields cannot be assigned inside a constructor."
+        },
+        {
+          "i": "2",
+          "x": "Because without `this.`, `name = name` assigns the constructor parameter to itself instead of updating the class field `this.name`."
+        },
+        {
+          "i": "3",
+          "x": "Because C# forbids giving a parameter the same name as a class field."
+        },
+        {
+          "i": "4",
+          "x": "Because `InitializeComponent()` resets all custom fields to `null`."
+        }
+      ],
+      "a": "2",
+      "e": "When a parameter shadows a class field of the same name, `name` refers to the local parameter. Writing `this.name = name;` explicitly targets the instance field on `Form2`."
+    },
+    {
+      "id": "arc_sec02_0020",
+      "q": "Why does `Form2` store passed constructor values (like `name` and `age`) in class-level fields rather than leaving them only as constructor parameters?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Because C# does not allow parameters to be read inside constructors."
+        },
+        {
+          "i": "2",
+          "x": "So other methods inside `Form2` (such as button `Click` or `Form2_Load` handlers) can still access those values after the constructor exits."
+        },
+        {
+          "i": "3",
+          "x": "Because constructor parameters are automatically deleted before the first line of the constructor runs."
+        },
+        {
+          "i": "4",
+          "x": "Because `MessageBox.Show` cannot read local variables."
+        }
+      ],
+      "a": "2",
+      "e": "Constructor parameters go out of scope as soon as the constructor finishes executing. Saving them into instance fields preserves the data for the lifetime of the `Form2` instance."
+    },
+    {
+      "id": "arc_sec02_0021",
+      "q": "Can `Form1` pass an entire `CheckedListBox` control (such as `chlbCourses`) directly to `Form2`'s constructor?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Yes—if `Form2`'s constructor accepts a `CheckedListBox` parameter, `Form2` can read its `CheckedItems` directly."
+        },
+        {
+          "i": "2",
+          "x": "No—passing a control causes Visual Studio to delete it from `Form1`."
+        },
+        {
+          "i": "3",
+          "x": "Yes, but only if the control is first converted to a `string` with `.ToString()`."
+        },
+        {
+          "i": "4",
+          "x": "No—constructors in C# can only accept primitive types like `int` and `string`."
+        }
+      ],
+      "a": "1",
+      "e": "Controls are normal .NET objects. Passing `chlbCourses` as a `CheckedListBox` parameter gives `Form2` a reference to that control so it can inspect `CheckedItems` or other properties."
+    },
+    {
+      "id": "arc_sec02_0022",
+      "q": "If `Form2` defines only `public Form2(string name, int age)` and removes its parameterless constructor `public Form2()`, what happens if another part of the program writes `new Form2()`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`Form2` compiles and passes `\"\"` and `0` automatically."
+        },
+        {
+          "i": "2",
+          "x": "It compiles, but throws an exception at runtime."
+        },
+        {
+          "i": "3",
+          "x": "`Form1` opens instead of `Form2`."
+        },
+        {
+          "i": "4",
+          "x": "A compile-time error occurs because C# stops generating the default parameterless constructor once you declare any custom constructor."
+        }
+      ],
+      "a": "4",
+      "e": "In C#, declaring a parameterized constructor suppresses the implicit parameterless constructor. To support both `new Form2()` and `new Form2(name, age)`, you must explicitly overload both constructors."
+    },
+    {
+      "id": "arc_sec02_0023",
+      "q": "Which code snippet correctly adds all checked items from a passed `CheckedListBox` named `courses` into a `ListBox` named `lstSummary` on `Form2`?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "```cs\nforeach (var item in courses.CheckedItems)\n{\n    lstSummary.Items.Add(item);\n}\n```"
+        },
+        {
+          "i": "2",
+          "x": "```cs\nforeach (var item in courses.Items)\n{\n    lstSummary.Text = item.ToString();\n}\n```"
+        },
+        {
+          "i": "3",
+          "x": "```cs\nlstSummary.Items.Add(courses.SelectedItem);\n```"
+        },
+        {
+          "i": "4",
+          "x": "```cs\nlstSummary.Text = courses.Name;\n```"
+        }
+      ],
+      "a": "1",
+      "e": "Iterating over `courses.CheckedItems` visits only the checked items, and `lstSummary.Items.Add(item)` inserts each one as a separate entry in `lstSummary`."
+    },
+    {
+      "id": "arc_sec02_0024",
+      "q": "You want a `Button` on `Form1` to trigger a <b>non-default</b> event (such as `MouseHover`) instead of `Click`. How do you attach it from the Properties window?",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Double-click the button twice quickly on the Form Designer."
+        },
+        {
+          "i": "2",
+          "x": "Select the button, click the lightning bolt (Events) icon in the Properties window, and double-click `MouseHover`."
+        },
+        {
+          "i": "3",
+          "x": "Drag a `MouseHover` control from the Toolbox onto the button."
+        },
+        {
+          "i": "4",
+          "x": "Change the button's `Text` property to `\"MouseHover\"`."
+        }
+      ],
+      "a": "2",
+      "e": "Double-clicking a control on the designer only wires its single default event (`Click` for a `Button`). The lightning bolt tab in the Properties window lists all available events for that control."
+    },
+    {
+      "id": "arc_sec02_0025",
+      "q": "Trace the output of this `Button` click handler when `txtName.Text` is `\"Sara\"` and `txtAge.Text` is `\"20\"`:\n```cs\nstring name = txtName.Text;\nint age = int.Parse(txtAge.Text) + 1;\nMessageBox.Show(name + \" will be \" + age, \"Next Year\");\n```",
+      "t": [
+        "1",
+        "Section 2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Body: `Sara will be 21` | Title: `Next Year`"
+        },
+        {
+          "i": "2",
+          "x": "Compile error because `int` cannot be concatenated to a `string` with `+`"
+        },
+        {
+          "i": "3",
+          "x": "Body: `Next Year` | Title: `Sara will be 21`"
+        },
+        {
+          "i": "4",
+          "x": "Body: `Sara will be 201` | Title: `Next Year`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "`int.Parse(\"20\")` converts the string to integer `20`, and `+ 1` performs integer addition to produce `21`.",
+        "Concatenating `name + \" will be \" + age` converts `21` to `\"21\"`, forming `\"Sara will be 21\"` as the dialog body.",
+        "The second argument `\"Next Year\"` appears in the dialog title bar."
+      ]
+    }
+  ]
+}
