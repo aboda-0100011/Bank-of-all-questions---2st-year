@@ -3,83 +3,38 @@
     {
       "id": "arc_sec04_0001",
       "q": "In .NET file handling, what is a <b>Stream</b>?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "A sequence of bytes traveling from a source to a destination through a communication path."
-        },
-        {
-          "i": "2",
-          "x": "A fixed-size array of strings stored only in RAM."
-        },
-        {
-          "i": "3",
-          "x": "A database table inside SQL Server."
-        },
-        {
-          "i": "4",
-          "x": "A visual Windows Forms control used to display folders."
-        }
+        {"i": "1", "x": "A visual Windows Forms control used to browse local folders."},
+        {"i": "2", "x": "A sequence of bytes flowing between a source and a destination."},
+        {"i": "3", "x": "A fixed-size array of text strings stored permanently in RAM."},
+        {"i": "4", "x": "A relational database table managed inside SQL Server."}
       ],
-      "a": "1",
-      "e": "A Stream abstracts data transfer as a continuous sequence of bytes flowing between a source and a destination (such as a file, network socket, or memory)."
+      "a": "2",
+      "e": "A Stream abstracts data transfer as a continuous sequence of bytes traveling from a source to a destination through a communication path (such as a file, network socket, or memory)."
     },
     {
       "id": "arc_sec04_0002",
       "q": "Which `using` directive must be included at the top of a C# file to work directly with `FileStream`, `StreamReader`, `StreamWriter`, `DirectoryInfo`, and `FileInfo`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`using System.Drawing;`"
-        },
-        {
-          "i": "2",
-          "x": "`using System.Streams;`"
-        },
-        {
-          "i": "3",
-          "x": "`using System.Windows.Files;`"
-        },
-        {
-          "i": "4",
-          "x": "`using System.IO;`"
-        }
+        {"i": "1", "x": "`using System.Drawing;`"},
+        {"i": "2", "x": "`using System.Windows.Files;`"},
+        {"i": "3", "x": "`using System.IO;`"},
+        {"i": "4", "x": "`using System.Streams;`"}
       ],
-      "a": "4",
+      "a": "3",
       "e": "All core .NET file, directory, and stream I/O classes live inside the `System.IO` namespace."
     },
     {
       "id": "arc_sec04_0003",
       "q": "How do an <b>Input Stream</b> and an <b>Output Stream</b> differ?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "An Input Stream is used for <b>reading</b> data into a program, while an Output Stream is used for <b>writing</b> data out from a program."
-        },
-        {
-          "i": "2",
-          "x": "An Input Stream writes bytes to disk, while an Output Stream reads bytes from disk."
-        },
-        {
-          "i": "3",
-          "x": "Input Streams work only with networks, while Output Streams work only with local files."
-        },
-        {
-          "i": "4",
-          "x": "A stream can never support both reading and writing."
-        }
+        {"i": "1", "x": "Input Streams read data into a program; Output Streams write data out."},
+        {"i": "2", "x": "Input Streams write bytes to disk; Output Streams read bytes from disk."},
+        {"i": "3", "x": "Input Streams work only on networks; Output Streams work only on files."},
+        {"i": "4", "x": "Input Streams store text only; Output Streams store binary images only."}
       ],
       "a": "1",
       "e": "Input streams carry data into your application (reading), output streams carry data out (writing), and some streams (like `FileStream` with `FileAccess.ReadWrite`) support both capabilities."
@@ -87,111 +42,51 @@
     {
       "id": "arc_sec04_0004",
       "q": "What is the abstract base class for stream types such as `FileStream` and `NetworkStream` in .NET?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`System.IO.File`"
-        },
-        {
-          "i": "2",
-          "x": "`System.IO.Stream`"
-        },
-        {
-          "i": "3",
-          "x": "`System.IO.FileSystemInfo`"
-        },
-        {
-          "i": "4",
-          "x": "`System.IO.TextReader`"
-        }
+        {"i": "1", "x": "`System.IO.FileSystemInfo`"},
+        {"i": "2", "x": "`System.IO.TextReader`"},
+        {"i": "3", "x": "`System.IO.File`"},
+        {"i": "4", "x": "`System.IO.Stream`"}
       ],
-      "a": "2",
+      "a": "4",
       "e": "`System.IO.Stream` is the abstract base class for byte-level streams connected to backing stores such as files or networks."
     },
     {
       "id": "arc_sec04_0005",
       "q": "A program opens `data.txt` using:\n```cs\nFileStream fs = new FileStream(\"data.txt\", FileMode.Open, FileAccess.Read);\n```\nWhat happens if `data.txt` does <b>NOT</b> exist yet?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "A `FileNotFoundException` is thrown."
-        },
-        {
-          "i": "2",
-          "x": "The program silently opens the previous file in the directory."
-        },
-        {
-          "i": "3",
-          "x": "`fs` becomes `null` without throwing an exception."
-        },
-        {
-          "i": "4",
-          "x": "An empty `data.txt` file is created automatically."
-        }
+        {"i": "1", "x": "An empty `data.txt` file is created automatically on disk."},
+        {"i": "2", "x": "A `FileNotFoundException` is thrown."},
+        {"i": "3", "x": "`fs` becomes `null` without raising any runtime exception."},
+        {"i": "4", "x": "The program opens the most recently used file in that folder."}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`FileMode.Open` strictly requires an existing file; if the file is missing, .NET throws `FileNotFoundException` (use `FileMode.OpenOrCreate` if you want it created when absent)."
     },
     {
       "id": "arc_sec04_0006",
       "q": "You want to create a brand-new report file `report.txt`, and your program must <b>fail with an exception</b> instead of overwriting if `report.txt` already exists. Which `FileMode` guarantees this?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FileMode.Create`"
-        },
-        {
-          "i": "2",
-          "x": "`FileMode.OpenOrCreate`"
-        },
-        {
-          "i": "3",
-          "x": "`FileMode.Truncate`"
-        },
-        {
-          "i": "4",
-          "x": "`FileMode.CreateNew`"
-        }
+        {"i": "1", "x": "`FileMode.Create`"},
+        {"i": "2", "x": "`FileMode.OpenOrCreate`"},
+        {"i": "3", "x": "`FileMode.CreateNew`"},
+        {"i": "4", "x": "`FileMode.Truncate`"}
       ],
-      "a": "4",
+      "a": "3",
       "e": "`FileMode.CreateNew` creates a new file only if it does not already exist; if the file already exists, it throws an `IOException`. By contrast, `FileMode.Create` overwrites an existing file."
     },
     {
       "id": "arc_sec04_0007",
-      "q": "Compare `FileMode.Create` and `FileMode.Truncate` when opening an <b>existing</b> file `notes.txt` versus a <b>missing</b> file `missing.txt`.",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "Compare `FileMode.Create` and `FileMode.Truncate` when opening an <b>existing</b> file versus a <b>missing</b> file.",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "Both clear an existing file to 0 bytes, but `Create` makes a new file if missing while `Truncate` throws `FileNotFoundException` if missing."
-        },
-        {
-          "i": "2",
-          "x": "`Create` appends to the end of an existing file, while `Truncate` deletes the file from disk."
-        },
-        {
-          "i": "3",
-          "x": "`Truncate` creates a new file if missing, while `Create` throws an exception if the file already exists."
-        },
-        {
-          "i": "4",
-          "x": "Both modes keep the existing contents untouched."
-        }
+        {"i": "1", "x": "Both clear an existing file; `Create` makes a missing file, `Truncate` throws."},
+        {"i": "2", "x": "`Create` appends to an existing file; `Truncate` deletes the file from disk."},
+        {"i": "3", "x": "`Truncate` makes a missing file; `Create` throws if the file already exists."},
+        {"i": "4", "x": "Both preserve existing content and fail only if the folder is read-only."}
       ],
       "a": "1",
       "e": "`FileMode.Create` overwrites if present and creates if absent. `FileMode.Truncate` opens an existing file and wipes its size to zero bytes, throwing `FileNotFoundException` if the file does not exist."
@@ -199,279 +94,129 @@
     {
       "id": "arc_sec04_0008",
       "q": "You are building a log writer that must keep all previous log lines and add new entries at the end of `app.log` (creating `app.log` if it does not exist yet). Which `FileMode` and `FileAccess` pair is valid?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FileMode.Append` with `FileAccess.Read`"
-        },
-        {
-          "i": "2",
-          "x": "`FileMode.Append` with `FileAccess.Write`"
-        },
-        {
-          "i": "3",
-          "x": "`FileMode.Open` with `FileAccess.Read`"
-        },
-        {
-          "i": "4",
-          "x": "`FileMode.Truncate` with `FileAccess.Write`"
-        }
+        {"i": "1", "x": "`FileMode.Append` with `FileAccess.Read`"},
+        {"i": "2", "x": "`FileMode.Truncate` with `FileAccess.Write`"},
+        {"i": "3", "x": "`FileMode.Open` with `FileAccess.Read`"},
+        {"i": "4", "x": "`FileMode.Append` with `FileAccess.Write`"}
       ],
-      "a": "2",
+      "a": "4",
       "e": "`FileMode.Append` opens the file and seeks to the end (or creates it if missing) and can only be paired with `FileAccess.Write`—pairing it with `FileAccess.Read` throws an `ArgumentException`."
     },
     {
       "id": "arc_sec04_0009",
       "q": "In the 4-parameter constructor `new FileStream(path, mode, access, share)`, what does `FileShare.None` enforce?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "No other stream or process is allowed to open the file until this `FileStream` is closed."
-        },
-        {
-          "i": "2",
-          "x": "Other processes can both read and write to the file simultaneously."
-        },
-        {
-          "i": "3",
-          "x": "The file is deleted automatically when closed."
-        },
-        {
-          "i": "4",
-          "x": "The current `FileStream` itself is blocked from reading or writing."
-        }
+        {"i": "1", "x": "The current `FileStream` is blocked from reading or writing."},
+        {"i": "2", "x": "No other stream or process may open the file until it closes."},
+        {"i": "3", "x": "Other processes can read and write the file at the same time."},
+        {"i": "4", "x": "The file is deleted automatically once the stream closes."}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`FileShare` controls what access <b>other</b> streams/processes may request while your stream holds the file open. `FileShare.None` denies all concurrent sharing."
     },
     {
       "id": "arc_sec04_0010",
       "q": "Process A opens `prices.txt` with `FileAccess.Write` and `FileShare.Read`. While Process A keeps the stream open, which action by Process B will succeed?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "Opening `prices.txt` for <b>reading</b> only."
-        },
-        {
-          "i": "2",
-          "x": "Opening `prices.txt` for <b>writing</b>."
-        },
-        {
-          "i": "3",
-          "x": "Opening `prices.txt` for <b>ReadWrite</b>."
-        },
-        {
-          "i": "4",
-          "x": "Deleting `prices.txt` immediately."
-        }
+        {"i": "1", "x": "Opening `prices.txt` for <b>writing</b>."},
+        {"i": "2", "x": "Opening `prices.txt` for <b>ReadWrite</b>."},
+        {"i": "3", "x": "Opening `prices.txt` for <b>reading</b>."},
+        {"i": "4", "x": "Deleting `prices.txt` immediately."}
       ],
-      "a": "1",
+      "a": "3",
       "e": "`FileShare.Read` permits subsequent readers to open the file concurrently while blocking any concurrent write access until Process A closes the stream."
     },
     {
       "id": "arc_sec04_0011",
       "q": "What is the conceptual difference between `FileStream` and `StreamReader` / `StreamWriter`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FileStream` works only on directories, whereas `StreamReader` works only on binary images."
-        },
-        {
-          "i": "2",
-          "x": "`StreamWriter` replaces `FileStream` completely and cannot accept a `FileStream` in its constructor."
-        },
-        {
-          "i": "3",
-          "x": "`StreamReader` can both read and write files, whereas `FileStream` is read-only."
-        },
-        {
-          "i": "4",
-          "x": "`FileStream` reads and writes raw <b>bytes</b>, whereas `StreamReader` and `StreamWriter` wrap a stream to read and write <b>characters and lines of text</b>."
-        }
+        {"i": "1", "x": "`FileStream` handles raw <b>bytes</b>; `StreamReader`/`StreamWriter` handle <b>text</b>."},
+        {"i": "2", "x": "`FileStream` manages directories only; `StreamReader` manages binary images."},
+        {"i": "3", "x": "`StreamReader` can both read and write files; `FileStream` is read-only."},
+        {"i": "4", "x": "`StreamWriter` replaces `FileStream` and cannot accept one in its constructor."}
       ],
-      "a": "4",
+      "a": "1",
       "e": "`FileStream` operates at the byte level (`Stream`), while `StreamReader` (derived from `TextReader`) and `StreamWriter` (derived from `TextWriter`) decode/encode text characters and lines on top of a stream."
     },
     {
       "id": "arc_sec04_0012",
-      "q": "Examine this `StreamReader` loop:\n```cs\nStreamReader sr = new StreamReader(fs);\nsr.BaseStream.Seek(0, SeekOrigin.Begin);\nstring line = sr.ReadLine();\nwhile (line != null)\n{\n    txtOutput.Text += line + \"\\n\";\n    line = sr.ReadLine();\n}\nsr.Close();\n```\nWhy does the loop condition check `line != null` instead of `line != \"\"`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "Examine this `StreamReader` loop:\n```cs\nStreamReader sr = new StreamReader(fs);\nsr.BaseStream.Seek(0, SeekOrigin.Begin);\nstring line = sr.ReadLine();\nwhile (line != null)\n{\n    txtOutput.Text += line + \"\\n\";\n    line = sr.ReadLine();\n}\nsr.Close();\n```\nWhy does the loop check `line != null` instead of `line != \"\"`?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because a blank line in the middle of the file returns `\"\"`, whereas `ReadLine()` returns `null` <b>only</b> when the end of the file (EOF) is reached."
-        },
-        {
-          "i": "2",
-          "x": "Because `ReadLine()` returns `null` after every space character."
-        },
-        {
-          "i": "3",
-          "x": "Because `!= \"\"` is not valid syntax in C#."
-        },
-        {
-          "i": "4",
-          "x": "Because `ReadLine()` never returns an empty string."
-        }
+        {"i": "1", "x": "`ReadLine()` never returns an empty string `\"\"` in .NET."},
+        {"i": "2", "x": "Comparing strings with `!= \"\"` is invalid syntax inside `while`."},
+        {"i": "3", "x": "`ReadLine()` returns `null` after every whitespace character."},
+        {"i": "4", "x": "Blank lines return `\"\"`, while `null` signals end-of-file."}
       ],
-      "a": "1",
-      "e": "Checking `line != \"\"` would prematurely stop reading at the very first blank line inside the file. `StreamReader.ReadLine()` specifically returns `null` at EOF."
+      "a": "4",
+      "e": "Checking `line != \"\"` would prematurely stop reading at the very first blank line inside the file. `StreamReader.ReadLine()` specifically returns `null` only when EOF is reached."
     },
     {
       "id": "arc_sec04_0013",
       "q": "What is the exact difference between `sr.Read()` and `sr.Peek()` on a `StreamReader`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Peek()` reads an entire line, whereas `Read()` reads only one bit."
-        },
-        {
-          "i": "2",
-          "x": "`Peek()` deletes the next character from the file on disk."
-        },
-        {
-          "i": "3",
-          "x": "`Read()` returns the next character and <b>advances</b> the stream position; `Peek()` returns the next character <b>without</b> advancing the stream position (or `-1` at EOF)."
-        },
-        {
-          "i": "4",
-          "x": "`Read()` never moves the stream position, whereas `Peek()` skips to the end of the file."
-        }
+        {"i": "1", "x": "`Peek()` reads an entire text line; `Read()` reads only one bit."},
+        {"i": "2", "x": "`Read()` consumes and advances; `Peek()` inspects without advancing."},
+        {"i": "3", "x": "`Read()` leaves the cursor fixed; `Peek()` jumps straight to EOF."},
+        {"i": "4", "x": "`Peek()` deletes the upcoming character from the file on disk."}
       ],
-      "a": "3",
-      "e": "`Peek()` lets you inspect the upcoming character (as an `int`, or `-1` if no more characters exist) without consuming it, whereas `Read()` consumes the character and moves forward."
+      "a": "2",
+      "e": "`Peek()` lets you inspect the upcoming character (as an `int`, or `-1` if no more characters exist) without consuming it, whereas `Read()` consumes the character and advances the stream position."
     },
     {
       "id": "arc_sec04_0014",
       "q": "What does `sr.BaseStream.Seek(0, SeekOrigin.Begin);` accomplish?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "It moves the underlying stream pointer back to byte offset `0` (the very start of the file)."
-        },
-        {
-          "i": "2",
-          "x": "It deletes the first character of the file."
-        },
-        {
-          "i": "3",
-          "x": "It jumps to the end of the file."
-        },
-        {
-          "i": "4",
-          "x": "It searches the file for the character `'0'`."
-        }
+        {"i": "1", "x": "Deletes the first byte of the underlying file."},
+        {"i": "2", "x": "Jumps the stream cursor to the end of the file."},
+        {"i": "3", "x": "Moves the stream position back to the start of the file."},
+        {"i": "4", "x": "Searches the file for the first `'0'` character."}
       ],
-      "a": "1",
-      "e": "`Seek(offset, origin)` repositions the stream cursor relative to `SeekOrigin.Begin`, `SeekOrigin.Current`, or `SeekOrigin.End`. Passing `(0, SeekOrigin.Begin)` rewinds to the start."
+      "a": "3",
+      "e": "`Seek(offset, origin)` repositions the stream cursor relative to `SeekOrigin.Begin`, `SeekOrigin.Current`, or `SeekOrigin.End`. Passing `(0, SeekOrigin.Begin)` rewinds to byte offset `0`."
     },
     {
       "id": "arc_sec04_0015",
       "q": "Why is calling `sw.Flush()` (and `sw.Close()`) important after writing text with a `StreamWriter`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Flush()` erases everything that was just written to the file."
-        },
-        {
-          "i": "2",
-          "x": "Without `Flush()`, C# refuses to compile the `WriteLine()` calls."
-        },
-        {
-          "i": "3",
-          "x": "`Close()` converts the text file into a compressed ZIP archive."
-        },
-        {
-          "i": "4",
-          "x": "`StreamWriter` buffers output in memory for performance; `Flush()` forces all buffered text into the underlying file stream, and `Close()` flushes and releases the file lock."
-        }
+        {"i": "1", "x": "It writes buffered data to disk and releases the file lock."},
+        {"i": "2", "x": "`Flush()` erases any text that was written to the file."},
+        {"i": "3", "x": "`Close()` compresses the text file into a ZIP archive."},
+        {"i": "4", "x": "C# refuses to compile `WriteLine()` without `Flush()`."}
       ],
-      "a": "4",
-      "e": "Because `StreamWriter` uses an internal buffer, forgetting to `Flush()` or `Close()` can leave data unwritten on disk and keep the file locked against other operations."
+      "a": "1",
+      "e": "Because `StreamWriter` buffers output in memory for performance, forgetting to `Flush()` or `Close()` can leave data unwritten on disk and keep the file locked against other operations."
     },
     {
       "id": "arc_sec04_0016",
       "q": "How do `sw.Write(\"Hello\")` and `sw.WriteLine(\"Hello\")` differ in the resulting text file?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`WriteLine` appends a line terminator (newline) after `Hello`, whereas `Write` leaves the cursor immediately after the `'o'` on the same line."
-        },
-        {
-          "i": "2",
-          "x": "`WriteLine` overwrites the whole file, whereas `Write` appends."
-        },
-        {
-          "i": "3",
-          "x": "`Write` flushes immediately, whereas `WriteLine` never writes to disk."
-        },
-        {
-          "i": "4",
-          "x": "`Write` can write only one character, whereas `WriteLine` can write strings."
-        }
+        {"i": "1", "x": "`Write` accepts only single characters; `WriteLine` accepts full strings."},
+        {"i": "2", "x": "`WriteLine` overwrites the entire file; `Write` appends to the end."},
+        {"i": "3", "x": "`Write` flushes to disk immediately; `WriteLine` never writes to disk."},
+        {"i": "4", "x": "`WriteLine` appends a newline after `Hello`; `Write` does not."}
       ],
-      "a": "1",
+      "a": "4",
       "e": "`Write` outputs text directly with no line break; `WriteLine` outputs the text followed by a newline so the next write begins on a new line."
     },
     {
       "id": "arc_sec04_0017",
-      "q": "A program writes two lines to `out.txt` using `StreamWriter`:\n```cs\nsw.Write(\"OS\");\nsw.WriteLine(\"1\");\nsw.Write(\"Lab\");\n```\nWhat are the exact contents of `out.txt`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "A program writes text to `out.txt` using `StreamWriter`:\n```cs\nsw.Write(\"OS\");\nsw.WriteLine(\"1\");\nsw.Write(\"Lab\");\n```\nWhat are the exact contents of `out.txt`?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "Line 1: `OS`\nLine 2: `1`\nLine 3: `Lab`"
-        },
-        {
-          "i": "2",
-          "x": "Line 1: `OS1`\nLine 2: `Lab`"
-        },
-        {
-          "i": "3",
-          "x": "Line 1: `OS`\nLine 2: `1Lab`"
-        },
-        {
-          "i": "4",
-          "x": "Line 1: `OS1Lab`"
-        }
+        {"i": "1", "x": "Line 1: `OS`\nLine 2: `1`\nLine 3: `Lab`"},
+        {"i": "2", "x": "Line 1: `OS1`\nLine 2: `Lab`"},
+        {"i": "3", "x": "Line 1: `OS1Lab`"},
+        {"i": "4", "x": "Line 1: `OS`\nLine 2: `1Lab`"}
       ],
       "a": "2",
       "e": [
@@ -483,195 +228,90 @@
     {
       "id": "arc_sec04_0018",
       "q": "Both `FileInfo` and `DirectoryInfo` inherit shared metadata properties (such as `Name`, `FullName`, `Exists`, `Extension`, and `CreationTime`) from which base class?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FileSystemInfo`"
-        },
-        {
-          "i": "2",
-          "x": "`Stream`"
-        },
-        {
-          "i": "3",
-          "x": "`TextReader`"
-        },
-        {
-          "i": "4",
-          "x": "`FileStream`"
-        }
+        {"i": "1", "x": "`Stream`"},
+        {"i": "2", "x": "`TextReader`"},
+        {"i": "3", "x": "`FileSystemInfo`"},
+        {"i": "4", "x": "`FileStream`"}
       ],
-      "a": "1",
+      "a": "3",
       "e": "`FileSystemInfo` is the abstract base class providing common file-system properties inherited by both `FileInfo` and `DirectoryInfo`."
     },
     {
       "id": "arc_sec04_0019",
       "q": "Which property is available on `FileInfo` to inspect a file's size in bytes, and is <b>NOT</b> a property of `DirectoryInfo`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FullName`"
-        },
-        {
-          "i": "2",
-          "x": "`Exists`"
-        },
-        {
-          "i": "3",
-          "x": "`CreationTime`"
-        },
-        {
-          "i": "4",
-          "x": "`Length`"
-        }
+        {"i": "1", "x": "`Length`"},
+        {"i": "2", "x": "`FullName`"},
+        {"i": "3", "x": "`CreationTime`"},
+        {"i": "4", "x": "`Exists`"}
       ],
-      "a": "4",
+      "a": "1",
       "e": "`Length` (size in bytes) and `Directory` (parent `DirectoryInfo`) are specific to `FileInfo`, whereas `FullName`, `CreationTime`, and `Exists` are shared via `FileSystemInfo`."
     },
     {
       "id": "arc_sec04_0020",
       "q": "What is the return type of `dirInfo.GetFiles()` when called on a `DirectoryInfo` object?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`DirectoryInfo[]`"
-        },
-        {
-          "i": "2",
-          "x": "`FileStream[]`"
-        },
-        {
-          "i": "3",
-          "x": "`string[]` (an array of plain file names)"
-        },
-        {
-          "i": "4",
-          "x": "`FileInfo[]` (an array of `FileInfo` objects)"
-        }
+        {"i": "1", "x": "`string[]`"},
+        {"i": "2", "x": "`DirectoryInfo[]`"},
+        {"i": "3", "x": "`FileStream[]`"},
+        {"i": "4", "x": "`FileInfo[]`"}
       ],
       "a": "4",
       "e": "`DirectoryInfo.GetFiles()` returns `FileInfo[]`, giving direct access to each file's `Name`, `Length`, `Extension`, `FullName`, etc. (By contrast, static `Directory.GetFiles(path)` returns `string[]`.)"
     },
     {
       "id": "arc_sec04_0021",
-      "q": "You want to list every `.txt` file's name and size inside `C:\\Logs` using `DirectoryInfo`. Which loop is correct?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "You want to list every file's name and size inside `C:\\Logs` using `DirectoryInfo`. Which snippet is correct?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nforeach (FileInfo f in di.GetFiles())\n{\n    lstFiles.Items.Add(f.Name + \" - \" + f.Length);\n}\n```"
-        },
-        {
-          "i": "2",
-          "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nforeach (DirectoryInfo f in di.GetFiles())\n{\n    lstFiles.Items.Add(f.Length);\n}\n```"
-        },
-        {
-          "i": "3",
-          "x": "```cs\nFileInfo di = new FileInfo(@\"C:\\Logs\");\nforeach (FileInfo f in di.GetDirectories())\n{\n    lstFiles.Items.Add(f.Name);\n}\n```"
-        },
-        {
-          "i": "4",
-          "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nlstFiles.Items.Add(di.Length);\n```"
-        }
+        {"i": "1", "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nforeach (DirectoryInfo f in di.GetFiles())\n{\n    lstFiles.Items.Add(f.Name + \" - \" + f.Length);\n}\n```"},
+        {"i": "2", "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nforeach (FileInfo f in di.GetFiles())\n{\n    lstFiles.Items.Add(f.Name + \" - \" + f.Length);\n}\n```"},
+        {"i": "3", "x": "```cs\nFileInfo di = new FileInfo(@\"C:\\Logs\");\nforeach (FileInfo f in di.GetDirectories())\n{\n    lstFiles.Items.Add(f.Name + \" - \" + f.Length);\n}\n```"},
+        {"i": "4", "x": "```cs\nDirectoryInfo di = new DirectoryInfo(@\"C:\\Logs\");\nforeach (string f in di.GetFiles())\n{\n    lstFiles.Items.Add(f + \" - \" + di.Length);\n}\n```"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`di.GetFiles()` returns `FileInfo[]`, so iterating with `FileInfo f` gives access to both `f.Name` and `f.Length`."
     },
     {
       "id": "arc_sec04_0022",
-      "q": "What is the difference between creating a `FileInfo` object (`new FileInfo(path)`) and calling `File` static methods (`File.Exists(path)`)?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "What is the main difference between `FileInfo` and the `File` class in `System.IO`?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FileInfo` can only read files, whereas `File` can only delete files."
-        },
-        {
-          "i": "2",
-          "x": "`FileInfo` is an <b>instance</b> class ideal when performing multiple operations on the same file, whereas `File` provides <b>static</b> helper methods convenient for quick single operations."
-        },
-        {
-          "i": "3",
-          "x": "`File` requires instantiating `new File()` first."
-        },
-        {
-          "i": "4",
-          "x": "`new FileInfo(path)` automatically creates the file on disk immediately."
-        }
+        {"i": "1", "x": "`FileInfo` can only read files, while `File` can only delete them."},
+        {"i": "2", "x": "`new FileInfo(path)` immediately creates the physical file on disk."},
+        {"i": "3", "x": "`FileInfo` uses instance methods; `File` provides static helpers."},
+        {"i": "4", "x": "`File` requires calling `new File()` before using its methods."}
       ],
-      "a": "2",
-      "e": "`File` and `Directory` are static utility classes (no `new` needed), while `FileInfo` and `DirectoryInfo` are instance classes that hold metadata and methods for a specific path. Note that `new FileInfo(path)` alone does not create the file until `.Create()` is called."
+      "a": "3",
+      "e": "`File` and `Directory` are static utility classes (no `new` needed, great for one-off calls), while `FileInfo` and `DirectoryInfo` are instance classes suited for multiple operations on the same path."
     },
     {
       "id": "arc_sec04_0023",
       "q": "A folder `C:\\TempData` still contains two files inside it. What happens when your code executes `Directory.Delete(@\"C:\\TempData\");`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "An `IOException` is thrown because single-argument `Directory.Delete(path)` only deletes <b>empty</b> directories."
-        },
-        {
-          "i": "2",
-          "x": "Only the two files are deleted while the empty folder remains."
-        },
-        {
-          "i": "3",
-          "x": "Nothing happens and no error is thrown."
-        },
-        {
-          "i": "4",
-          "x": "The folder and both files inside it are permanently deleted."
-        }
+        {"i": "1", "x": "An `IOException` is thrown because the folder is not empty."},
+        {"i": "2", "x": "The folder and both files inside it are permanently deleted."},
+        {"i": "3", "x": "Only the two files are deleted while the empty folder stays."},
+        {"i": "4", "x": "Nothing happens and the method returns cleanly without error."}
       ],
       "a": "1",
       "e": "`Directory.Delete(path)` refuses to delete a non-empty folder. To delete a directory along with all its files and subdirectories, you must pass `true` as the second argument: `Directory.Delete(@\"C:\\TempData\", true);`."
     },
     {
       "id": "arc_sec04_0024",
-      "q": "Look at these two consecutive statements:\n```cs\nFile.WriteAllText(\"demo.txt\", \"First\");\nFile.WriteAllText(\"demo.txt\", \"Second\");\nstring result = File.ReadAllText(\"demo.txt\");\n```\nWhat is stored in `result`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "Look at these three consecutive statements:\n```cs\nFile.WriteAllText(\"demo.txt\", \"First\");\nFile.WriteAllText(\"demo.txt\", \"Second\");\nstring result = File.ReadAllText(\"demo.txt\");\n```\nWhat is stored in `result`?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`\"FirstSecond\"`"
-        },
-        {
-          "i": "2",
-          "x": "`\"First\\nSecond\"`"
-        },
-        {
-          "i": "3",
-          "x": "`\"First\"`"
-        },
-        {
-          "i": "4",
-          "x": "`\"Second\"`"
-        }
+        {"i": "1", "x": "`\"FirstSecond\"`"},
+        {"i": "2", "x": "`\"First\\nSecond\"`"},
+        {"i": "3", "x": "`\"First\"`"},
+        {"i": "4", "x": "`\"Second\"`"}
       ],
       "a": "4",
       "e": "`File.WriteAllText` creates a new file or <b>overwrites</b> an existing file completely. Therefore, the second call replaces `\"First\"` with `\"Second\"`."
@@ -679,170 +319,80 @@
     {
       "id": "arc_sec04_0025",
       "q": "Why should you check `if (File.Exists(path))` before calling `File.ReadAllText(path)`?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "To prevent a `FileNotFoundException` if the file has not been created yet or was moved/deleted."
-        },
-        {
-          "i": "2",
-          "x": "Because `File.ReadAllText` deletes the file if you do not call `File.Exists` first."
-        },
-        {
-          "i": "3",
-          "x": "Because `File.Exists` automatically unlocks the file for reading."
-        },
-        {
-          "i": "4",
-          "x": "Because C# requires `File.Exists` before every `System.IO` call to compile."
-        }
+        {"i": "1", "x": "`File.ReadAllText` deletes the file unless `File.Exists` runs first."},
+        {"i": "2", "x": "To avoid a `FileNotFoundException` if the file is missing."},
+        {"i": "3", "x": "`File.Exists` automatically unlocks the file for reading."},
+        {"i": "4", "x": "C# requires `File.Exists` before any `File` call to compile."}
       ],
-      "a": "1",
-      "e": "Calling `File.ReadAllText` on a missing path throws `FileNotFoundException`. Checking `File.Exists(path)` first lets your app notify the user gracefully."
+      "a": "2",
+      "e": "Calling `File.ReadAllText` on a missing path throws `FileNotFoundException`. Checking `File.Exists(path)` first lets your app handle missing files gracefully."
     },
     {
       "id": "arc_sec04_0026",
       "q": "Which method on a `FileInfo` object opens the file to <b>append</b> new text at the end without erasing existing text?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Delete()`"
-        },
-        {
-          "i": "2",
-          "x": "`AppendText()`"
-        },
-        {
-          "i": "3",
-          "x": "`OpenRead()`"
-        },
-        {
-          "i": "4",
-          "x": "`Create()`"
-        }
+        {"i": "1", "x": "`OpenRead()`"},
+        {"i": "2", "x": "`Create()`"},
+        {"i": "3", "x": "`AppendText()`"},
+        {"i": "4", "x": "`Delete()`"}
       ],
-      "a": "2",
+      "a": "3",
       "e": "`FileInfo.AppendText()` returns a `StreamWriter` positioned at the end of the file so new text is appended rather than overwriting existing content."
     },
     {
       "id": "arc_sec04_0027",
       "q": "If `di` is a `DirectoryInfo` representing `C:\\Projects`, what does `di.CreateSubdirectory(\"Lab4\");` do?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "Renames `C:\\Projects` to `C:\\Lab4`."
-        },
-        {
-          "i": "2",
-          "x": "Lists all subdirectories named `Lab4` across the entire disk."
-        },
-        {
-          "i": "3",
-          "x": "Creates the folder `C:\\Projects\\Lab4` and returns a `DirectoryInfo` for that new subfolder."
-        },
-        {
-          "i": "4",
-          "x": "Creates an empty text file named `Lab4` inside `C:\\Projects`."
-        }
+        {"i": "1", "x": "Creates the subfolder `C:\\Projects\\Lab4`."},
+        {"i": "2", "x": "Creates an empty text file named `Lab4` inside `C:\\Projects`."},
+        {"i": "3", "x": "Renames the existing folder `C:\\Projects` to `C:\\Lab4`."},
+        {"i": "4", "x": "Lists all folders named `Lab4` across the entire drive."}
       ],
-      "a": "3",
+      "a": "1",
       "e": "`CreateSubdirectory(string path)` creates a child directory relative to the current `DirectoryInfo` path and returns its `DirectoryInfo` instance."
     },
     {
       "id": "arc_sec04_0028",
-      "q": "What does `Directory.GetLogicalDrives()` return, and how is it commonly displayed in a Windows Form?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "What does `Directory.GetLogicalDrives()` return?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "It returns a single `int` count of hard disks installed in the computer."
-        },
-        {
-          "i": "2",
-          "x": "It returns only the path of the current project folder."
-        },
-        {
-          "i": "3",
-          "x": "It returns a `FileStream` pointing to drive `C:\\`."
-        },
-        {
-          "i": "4",
-          "x": "It returns a `string[]` of available drive roots (e.g., `\"C:\\\\\"`, `\"D:\\\\\"`), which can be looped over and added to a `ListBox` or `ComboBox`."
-        }
+        {"i": "1", "x": "An `int` count of physical hard disks installed on the machine."},
+        {"i": "2", "x": "A `FileStream` opened directly on the `C:\\` root directory."},
+        {"i": "3", "x": "A single `string` containing the current project's folder path."},
+        {"i": "4", "x": "A `string[]` of available drive names such as `\"C:\\\\\"`."}
       ],
       "a": "4",
-      "e": "`Directory.GetLogicalDrives()` retrieves the logical drive names on the machine as a `string[]` (such as `C:\\`, `D:\\`)."
+      "e": "`Directory.GetLogicalDrives()` retrieves the logical drive roots on the machine as a `string[]` (such as `C:\\`, `D:\\`), which can easily be looped over and added to a `ListBox` or `ComboBox`."
     },
     {
       "id": "arc_sec04_0029",
       "q": "What does `Directory.GetCurrentDirectory()` return at runtime?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "The full path of the application's current working directory (typically the `bin\\Debug` folder when running from Visual Studio)."
-        },
-        {
-          "i": "2",
-          "x": "A list of every folder on the `C:\\` drive."
-        },
-        {
-          "i": "3",
-          "x": "Only the file name of `Form1.cs`."
-        },
-        {
-          "i": "4",
-          "x": "The user's desktop wallpaper path."
-        }
+        {"i": "1", "x": "A list of every subdirectory stored on the `C:\\` drive."},
+        {"i": "2", "x": "The full path of the application's current working directory."},
+        {"i": "3", "x": "Only the source file name of the startup form (`Form1.cs`)."},
+        {"i": "4", "x": "The full path to the operating system's desktop wallpaper."}
       ],
-      "a": "1",
-      "e": "`Directory.GetCurrentDirectory()` returns a `string` containing the current working directory where relative file paths (like `\"test.txt\"`) are resolved."
+      "a": "2",
+      "e": "`Directory.GetCurrentDirectory()` returns a `string` containing the current working directory (typically `bin\\Debug` in Visual Studio) where relative file paths like `\"test.txt\"` are resolved."
     },
     {
       "id": "arc_sec04_0030",
-      "q": "Why does calling `Directory.CreateDirectory(path)` on a folder that <b>already exists</b> NOT crash your program?",
-      "t": [
-        "1",
-        "Section 4"
-      ],
+      "q": "What happens when `Directory.CreateDirectory(path)` is called for a folder that <b>already exists</b>?",
+      "t": ["1", "Section 4"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Directory.CreateDirectory` safely does nothing and returns the existing directory's `DirectoryInfo` if the folder already exists."
-        },
-        {
-          "i": "2",
-          "x": "It renames the new folder by appending `_2` to its name."
-        },
-        {
-          "i": "3",
-          "x": "It throws a warning dialog asking the user to pick another folder."
-        },
-        {
-          "i": "4",
-          "x": "It automatically deletes the existing folder and replaces it with an empty one."
-        }
+        {"i": "1", "x": "It deletes the existing folder and creates an empty replacement."},
+        {"i": "2", "x": "It throws an `IOException` because the path is already taken."},
+        {"i": "3", "x": "It leaves the existing folder intact and returns its `DirectoryInfo`."},
+        {"i": "4", "x": "It creates a duplicate folder by appending `_2` to the path."}
       ],
-      "a": "1",
-      "e": "`Directory.CreateDirectory` is idempotent: if the directory (or any intermediate parent directory) is missing, it creates it; if it already exists, it leaves the existing directory and its files untouched."
+      "a": "3",
+      "e": "`Directory.CreateDirectory` is idempotent: if the directory (or any parent folder) is missing, it creates it; if it already exists, it safely does nothing and returns the existing folder's `DirectoryInfo`."
     }
   ]
 }

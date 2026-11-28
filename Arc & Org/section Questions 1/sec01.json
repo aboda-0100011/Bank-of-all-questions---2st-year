@@ -3,111 +3,51 @@
     {
       "id": "arc_sec01_0001",
       "q": "In the standard four-layer computer architecture, which component sits directly between <b>Application</b> software and <b>Hardware</b>?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "The Operating System"
-        },
-        {
-          "i": "2",
-          "x": "The Toolbox"
-        },
-        {
-          "i": "3",
-          "x": "The Form Designer"
-        },
-        {
-          "i": "4",
-          "x": "The User"
-        }
+        {"i": "1", "x": "The User interface"},
+        {"i": "2", "x": "The Operating System"},
+        {"i": "3", "x": "The Form Designer"},
+        {"i": "4", "x": "The Visual Studio Toolbox"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "The four layers run in order: User ↔ Application ↔ Operating System ↔ Hardware. The Operating System acts as the intermediary that manages hardware resources and exposes services to applications."
     },
     {
       "id": "arc_sec01_0002",
       "q": "Which of the following best describes the primary role of an Operating System?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "It acts as an interface between the user and computer hardware while managing hardware and software resources."
-        },
-        {
-          "i": "2",
-          "x": "It replaces application software so users do not need desktop programs."
-        },
-        {
-          "i": "3",
-          "x": "It only controls mobile touchscreens and battery life."
-        },
-        {
-          "i": "4",
-          "x": "It compiles C# source code directly into visual controls on a form."
-        }
+        {"i": "1", "x": "Compiling C# source code directly into visual desktop controls and layouts."},
+        {"i": "2", "x": "Replacing application software so users do not need separate desktop programs."},
+        {"i": "3", "x": "Acting as an interface between users and hardware while managing system resources."},
+        {"i": "4", "x": "Managing touchscreen gestures and battery settings exclusively on mobile devices."}
       ],
-      "a": "1",
+      "a": "3",
       "e": "An Operating System is system software that bridges users/applications and hardware, manages hardware and software resources, and provides common services for computer programs."
     },
     {
       "id": "arc_sec01_0003",
       "q": "Which pair correctly distinguishes a <b>Computer Operating System</b> from a <b>Mobile Operating System</b>?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "macOS (Mobile OS) and Linux (Mobile OS)"
-        },
-        {
-          "i": "2",
-          "x": "Linux (Computer OS) and Android (Mobile OS)"
-        },
-        {
-          "i": "3",
-          "x": "iOS (Computer OS) and Windows (Mobile OS)"
-        },
-        {
-          "i": "4",
-          "x": "Android (Computer OS) and macOS (Mobile OS)"
-        }
+        {"i": "1", "x": "Android (Computer OS) and macOS (Mobile OS)"},
+        {"i": "2", "x": "iOS (Computer OS) and Windows (Mobile OS)"},
+        {"i": "3", "x": "macOS (Mobile OS) and Linux (Mobile OS)"},
+        {"i": "4", "x": "Linux (Computer OS) and Android (Mobile OS)"}
       ],
-      "a": "2",
+      "a": "4",
       "e": "Windows, macOS, and Linux are Computer Operating Systems, whereas iOS and Android are Mobile Operating Systems."
     },
     {
       "id": "arc_sec01_0004",
       "q": "You installed Visual Studio to build a C# Windows Forms app, but the <b>Windows Forms App</b> project template is missing. Which workload should you install?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "ASP.NET and web development"
-        },
-        {
-          "i": "2",
-          "x": ".NET desktop development"
-        },
-        {
-          "i": "3",
-          "x": "Game development with Unity"
-        },
-        {
-          "i": "4",
-          "x": "Data storage and processing"
-        }
+        {"i": "1", "x": "ASP.NET and web development"},
+        {"i": "2", "x": ".NET desktop development"},
+        {"i": "3", "x": "Game development with Unity"},
+        {"i": "4", "x": "Data storage and processing"}
       ],
       "a": "2",
       "e": "Windows Forms templates and designers are included in Visual Studio's <b>.NET desktop development</b> workload."
@@ -115,139 +55,64 @@
     {
       "id": "arc_sec01_0005",
       "q": "In a new C# Windows Forms project, what is the role of `Program.cs` compared to `Form1.cs`?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Program.cs` stores the visual controls dragged from the Toolbox, while `Form1.cs` only contains project settings."
-        },
-        {
-          "i": "2",
-          "x": "`Program.cs` is deleted at runtime, while `Form1.cs` acts as the Operating System kernel."
-        },
-        {
-          "i": "3",
-          "x": "Both files are identical backups of the same form design."
-        },
-        {
-          "i": "4",
-          "x": "`Program.cs` holds the application entry point that starts the form, while `Form1.cs` defines the form's UI behavior and event handlers."
-        }
+        {"i": "1", "x": "`Program.cs` launches the application, while `Form1.cs` defines the form's UI code."},
+        {"i": "2", "x": "`Program.cs` stores Toolbox controls, while `Form1.cs` only stores compiler settings."},
+        {"i": "3", "x": "`Program.cs` acts as the OS kernel, while `Form1.cs` is deleted automatically at runtime."},
+        {"i": "4", "x": "Both files store identical backup copies of the same visual form designer code."}
       ],
-      "a": "4",
+      "a": "1",
       "e": "`Program.cs` contains `Main()`, which launches the application (e.g., `Application.Run(new Form1())`), whereas `Form1.cs` holds the form class and the C# event-handling logic for its controls."
     },
     {
       "id": "arc_sec01_0006",
       "q": "In Windows Forms event-driven programming, what is the exact relationship between a <b>Control</b>, an <b>Event</b>, and an <b>Action (Event Handler)</b>?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "An Event is a visual widget on the form, while a Control is the C# method executed when clicked."
-        },
-        {
-          "i": "2",
-          "x": "Controls execute Actions continuously in a loop without waiting for Events."
-        },
-        {
-          "i": "3",
-          "x": "A user interacts with a Control, which raises an Event, which triggers the Action code to execute."
-        },
-        {
-          "i": "4",
-          "x": "An Action creates an Event, which automatically installs a new Control in the Toolbox."
-        }
+        {"i": "1", "x": "An Action creates an Event, which automatically places a new Control on the form."},
+        {"i": "2", "x": "An Event is a visual widget on screen, while a Control is the C# method executed."},
+        {"i": "3", "x": "Controls execute Actions continuously in a background loop without any Events."},
+        {"i": "4", "x": "User interaction with a Control raises an Event, triggering its Action code."}
       ],
-      "a": "3",
+      "a": "4",
       "e": "Windows Forms is event-driven: a <b>Control</b> is the UI element (such as a `Button`), an <b>Event</b> is the signal fired when something happens to it (such as `Click`), and the <b>Action/Event Handler</b> is the C# method that runs in response."
     },
     {
       "id": "arc_sec01_0007",
-      "q": "A developer changes a `Button`'s `Text` property to `\"Submit\"` and its `Name` property to `\"btnSubmit\"`. Which statement is true?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "q": "A developer sets a `Button`'s `Text` property to `\"Submit\"` and its `Name` property to `\"btnSubmit\"`. Which statement is true?",
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "The user sees `btnSubmit` on the button, and C# code references the control using `Submit`."
-        },
-        {
-          "i": "2",
-          "x": "Changing `Text` automatically renames the C# variable `btnSubmit` to `Submit`."
-        },
-        {
-          "i": "3",
-          "x": "The user sees `Submit` on the button, and C# code references the control using `btnSubmit`."
-        },
-        {
-          "i": "4",
-          "x": "Both `Name` and `Text` are displayed together on the button surface."
-        }
+        {"i": "1", "x": "The user sees `btnSubmit` on screen, and C# code uses `Submit`."},
+        {"i": "2", "x": "The user sees `Submit` on screen, and C# code uses `btnSubmit`."},
+        {"i": "3", "x": "Both `btnSubmit` and `Submit` appear together on the button surface."},
+        {"i": "4", "x": "Changing `Text` automatically renames the C# variable `btnSubmit` to `Submit`."}
       ],
-      "a": "3",
+      "a": "2",
       "e": "`Text` controls the visible caption shown to the end user, while `Name` is the programmatic identifier used inside C# code."
     },
     {
       "id": "arc_sec01_0008",
-      "q": "Why do C# developers follow naming prefixes such as `txtName`, `btnSubmit`, `rdMale`, and `cmbCity` for the `Name` property?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "q": "Why do C# developers use prefixes such as `txtName`, `btnSubmit`, `rdMale`, and `cmbCity` for the `Name` property?",
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because the C# compiler refuses to build unless every control starts with a three-letter prefix."
-        },
-        {
-          "i": "2",
-          "x": "To immediately identify both the control's type and its purpose when writing code and using IntelliSense."
-        },
-        {
-          "i": "3",
-          "x": "Because Windows Forms displays the `Name` prefix as a tooltip to the user."
-        },
-        {
-          "i": "4",
-          "x": "To reduce the memory size of the compiled executable."
-        }
+        {"i": "1", "x": "The C# compiler rejects any control name without a three-letter prefix."},
+        {"i": "2", "x": "Windows Forms displays the control's `Name` prefix as a runtime tooltip."},
+        {"i": "3", "x": "They clarify each control's type and purpose in code and IntelliSense."},
+        {"i": "4", "x": "Short prefixes reduce the memory footprint of the compiled executable file."}
       ],
-      "a": "2",
+      "a": "3",
       "e": "Prefixes like `txt`, `btn`, `rd`, and `cmb` are a naming convention—not a compiler requirement—that makes code readable and groups similar controls together in IntelliSense."
     },
     {
       "id": "arc_sec01_0009",
       "q": "A form asks the user to choose their <b>Gender</b> (`Male` or `Female`), where <b>only one</b> option may be active at a time. Which control is designed for this?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`RadioButton`"
-        },
-        {
-          "i": "2",
-          "x": "`Label`"
-        },
-        {
-          "i": "3",
-          "x": "`CheckedListBox`"
-        },
-        {
-          "i": "4",
-          "x": "`CheckBox`"
-        }
+        {"i": "1", "x": "`RadioButton`"},
+        {"i": "2", "x": "`CheckBox`"},
+        {"i": "3", "x": "`CheckedListBox`"},
+        {"i": "4", "x": "`RichTextBox`"}
       ],
       "a": "1",
       "e": "`RadioButton` controls enforce mutually exclusive selection within the same container, making them ideal for single-choice options like Gender."
@@ -255,111 +120,51 @@
     {
       "id": "arc_sec01_0010",
       "q": "A form has two separate single-choice questions: <b>Gender</b> (Male/Female) and <b>Payment Method</b> (Cash/Card). All four `RadioButton` controls are placed directly on `Form1`. What problem will occur?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "None of the radio buttons will respond to mouse clicks."
-        },
-        {
-          "i": "2",
-          "x": "Selecting `Cash` will automatically uncheck `Male` because all four radio buttons share the same container."
-        },
-        {
-          "i": "3",
-          "x": "All four radio buttons will be checked at the same time."
-        },
-        {
-          "i": "4",
-          "x": "Visual Studio will refuse to place more than two `RadioButton` controls on one form."
-        }
+        {"i": "1", "x": "All four radio buttons stay checked simultaneously regardless of user clicks."},
+        {"i": "2", "x": "Visual Studio throws a build error when more than two radio buttons share a form."},
+        {"i": "3", "x": "None of the four radio buttons respond to mouse clicks at runtime."},
+        {"i": "4", "x": "Selecting `Cash` automatically unchecks `Male` across the shared form."}
       ],
-      "a": "2",
+      "a": "4",
       "e": "`RadioButton` exclusivity is scoped to the parent container. Putting Gender and Payment Method inside two separate `GroupBox` (or `Panel`) containers allows one selection per group."
     },
     {
       "id": "arc_sec01_0011",
       "q": "What is the key practical difference between a `GroupBox` and a `Panel` when organizing controls on a form?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`GroupBox` displays a titled border around its child controls, whereas `Panel` provides a borderless/scrollable container without a built-in caption."
-        },
-        {
-          "i": "2",
-          "x": "`GroupBox` supports only `Button` controls, whereas `Panel` supports all controls."
-        },
-        {
-          "i": "3",
-          "x": "`Panel` automatically saves its contents to a file, whereas `GroupBox` does not."
-        },
-        {
-          "i": "4",
-          "x": "`Panel` can hold controls, whereas `GroupBox` can only display static text."
-        }
+        {"i": "1", "x": "`Panel` can hold child controls, whereas `GroupBox` can only display static text captions."},
+        {"i": "2", "x": "`GroupBox` draws a titled border, whereas `Panel` has no caption and supports scrolling."},
+        {"i": "3", "x": "`GroupBox` accepts only `RadioButton` controls, whereas `Panel` accepts all control types."},
+        {"i": "4", "x": "`Panel` automatically persists its child controls to disk, whereas `GroupBox` keeps them in RAM."}
       ],
-      "a": "1",
+      "a": "2",
       "e": "Both `GroupBox` and `Panel` are container controls that group child controls, but `GroupBox` draws a frame with a `Text` caption while `Panel` has no title caption and supports scrolling (`AutoScroll`)."
     },
     {
       "id": "arc_sec01_0012",
       "q": "A user needs to select <b>zero, one, or multiple</b> courses from a list of 10 available courses inside a compact scrollable box. Which control best fits this requirement?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`RadioButton`"
-        },
-        {
-          "i": "2",
-          "x": "`ComboBox`"
-        },
-        {
-          "i": "3",
-          "x": "`LinkLabel`"
-        },
-        {
-          "i": "4",
-          "x": "`CheckedListBox`"
-        }
+        {"i": "1", "x": "`RadioButton`"},
+        {"i": "2", "x": "`ComboBox`"},
+        {"i": "3", "x": "`CheckedListBox`"},
+        {"i": "4", "x": "`LinkLabel`"}
       ],
-      "a": "4",
+      "a": "3",
       "e": "`CheckedListBox` combines a scrollable list with a checkbox next to each item, allowing the user to check multiple courses compactly without placing 10 separate `CheckBox` controls."
     },
     {
       "id": "arc_sec01_0013",
       "q": "By default, clicking an item in a `CheckedListBox` requires two clicks (one to select the item and a second to toggle its checkbox). Which property makes a single click check or uncheck the item immediately?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`CheckOnClick = true`"
-        },
-        {
-          "i": "2",
-          "x": "`AutoCheck = true`"
-        },
-        {
-          "i": "3",
-          "x": "`MultiSelect = true`"
-        },
-        {
-          "i": "4",
-          "x": "`SingleClick = true`"
-        }
+        {"i": "1", "x": "`CheckOnClick = true`"},
+        {"i": "2", "x": "`MultiSelect = true`"},
+        {"i": "3", "x": "`AutoCheck = true`"},
+        {"i": "4", "x": "`SingleClick = true`"}
       ],
       "a": "1",
       "e": "Setting `CheckOnClick` to `true` on a `CheckedListBox` toggles an item's checkbox immediately on the first click, improving usability."
@@ -367,251 +172,116 @@
     {
       "id": "arc_sec01_0014",
       "q": "You want a `ComboBox` of 50 cities (`cmbCity`) to display matching city suggestions from its own items list as the user types. Which property combination achieves this?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`AutoCompleteMode = None` and `AutoCompleteSource = AllUrl`"
-        },
-        {
-          "i": "2",
-          "x": "`ReadOnly = true` and `DropDownStyle = Simple`"
-        },
-        {
-          "i": "3",
-          "x": "`AutoCompleteMode = Suggest` and `AutoCompleteSource = ListItems`"
-        },
-        {
-          "i": "4",
-          "x": "`CheckOnClick = true` and `Sorted = true`"
-        }
+        {"i": "1", "x": "`AutoCompleteMode = None` and `AutoCompleteSource = AllUrl`"},
+        {"i": "2", "x": "`CheckOnClick = true` and `Sorted = true`"},
+        {"i": "3", "x": "`ReadOnly = true` and `DropDownStyle = Simple`"},
+        {"i": "4", "x": "`AutoCompleteMode = Suggest` and `AutoCompleteSource = ListItems`"}
       ],
-      "a": "3",
+      "a": "4",
       "e": "`AutoCompleteMode = Suggest` opens a drop-down suggestion list while typing, and `AutoCompleteSource = ListItems` tells the `ComboBox` to pull suggestions from its own `Items` collection."
     },
     {
       "id": "arc_sec01_0015",
       "q": "When should you choose a `RichTextBox` instead of a standard `TextBox`?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "When you want to display a clickable website hyperlink."
-        },
-        {
-          "i": "2",
-          "x": "When you need to display tabular database rows and columns."
-        },
-        {
-          "i": "3",
-          "x": "When the user needs to enter or view text with rich formatting such as mixed fonts, colors, or bold/italic styles."
-        },
-        {
-          "i": "4",
-          "x": "When you only need a single-line username input field."
-        }
+        {"i": "1", "x": "When the user needs mixed fonts, colors, or bold/italic formatting."},
+        {"i": "2", "x": "When you only need a single-line username or password input field."},
+        {"i": "3", "x": "When you want to display a clickable website hyperlink to the user."},
+        {"i": "4", "x": "When you need to display tabular database records in rows and columns."}
       ],
-      "a": "3",
+      "a": "1",
       "e": "A standard `TextBox` applies one uniform font/color to all its text, while `RichTextBox` supports rich text formatting (multiple fonts, colors, and styles within the same document)."
     },
     {
       "id": "arc_sec01_0016",
       "q": "How does a `LinkLabel` differ from a standard `Label`?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`LinkLabel` lets the user edit text directly like a `TextBox`."
-        },
-        {
-          "i": "2",
-          "x": "`LinkLabel` is a container used to group `RadioButton` controls."
-        },
-        {
-          "i": "3",
-          "x": "`LinkLabel` displays images instead of text."
-        },
-        {
-          "i": "4",
-          "x": "`LinkLabel` displays text styled as a clickable hyperlink that can open a URL or trigger navigation."
-        }
+        {"i": "1", "x": "`LinkLabel` lets users type and edit text directly like a `TextBox`."},
+        {"i": "2", "x": "`LinkLabel` displays clickable hyperlink-styled text for navigation."},
+        {"i": "3", "x": "`LinkLabel` displays bitmap images and icons instead of text strings."},
+        {"i": "4", "x": "`LinkLabel` acts as a container that groups child `RadioButton` controls."}
       ],
-      "a": "4",
+      "a": "2",
       "e": "A `Label` displays read-only descriptive text, whereas a `LinkLabel` looks and behaves like a clickable web hyperlink."
     },
     {
       "id": "arc_sec01_0017",
       "q": "You are building a student registration form and need to display an editable table of student records (ID, Name, GPA) with rows and columns. Which control is built for this?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`DataGridView`"
-        },
-        {
-          "i": "2",
-          "x": "`ListBox`"
-        },
-        {
-          "i": "3",
-          "x": "`TreeView`"
-        },
-        {
-          "i": "4",
-          "x": "`PictureBox`"
-        }
+        {"i": "1", "x": "`CheckedListBox`"},
+        {"i": "2", "x": "`TreeView`"},
+        {"i": "3", "x": "`DataGridView`"},
+        {"i": "4", "x": "`PictureBox`"}
       ],
-      "a": "1",
+      "a": "3",
       "e": "`DataGridView` displays structured, multi-column tabular data in a customizable grid of rows and columns."
     },
     {
       "id": "arc_sec01_0018",
       "q": "Which control is best suited for displaying a hierarchical folder-and-subfolder structure (like Windows File Explorer's left pane)?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`ComboBox`"
-        },
-        {
-          "i": "2",
-          "x": "`TreeView`"
-        },
-        {
-          "i": "3",
-          "x": "`DataGridView`"
-        },
-        {
-          "i": "4",
-          "x": "`DateTimePicker`"
-        }
+        {"i": "1", "x": "`TreeView`"},
+        {"i": "2", "x": "`ComboBox`"},
+        {"i": "3", "x": "`DateTimePicker`"},
+        {"i": "4", "x": "`DataGridView`"}
       ],
-      "a": "2",
+      "a": "1",
       "e": "`TreeView` renders expandable parent-and-child nodes, making it the standard control for hierarchical data such as directories or categories."
     },
     {
       "id": "arc_sec01_0019",
       "q": "Why is `DateTimePicker` preferred over a plain `TextBox` when asking a user for their birth date?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "A `TextBox` cannot hold numeric digits."
-        },
-        {
-          "i": "2",
-          "x": "`DateTimePicker` is the only control that has a `Name` property."
-        },
-        {
-          "i": "3",
-          "x": "It enforces a valid date format and offers a calendar drop-down, preventing invalid free-text entries like `\"32/13/abc\"`."
-        },
-        {
-          "i": "4",
-          "x": "It automatically calculates the user's exam grades."
-        }
+        {"i": "1", "x": "It automatically calculates the user's age and saves it to a database."},
+        {"i": "2", "x": "A standard `TextBox` cannot accept numeric digits or slash characters."},
+        {"i": "3", "x": "`DateTimePicker` is the only input control that exposes a `Name` property."},
+        {"i": "4", "x": "It enforces valid date input via a structured calendar picker."}
       ],
-      "a": "3",
-      "e": "`DateTimePicker` restricts input to valid dates/times via a structured picker and calendar UI, eliminating common formatting and validation errors."
+      "a": "4",
+      "e": "`DateTimePicker` restricts input to valid dates/times via a structured picker and calendar UI, eliminating common formatting and validation errors like `\"32/13/abc\"`."
     },
     {
       "id": "arc_sec01_0020",
       "q": "Which control displays an image (such as a user avatar or company logo) directly on a Windows Form?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`PictureBox`"
-        },
-        {
-          "i": "2",
-          "x": "`GroupBox`"
-        },
-        {
-          "i": "3",
-          "x": "`ListBox`"
-        },
-        {
-          "i": "4",
-          "x": "`RichTextBox`"
-        }
+        {"i": "1", "x": "`RichTextBox`"},
+        {"i": "2", "x": "`PictureBox`"},
+        {"i": "3", "x": "`GroupBox`"},
+        {"i": "4", "x": "`DataGridView`"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`PictureBox` is the standard Windows Forms control specifically designed to load and display images."
     },
     {
       "id": "arc_sec01_0021",
       "q": "How does a `ComboBox` save screen space compared to a `ListBox` when both hold 20 items?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "`ComboBox` can store only 3 items at a time, whereas `ListBox` stores unlimited items."
-        },
-        {
-          "i": "2",
-          "x": "`ComboBox` automatically hides itself whenever the user clicks a button."
-        },
-        {
-          "i": "3",
-          "x": "`ComboBox` collapses its list into a single-line drop-down until clicked, whereas `ListBox` always keeps a multi-row list visible on the form."
-        },
-        {
-          "i": "4",
-          "x": "`ListBox` cannot display text items, only images."
-        }
+        {"i": "1", "x": "`ComboBox` collapses into one line until clicked, whereas `ListBox` stays expanded."},
+        {"i": "2", "x": "`ComboBox` stores at most three items at once, whereas `ListBox` stores unlimited items."},
+        {"i": "3", "x": "`ListBox` displays only large icons and images, whereas `ComboBox` displays compact text."},
+        {"i": "4", "x": "`ComboBox` automatically hides itself from the form whenever the user clicks a button."}
       ],
-      "a": "3",
+      "a": "1",
       "e": "A `ComboBox` takes up only one line of height until the user opens its drop-down menu, while a `ListBox` permanently occupies a rectangular area showing multiple items at once."
     },
     {
       "id": "arc_sec01_0022",
       "q": "In Visual Studio's Windows Forms Designer, where do you inspect and modify a selected control's attributes (such as `Font`, `BackColor`, `Name`, and `Text`)?",
-      "t": [
-        "1",
-        "Section 1"
-      ],
+      "t": ["1", "Section 1"],
       "c": [
-        {
-          "i": "1",
-          "x": "The Error List window"
-        },
-        {
-          "i": "2",
-          "x": "The Toolbox"
-        },
-        {
-          "i": "3",
-          "x": "The Properties window"
-        },
-        {
-          "i": "4",
-          "x": "The Output console"
-        }
+        {"i": "1", "x": "The Toolbox pane"},
+        {"i": "2", "x": "The Error List window"},
+        {"i": "3", "x": "The Properties window"},
+        {"i": "4", "x": "The Output console"}
       ],
       "a": "3",
       "e": "The Toolbox provides controls to drag onto the Form Designer, while the <b>Properties</b> window lets you inspect and configure the selected control's properties (and switch to its Events list via the lightning bolt icon)."

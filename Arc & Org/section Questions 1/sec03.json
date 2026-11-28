@@ -3,55 +3,25 @@
     {
       "id": "arc_sec03_0001",
       "q": "What is the <b>default event</b> created when you double-click an empty area of a Windows Form (`Form1`) in the Designer?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Click`"
-        },
-        {
-          "i": "2",
-          "x": "`Load`"
-        },
-        {
-          "i": "3",
-          "x": "`FormClosing`"
-        },
-        {
-          "i": "4",
-          "x": "`Resize`"
-        }
+        {"i": "1", "x": "`Click`"},
+        {"i": "2", "x": "`Resize`"},
+        {"i": "3", "x": "`Load`"},
+        {"i": "4", "x": "`FormClosing`"}
       ],
-      "a": "2",
+      "a": "3",
       "e": "`Load` is the default event for a Form. It fires once when the form is loaded and is commonly used for initialization logic."
     },
     {
       "id": "arc_sec03_0002",
       "q": "Which group contains <b>only</b> Form-specific events (events belonging to a Form rather than general child controls)?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Load`, `FormClosing`, `FormClosed`, `Resize`"
-        },
-        {
-          "i": "2",
-          "x": "`Click`, `KeyDown`, `KeyPress`, `Load`"
-        },
-        {
-          "i": "3",
-          "x": "`FormClosing`, `Click`, `KeyPress`, `Resize`"
-        },
-        {
-          "i": "4",
-          "x": "`KeyDown`, `KeyPress`, `Click`, `FormClosed`"
-        }
+        {"i": "1", "x": "`Load`, `FormClosing`, `FormClosed`, `Resize`"},
+        {"i": "2", "x": "`Click`, `KeyDown`, `KeyPress`, `Load`"},
+        {"i": "3", "x": "`FormClosing`, `Click`, `KeyPress`, `Resize`"},
+        {"i": "4", "x": "`KeyDown`, `KeyPress`, `Click`, `FormClosed`"}
       ],
       "a": "1",
       "e": "The four Form-only events covered are `Load`, `FormClosing`, `FormClosed`, and `Resize`. By contrast, `KeyDown`, `KeyPress`, and `Click` apply to almost every Windows control."
@@ -59,27 +29,12 @@
     {
       "id": "arc_sec03_0003",
       "q": "In what exact order do closing events fire when a user clicks the Form's close (<kbd>X</kbd>) button?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FormClosed` fires first, followed by `FormClosing`."
-        },
-        {
-          "i": "2",
-          "x": "Only `FormClosing` fires unless `this.Close()` is called in code."
-        },
-        {
-          "i": "3",
-          "x": "`Load` fires first, then `FormClosed`."
-        },
-        {
-          "i": "4",
-          "x": "`FormClosing` fires first (while the form is about to close), followed immediately by `FormClosed` (after closing)."
-        }
+        {"i": "1", "x": "`FormClosed` fires first, followed by `FormClosing`."},
+        {"i": "2", "x": "`Load` fires first, followed by `FormClosed`."},
+        {"i": "3", "x": "Only `FormClosing` fires unless `this.Close()` is called."},
+        {"i": "4", "x": "`FormClosing` fires first, followed by `FormClosed`."}
       ],
       "a": "4",
       "e": "`FormClosing` runs right before the form finishes closing (giving a chance to confirm or cancel), and `FormClosed` runs immediately afterward once the form has closed."
@@ -87,111 +42,51 @@
     {
       "id": "arc_sec03_0004",
       "q": "You want to prompt the user with `\"Save unsaved changes before exiting?\"` and potentially prevent the window from closing. Which event should handle this?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`FormClosing`"
-        },
-        {
-          "i": "2",
-          "x": "`Load`"
-        },
-        {
-          "i": "3",
-          "x": "`Resize`"
-        },
-        {
-          "i": "4",
-          "x": "`FormClosed`"
-        }
+        {"i": "1", "x": "`FormClosed`"},
+        {"i": "2", "x": "`FormClosing`"},
+        {"i": "3", "x": "`Load`"},
+        {"i": "4", "x": "`Resize`"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`FormClosing` is raised while the form is still about to close (and exposes `e.Cancel`), whereas `FormClosed` runs too late—after the form has already closed."
     },
     {
       "id": "arc_sec03_0005",
       "q": "When does a Form's `Resize` event fire?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Only once right before the form closes."
-        },
-        {
-          "i": "2",
-          "x": "Only when the user changes a `TextBox`'s font size."
-        },
-        {
-          "i": "3",
-          "x": "Whenever the form's dimensions change (such as dragging its border, maximizing, or restoring it)."
-        },
-        {
-          "i": "4",
-          "x": "Whenever the user presses a key on the keyboard."
-        }
+        {"i": "1", "x": "Only once right before the form finishes closing."},
+        {"i": "2", "x": "Whenever the user presses any key on the keyboard."},
+        {"i": "3", "x": "Whenever the form's width or height changes."},
+        {"i": "4", "x": "Only when the user changes a `TextBox`'s font size."}
       ],
       "a": "3",
-      "e": "`Resize` is raised whenever the form is resized, allowing layout adjustments or status updates based on the new window size."
+      "e": "`Resize` is raised whenever the form is resized (dragging borders, maximizing, or restoring), allowing layout adjustments or status updates based on the new window size."
     },
     {
       "id": "arc_sec03_0006",
       "q": "What is the key difference between `KeyDown` and `KeyPress` in Windows Forms?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`KeyDown` is triggered by mouse clicks, whereas `KeyPress` is triggered by the keyboard."
-        },
-        {
-          "i": "2",
-          "x": "`KeyPress` detects arrow keys and <kbd>Esc</kbd>, whereas `KeyDown` only detects letters A–Z."
-        },
-        {
-          "i": "3",
-          "x": "`KeyDown` detects <b>any</b> key including non-ASCII keys (like <kbd>Esc</kbd>, arrows, and function keys) via `KeyCode`, whereas `KeyPress` handles character (ASCII) keys via `KeyChar`."
-        },
-        {
-          "i": "4",
-          "x": "`KeyDown` works only on `Form`, whereas `KeyPress` works only on `Button`."
-        }
+        {"i": "1", "x": "`KeyDown` handles all keys including non-ASCII; `KeyPress` handles ASCII characters."},
+        {"i": "2", "x": "`KeyPress` handles arrow keys and <kbd>Esc</kbd>; `KeyDown` handles only letters A–Z."},
+        {"i": "3", "x": "`KeyDown` fires on mouse button presses; `KeyPress` fires on keyboard input."},
+        {"i": "4", "x": "`KeyDown` exists only on `Form`; `KeyPress` exists only on `Button` controls."}
       ],
-      "a": "3",
+      "a": "1",
       "e": "`KeyDown` receives `KeyEventArgs` (`e.KeyCode`) and fires for every physical key, including non-character keys like <kbd>Esc</kbd>, <kbd>Shift</kbd>, <kbd>F1</kbd>, and arrow keys. `KeyPress` receives `KeyPressEventArgs` (`e.KeyChar`) and fires for character-producing (ASCII) keys."
     },
     {
       "id": "arc_sec03_0007",
-      "q": "A developer tries to close the form when the user presses <kbd>Esc</kbd> inside `txtresult`, using the `KeyPress` event and checking `e.KeyCode == Keys.Escape`. Why does this fail to compile?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "q": "A developer tries to close the form when <kbd>Esc</kbd> is pressed inside `txtresult`, using `KeyPress` and checking `e.KeyCode == Keys.Escape`. Why does this fail to compile?",
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Keys.Escape` does not exist in Windows Forms."
-        },
-        {
-          "i": "2",
-          "x": "`TextBox` does not support the `KeyPress` event."
-        },
-        {
-          "i": "3",
-          "x": "`this.Close()` cannot be called inside keyboard events."
-        },
-        {
-          "i": "4",
-          "x": "`KeyPressEventArgs` does not have a `KeyCode` property—it only has `KeyChar`. Checking `Keys.Escape` belongs in `KeyDown` (`KeyEventArgs`)."
-        }
+        {"i": "1", "x": "`Keys.Escape` is not a valid member of the `Keys` enum."},
+        {"i": "2", "x": "`this.Close()` is forbidden inside keyboard event handlers."},
+        {"i": "3", "x": "`TextBox` controls do not support the `KeyPress` event."},
+        {"i": "4", "x": "`KeyPressEventArgs` has `KeyChar`, not `KeyCode`."}
       ],
       "a": "4",
       "e": "`KeyPress` passes `KeyPressEventArgs` (which provides `e.KeyChar` of type `char`), whereas `KeyDown` passes `KeyEventArgs` (which provides `e.KeyCode` of type `Keys`)."
@@ -199,113 +94,53 @@
     {
       "id": "arc_sec03_0008",
       "q": "Which event handler correctly closes the current form when the user presses <kbd>Esc</kbd> while `txtresult` has focus?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "```cs\nprivate void txtresult_KeyDown(object sender, KeyEventArgs e)\n{\n    if (e.KeyCode == Keys.Escape)\n        this.Close();\n}\n```"
-        },
-        {
-          "i": "2",
-          "x": "```cs\nprivate void txtresult_KeyPress(object sender, KeyPressEventArgs e)\n{\n    if (e.KeyCode == \"Escape\")\n        this.Close();\n}\n```"
-        },
-        {
-          "i": "3",
-          "x": "```cs\nprivate void txtresult_Click(object sender, EventArgs e)\n{\n    if (e.KeyCode == Keys.Escape)\n        this.Close();\n}\n```"
-        },
-        {
-          "i": "4",
-          "x": "```cs\nprivate void txtresult_KeyDown(object sender, KeyEventArgs e)\n{\n    if (e.KeyChar == Keys.Escape)\n        this.Close();\n}\n```"
-        }
+        {"i": "1", "x": "```cs\nprivate void txtresult_KeyDown(object sender, KeyEventArgs e)\n{\n    if (e.KeyChar == Keys.Escape)\n        this.Close();\n}\n```"},
+        {"i": "2", "x": "```cs\nprivate void txtresult_KeyDown(object sender, KeyEventArgs e)\n{\n    if (e.KeyCode == Keys.Escape)\n        this.Close();\n}\n```"},
+        {"i": "3", "x": "```cs\nprivate void txtresult_Click(object sender, EventArgs e)\n{\n    if (e.KeyCode == Keys.Escape)\n        this.Close();\n}\n```"},
+        {"i": "4", "x": "```cs\nprivate void txtresult_KeyPress(object sender, KeyPressEventArgs e)\n{\n    if (e.KeyCode == \"Escape\")\n        this.Close();\n}\n```"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`KeyDown` supplies `KeyEventArgs e`, where `e.KeyCode == Keys.Escape` detects the Escape key, and `this.Close()` closes the form."
     },
     {
       "id": "arc_sec03_0009",
-      "q": "Why does a keyboard calculator use `switch (e.KeyChar)` inside `txtresult_KeyPress` with stacked cases like:\n```cs\ncase 'a':\ncase 'A':\n    res = Convert.ToInt32(txtnum1.Text) + Convert.ToInt32(txtnum2.Text);\n    txtresult.Text = res.ToString();\n    break;\n```",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "q": "Why does a keyboard calculator stack two case labels in `switch (e.KeyChar)` inside `txtresult_KeyPress`?\n```cs\ncase 'a':\ncase 'A':\n    res = Convert.ToInt32(txtnum1.Text) + Convert.ToInt32(txtnum2.Text);\n    txtresult.Text = res.ToString();\n    break;\n```",
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because C# requires every `switch` statement to have at least two `case` labels per block."
-        },
-        {
-          "i": "2",
-          "x": "Because `'a'` adds `txtnum1` and `'A'` adds `txtnum2`."
-        },
-        {
-          "i": "3",
-          "x": "So both lowercase `'a'` and uppercase `'A'` (e.g., when Caps Lock or Shift is active) trigger the same addition logic."
-        },
-        {
-          "i": "4",
-          "x": "So the addition runs twice and doubles the result."
-        }
+        {"i": "1", "x": "C# requires every `switch` block to pair at least two `case` labels."},
+        {"i": "2", "x": "Stacking both labels runs the addition twice and doubles `res`."},
+        {"i": "3", "x": "Both lowercase `'a'` and uppercase `'A'` run the same addition code."},
+        {"i": "4", "x": "`'a'` reads `txtnum1` while `'A'` reads `txtnum2` separately."}
       ],
       "a": "3",
-      "e": "Unlike `KeyDown`'s `e.KeyCode` (which reports `Keys.A` regardless of case), `e.KeyChar` is case-sensitive (`'a'` vs `'A'`). Stacking `case 'a': case 'A':` handles both cleanly."
+      "e": "Unlike `KeyDown`'s `e.KeyCode` (which reports `Keys.A` regardless of case), `e.KeyChar` is case-sensitive (`'a'` vs `'A'`). Stacking `case 'a': case 'A':` handles both Caps Lock and Shift states cleanly."
     },
     {
       "id": "arc_sec03_0010",
-      "q": "In the keyboard calculator's `txtresult_KeyPress` handler, what happens if you <b>omit</b> `e.Handled = true;` after calculating and setting `txtresult.Text = res.ToString();`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "q": "In the keyboard calculator's `txtresult_KeyPress` handler, what happens if you <b>omit</b> `e.Handled = true;` after setting `txtresult.Text = res.ToString();`?",
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`txtresult.Text` becomes empty."
-        },
-        {
-          "i": "2",
-          "x": "A compile-time error occurs because `e.Handled` is mandatory."
-        },
-        {
-          "i": "3",
-          "x": "The `switch` statement stops executing completely."
-        },
-        {
-          "i": "4",
-          "x": "The pressed command letter (such as `'a'` or `'m'`) is also typed into `txtresult` alongside the numeric answer."
-        }
+        {"i": "1", "x": "The pressed command letter is also typed into `txtresult`."},
+        {"i": "2", "x": "The `switch` statement skips all remaining branches at runtime."},
+        {"i": "3", "x": "`txtresult.Text` immediately resets to an empty string."},
+        {"i": "4", "x": "A compile-time error occurs because `e.Handled` is required."}
       ],
-      "a": "4",
+      "a": "1",
       "e": "Setting `e.Handled = true;` tells Windows Forms that your code already handled the keystroke, suppressing the default `TextBox` behavior of inserting the pressed character (`'a'`, `'s'`, `'m'`, `'d'`, `'c'`) into the box."
     },
     {
       "id": "arc_sec03_0011",
       "q": "Suppose `txtnum1.Text` is `\"7\"` and `txtnum2.Text` is `\"2\"`. The user presses `'d'` inside `txtresult` running:\n```cs\nint res = Convert.ToInt32(txtnum1.Text) / Convert.ToInt32(txtnum2.Text);\ntxtresult.Text = res.ToString();\ne.Handled = true;\n```\nWhat appears in `txtresult`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`3`"
-        },
-        {
-          "i": "2",
-          "x": "`4`"
-        },
-        {
-          "i": "3",
-          "x": "`3.5`"
-        },
-        {
-          "i": "4",
-          "x": "`3d`"
-        }
+        {"i": "1", "x": "`3.5`"},
+        {"i": "2", "x": "`4`"},
+        {"i": "3", "x": "`3d`"},
+        {"i": "4", "x": "`3`"}
       ],
-      "a": "1",
+      "a": "4",
       "e": [
         "Both operands are `int` (`7` and `2`), so C# performs integer division (`7 / 2 == 3`), truncating the `.5` remainder.",
         "`txtresult.Text` is set to `\"3\"`.",
@@ -315,307 +150,142 @@
     {
       "id": "arc_sec03_0012",
       "q": "Look at this division case in `txtresult_KeyPress`:\n```cs\ncase 'd':\ncase 'D':\n    if (txtnum2.Text == \"0\")\n        MessageBox.Show(\"invalid\");\n    else\n    {\n        res = Convert.ToInt32(txtnum1.Text) / Convert.ToInt32(txtnum2.Text);\n        txtresult.Text = res.ToString();\n    }\n    break;\n```\nWhy is the `if (txtnum2.Text == \"0\")` check necessary?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because `txtresult.Text` cannot display the digit `0`."
-        },
-        {
-          "i": "2",
-          "x": "Dividing an integer by `0` throws a `DivideByZeroException` and crashes the application if unhandled."
-        },
-        {
-          "i": "3",
-          "x": "Because `Convert.ToInt32(\"0\")` throws a `FormatException`."
-        },
-        {
-          "i": "4",
-          "x": "Because integer division by `0` silently returns `-1`."
-        }
+        {"i": "1", "x": "`Convert.ToInt32(\"0\")` throws a `FormatException` at runtime."},
+        {"i": "2", "x": "Integer division by `0` throws a `DivideByZeroException`."},
+        {"i": "3", "x": "Integer division by `0` silently returns `-1` in C#."},
+        {"i": "4", "x": "`txtresult.Text` cannot display the character `\"0\"`."}
       ],
       "a": "2",
-      "e": "In C#, integer division by zero raises a `DivideByZeroException` at runtime. Guarding against `0` shows a friendly message instead of crashing."
+      "e": "In C#, integer division by zero raises a `DivideByZeroException` at runtime and crashes the app if unhandled. Guarding against `0` displays a friendly message instead."
     },
     {
       "id": "arc_sec03_0013",
-      "q": "In the division guard `if (txtnum2.Text == \"0\")`, what subtle edge case would still bypass the check and cause a `DivideByZeroException`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "q": "In the division guard `if (txtnum2.Text == \"0\")`, which input still bypasses the check and causes a `DivideByZeroException`?",
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Entering `\"00\"` or `\" 0 \"`—it is not equal to the string `\"0\"`, yet `Convert.ToInt32` converts it to integer `0`."
-        },
-        {
-          "i": "2",
-          "x": "Entering `\"0\"` in `txtnum1` instead of `txtnum2`."
-        },
-        {
-          "i": "3",
-          "x": "Entering `\"-5\"` because it is negative."
-        },
-        {
-          "i": "4",
-          "x": "Entering `\"10\"` because it ends with `0`."
-        }
+        {"i": "1", "x": "Entering `\"10\"` in `txtnum2` because it ends with zero."},
+        {"i": "2", "x": "Entering `\"-5\"` in `txtnum2` because it is a negative number."},
+        {"i": "3", "x": "Entering `\"00\"` or `\" 0 \"` in `txtnum2`."},
+        {"i": "4", "x": "Entering `\"0\"` in `txtnum1` while `txtnum2` holds `\"5\"`."}
       ],
-      "a": "1",
-      "e": "Comparing strings (`txtnum2.Text == \"0\"`) misses equivalent numeric zero strings like `\"00\"` or `\" 0 \"`. Checking the parsed integer (`num2 == 0`) catches all representations of zero."
+      "a": "3",
+      "e": "Comparing strings (`txtnum2.Text == \"0\"`) misses equivalent numeric zero strings like `\"00\"` or `\" 0 \"`, which `Convert.ToInt32` still parses as integer `0`. Checking the parsed integer (`num2 == 0`) catches all representations of zero."
     },
     {
       "id": "arc_sec03_0014",
       "q": "In the keyboard calculator, what does the `'c'` / `'C'` case do when it executes:\n```cs\ntxtnum1.Clear();\ntxtnum2.Clear();\ntxtresult.Clear();\n```",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "It closes the form."
-        },
-        {
-          "i": "2",
-          "x": "It sets all three text boxes to `\"0\"`."
-        },
-        {
-          "i": "3",
-          "x": "It removes all three `TextBox` controls from the form permanently."
-        },
-        {
-          "i": "4",
-          "x": "It resets the text inside all three text boxes to empty strings."
-        }
+        {"i": "1", "x": "Empties the text inside all three text boxes."},
+        {"i": "2", "x": "Removes all three `TextBox` controls from the form."},
+        {"i": "3", "x": "Closes the form and terminates the calculator."},
+        {"i": "4", "x": "Sets all three text boxes to `\"0\"`."}
       ],
-      "a": "4",
+      "a": "1",
       "e": "`TextBox.Clear()` removes all text currently inside the `TextBox` (equivalent to setting `.Text = \"\"`), leaving the controls intact on the form."
     },
     {
       "id": "arc_sec03_0015",
       "q": "Suppose `txtnum1.Text` is `\"12\"`, `txtnum2.Text` is `\"5\"`, and the user types `'s'` while focus is inside `txtnum1` instead of `txtresult`. Why does the calculator <b>not</b> compute `12 - 5`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because the `KeyPress` handler is attached to `txtresult`, and keyboard events fire on the control that currently has focus."
-        },
-        {
-          "i": "2",
-          "x": "Because `txtnum1` cannot receive keyboard input."
-        },
-        {
-          "i": "3",
-          "x": "Because `'s'` only works for uppercase `'S'`."
-        },
-        {
-          "i": "4",
-          "x": "Because subtraction requires `KeyDown` instead of `KeyPress`."
-        }
+        {"i": "1", "x": "Subtraction only triggers for uppercase `'S'`, not lowercase `'s'`."},
+        {"i": "2", "x": "`txtnum1` is configured as read-only and ignores keyboard input."},
+        {"i": "3", "x": "Subtraction requires `KeyDown` rather than `KeyPress` to run."},
+        {"i": "4", "x": "The `KeyPress` handler belongs to `txtresult`, not `txtnum1`."}
       ],
-      "a": "1",
-      "e": "Control-level keyboard events (`KeyPress`, `KeyDown`) are sent to whichever control currently has input focus. Because the handler is wired to `txtresult`, the user must focus `txtresult` before pressing `'a'`, `'s'`, `'m'`, `'d'`, or `'c'`."
+      "a": "4",
+      "e": "Control-level keyboard events (`KeyPress`, `KeyDown`) fire only on the control that currently has input focus. Because the handler is wired to `txtresult`, the user must focus `txtresult` first."
     },
     {
       "id": "arc_sec03_0016",
-      "q": "Why must the result variable `res` (of type `int`) be written as `txtresult.Text = res.ToString();` rather than `txtresult.Text = res;`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "q": "Why must the `int` variable `res` be written as `txtresult.Text = res.ToString();` rather than `txtresult.Text = res;`?",
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Because `res.ToString()` rounds the number to the nearest ten."
-        },
-        {
-          "i": "2",
-          "x": "Because `txtresult.Text` expects a `string`, and C# does not implicitly convert an `int` to a `string`."
-        },
-        {
-          "i": "3",
-          "x": "Because `res` is cleared automatically unless `.ToString()` is called."
-        },
-        {
-          "i": "4",
-          "x": "Because `TextBox.Text` only accepts uppercase characters."
-        }
+        {"i": "1", "x": "`res.ToString()` rounds the integer to the nearest whole ten."},
+        {"i": "2", "x": "`txtresult.Text` requires a `string`, not an `int`."},
+        {"i": "3", "x": "`TextBox.Text` only accepts uppercase characters in Windows Forms."},
+        {"i": "4", "x": "`res` resets to `0` automatically unless `.ToString()` is called."}
       ],
       "a": "2",
-      "e": "Just as reading a `TextBox` requires converting `string → int`, writing an `int` back into `.Text` requires converting `int → string` via `.ToString()`."
+      "e": "Just as reading a `TextBox` requires converting `string → int`, writing an `int` back into `.Text` requires converting `int → string` via `.ToString()` because C# does not implicitly convert `int` to `string`."
     },
     {
       "id": "arc_sec03_0017",
       "q": "You want a `TextBox` to accept <b>only numeric digits</b> (ignoring letters typed by the user). Which `KeyPress` logic correctly blocks non-digit characters?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "```cs\nif (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))\n    e.Handled = true;\n```"
-        },
-        {
-          "i": "2",
-          "x": "```cs\nif (e.KeyCode == Keys.A)\n    this.Close();\n```"
-        },
-        {
-          "i": "3",
-          "x": "```cs\ne.Handled = false;\n```"
-        },
-        {
-          "i": "4",
-          "x": "```cs\nif (char.IsDigit(e.KeyChar))\n    e.Handled = true;\n```"
-        }
+        {"i": "1", "x": "```cs\nif (char.IsDigit(e.KeyChar))\n    e.Handled = true;\n```"},
+        {"i": "2", "x": "```cs\nif (e.KeyCode == Keys.A)\n    this.Close();\n```"},
+        {"i": "3", "x": "```cs\nif (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))\n    e.Handled = true;\n```"},
+        {"i": "4", "x": "```cs\nif (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))\n    e.Handled = false;\n```"}
       ],
-      "a": "1",
+      "a": "3",
       "e": "Setting `e.Handled = true` suppresses a keystroke. Checking `!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar)` blocks letters/symbols while still allowing digits and control keys like <kbd>Backspace</kbd>."
     },
     {
       "id": "arc_sec03_0018",
       "q": "When both `txtresult_KeyDown` and `txtresult_KeyPress` are attached to `txtresult` and the user presses `'a'`, which event fires first?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`KeyPress` fires first, followed by `KeyDown`."
-        },
-        {
-          "i": "2",
-          "x": "Only `KeyPress` fires because `'a'` is an ASCII key."
-        },
-        {
-          "i": "3",
-          "x": "Only `KeyDown` fires because `KeyPress` is disabled whenever `KeyDown` exists."
-        },
-        {
-          "i": "4",
-          "x": "`KeyDown` fires first when the key is pressed down, followed by `KeyPress` for the resulting character `'a'`."
-        }
+        {"i": "1", "x": "`KeyDown` fires first, followed by `KeyPress`."},
+        {"i": "2", "x": "`KeyPress` fires first, followed by `KeyDown`."},
+        {"i": "3", "x": "Only `KeyPress` fires because `'a'` is an ASCII key."},
+        {"i": "4", "x": "Only `KeyDown` fires because it disables `KeyPress`."}
       ],
-      "a": "4",
+      "a": "1",
       "e": "For any character-producing key, Windows Forms raises `KeyDown` first (physical key press), then `KeyPress` (character translation), and finally `KeyUp`."
     },
     {
       "id": "arc_sec03_0019",
       "q": "If `txtresult_KeyDown` checks `e.KeyCode == Keys.Escape` and `txtresult_KeyPress` handles `'a'`, `'s'`, `'m'`, `'d'`, `'c'`, what happens when the user presses <kbd>F5</kbd> inside `txtresult`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`KeyPress` fires with `e.KeyChar == '5'`."
-        },
-        {
-          "i": "2",
-          "x": "The form closes immediately."
-        },
-        {
-          "i": "3",
-          "x": "`KeyDown` runs (condition is `false` so nothing happens), and `KeyPress` does not fire because <kbd>F5</kbd> is not an ASCII character key."
-        },
-        {
-          "i": "4",
-          "x": "An exception is thrown for an unrecognized key."
-        }
+        {"i": "1", "x": "The form closes immediately as if <kbd>Esc</kbd> was pressed."},
+        {"i": "2", "x": "`KeyPress` fires with `e.KeyChar` set to `'5'`."},
+        {"i": "3", "x": "A runtime exception is thrown for an unrecognized key."},
+        {"i": "4", "x": "Only `KeyDown` runs; `KeyPress` does not fire."}
       ],
-      "a": "3",
-      "e": "Function keys like <kbd>F5</kbd> trigger `KeyDown` (where `e.KeyCode == Keys.F5`, not `Keys.Escape`), and do not generate a `KeyPress` event because they produce no character."
+      "a": "4",
+      "e": "Function keys like <kbd>F5</kbd> trigger `KeyDown` (where `e.KeyCode == Keys.F5`, not `Keys.Escape`), and do not generate a `KeyPress` event because they produce no ASCII character."
     },
     {
       "id": "arc_sec03_0020",
       "q": "Which of the following events is shared across almost every Windows Forms control (`Button`, `TextBox`, `Label`, `Form`, etc.)?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Click`"
-        },
-        {
-          "i": "2",
-          "x": "`FormClosing`"
-        },
-        {
-          "i": "3",
-          "x": "`FormClosed`"
-        },
-        {
-          "i": "4",
-          "x": "`Load`"
-        }
+        {"i": "1", "x": "`FormClosing`"},
+        {"i": "2", "x": "`Click`"},
+        {"i": "3", "x": "`FormClosed`"},
+        {"i": "4", "x": "`Load`"}
       ],
-      "a": "1",
+      "a": "2",
       "e": "`Click`, `KeyDown`, and `KeyPress` are common control events, whereas `Load`, `FormClosing`, and `FormClosed` are Form-only events."
     },
     {
       "id": "arc_sec03_0021",
       "q": "What happens in the keyboard calculator if a `break;` statement is accidentally deleted at the end of `case 'a': case 'A':` right before `case 's': case 'S':`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "Only subtraction runs whenever `'a'` is pressed."
-        },
-        {
-          "i": "2",
-          "x": "The compiler automatically inserts `break;` at runtime."
-        },
-        {
-          "i": "3",
-          "x": "The code compiles and silently runs both addition and subtraction."
-        },
-        {
-          "i": "4",
-          "x": "The C# compiler reports a compile-time error because C# forbids implicit fall-through from a non-empty `switch` case."
-        }
+        {"i": "1", "x": "The code compiles and executes both addition and subtraction."},
+        {"i": "2", "x": "Only subtraction executes whenever `'a'` or `'A'` is pressed."},
+        {"i": "3", "x": "A compile-time error occurs because C# forbids non-empty fall-through."},
+        {"i": "4", "x": "The runtime automatically inserts `break;` before `case 's':`."}
       ],
-      "a": "4",
+      "a": "3",
       "e": "Unlike C/C++, C# only allows fall-through between empty stacked labels (`case 'a': case 'A':`). Falling through a non-empty case without `break;` or `return;` is a compile-time error."
     },
     {
       "id": "arc_sec03_0022",
       "q": "A user wants to see a welcome message <b>automatically as soon as `Form1` opens</b>, without clicking any button. Which event should contain `MessageBox.Show(\"Welcome!\");`?",
-      "t": [
-        "1",
-        "Section 3"
-      ],
+      "t": ["1", "Section 3"],
       "c": [
-        {
-          "i": "1",
-          "x": "`Form1_Load`"
-        },
-        {
-          "i": "2",
-          "x": "`Form1_KeyPress`"
-        },
-        {
-          "i": "3",
-          "x": "`Form1_Resize`"
-        },
-        {
-          "i": "4",
-          "x": "`Form1_FormClosed`"
-        }
+        {"i": "1", "x": "`Form1_Load`"},
+        {"i": "2", "x": "`Form1_FormClosed`"},
+        {"i": "3", "x": "`Form1_KeyPress`"},
+        {"i": "4", "x": "`Form1_Resize`"}
       ],
       "a": "1",
       "e": "`Form1_Load` fires automatically when the form initializes and loads—unlike `FormClosed` (on exit), `KeyPress` (requires key input), or `Resize` (fires repeatedly whenever resized)."
