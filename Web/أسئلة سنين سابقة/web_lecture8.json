@@ -1,0 +1,194 @@
+{
+  "qs": [
+    {
+      "id": "web8_0001",
+      "q": "PHP server scripts are surrounded by delimiters, which?",
+      "t": ["2", "3", "Lecture 8", "Final 2020 (M2) Q25", "Final 2024 (B) Q33"],
+      "c": [
+        {"i": "1", "x": "`<?php ... ?>`"},
+        {"i": "2", "x": "`<script> ... </script>`"},
+        {"i": "3", "x": "`<?php> ... </?>`"},
+        {"i": "4", "x": "`<&> ... </&>`"}
+      ],
+      "a": "1",
+      "e": "A PHP script starts with the opening tag `<?php` and ends with the closing tag `?>`. Everything between them is executed on the server, and only the resulting output (plain HTML) is sent to the browser. `<script>...</script>` is used for client-side code such as JavaScript, while the other two delimiters do not exist in PHP."
+    },
+    {
+      "id": "web8_0002",
+      "q": "What does PHP stand for?",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q32"],
+      "c": [
+        {"i": "1", "x": "Personal Hypertext Processor"},
+        {"i": "2", "x": "Private Home Page"},
+        {"i": "3", "x": "PHP: Hypertext Preprocessor"},
+        {"i": "4", "x": "None of these"}
+      ],
+      "a": "3",
+      "e": "PHP is a recursive acronym for \"PHP: Hypertext Preprocessor\". It is a widely-used, open source scripting language whose scripts are executed on the server, and the result is returned to the browser as plain HTML. The other expansions are the old/incorrect names, so option 4 is also wrong since a correct option exists."
+    },
+    {
+      "id": "web8_0003",
+      "q": "PHP can generate __________ page content.",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q36"],
+      "c": [
+        {"i": "1", "x": "static"},
+        {"i": "2", "x": "personal"},
+        {"i": "3", "x": "dynamic"},
+        {"i": "4", "x": "None of these"}
+      ],
+      "a": "3",
+      "e": "One of the main abilities of PHP (listed in the slide \"What Can PHP Do?\") is generating <b>dynamic</b> page content: the HTML sent to the browser can change depending on form data, database content, time, user, etc. Static pages are fixed HTML files that need no server-side processing."
+    },
+    {
+      "id": "web8_0004",
+      "q": "All variables in PHP start with which symbol?",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q35"],
+      "c": [
+        {"i": "1", "x": "?"},
+        {"i": "2", "x": "!"},
+        {"i": "3", "x": "`$`"},
+        {"i": "4", "x": "&"}
+      ],
+      "a": "3",
+      "e": "In PHP a variable starts with the `$` sign followed by the variable name, e.g. `$txt = \"Hello world!\";`. PHP has no command for declaring a variable; it is created the moment a value is first assigned to it."
+    },
+    {
+      "id": "web8_0005",
+      "q": "Which one of these variables has an illegal name?",
+      "t": ["2", "Lecture 8", "Final 2020 (M2) Q27"],
+      "c": [
+        {"i": "1", "x": "`$my-Var`"},
+        {"i": "2", "x": "`$my_Var`"},
+        {"i": "3", "x": "`$myVar`"},
+        {"i": "4", "x": "None of these"}
+      ],
+      "a": "1",
+      "e": [
+        "Rules for PHP variable names: it starts with `$`, then a letter or an underscore, and it cannot start with a number.",
+        "A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9 and _).",
+        "`$my-Var` contains a hyphen (-), which is not allowed, so it is illegal.",
+        "`$my_Var` and `$myVar` follow all the rules, so they are legal."
+      ]
+    },
+    {
+      "id": "web8_0006",
+      "q": "In PHP, all user-defined __________ are NOT case-sensitive.",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q30"],
+      "c": [
+        {"i": "1", "x": "functions"},
+        {"i": "2", "x": "classes"},
+        {"i": "3", "x": "keywords"},
+        {"i": "4", "x": "All of these"}
+      ],
+      "a": "4",
+      "e": "According to the PHP Syntax slide, keywords (if, else, while, echo, ...), classes, functions and user-defined functions are not case-sensitive, so all three options are correct. The exception is <b>variable names</b>, which are case-sensitive (`$age` and `$AGE` are two different variables)."
+    },
+    {
+      "id": "web8_0007",
+      "q": "A variable declared outside a function has a __________ SCOPE and can only be accessed outside a function.",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q37"],
+      "c": [
+        {"i": "1", "x": "global"},
+        {"i": "2", "x": "local"},
+        {"i": "3", "x": "All of these"},
+        {"i": "4", "x": "None of these"}
+      ],
+      "a": "1",
+      "e": "A variable declared outside a function has a GLOBAL SCOPE and (by default) can only be accessed outside functions. A variable declared inside a function has a LOCAL SCOPE and is only accessible within that function. To use a global variable inside a function you need the `global` keyword or the `$GLOBALS` array."
+    },
+    {
+      "id": "web8_0008",
+      "q": "__________ is faster than print.",
+      "t": ["2", "Lecture 8", "Final 2024 (B) Q38"],
+      "c": [
+        {"i": "1", "x": "toggle"},
+        {"i": "2", "x": "echo"},
+        {"i": "3", "x": "fade"},
+        {"i": "4", "x": "slide"}
+      ],
+      "a": "2",
+      "e": "`echo` and `print` are both used to output data to the screen, but `echo` is marginally faster than `print`. Other differences: `echo` has no return value and can take multiple parameters, while `print` returns 1 (so it can be used in expressions) and takes a single argument. `toggle`, `fade` and `slide` are jQuery effects, not PHP output statements."
+    },
+    {
+      "id": "web8_0009",
+      "q": "How do you write \"CSI Faculty\" in PHP?\n\n<i>Note: option 4 was modified from the original exam (it was `print \"CSI Faculty\"`, which is also valid PHP), so that only one answer is correct.</i>",
+      "t": ["2", "3", "Lecture 8", "Final 2020 (M2) Q30", "Final 2024 (B) Q34"],
+      "c": [
+        {"i": "1", "x": "`Document.Write(\"CSI Faculty\");`"},
+        {"i": "2", "x": "`echo \"CSI Faculty\";`"},
+        {"i": "3", "x": "`\"CSI Faculty\";`"},
+        {"i": "4", "x": "`System.out.println(\"CSI Faculty\");`"}
+      ],
+      "a": "2",
+      "e": "The PHP `echo` statement is used to output data to the screen, e.g. `echo \"Hello World!\";`. `Document.Write` is JavaScript, `System.out.println` is Java, and a bare string is just an expression that produces no output."
+    },
+    {
+      "id": "web8_0010",
+      "q": "How do you create an array in PHP?\n\n<i>Note: option 4 was modified from the original exam (it was the short syntax `[...]`, which is valid in modern PHP) so that only one answer is correct.</i>",
+      "t": ["2", "3", "Lecture 8", "Final 2020 (M2) Q31", "Final 2024 (B) Q40"],
+      "c": [
+        {"i": "1", "x": "`$cars = array \"Volvo\", \"BMW\", \"Toyota\";`"},
+        {"i": "2", "x": "`$cars = (\"Volvo\", \"BMW\", \"Toyota\");`"},
+        {"i": "3", "x": "`$cars = array(\"Volvo\", \"BMW\", \"Toyota\");`"},
+        {"i": "4", "x": "`$cars = array[\"Volvo\", \"BMW\", \"Toyota\"];`"}
+      ],
+      "a": "3",
+      "e": "In PHP the `array()` function is used to create an array, and the elements are passed inside parentheses separated by commas: `$cars = array(\"Volvo\", \"BMW\", \"Toyota\");`. The other options have wrong syntax: missing parentheses, no `array` function, or square brackets after `array`."
+    },
+    {
+      "id": "web8_0011",
+      "q": "What is the correct way to add 1 to the `$count` variable?",
+      "t": ["2", "Lecture 8", "Final 2020 (M2) Q44"],
+      "c": [
+        {"i": "1", "x": "`$count =+1`"},
+        {"i": "2", "x": "`$count++;`"},
+        {"i": "3", "x": "`++count>`"},
+        {"i": "4", "x": "`count++;`"}
+      ],
+      "a": "2",
+      "e": "The increment operator `++` adds 1 to a variable, and the variable must keep its `$` sign: `$count++;` (as used in the lecture loops, e.g. `$x++`). `$count =+1` assigns the value +1 (it does not add), `++count>` is invalid syntax, and `count++;` is missing the `$` sign."
+    },
+    {
+      "id": "web8_0012",
+      "q": "In PHP you can use both single quotes ( ' ' ) and double quotes ( \" \" ) for strings.",
+      "t": ["2", "Lecture 8", "Final 2020 (M2) Q18"],
+      "c": [
+        {"i": "1", "x": "Yes"},
+        {"i": "2", "x": "No"}
+      ],
+      "a": "1",
+      "e": "PHP accepts both quote styles for strings: the lecture examples use double quotes (`echo \"I love $txt!\";`) and single quotes (`$GLOBALS['y']`, `$age['Peter']`). The practical difference is that double-quoted strings parse variables inside them, as in `\"I love $txt!\"`."
+    },
+    {
+      "id": "web8_0013",
+      "q": "Which of the following functions is used to sort an associative array in descending order according to the value?\n\n<i>Note: option 2 was corrected from the typo \"arsrot()\" in the original exam.</i>",
+      "t": ["2", "Lecture 8", "Final 2025 (M2) Q17"],
+      "c": [
+        {"i": "1", "x": "`asort()`"},
+        {"i": "2", "x": "`arsort()`"},
+        {"i": "3", "x": "`dsort()`"},
+        {"i": "4", "x": "`rsort()`"}
+      ],
+      "a": "2",
+      "e": [
+        "`arsort()` sorts associative arrays in descending order according to the <b>value</b>.",
+        "`asort()` sorts associative arrays in ascending order by value, so it is wrong.",
+        "`rsort()` sorts (indexed) arrays in descending order, but it does not keep the named keys, so it is not the associative-array/value function.",
+        "`dsort()` does not exist in PHP."
+      ]
+    },
+    {
+      "id": "web8_0014",
+      "q": "Which is the correct syntax of the `define()` function in PHP?",
+      "t": ["2", "Lecture 8", "Final 2025 (M2) Q18"],
+      "c": [
+        {"i": "1", "x": "`define(constant_name)`"},
+        {"i": "2", "x": "`define(constant_name, value, case-insensitive)`"},
+        {"i": "3", "x": "`define(constant_name, value, case-sensitive)`"},
+        {"i": "4", "x": "`define(constant_name = value)`"}
+      ],
+      "a": "2",
+      "e": "A constant is created with the `define()` function, whose syntax in the lecture is `define(name, value, case-insensitive)`, for example `define(\"GREETING\", \"Welcome to CIS.com!\", true);`. The name has no `$` sign, the value cannot change during the script, and constants are automatically global across the entire script."
+    }
+  ]
+}

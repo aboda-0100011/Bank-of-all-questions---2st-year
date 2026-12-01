@@ -1,0 +1,106 @@
+{
+  "qs": [
+    {
+      "id": "web9_0001",
+      "q": "Checks if there are more than zero rows returned",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q11"],
+      "c": [
+        {"i": "1", "x": "`num_rows()`"},
+        {"i": "2", "x": "`affected_rows()`"},
+        {"i": "3", "x": "`changed_rows()`"},
+        {"i": "4", "x": "`new_rows()`"}
+      ],
+      "a": "1",
+      "e": "After running a SELECT query, `num_rows` checks whether more than zero rows were returned, e.g. `if ($result->num_rows > 0) { ... } else { echo \"0 results\"; }`. If rows exist, `fetch_assoc()` is then used in a loop to read them. The other names are not the lecture's way of counting returned rows."
+    },
+    {
+      "id": "web9_0002",
+      "q": "Used to end a connection",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q12"],
+      "c": [
+        {"i": "1", "x": "`close()`"},
+        {"i": "2", "x": "`end()`"},
+        {"i": "3", "x": "`disconnect()`"},
+        {"i": "4", "x": "`terminate()`"}
+      ],
+      "a": "1",
+      "e": "The connection to MySQL is closed automatically when the script ends, but to close it earlier you use `$conn->close();`. `end()`, `disconnect()` and `terminate()` are not mysqli methods."
+    },
+    {
+      "id": "web9_0003",
+      "q": "The attribute that limits the data to positive numbers and zero",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q13"],
+      "c": [
+        {"i": "1", "x": "POSITIVE"},
+        {"i": "2", "x": "NON-NEGATIVE"},
+        {"i": "3", "x": "UNSIGNED"},
+        {"i": "4", "x": "DEFAULT"}
+      ],
+      "a": "3",
+      "e": "In CREATE TABLE, `UNSIGNED` is used for number types and limits the stored data to positive numbers and zero. `DEFAULT value` sets a value used when none is passed, while POSITIVE and NON-NEGATIVE are not MySQL attributes."
+    },
+    {
+      "id": "web9_0004",
+      "q": "Which one returns the id (generated with AUTO_INCREMENT) from the last query?",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q14"],
+      "c": [
+        {"i": "1", "x": "`insert_id`"},
+        {"i": "2", "x": "`retrieve_id`"},
+        {"i": "3", "x": "`last_id`"},
+        {"i": "4", "x": "None of the above"}
+      ],
+      "a": "1",
+      "e": "After an INSERT or UPDATE on a table with an AUTO_INCREMENT field, the id of the last inserted/updated record is obtained with `$conn->insert_id`, e.g. `$last_id = $conn->insert_id;`. `last_id` is only the name of the variable used in the slide example, not a mysqli property."
+    },
+    {
+      "id": "web9_0005",
+      "q": "In a prepared statement, which function assigns the parameters to the SQL query and tells the type of the parameters?",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q15"],
+      "c": [
+        {"i": "1", "x": "`assign_param`"},
+        {"i": "2", "x": "`set_param`"},
+        {"i": "3", "x": "`param`"},
+        {"i": "4", "x": "`bind_param`"}
+      ],
+      "a": "4",
+      "e": [
+        "A prepared statement is first prepared with `?` placeholders, e.g. `$stmt = $conn->prepare(\"INSERT INTO MyGuests (firstname, lastname, email) VALUES (?,?,?)\");`.",
+        "`bind_param()` then binds the variables to the placeholders and tells the database their types: `$stmt->bind_param(\"sss\", $firstname, $lastname, $email);`.",
+        "The type letters are `i` (integer), `d` (double), `s` (string) and `b` (BLOB); one is needed for each parameter, which also reduces the risk of SQL injection.",
+        "Finally `$stmt->execute();` runs the statement, and it can be re-run with new values."
+      ]
+    },
+    {
+      "id": "web9_0006",
+      "q": "Which function puts all the results into an associative array that we can loop through?",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q16"],
+      "c": [
+        {"i": "1", "x": "`put_assoc()`"},
+        {"i": "2", "x": "`set_assoc()`"},
+        {"i": "3", "x": "`assoc()`"},
+        {"i": "4", "x": "`fetch_assoc()`"}
+      ],
+      "a": "4",
+      "e": "`fetch_assoc()` fetches a result row as an associative array, so it is typically used in a loop: `while($row = $result->fetch_assoc()) { echo $row[\"id\"] . $row[\"firstname\"]; }`. Each iteration returns the next row until no rows remain."
+    },
+    {
+      "id": "web9_0007",
+      "q": "Create a table named \"MyGuests\" with four columns: \"id\", \"firstname\", \"lastname\", \"email\", with suitable data types and restrictions. Which script opens a connection with the server, creates the table, checks that it was created successfully, and finally terminates the connection?\n\n<i>Note: this was a written question in the exam (Q.2); it was converted to multiple choice.</i>",
+      "t": ["2", "Lecture 9", "Final 2025 (M2) Q.2"],
+      "c": [
+        {"i": "1", "x": "```php\n$conn = new mysqli($servername, $username, $password, $dbname);\n$sql = \"CREATE TABLE MyGuests (\nid INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,\nfirstname VARCHAR(30) NOT NULL,\nlastname VARCHAR(30) NOT NULL,\nemail VARCHAR(50))\";\nif ($conn->query($sql) === TRUE) {\n  echo \"Table MyGuests created successfully\";\n} else {\n  echo \"Error creating table: \" . $conn->error;\n}\n$conn->close();\n```"},
+        {"i": "2", "x": "```php\n$conn = new mysqli($servername, $username, $password, $dbname);\n$sql = \"CREATE TABLE MyGuests (\nid INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,\nfirstname VARCHAR(30) NOT NULL,\nlastname VARCHAR(30) NOT NULL,\nemail VARCHAR(50))\";\n$conn->query($sql);\n```"},
+        {"i": "3", "x": "```php\n$conn = new mysqli($servername, $username, $password, $dbname);\n$sql = \"CREATE DATABASE MyGuests\";\nif ($conn->query($sql) === TRUE) {\n  echo \"Table MyGuests created successfully\";\n} else {\n  echo \"Error creating table: \" . $conn->error;\n}\n$conn->close();\n```"},
+        {"i": "4", "x": "```php\n$conn = new mysqli($servername, $username, $password, $dbname);\n$conn->close();\n$sql = \"CREATE TABLE MyGuests (\nid INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,\nfirstname VARCHAR(30) NOT NULL,\nlastname VARCHAR(30) NOT NULL,\nemail VARCHAR(50))\";\nif ($conn->query($sql) === TRUE) {\n  echo \"Table MyGuests created successfully\";\n} else {\n  echo \"Error creating table: \" . $conn->error;\n}\n```"}
+      ],
+      "a": "1",
+      "e": [
+        "Open the connection first with `new mysqli(...)`, passing the server name, username, password and database name.",
+        "Write the `CREATE TABLE` statement: `id` is `INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY` (unique, positive, automatically increased), `firstname` and `lastname` are `VARCHAR(30) NOT NULL` (a value is required), and `email` is `VARCHAR(50)`.",
+        "Run it with `$conn->query($sql)` and compare the result with `TRUE` to check whether the table was created successfully, printing a success or error message (`$conn->error`).",
+        "End the script by closing the connection with `$conn->close();`.",
+        "Option 2 never checks the result and never closes the connection; option 3 creates a database instead of a table; option 4 closes the connection before running the query and never closes it at the end properly after use."
+      ]
+    }
+  ]
+}
