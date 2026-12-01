@@ -1,0 +1,484 @@
+{
+  "qs": [
+    {
+      "id": "os_ch08_0001",
+      "q": "______ means that if a thread is executing in its critical section, no other thread can be executing its critical section.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Deadlock"
+        },
+        {
+          "i": "2",
+          "x": "Mutual exclusion"
+        },
+        {
+          "i": "3",
+          "x": "Progress"
+        },
+        {
+          "i": "4",
+          "x": "Bounded waiting"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A solution to the critical-section problem must satisfy three requirements: mutual exclusion, progress and bounded waiting.",
+        "<b>Mutual exclusion</b> means only one thread can be inside its critical section at any time, which is exactly this definition.",
+        "<b>Progress</b> means that if the critical section is free, the choice of the next thread to enter cannot be postponed indefinitely.",
+        "<b>Bounded waiting</b> limits how many times others may enter before a waiting thread's request is granted.",
+        "<b>Deadlock</b> is a problem where threads wait for each other forever, not a requirement."
+      ],
+      "ref": "Final 2020 - Q25"
+    },
+    {
+      "id": "os_ch08_0002",
+      "q": "______ is a segment of code where a thread requests permission to enter its critical section.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A critical section"
+        },
+        {
+          "i": "2",
+          "x": "An entry section"
+        },
+        {
+          "i": "3",
+          "x": "An exit section"
+        },
+        {
+          "i": "4",
+          "x": "A remaining section"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The <b>entry section</b> is where the thread asks for permission to enter its critical section.",
+        "The <b>critical section</b> is where shared data is accessed or updated.",
+        "The <b>exit section</b> follows the critical section.",
+        "The <b>remainder section</b> is the rest of the code."
+      ],
+      "ref": "Final 2020 - Q26"
+    },
+    {
+      "id": "os_ch08_0003",
+      "q": "A mutex lock has ______ variable whose value indicates if the lock is available or not.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "an integer"
+        },
+        {
+          "i": "2",
+          "x": "a semaphore"
+        },
+        {
+          "i": "3",
+          "x": "A boolean"
+        },
+        {
+          "i": "4",
+          "x": "a volatile"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A mutex lock has only two states: available or not available, so a <b>boolean</b> variable (<code>available</code>) is used.",
+        "<code>Acquire()</code> waits while <code>available</code> is false, then sets it to false before the thread enters the critical section.",
+        "<code>Release()</code> sets <code>available</code> back to true after the thread leaves the critical section.",
+        "An integer variable is what a semaphore uses."
+      ],
+      "ref": "Final 2020 - Q27"
+    },
+    {
+      "id": "os_ch08_0004",
+      "q": "A semaphore is ______ variable that is accessed only through two standard atomic operations: Wait() and Signal().\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "an integer"
+        },
+        {
+          "i": "2",
+          "x": "a semaphore"
+        },
+        {
+          "i": "3",
+          "x": "A boolean"
+        },
+        {
+          "i": "4",
+          "x": "a volatile"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A semaphore is an <b>integer</b> variable.",
+        "<code>Wait()</code> is called before entering the critical section and decrements the value, waiting if no permit is available.",
+        "<code>Signal()</code> is called after leaving the critical section and increments the value.",
+        "A boolean variable is what a mutex lock uses."
+      ],
+      "ref": "Final 2020 - Q28"
+    },
+    {
+      "id": "os_ch08_0005",
+      "q": "A ______ occurs when a thread continuously attempts an action that fails.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "deadlock"
+        },
+        {
+          "i": "2",
+          "x": "livelock"
+        },
+        {
+          "i": "3",
+          "x": "mutex lock"
+        },
+        {
+          "i": "4",
+          "x": "block"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "In a <b>livelock</b>, threads stay active and keep repeating an action or changing state, but they make no progress. For example, they repeatedly try to acquire a lock, fail, release and retry.",
+        "In a <b>deadlock</b>, the threads are stuck in the waiting state and do not keep attempting anything.",
+        "A <b>mutex lock</b> is a synchronization tool, and a blocked thread is simply waiting."
+      ],
+      "ref": "Final 2020 - Q32"
+    },
+    {
+      "id": "os_ch08_0006",
+      "q": "A ______ is a directed graph that can be used to precisely describe deadlocks.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "deadlock graph"
+        },
+        {
+          "i": "2",
+          "x": "livelock graph"
+        },
+        {
+          "i": "3",
+          "x": "mutex graph"
+        },
+        {
+          "i": "4",
+          "x": "resource-allocation graph"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The <b>resource-allocation graph</b> is the directed graph used to describe deadlocks precisely.",
+        "An edge from a thread to a resource type is a <b>request</b> edge.",
+        "An edge from a resource type to a thread is an <b>assignment</b> edge.",
+        "If the graph has no cycle, there is no deadlock. If it has a cycle, a deadlock may exist."
+      ],
+      "ref": "Final 2020 - Q33"
+    },
+    {
+      "id": "os_ch08_0007",
+      "q": "______ ensures that at least one of the necessary conditions for a deadlock to occur cannot hold.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Deadlock prevention"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock avoidance"
+        },
+        {
+          "i": "3",
+          "x": "Deadlock detection"
+        },
+        {
+          "i": "4",
+          "x": "Deadlock recovery"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A deadlock needs four conditions: mutual exclusion, hold and wait, no preemption and circular wait.",
+        "<b>Prevention</b> provides methods that make sure at least one of these conditions can never hold.",
+        "<b>Avoidance</b> instead requires advance information about the resources each thread will request and use.",
+        "<b>Detection</b> and <b>recovery</b> let the deadlock happen first, then find it and break it."
+      ],
+      "ref": "Final 2020 - Q34"
+    },
+    {
+      "id": "os_ch08_0008",
+      "q": "______ requires additional knowledge to decide for each request whether the thread should wait.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Deadlock prevention"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock avoidance"
+        },
+        {
+          "i": "3",
+          "x": "Deadlock detection"
+        },
+        {
+          "i": "4",
+          "x": "Deadlock recovery"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "<b>Deadlock avoidance</b> requires the operating system to know in advance which resources a thread will request and use during its lifetime.",
+        "With this knowledge, it decides for each request whether to grant it now or make the thread wait.",
+        "<b>Prevention</b> works by ruling out one of the necessary conditions.",
+        "<b>Detection</b> and <b>recovery</b> act after a deadlock has already occurred."
+      ],
+      "ref": "Final 2020 - Q35"
+    },
+    {
+      "id": "os_ch08_0009",
+      "q": "Test and Set instruction are executed ______.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2022"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "after a particular process"
+        },
+        {
+          "i": "2",
+          "x": "periodically"
+        },
+        {
+          "i": "3",
+          "x": "atomically"
+        },
+        {
+          "i": "4",
+          "x": "none of the mentioned"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "<code>TestAndSet</code> is a hardware instruction that returns the old value of a variable and sets it to true.",
+        "It executes <b>atomically</b>, meaning as one uninterruptible unit.",
+        "This guarantees that two threads cannot both read the lock as false and enter the critical section together.",
+        "It is not tied to a particular process and does not run periodically."
+      ],
+      "ref": "Final 2022 - Q33"
+    },
+    {
+      "id": "os_ch08_0010",
+      "q": "Mutual exclusion can be provided by the ______.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2022"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "mutex locks"
+        },
+        {
+          "i": "2",
+          "x": "counting semaphores"
+        },
+        {
+          "i": "3",
+          "x": "both mutex locks and counting semaphores"
+        },
+        {
+          "i": "4",
+          "x": "none of the mentioned"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A <b>mutex lock</b> can be held by only one thread at a time, so it directly provides mutual exclusion.",
+        "A <b>binary</b> semaphore (value 0 or 1) behaves like a mutex lock and can also provide it.",
+        "A <b>counting</b> semaphore is used to control access to a resource with several instances. When it is initialized to N greater than 1, N threads can enter at once, so it does not guarantee mutual exclusion in general.",
+        "Therefore the best answer is <b>mutex locks</b>."
+      ],
+      "ref": "Final 2022 - Q34"
+    },
+    {
+      "id": "os_ch08_0011",
+      "q": "Consider the methods used by processes P1 and P2 for accessing their critical sections whenever needed, as given below. The initial values of shared Boolean variables S1 and S2 are randomly assigned.\n<b>Method Used by P1:</b>\n```c\nwhile (S1 == S2);\nCritical Section\nS1 = not(S2);\n```\n<b>Method Used by P2:</b>\n```c\nwhile (S1 != S2);\nCritical Section\nS2 = not(S1);\n```\nWhich one of the following statements describes the properties achieved?",
+      "t": [
+        "2",
+        "Final 2023"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Mutual exclusion but not progress"
+        },
+        {
+          "i": "2",
+          "x": "Progress but not mutual exclusion"
+        },
+        {
+          "i": "3",
+          "x": "Neither mutual exclusion nor progress"
+        },
+        {
+          "i": "4",
+          "x": "Both mutual exclusion and progress"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "P1 leaves its waiting loop only when `S1 != S2`.",
+        "P2 leaves its waiting loop only when `S1 == S2`.",
+        "These two conditions are opposites. While one process is inside the critical section, S1 and S2 do not change, so the other process cannot pass its loop. <b>Mutual exclusion is satisfied</b>.",
+        "When P1 exits, it sets `S1 = not(S2)`, so S1 and S2 stay different. P1 can enter again, but P2 stays blocked.",
+        "When P2 exits, it sets `S2 = not(S1)`, which makes them different. Only P1 can enter next.",
+        "So P2 can be blocked while the critical section is free and P1 does not want to enter. <b>Progress is not satisfied</b>."
+      ],
+      "ref": "Final 2023 - Q22"
+    },
+    {
+      "id": "os_ch08_0012",
+      "q": "In Figure 1, The edge from P1 to R1 means:",
+      "t": [
+        "2",
+        "Final 2023"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "P1 is waiting for R1 to be released."
+        },
+        {
+          "i": "2",
+          "x": "R1 is waiting for P1 to use the instance that P1 needs."
+        },
+        {
+          "i": "3",
+          "x": "P1 is holding an instance of R1 to complete its execution."
+        },
+        {
+          "i": "4",
+          "x": "P1 is requesting an instance of R1 to complete its execution."
+        }
+      ],
+      "a": "4",
+      "e": [
+        "In a resource-allocation graph, an edge from a process to a resource type (P → R) is a <b>request edge</b>.",
+        "So P1 → R1 means P1 has requested <b>one instance</b> of R1 and needs it to continue.",
+        "Holding an instance would be drawn in the opposite direction (R1 → P1).",
+        "A resource never waits for a process.",
+        "The edge is defined as a request for an instance, not as waiting for the whole resource type to be released."
+      ],
+      "ref": "Final 2023 - Q25"
+    },
+    {
+      "id": "os_ch08_0013",
+      "q": "In Figure 1, The edge from R3 to P3 means:",
+      "t": [
+        "2",
+        "Final 2023"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "P3 is waiting for R3 to be released."
+        },
+        {
+          "i": "2",
+          "x": "R3 is waiting for P3 to use the instance that P3 needs."
+        },
+        {
+          "i": "3",
+          "x": "P3 is holding an instance of R3 to complete its execution."
+        },
+        {
+          "i": "4",
+          "x": "P3 is requesting an instance of R3 to complete its execution."
+        }
+      ],
+      "a": "3",
+      "e": [
+        "An edge from a resource type to a process (R → P) is an <b>assignment edge</b>.",
+        "So R3 → P3 means an instance of R3 has been allocated to P3, and P3 is <b>holding</b> it.",
+        "A request or waiting relation would be drawn in the opposite direction (P3 → R3).",
+        "A resource never waits for a process."
+      ],
+      "ref": "Final 2023 - Q26"
+    },
+    {
+      "id": "os_ch08_0014",
+      "q": "______ can be used to keep track of the number of times a resource is accessed:",
+      "t": [
+        "2",
+        "Final 2024"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Atomic instruction"
+        },
+        {
+          "i": "2",
+          "x": "Mutex"
+        },
+        {
+          "i": "3",
+          "x": "Counting semaphore"
+        },
+        {
+          "i": "4",
+          "x": "Binary semaphore"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A <b>counting semaphore</b> holds an integer that can range over many values.",
+        "It is initialized to the number of available resource instances.",
+        "Each `wait()` decrements it when a thread takes an instance, and each `signal()` increments it when the instance is returned, so it keeps count of the resource's use.",
+        "A <b>mutex</b> and a <b>binary semaphore</b> have only two states, so they cannot count.",
+        "An <b>atomic instruction</b> only guarantees uninterrupted execution."
+      ],
+      "ref": "Final 2024 - Q15"
+    }
+  ]
+}

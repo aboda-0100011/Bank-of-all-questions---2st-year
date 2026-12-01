@@ -1,0 +1,119 @@
+{
+  "qs": [
+    {
+      "id": "os_ch09_0001",
+      "q": "______ is interrupt that arises upon a reference to a page that is not in main memory.\n<i>(Note: question text edited, blank restored)</i>",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Page Replacement"
+        },
+        {
+          "i": "2",
+          "x": "Page Fault"
+        },
+        {
+          "i": "3",
+          "x": "Swapping"
+        },
+        {
+          "i": "4",
+          "x": "None"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A <b>page fault</b> is the trap to the operating system that occurs when a referenced page is not found in main memory.",
+        "The OS then finds a free frame, brings the page in from disk, sets the valid bit and restarts the instruction.",
+        "<b>Page replacement</b> is only needed if there is no free frame.",
+        "<b>Swapping</b> is the movement of data between memory and disk, not the interrupt itself."
+      ],
+      "ref": "Final 2020 - Q38"
+    },
+    {
+      "id": "os_ch09_0002",
+      "q": "Each page fault must be followed by a page replacement.",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The statement is false.",
+        "After a page fault, the OS first looks for a <b>free frame</b>.",
+        "If a free frame exists, the page is loaded into it directly and nothing is replaced.",
+        "A page replacement algorithm selects a victim frame only when there is <b>no</b> free frame."
+      ],
+      "ref": "Final 2020 - Q43"
+    },
+    {
+      "id": "os_ch09_0003",
+      "q": "Virtual memory allows the logical address space to be larger than the physical address space.",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": "The statement is true. Virtual memory separates user logical memory from physical memory, and only part of a program needs to be in memory to execute. The remaining pages stay on disk, so the logical address space can be much larger than the physical address space.",
+      "ref": "Final 2020 - Q45"
+    },
+    {
+      "id": "os_ch09_0004",
+      "q": "Which of the following page replacement algorithms that produces the best page fault rate?",
+      "t": [
+        "2",
+        "Final 2020"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "FIFO"
+        },
+        {
+          "i": "2",
+          "x": "LRU"
+        },
+        {
+          "i": "3",
+          "x": "Optimal"
+        },
+        {
+          "i": "4",
+          "x": "MFU"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The <b>Optimal</b> algorithm replaces the page that will not be used for the longest time in the <b>future</b>, which gives the lowest possible number of page faults.",
+        "<b>LRU</b> uses past behavior to approximate this. It is generally good, but it cannot do better than Optimal.",
+        "<b>FIFO</b> replaces the oldest loaded page and can even suffer from Belady's anomaly.",
+        "<b>MFU</b> chooses a victim based on past usage, so it also cannot beat Optimal."
+      ],
+      "ref": "Final 2020 - Q46"
+    }
+  ]
+}

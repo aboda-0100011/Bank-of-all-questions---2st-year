@@ -1,0 +1,84 @@
+{
+  "qs": [
+    {
+      "id": "dsa_0001",
+      "q": "What is the advantage of bubble sort over other sorting techniques?",
+      "t": ["2", "Lecture 8", "Exam 2023 (Model A) - Q2-28"],
+      "c": [
+        {"i": "1", "x": "It is faster"},
+        {"i": "2", "x": "Consumes less memory"},
+        {"i": "3", "x": "Detects whether the input is already sorted"},
+        {"i": "4", "x": "All of the above"}
+      ],
+      "a": "4",
+      "e": [
+        "Bubble Sort is in-place: it needs only O(1) extra memory, unlike Merge Sort which needs O(n). This covers the option \"consumes less memory\".",
+        "The pseudocode uses a <b>swapped</b> flag: if a complete pass makes no swaps, the array is already sorted and the algorithm stops. This covers the option \"detects whether the input is already sorted\".",
+        "Because of this early exit, the best case (already sorted input) is only O(n), which is why the exam treats it as \"faster\" in that case.",
+        "So the exam's key is \"All of the above\". Note that on average/worst case Bubble Sort is O(n<sup>2</sup>), so \"faster\" holds only for nearly/already sorted data; the most characteristic advantage is the early-exit detection."
+      ]
+    },
+    {
+      "id": "dsa_0002",
+      "q": "Which sorting algorithm has a time complexity of $O(n \\log n)$ in the worst case?",
+      "t": ["2", "Lecture 8", "Exam Jan 2025 (Model 2) - Q35"],
+      "c": [
+        {"i": "1", "x": "Bubble Sort"},
+        {"i": "2", "x": "Insertion Sort"},
+        {"i": "3", "x": "Merge Sort"},
+        {"i": "4", "x": "Selection Sort"}
+      ],
+      "a": "3",
+      "e": [
+        "From the comparison table: Bubble, Insertion and Selection Sort all have a worst case of O(n<sup>2</sup>).",
+        "Merge Sort always splits the array into two halves and merges them, giving the recurrence $T(n) = 2T(n/2) + bn$.",
+        "Solving it by iterative substitution gives $T(n) = bn + bn \\log n$, which is O(n log n) in the best, average and worst cases.",
+        "Therefore Merge Sort is the only option with an O(n log n) worst case."
+      ]
+    },
+    {
+      "id": "dsa_0003",
+      "q": "Which sorting algorithm is known for swapping <b>adjacent</b> elements if they are in the wrong order?",
+      "t": ["2", "Lecture 8", "Exam 2025/26 Credits (Model 2) - Q10"],
+      "c": [
+        {"i": "1", "x": "Selection Sort"},
+        {"i": "2", "x": "Bubble Sort"},
+        {"i": "3", "x": "Merge Sort"},
+        {"i": "4", "x": "Quick Sort"}
+      ],
+      "a": "2",
+      "e": "Bubble Sort is a simple comparison-based algorithm that repeatedly compares adjacent elements and swaps them if they are in the wrong order. After each pass the largest remaining element \"bubbles\" to the end of the array (e.g. in 5 3 8 4 2, the first pass ends with 8 in its final position). Merge Sort is divide-and-conquer, so it does not work by swapping adjacent elements."
+    },
+    {
+      "id": "dsa_0004",
+      "q": "What is the time complexity of <b>Selection Sort</b> in the worst case?",
+      "t": ["2", "Lecture 8", "Exam 2025/26 Credits (Model 2) - Q16"],
+      "c": [
+        {"i": "1", "x": "$O(n^2)$"},
+        {"i": "2", "x": "$O(n \\log n)$"},
+        {"i": "3", "x": "$O(n)$"},
+        {"i": "4", "x": "$O(1)$"}
+      ],
+      "a": "1",
+      "e": "According to the comparison table in the lecture, Selection Sort is O(n<sup>2</sup>) in the best, average and worst cases (it always scans the remaining elements, even if the array is already sorted). Its extra space is O(1) and it is not stable. O(n log n) belongs to Merge Sort, and O(n) is the best case of Bubble/Insertion Sort."
+    },
+    {
+      "id": "dsa_0005",
+      "q": "Which sorting algorithms have a complexity of $O(n \\log n)$?",
+      "t": ["2", "Lecture 8", "Exam 2025/26 Credits (Model 2) - Q20"],
+      "c": [
+        {"i": "1", "x": "Bubble and Selection"},
+        {"i": "2", "x": "Merge and Quick"},
+        {"i": "3", "x": "Insertion and Bubble"},
+        {"i": "4", "x": "All elementary sorts"}
+      ],
+      "a": "2",
+      "e": [
+        "In the comparison table, Merge Sort is O(n log n) in the best, average and worst cases.",
+        "Quick Sort is O(n log n) in the best and average cases (its worst case is O(n<sup>2</sup>)).",
+        "Bubble, Selection and Insertion Sort are all O(n<sup>2</sup>) on average, so any option containing them is wrong.",
+        "Therefore \"Merge and Quick\" is the correct pair."
+      ]
+    }
+  ]
+}
