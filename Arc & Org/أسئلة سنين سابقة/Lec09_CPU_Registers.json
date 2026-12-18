@@ -1,0 +1,1255 @@
+{
+  "qs": [
+    {
+      "id": "ArcY9_0001",
+      "q": "______ mapping allow a main memory block to be placed anywhere in cache by searching all the cache.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q36",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Set Associative"
+        },
+        {
+          "i": "2",
+          "x": "Direct"
+        },
+        {
+          "i": "3",
+          "x": "Full Associative"
+        },
+        {
+          "i": "4",
+          "x": "Indirect"
+        }
+      ],
+      "a": "3",
+      "e": "In fully associative mapping there is no fixed line or set for a main-memory block: the block may be placed in any cache line, so on an access the tags of all cache lines are searched in parallel. Direct mapping allows only one line, and set-associative mapping restricts the block to the lines of one set, so neither searches the whole cache."
+    },
+    {
+      "id": "ArcY9_0002",
+      "q": "The assumption that the processor is likely to access a piece of data again soon if it has accessed that data recently belongs to the ______",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q37",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "mapping scheme"
+        },
+        {
+          "i": "2",
+          "x": "temporal locality"
+        },
+        {
+          "i": "3",
+          "x": "spatial locality"
+        },
+        {
+          "i": "4",
+          "x": "addressing scheme"
+        }
+      ],
+      "a": "2",
+      "e": "Temporal locality is the tendency to reuse the same data or instruction again in the near future after it has just been accessed; it is why keeping recently used blocks in cache produces hits. Spatial locality instead concerns nearby addresses being accessed soon, not the same item being reused."
+    },
+    {
+      "id": "ArcY9_0003",
+      "q": "The Average memory access time can be improved by ______",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q38; Exam 2023 Model 1 Q2.3",
+        "Cache Memory",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "reducing hit rate."
+        },
+        {
+          "i": "2",
+          "x": "reducing miss rate."
+        },
+        {
+          "i": "3",
+          "x": "increasing miss rate."
+        },
+        {
+          "i": "4",
+          "x": "reducing the memory size"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Average memory access time (AMAT) = hit time + miss rate x miss penalty.",
+        "The miss penalty is large because a miss must go to the slower lower level of memory.",
+        "Therefore lowering the miss rate means fewer accesses pay that penalty, so AMAT decreases (improves).",
+        "Reducing the hit rate or increasing the miss rate would do the opposite, and reducing memory size does not by itself improve AMAT."
+      ]
+    },
+    {
+      "id": "ArcY9_0004",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Data access instructions:</b> 1800\n- <b>Values supplied by cache:</b> 620\n\nThe hit rate of the cache = ______ %.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q39",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1180"
+        },
+        {
+          "i": "2",
+          "x": "34.4"
+        },
+        {
+          "i": "3",
+          "x": "620"
+        },
+        {
+          "i": "4",
+          "x": "65.6"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A hit is an access supplied by the cache, so hits = 620 out of 1800 total accesses.",
+        "Hit rate = 620 / 1800 = 0.3444...",
+        "As a percentage: 0.3444 x 100 = 34.44%, approximately 34.4%."
+      ]
+    },
+    {
+      "id": "ArcY9_0005",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Data access instructions:</b> 1800\n- <b>Values supplied by cache:</b> 620\n\nThe miss rate of the cache = ______ %.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q40",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1180"
+        },
+        {
+          "i": "2",
+          "x": "34.4"
+        },
+        {
+          "i": "3",
+          "x": "620"
+        },
+        {
+          "i": "4",
+          "x": "65.6"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Misses are the accesses not supplied by the cache: 1800 - 620 = 1180.",
+        "Miss rate = 1180 / 1800 = 0.6555...",
+        "As a percentage: 0.6555 x 100 = 65.55%, approximately 65.6%.",
+        "Equivalently, miss rate = 100% - hit rate = 100% - 34.4% = 65.6%."
+      ]
+    },
+    {
+      "id": "ArcY9_0006",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of sets in cache = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q41",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "16"
+        },
+        {
+          "i": "2",
+          "x": "32"
+        },
+        {
+          "i": "3",
+          "x": "64"
+        },
+        {
+          "i": "4",
+          "x": "128"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "In a 2-way set-associative cache each set holds 2 blocks.",
+        "Number of sets = total cache blocks / blocks per set = 128 / 2 = 64 sets."
+      ]
+    },
+    {
+      "id": "ArcY9_0007",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of bits in set index = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q42",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "5"
+        },
+        {
+          "i": "4",
+          "x": "6"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The cache has 128 blocks in 2-way sets, so there are 128 / 2 = 64 sets.",
+        "The set index must distinguish 64 sets: 64 = 2^6.",
+        "Therefore the set index field is 6 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0008",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of bits required to address the main memory = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q43",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "7"
+        },
+        {
+          "i": "2",
+          "x": "8"
+        },
+        {
+          "i": "3",
+          "x": "14"
+        },
+        {
+          "i": "4",
+          "x": "22"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Main memory has 16,384 blocks = 2^14 blocks, so selecting a block needs 14 bits.",
+        "Each block contains 256 eight-bit words = 2^8 words, so selecting a word inside the block needs 8 bits.",
+        "Total address bits = 14 + 8 = 22 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0009",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of bits in Block offset = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q44",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "7"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The block offset selects one word within a block.",
+        "Each block contains 256 words = 2^8 words.",
+        "Therefore the block offset field is 8 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0010",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of bits in tag index = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q45",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "7"
+        },
+        {
+          "i": "3",
+          "x": "8"
+        },
+        {
+          "i": "4",
+          "x": "9"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The main-memory address is 22 bits (14 bits for 16,384 blocks plus 8 offset bits for 256 words per block).",
+        "The address is split as tag | set index | block offset.",
+        "Set index = 6 bits (64 sets) and block offset = 8 bits.",
+        "Tag bits = 22 - 6 - 8 = 8 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0011",
+      "q": "The cache exploits locality schemes to achieve a low hit rate.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q2.3",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": "False. Cache exploits temporal and spatial locality to achieve a high hit rate: because recently or nearby accessed data is likely to be needed again, keeping it in the small fast cache means most accesses hit there instead of going to slower main memory. A low hit rate would defeat the purpose of the cache."
+    },
+    {
+      "id": "ArcY9_0012",
+      "q": "In N-way set associative cache mapping, all sets in cache must be the same size.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q2.7",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": "True. In N-way set-associative mapping every set contains exactly N lines (ways); the set index selects one set and the block may occupy any of its N lines. Uniform set size is what makes the index/tag split of the address work."
+    },
+    {
+      "id": "ArcY9_0013",
+      "q": "......can be assigned to a variety of functions by the programmer. Sometimes their use within the instruction set is orthogonal to the operation.",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q1.22; Exam 2023 Model 1 Q1.7",
+        "CPU Registers",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "General purpose register"
+        },
+        {
+          "i": "2",
+          "x": "Data register"
+        },
+        {
+          "i": "3",
+          "x": "Address register"
+        },
+        {
+          "i": "4",
+          "x": "Condition codes register"
+        }
+      ],
+      "a": "1",
+      "e": "General-purpose registers can be assigned by the programmer to a variety of functions, and in a truly orthogonal instruction set any of them can be used with any operation. Data registers are restricted to holding data, address registers to holding addresses, and condition-code registers hold status flags set by the processor, so none of those is freely assignable."
+    },
+    {
+      "id": "ArcY9_0014",
+      "q": "<b>Given:</b>\n- <b>Mapping:</b> direct mapping\n- <b>Cache size:</b> 4 blocks\n- <b>Block addresses:</b> `8 → 12 → 0 → 3 → 6 → 9 → 5 → 8`\n\nThe number of cache misses is ____\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.5",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "3"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "5"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "ملحوظة: السؤال الأصلي مكنش فيه إجابة صحيحة بين الاختيارات، لأن الحساب الصحيح بيطلع 8 misses والاختيارات كانت 3 و4 و5 و6. تم استبدال الاختيار 6 بـ8 عشان تبقى الإجابة الصحيحة موجودة.",
+        "In direct mapping with 4 cache blocks, block b goes to cache line b mod 4.",
+        "8 -> line 0: empty, miss. Cache: [8, -, -, -].",
+        "12 -> line 0: holds 8, miss, replaces 8. Cache: [12, -, -, -].",
+        "0 -> line 0: holds 12, miss, replaces 12. Cache: [0, -, -, -].",
+        "3 -> line 3: empty, miss. Cache: [0, -, -, 3].",
+        "6 -> line 2: empty, miss. Cache: [0, -, 6, 3].",
+        "9 -> line 1: empty, miss. Cache: [0, 9, 6, 3].",
+        "5 -> line 1: holds 9, miss, replaces 9. Cache: [0, 5, 6, 3].",
+        "8 -> line 0: holds 0, miss, replaces 0. Cache: [8, 5, 6, 3].",
+        "Every one of the 8 requests misses, so the correct answer is 8 misses."
+      ]
+    },
+    {
+      "id": "ArcY9_0015",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 eight-bit words\n- <b>Block requests:</b> `0 → 1 → 4 → 3 → 8 → 8 → 32 → 8 → 7 → 16 → 15 → 5`\n\nThe physical address is represented in ____\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.9; Exam 2023 Model 1 Q2.9",
+        "Cache Mapping",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6 bits"
+        },
+        {
+          "i": "2",
+          "x": "7 bits"
+        },
+        {
+          "i": "3",
+          "x": "9 bits"
+        },
+        {
+          "i": "4",
+          "x": "13 bits"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "ملحوظة: نسخة امتحان 2023 من السؤال ده كانت ناقصة حجم البلوك، فمكنش ممكن حساب عدد بتات العنوان منها لوحدها. تمت إضافة إن البلوك 64 كلمة من نسخة 2022 المطابقة لنفس السؤال، وباقي السؤال كما هو.",
+        "Main memory has 128 blocks = 2^7 blocks, so selecting a block needs 7 bits.",
+        "Each block contains 64 eight-bit words = 2^6 words, so the word offset inside a block needs 6 bits. (The 2023 version of this question omits the 64-word block size; it is taken from the identical 2022 question.)",
+        "Physical address bits = 7 + 6 = 13 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0016",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 eight-bit words\n- <b>Block requests:</b> `0 → 1 → 4 → 3 → 8 → 8 → 32 → 8 → 7 → 16 → 15 → 5`\n\nThe number of bits in tag index = ____\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.10; Exam 2023 Model 1 Q2.10",
+        "Cache Mapping",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5"
+        },
+        {
+          "i": "2",
+          "x": "6"
+        },
+        {
+          "i": "3",
+          "x": "7"
+        },
+        {
+          "i": "4",
+          "x": "13"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "ملحوظة: نسخة امتحان 2023 من السؤال ده كانت ناقصة حجم البلوك، فمكنش ممكن حساب عدد بتات الـtag منها لوحدها. تمت إضافة إن البلوك 64 كلمة من نسخة 2022 المطابقة لنفس السؤال، وباقي السؤال كما هو.",
+        "The cache has 8 blocks in 2-way sets, so there are 8 / 2 = 4 sets and the set index needs 2 bits (4 = 2^2).",
+        "The physical address is 13 bits: 7 bits for 128 main-memory blocks plus 6 offset bits for 64 words per block. (The 2023 version omits the 64-word block size; it is taken from the identical 2022 question.)",
+        "The address is split as tag | set index | block offset.",
+        "Tag bits = 13 - 2 - 6 = 5 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0017",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 eight-bit words\n- <b>Block requests:</b> `0 → 1 → 4 → 3 → 8 → 8 → 32 → 8 → 7 → 16 → 15 → 5`\n\nIf the FIFO replacement policy is applied, the cache miss ratio = ____\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.11",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1/2"
+        },
+        {
+          "i": "2",
+          "x": "5/6"
+        },
+        {
+          "i": "3",
+          "x": "1/4"
+        },
+        {
+          "i": "4",
+          "x": "2/3"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "ملحوظة: السؤال الأصلي مكنش فيه إجابة صحيحة بين الاختيارات، لأن الحساب الصحيح بيطلع 10 misses من 12 طلب يعني miss ratio = 5/6، والاختيارات كانت 1/2 و1/3 و1/4 و2/3. تم استبدال الاختيار 1/3 بـ5/6 عشان تبقى الإجابة الصحيحة موجودة.",
+        "There are 8 blocks in 2-way sets, so 4 sets; block b maps to set b mod 4. FIFO evicts the block that entered the set first, and hits do not change the order.",
+        "0 -> set 0: miss. Set 0: [0].",
+        "1 -> set 1: miss. Set 1: [1].",
+        "4 -> set 0: miss. Set 0: [0, 4].",
+        "3 -> set 3: miss. Set 3: [3].",
+        "8 -> set 0: miss, FIFO evicts 0. Set 0: [4, 8].",
+        "8 -> set 0: hit.",
+        "32 -> set 0: miss, FIFO evicts 4. Set 0: [8, 32].",
+        "8 -> set 0: hit.",
+        "7 -> set 3: miss. Set 3: [3, 7].",
+        "16 -> set 0: miss, FIFO evicts 8. Set 0: [32, 16].",
+        "15 -> set 3: miss, FIFO evicts 3. Set 3: [7, 15].",
+        "5 -> set 1: miss. Set 1: [1, 5].",
+        "Only the two repeated requests for block 8 hit, so misses = 10 out of 12 requests.",
+        "Miss ratio = 10/12 = 5/6."
+      ]
+    },
+    {
+      "id": "ArcY9_0018",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 eight-bit words\n- <b>Block requests:</b> `0 → 1 → 4 → 3 → 8 → 8 → 32 → 8 → 7 → 16 → 15 → 5`\n\nIf the LRU replacement policy is applied at the last the set 0 contains blocks________",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.12",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "16, 32"
+        },
+        {
+          "i": "2",
+          "x": "8, 32"
+        },
+        {
+          "i": "3",
+          "x": "15, 5"
+        },
+        {
+          "i": "4",
+          "x": "8, 16"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "There are 4 sets; blocks mapping to set 0 are those divisible by 4: from the sequence, 0, 4, 8, 8, 32, 8, 16.",
+        "0: miss. Set 0 (LRU to MRU): [0].",
+        "4: miss. Set 0: [0, 4].",
+        "8: miss, evicts LRU block 0. Set 0: [4, 8].",
+        "8: hit, becomes most recently used. Set 0: [4, 8].",
+        "32: miss, evicts LRU block 4. Set 0: [8, 32].",
+        "8: hit, becomes most recently used. Set 0: [32, 8]. This hit is what saves block 8.",
+        "16: miss, evicts LRU block 32. Set 0: [8, 16].",
+        "So at the end set 0 contains blocks 8 and 16."
+      ]
+    },
+    {
+      "id": "ArcY9_0019",
+      "q": ".......used by the control unit to control the operation of the processor and by privileged, operating system programs to control the execution of programs.",
+      "t": [
+        "2",
+        "Exam 2022 Oral Q1.3; Exam 2023 Model 1 Q1.14",
+        "CPU Registers",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "User-visible registers"
+        },
+        {
+          "i": "2",
+          "x": "Control and status registers"
+        },
+        {
+          "i": "3",
+          "x": "Data registers"
+        },
+        {
+          "i": "4",
+          "x": "Address registers"
+        }
+      ],
+      "a": "2",
+      "e": "Control and status registers are used by the control unit to control the operation of the processor and by privileged operating-system programs to control the execution of programs; examples include the program counter, instruction register, and program status word. User-visible, data, and address registers are for the programmer's operands and addresses, not for controlling the processor."
+    },
+    {
+      "id": "ArcY9_0020",
+      "q": "The temporal aspect of the locality of reference assumes that________",
+      "t": [
+        "2",
+        "Exam 2022 Oral Q1.5",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The recently executed instruction won't be executed soon"
+        },
+        {
+          "i": "2",
+          "x": "The recently executed instruction is temporarily not referenced"
+        },
+        {
+          "i": "3",
+          "x": "The recently executed instruction will be executed soon again"
+        }
+      ],
+      "a": "3",
+      "e": "Temporal locality assumes that an instruction or data item that was referenced recently is likely to be referenced again soon, for example inside a loop. That is why recently used blocks are kept in cache. The other choices state the opposite of the assumption."
+    },
+    {
+      "id": "ArcY9_0021",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Miss rate:</b> 7%\n- <b>Data access instructions:</b> 4000\n\nWhat is the number of data values supplied to the processor by main memory?",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.5; Exam 2024 Model 2 Q33",
+        "Cache Memory",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "280"
+        },
+        {
+          "i": "2",
+          "x": "3720"
+        },
+        {
+          "i": "3",
+          "x": "2800"
+        },
+        {
+          "i": "4",
+          "x": "1200"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Values supplied by main memory are exactly the cache misses.",
+        "Miss rate = 7% of 4000 accesses.",
+        "Misses = 0.07 x 4000 = 280.",
+        "So 280 data values are supplied by main memory (the other 3720 are cache hits)."
+      ]
+    },
+    {
+      "id": "ArcY9_0022",
+      "q": "<b>Given:</b>\n- <b>Mapping:</b> direct mapping\n- <b>Cache size:</b> 8 blocks\n- <b>Block addresses:</b> `8 → 12 → 0 → 3 → 6 → 9 → 5 → 8`\n\nHow many victim blocks do we need to replace?",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.6",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "In direct mapping with 8 cache blocks, block b goes to cache line b mod 8. A victim replacement happens only when a miss evicts a block already occupying the line.",
+        "8 -> line 0: empty, miss, no victim. Cache line 0 = 8.",
+        "12 -> line 4: empty, miss, no victim. Line 4 = 12.",
+        "0 -> line 0: holds 8, miss, victim 8 replaced. Line 0 = 0. (1 victim)",
+        "3 -> line 3: empty, miss, no victim. Line 3 = 3.",
+        "6 -> line 6: empty, miss, no victim. Line 6 = 6.",
+        "9 -> line 1: empty, miss, no victim. Line 1 = 9.",
+        "5 -> line 5: empty, miss, no victim. Line 5 = 5.",
+        "8 -> line 0: holds 0, miss, victim 0 replaced. Line 0 = 8. (2 victims)",
+        "All 8 requests miss, but only 2 of them replace an existing victim block."
+      ]
+    },
+    {
+      "id": "ArcY9_0023",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 words\n- <b>Block requests:</b> `0 → 5 → 3 → 9 → 7 → 0 → 16 → 55`\n\nIf the FIFO replacement policy is applied, How many cache misses? (Assuming that initially the cache is empty).",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.7",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "8"
+        },
+        {
+          "i": "3",
+          "x": "1"
+        },
+        {
+          "i": "4",
+          "x": "7"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "There are 8 blocks in 2-way sets, so 4 sets; block b maps to set b mod 4. The cache starts empty and FIFO evicts the block that entered the set first.",
+        "0 -> set 0: miss. Set 0: [0].",
+        "5 -> set 1: miss. Set 1: [5].",
+        "3 -> set 3: miss. Set 3: [3].",
+        "9 -> set 1: miss. Set 1: [5, 9].",
+        "7 -> set 3: miss. Set 3: [3, 7].",
+        "0 -> set 0: hit (the only hit).",
+        "16 -> set 0: miss. Set 0: [0, 16].",
+        "55 -> set 3: miss, FIFO evicts 3 (entered first). Set 3: [7, 55].",
+        "Misses = 7 out of 8 requests."
+      ]
+    },
+    {
+      "id": "ArcY9_0024",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 words\n- <b>Block requests:</b> `0 → 5 → 3 → 9 → 7 → 0 → 16 → 55`\n\nWhat memory blocks will be present in the cache after if LRU cache replacement policy is applied. (Assuming, initially the cache is empty).",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.8",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "0,3,5,7,16,55"
+        },
+        {
+          "i": "2",
+          "x": "0,3,5,7,9,16,55"
+        },
+        {
+          "i": "3",
+          "x": "0,5,7,9,16,55"
+        },
+        {
+          "i": "4",
+          "x": "3,5,7,9,16,55"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "There are 4 sets; block b maps to set b mod 4, and LRU evicts the least recently used block of the set.",
+        "0 -> set 0: miss. Set 0: [0].",
+        "5 -> set 1: miss. Set 1: [5].",
+        "3 -> set 3: miss. Set 3: [3].",
+        "9 -> set 1: miss. Set 1: [5, 9].",
+        "7 -> set 3: miss. Set 3: [3, 7].",
+        "0 -> set 0: hit.",
+        "16 -> set 0: miss. Set 0: [0, 16].",
+        "55 -> set 3: miss, evicts LRU block 3. Set 3: [7, 55].",
+        "Final cache contents: set 0 = {0, 16}, set 1 = {5, 9}, set 3 = {7, 55}, i.e. blocks 0, 5, 7, 9, 16, 55. Block 3 was evicted, so any choice containing 3 is wrong."
+      ]
+    },
+    {
+      "id": "ArcY9_0025",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 words\n- <b>Block requests:</b> `0 → 5 → 3 → 9 → 7 → 0 → 16 → 55`\n\nThe number of sets in cache = —",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.11",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "2"
+        },
+        {
+          "i": "3",
+          "x": "3"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "In a 2-way set-associative cache each set holds 2 blocks.",
+        "Number of sets = total cache blocks / blocks per set = 8 / 2 = 4 sets."
+      ]
+    },
+    {
+      "id": "ArcY9_0026",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 words\n- <b>Block requests:</b> `0 → 5 → 3 → 9 → 7 → 0 → 16 → 55`\n\nThe number of bits in Block offset = —\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.12",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "ملحوظة: السؤال الأصلي في امتحان 2023 كان ناقص حجم البلوك، فمكنش ممكن حساب عدد بتات الـblock offset منه لوحده. تمت إضافة إن البلوك 64 كلمة، وهو الحجم الضمني في مجموعة الأسئلة دي، وباقي السؤال كما هو.",
+        "The block offset selects one word within a block.",
+        "Each block contains 64 words = 2^6 words (the block size is implied by this grouped question; the 2023 statement omits the number).",
+        "Therefore the block offset field is 6 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0027",
+      "q": "Which cache replacement algorithm, refers to replace that block in the set that has experienced the fewest references?",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q28",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "LRU"
+        },
+        {
+          "i": "2",
+          "x": "FIFO"
+        },
+        {
+          "i": "3",
+          "x": "LFU"
+        },
+        {
+          "i": "4",
+          "x": "RR"
+        }
+      ],
+      "a": "3",
+      "e": "LFU (Least Frequently Used) replaces the block in the set that has experienced the fewest references, counting how often each block has been accessed. LRU instead uses recency of the last reference, FIFO uses arrival order, and RR (random replacement) chooses a victim at random."
+    },
+    {
+      "id": "ArcY9_0028",
+      "q": "Memory is updated once the cache line is modified, this refers to policy ______",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q29",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "write through"
+        },
+        {
+          "i": "2",
+          "x": "write back"
+        },
+        {
+          "i": "3",
+          "x": "write on allocate"
+        },
+        {
+          "i": "4",
+          "x": "write around"
+        }
+      ],
+      "a": "1",
+      "e": "In the write-through policy, main memory is updated immediately every time the cache line is modified, so cache and memory always agree. In write-back, memory is updated only when the modified line is evicted; write-allocate and write-around describe what happens on a write miss, not when memory is updated."
+    },
+    {
+      "id": "ArcY9_0029",
+      "q": "In LRU algorithm, USE bit can be utilized in ______-way set associative cache.",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q30",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "8"
+        },
+        {
+          "i": "4",
+          "x": "16"
+        }
+      ],
+      "a": "1",
+      "e": "A single USE bit per line can record which of two lines was used most recently, so this simple LRU approximation works for a 2-way set-associative cache: on a hit the USE bit of the accessed line is set and the other is cleared, and the line with USE = 0 is the LRU victim. With more ways one bit per line cannot rank all lines by recency."
+    },
+    {
+      "id": "ArcY9_0030",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 4-way set associative, 16 blocks, initially empty\n- <b>Main memory:</b> 256 blocks\n- <b>Block size:</b> 64 words\n- <b>Word length:</b> 32 bits\n- <b>Block requests:</b> `0 → 19 → 1 → 4 → 3 → 8 → 21 → 39 → 40 → 5 → 63 → 8 → 48 → 32 → 37 → 44 → 7`\n\nThe number of bits in Word field = ______.",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q36",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The word field (block offset) selects one word within a block.",
+        "Each block contains 64 words = 2^6 words.",
+        "Therefore the word field is 6 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0031",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 4-way set associative, 16 blocks, initially empty\n- <b>Main memory:</b> 256 blocks\n- <b>Block size:</b> 64 words\n- <b>Word length:</b> 32 bits\n- <b>Block requests:</b> `0 → 19 → 1 → 4 → 3 → 8 → 21 → 39 → 40 → 5 → 63 → 8 → 48 → 32 → 37 → 44 → 7`\n\nThe number of bits in Tag field = ______.",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q37",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5"
+        },
+        {
+          "i": "2",
+          "x": "6"
+        },
+        {
+          "i": "3",
+          "x": "7"
+        },
+        {
+          "i": "4",
+          "x": "13"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Main memory has 256 blocks = 2^8 blocks and each block has 64 = 2^6 words, so the address is 8 + 6 = 14 bits.",
+        "The cache has 16 blocks in 4-way sets, so there are 16 / 4 = 4 sets and the set index needs 2 bits.",
+        "The word field needs 6 bits (64 words per block).",
+        "Tag bits = 14 - 2 - 6 = 6 bits."
+      ]
+    },
+    {
+      "id": "ArcY9_0032",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 4-way set associative, 16 blocks, initially empty\n- <b>Main memory:</b> 256 blocks\n- <b>Block size:</b> 64 words\n- <b>Word length:</b> 32 bits\n- <b>Block requests:</b> `0 → 19 → 1 → 4 → 3 → 8 → 21 → 39 → 40 → 5 → 63 → 8 → 48 → 32 → 37 → 44 → 7`\n\nWhich one of the following memory block will NOT be in cache if LRU replacement policy is used?",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q38",
+        "Replacement Policies"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "3"
+        },
+        {
+          "i": "2",
+          "x": "8"
+        },
+        {
+          "i": "3",
+          "x": "5"
+        },
+        {
+          "i": "4",
+          "x": "40"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "There are 16 blocks in 4-way sets, so 4 sets; block b maps to set b mod 4. Only set 0 matters for blocks 8 and 40, and LRU evicts the least recently used block of the set.",
+        "Set 0 requests in order: 0, 4, 8, 40, 8, 48, 32, 44.",
+        "0, 4, 8, 40 fill set 0 (LRU to MRU): [0, 4, 8, 40].",
+        "8 hits and becomes most recently used: [0, 4, 40, 8].",
+        "48 misses and evicts LRU block 0: [4, 40, 8, 48].",
+        "32 misses and evicts LRU block 4: [40, 8, 48, 32].",
+        "44 misses and evicts LRU block 40: [8, 48, 32, 44].",
+        "So block 40 is no longer in the cache, while 8 remains in set 0, 5 remains in set 1 (1, 21, 5, 37 never overflow it), and 3 remains in set 3 (19, 3, 39, 63, then 7 evicts 19)."
+      ]
+    },
+    {
+      "id": "ArcY9_0033",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 4-way set associative, 16 blocks, initially empty\n- <b>Main memory:</b> 256 blocks\n- <b>Block size:</b> 64 words\n- <b>Word length:</b> 32 bits\n- <b>Block requests:</b> `0 → 19 → 1 → 4 → 3 → 8 → 21 → 39 → 40 → 5 → 63 → 8 → 48 → 32 → 37 → 44 → 7`\n\nThe main memory size in byte is ______",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q39",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2<sup>6</sup>"
+        },
+        {
+          "i": "2",
+          "x": "2<sup>8</sup>"
+        },
+        {
+          "i": "3",
+          "x": "2<sup>14</sup>"
+        },
+        {
+          "i": "4",
+          "x": "2<sup>16</sup>"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Main memory has 256 blocks = 2^8 blocks.",
+        "Each block contains 64 words = 2^6 words.",
+        "Each word is 32 bits = 4 bytes = 2^2 bytes.",
+        "Main memory size = 2^8 x 2^6 x 2^2 = 2^16 bytes."
+      ]
+    },
+    {
+      "id": "ArcY9_0034",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 4-way set associative, 16 blocks, initially empty\n- <b>Main memory:</b> 256 blocks\n- <b>Block size:</b> 64 words\n- <b>Word length:</b> 32 bits\n- <b>Block requests:</b> `0 → 19 → 1 → 4 → 3 → 8 → 21 → 39 → 40 → 5 → 63 → 8 → 48 → 32 → 37 → 44 → 7`\n\nThe hit ratio is ______",
+      "t": [
+        "2",
+        "Exam 2024 Model 2 Q40",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1/16"
+        },
+        {
+          "i": "2",
+          "x": "1/17"
+        },
+        {
+          "i": "3",
+          "x": "2/16"
+        },
+        {
+          "i": "4",
+          "x": "2/17"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "There are 17 block requests in total.",
+        "The cache starts empty, so the first request for each block misses; scanning the sequence 0, 19, 1, 4, 3, 8, 21, 39, 40, 5, 63, 8, 48, 32, 37, 44, 7, the only repeated block is 8.",
+        "Block 8 is still in set 0 when it is requested again (set 0 then holds 0, 4, 8, 40), so that second request is the single hit.",
+        "Hit ratio = 1 hit / 17 requests = 1/17."
+      ]
+    },
+    {
+      "id": "ArcY9_0035",
+      "q": "Microprocessors with small internal caches often employ ............",
+      "t": [
+        "2",
+        "Exam 2026 Q15",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Fully Associative"
+        },
+        {
+          "i": "2",
+          "x": "Set Associative"
+        },
+        {
+          "i": "3",
+          "x": "Direct Mapped"
+        },
+        {
+          "i": "4",
+          "x": "None of the above"
+        }
+      ],
+      "a": "1",
+      "e": "Fully associative mapping needs a tag comparator for every cache line, which is expensive for large caches but practical when the cache is small, as in the small internal caches of microprocessors. It also gives the best hit rate for a given size because a block can go in any line, so small internal caches often employ fully associative mapping."
+    },
+    {
+      "id": "ArcY9_0036",
+      "q": "<b>Direct-mapped cache</b>\n```text\nMemory blocks:   0   1   2   3   4   5   6   7\n                 8   9  10  11  12  13  14  15\n\nCache blocks:    0   1   2   3\n```\nTo which cache block will the data from memory address 7 be mapped?",
+      "t": [
+        "2",
+        "Exam 2026 Q20",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "0"
+        },
+        {
+          "i": "2",
+          "x": "1"
+        },
+        {
+          "i": "3",
+          "x": "2"
+        },
+        {
+          "i": "4",
+          "x": "3"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The graph shows 16 memory blocks (0-15) and 4 cache blocks (0-3) with direct mapping.",
+        "In direct mapping, memory block b maps to cache block b mod (number of cache blocks) = b mod 4.",
+        "For address 7: 7 mod 4 = 3.",
+        "So the data from memory address 7 is mapped to cache block 3."
+      ]
+    },
+    {
+      "id": "ArcY9_0037",
+      "q": "In ................tag with the index, completes the identification of the block.",
+      "t": [
+        "2",
+        "Exam 2026 Q29",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Fully Associative"
+        },
+        {
+          "i": "2",
+          "x": "Set Associative"
+        },
+        {
+          "i": "3",
+          "x": "Direct Mapped"
+        },
+        {
+          "i": "4",
+          "x": "None of the above"
+        }
+      ],
+      "a": "2",
+      "e": "In set-associative mapping the address is split into tag, set index, and block offset: the index selects the set and the tag, compared against the tags of the lines in that set, completes the identification of the block. In fully associative mapping there is no index at all, only a tag, so the phrase 'tag with the index' points to set-associative mapping."
+    },
+    {
+      "id": "ArcY9_0038",
+      "q": "What is the primary purpose of a cache memory?",
+      "t": [
+        "2",
+        "Exam 2026 Q31",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Store large amounts of data"
+        },
+        {
+          "i": "2",
+          "x": "Store frequently accessed data to speed up processing"
+        },
+        {
+          "i": "3",
+          "x": "Store programs"
+        },
+        {
+          "i": "4",
+          "x": "Store permanent data"
+        }
+      ],
+      "a": "2",
+      "e": "Cache memory is a small, fast memory between the processor and main memory whose primary purpose is to store frequently (and recently) accessed data close to the processor, so most accesses are served quickly and processing speeds up. It is far too small for large amounts of data or permanent storage, and storing programs is the role of main/secondary memory."
+    }
+  ]
+}
