@@ -1,0 +1,457 @@
+{
+  "qs": [
+    {
+      "id": "Lec09_Q001",
+      "q": "______ mapping allow a main memory block to be placed anywhere in cache by searching all the cache.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q36",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Set Associative"
+        },
+        {
+          "i": "2",
+          "x": "Direct"
+        },
+        {
+          "i": "3",
+          "x": "Full Associative"
+        },
+        {
+          "i": "4",
+          "x": "Indirect"
+        }
+      ],
+      "a": "3",
+      "e": "In fully associative mapping there is no fixed line or set for a main-memory block: the block may be placed in any cache line, so on an access the tags of all cache lines are searched in parallel. Direct mapping allows only one line, and set-associative mapping restricts the block to the lines of one set, so neither searches the whole cache."
+    },
+    {
+      "id": "Lec09_Q002",
+      "q": "The Average memory access time can be improved by ______",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q38; Exam 2023 Model 1 Q2.3",
+        "Cache Memory",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "reducing hit rate."
+        },
+        {
+          "i": "2",
+          "x": "reducing miss rate."
+        },
+        {
+          "i": "3",
+          "x": "increasing miss rate."
+        },
+        {
+          "i": "4",
+          "x": "reducing the memory size"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Average memory access time (AMAT) = hit time + miss rate x miss penalty.",
+        "The miss penalty is large because a miss must go to the slower lower level of memory.",
+        "Therefore lowering the miss rate means fewer accesses pay that penalty, so AMAT decreases (improves).",
+        "Reducing the hit rate or increasing the miss rate would do the opposite, and reducing memory size does not by itself improve AMAT."
+      ]
+    },
+    {
+      "id": "Lec09_Q003",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Data access instructions:</b> 1800\n- <b>Values supplied by cache:</b> 620\n\nThe hit rate of the cache = ______ %.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q39",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1180"
+        },
+        {
+          "i": "2",
+          "x": "34.4"
+        },
+        {
+          "i": "3",
+          "x": "620"
+        },
+        {
+          "i": "4",
+          "x": "65.6"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A hit is an access supplied by the cache, so hits = 620 out of 1800 total accesses.",
+        "Hit rate = 620 / 1800 = 0.3444...",
+        "As a percentage: 0.3444 x 100 = 34.44%, approximately 34.4%."
+      ]
+    },
+    {
+      "id": "Lec09_Q004",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Data access instructions:</b> 1800\n- <b>Values supplied by cache:</b> 620\n\nThe miss rate of the cache = ______ %.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q40",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1180"
+        },
+        {
+          "i": "2",
+          "x": "34.4"
+        },
+        {
+          "i": "3",
+          "x": "620"
+        },
+        {
+          "i": "4",
+          "x": "65.6"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Misses are the accesses not supplied by the cache: 1800 - 620 = 1180.",
+        "Miss rate = 1180 / 1800 = 0.6555...",
+        "As a percentage: 0.6555 x 100 = 65.55%, approximately 65.6%.",
+        "Equivalently, miss rate = 100% - hit rate = 100% - 34.4% = 65.6%."
+      ]
+    },
+    {
+      "id": "Lec09_Q005",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 128 blocks\n- <b>Main memory:</b> 16,384 blocks\n- <b>Block size:</b> 256 eight-bit words\n\nThe number of sets in cache = ______ .",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q41",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "16"
+        },
+        {
+          "i": "2",
+          "x": "32"
+        },
+        {
+          "i": "3",
+          "x": "64"
+        },
+        {
+          "i": "4",
+          "x": "128"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "In a 2-way set-associative cache each set holds 2 blocks.",
+        "Number of sets = total cache blocks / blocks per set = 128 / 2 = 64 sets."
+      ]
+    },
+    {
+      "id": "Lec09_Q006",
+      "q": "In N-way set associative cache mapping, all sets in cache must be the same size.",
+      "t": [
+        "2",
+        "Exam 2020 Model B Q2.7",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": "True. In N-way set-associative mapping every set contains exactly N lines (ways); the set index selects one set and the block may occupy any of its N lines. Uniform set size is what makes the index/tag split of the address work."
+    },
+    {
+      "id": "Lec09_Q007",
+      "q": "<b>Given:</b>\n- <b>Mapping:</b> direct mapping\n- <b>Cache size:</b> 4 blocks\n- <b>Block addresses:</b> `8 → 12 → 0 → 3 → 6 → 9 → 5 → 8`\n\nThe number of cache misses is ____\n[Note: A small change was made to this question. Please read the explanation.]",
+      "t": [
+        "2",
+        "Exam 2022 Model 2 Q2.5",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "3"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "5"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "ملحوظة: السؤال الأصلي مكنش فيه إجابة صحيحة بين الاختيارات، لأن الحساب الصحيح بيطلع 8 misses والاختيارات كانت 3 و4 و5 و6. تم استبدال الاختيار 6 بـ8 عشان تبقى الإجابة الصحيحة موجودة.",
+        "In direct mapping with 4 cache blocks, block b goes to cache line b mod 4.",
+        "8 -> line 0: empty, miss. Cache: [8, -, -, -].",
+        "12 -> line 0: holds 8, miss, replaces 8. Cache: [12, -, -, -].",
+        "0 -> line 0: holds 12, miss, replaces 12. Cache: [0, -, -, -].",
+        "3 -> line 3: empty, miss. Cache: [0, -, -, 3].",
+        "6 -> line 2: empty, miss. Cache: [0, -, 6, 3].",
+        "9 -> line 1: empty, miss. Cache: [0, 9, 6, 3].",
+        "5 -> line 1: holds 9, miss, replaces 9. Cache: [0, 5, 6, 3].",
+        "8 -> line 0: holds 0, miss, replaces 0. Cache: [8, 5, 6, 3].",
+        "Every one of the 8 requests misses, so the correct answer is 8 misses."
+      ]
+    },
+    {
+      "id": "Lec09_Q008",
+      "q": "<b>Given:</b>\n- <b>Memory organization:</b> two levels\n- <b>Miss rate:</b> 7%\n- <b>Data access instructions:</b> 4000\n\nWhat is the number of data values supplied to the processor by main memory?",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.5; Exam 2024 Model 2 Q33",
+        "Cache Memory",
+        "3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "280"
+        },
+        {
+          "i": "2",
+          "x": "3720"
+        },
+        {
+          "i": "3",
+          "x": "2800"
+        },
+        {
+          "i": "4",
+          "x": "1200"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Values supplied by main memory are exactly the cache misses.",
+        "Miss rate = 7% of 4000 accesses.",
+        "Misses = 0.07 x 4000 = 280.",
+        "So 280 data values are supplied by main memory (the other 3720 are cache hits)."
+      ]
+    },
+    {
+      "id": "Lec09_Q009",
+      "q": "<b>Given:</b>\n- <b>Mapping:</b> direct mapping\n- <b>Cache size:</b> 8 blocks\n- <b>Block addresses:</b> `8 → 12 → 0 → 3 → 6 → 9 → 5 → 8`\n\nHow many victim blocks do we need to replace?",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.6",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "In direct mapping with 8 cache blocks, block b goes to cache line b mod 8. A victim replacement happens only when a miss evicts a block already occupying the line.",
+        "8 -> line 0: empty, miss, no victim. Cache line 0 = 8.",
+        "12 -> line 4: empty, miss, no victim. Line 4 = 12.",
+        "0 -> line 0: holds 8, miss, victim 8 replaced. Line 0 = 0. (1 victim)",
+        "3 -> line 3: empty, miss, no victim. Line 3 = 3.",
+        "6 -> line 6: empty, miss, no victim. Line 6 = 6.",
+        "9 -> line 1: empty, miss, no victim. Line 1 = 9.",
+        "5 -> line 5: empty, miss, no victim. Line 5 = 5.",
+        "8 -> line 0: holds 0, miss, victim 0 replaced. Line 0 = 8. (2 victims)",
+        "All 8 requests miss, but only 2 of them replace an existing victim block."
+      ]
+    },
+    {
+      "id": "Lec09_Q010",
+      "q": "<b>Given:</b>\n- <b>Cache:</b> 2-way set associative, 8 blocks\n- <b>Main memory:</b> 128 blocks\n- <b>Block size:</b> 64 words\n- <b>Block requests:</b> `0 → 5 → 3 → 9 → 7 → 0 → 16 → 55`\n\nThe number of sets in cache = —",
+      "t": [
+        "2",
+        "Exam 2023 Model 1 Q2.11",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "2"
+        },
+        {
+          "i": "3",
+          "x": "3"
+        },
+        {
+          "i": "4",
+          "x": "8"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "In a 2-way set-associative cache each set holds 2 blocks.",
+        "Number of sets = total cache blocks / blocks per set = 8 / 2 = 4 sets."
+      ]
+    },
+    {
+      "id": "Lec09_Q011",
+      "q": "Microprocessors with small internal caches often employ ............",
+      "t": [
+        "2",
+        "Exam 2026 Q15",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Fully Associative"
+        },
+        {
+          "i": "2",
+          "x": "Set Associative"
+        },
+        {
+          "i": "3",
+          "x": "Direct Mapped"
+        },
+        {
+          "i": "4",
+          "x": "None of the above"
+        }
+      ],
+      "a": "1",
+      "e": "Fully associative mapping needs a tag comparator for every cache line, which is expensive for large caches but practical when the cache is small, as in the small internal caches of microprocessors. It also gives the best hit rate for a given size because a block can go in any line, so small internal caches often employ fully associative mapping."
+    },
+    {
+      "id": "Lec09_Q012",
+      "q": "<b>Direct-mapped cache</b>\n```text\nMemory blocks:   0   1   2   3   4   5   6   7\n                 8   9  10  11  12  13  14  15\n\nCache blocks:    0   1   2   3\n```\nTo which cache block will the data from memory address 7 be mapped?",
+      "t": [
+        "2",
+        "Exam 2026 Q20",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "0"
+        },
+        {
+          "i": "2",
+          "x": "1"
+        },
+        {
+          "i": "3",
+          "x": "2"
+        },
+        {
+          "i": "4",
+          "x": "3"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The graph shows 16 memory blocks (0-15) and 4 cache blocks (0-3) with direct mapping.",
+        "In direct mapping, memory block b maps to cache block b mod (number of cache blocks) = b mod 4.",
+        "For address 7: 7 mod 4 = 3.",
+        "So the data from memory address 7 is mapped to cache block 3."
+      ]
+    },
+    {
+      "id": "Lec09_Q013",
+      "q": "In ................tag with the index, completes the identification of the block.",
+      "t": [
+        "2",
+        "Exam 2026 Q29",
+        "Cache Mapping"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Fully Associative"
+        },
+        {
+          "i": "2",
+          "x": "Set Associative"
+        },
+        {
+          "i": "3",
+          "x": "Direct Mapped"
+        },
+        {
+          "i": "4",
+          "x": "None of the above"
+        }
+      ],
+      "a": "2",
+      "e": "In set-associative mapping the address is split into tag, set index, and block offset: the index selects the set and the tag, compared against the tags of the lines in that set, completes the identification of the block. In fully associative mapping there is no index at all, only a tag, so the phrase 'tag with the index' points to set-associative mapping."
+    },
+    {
+      "id": "Lec09_Q014",
+      "q": "What is the primary purpose of a cache memory?",
+      "t": [
+        "2",
+        "Exam 2026 Q31",
+        "Cache Memory"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Store large amounts of data"
+        },
+        {
+          "i": "2",
+          "x": "Store frequently accessed data to speed up processing"
+        },
+        {
+          "i": "3",
+          "x": "Store programs"
+        },
+        {
+          "i": "4",
+          "x": "Store permanent data"
+        }
+      ],
+      "a": "2",
+      "e": "Cache memory is a small, fast memory between the processor and main memory whose primary purpose is to store frequently (and recently) accessed data close to the processor, so most accesses are served quickly and processing speeds up. It is far too small for large amounts of data or permanent storage, and storing programs is the role of main/secondary memory."
+    }
+  ]
+}
