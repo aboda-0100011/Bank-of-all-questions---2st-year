@@ -31,106 +31,6 @@
     },
     {
       "id": "ArcY8_0002",
-      "q": "In ______ the data word must be rewritten after each read.",
-      "t": [
-        "2",
-        "Exam 2020 Model B Q34",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "ROM"
-        },
-        {
-          "i": "2",
-          "x": "SRAM"
-        },
-        {
-          "i": "3",
-          "x": "DRAM"
-        },
-        {
-          "i": "4",
-          "x": "Flash memory"
-        }
-      ],
-      "a": "3",
-      "e": "DRAM stores each bit as charge on a capacitor. Reading a DRAM cell is destructive: sensing the charge discharges the capacitor, so the data word that was read must be written back (restored) into the row after the read, otherwise it would be lost. This is also why DRAM needs refresh circuitry. SRAM stores bits in cross-coupled inverter (flip-flop) cells, so reading it does not destroy the stored value and no rewrite is needed. ROM and flash memory are nonvolatile memories whose stored contents are not destroyed by reading."
-    },
-    {
-      "id": "ArcY8_0003",
-      "q": "______ are used in calculators and peripheral devices.",
-      "t": [
-        "2",
-        "Exam 2020 Model B Q35",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "ROMs"
-        },
-        {
-          "i": "2",
-          "x": "DRAMs"
-        },
-        {
-          "i": "3",
-          "x": "SRAMs"
-        },
-        {
-          "i": "4",
-          "x": "RAMs"
-        }
-      ],
-      "a": "1",
-      "e": "ROMs are used in calculators and peripheral devices because their contents are fixed programs or data that must be available immediately at power-on and must not disappear when power is removed. ROM is nonvolatile, so the built-in program survives switching the device off. DRAMs, SRAMs, and RAMs in general are volatile working memories: they lose their contents without power, so they cannot hold the permanent built-in program of such a device."
-    },
-    {
-      "id": "ArcY8_0004",
-      "q": "Single-ported memories can access several addresses simultaneously.",
-      "t": [
-        "2",
-        "Exam 2020 Model B Q2.4",
-        "Memory Organization"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "TRUE"
-        },
-        {
-          "i": "2",
-          "x": "FALSE"
-        }
-      ],
-      "a": "2",
-      "e": "False. A single-ported memory has only one access port, so it can service only one address at a time: one read or one write operation per access. Accessing several addresses simultaneously requires a multi-ported memory, which has multiple independent ports, each with its own address and data lines. Therefore the statement, which claims simultaneous access to several addresses for a single-ported memory, is false."
-    },
-    {
-      "id": "ArcY8_0005",
-      "q": "Data in SRAM is stored as a charge on a capacitor.",
-      "t": [
-        "2",
-        "Exam 2020 Model B Q2.5",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "TRUE"
-        },
-        {
-          "i": "2",
-          "x": "FALSE"
-        }
-      ],
-      "a": "2",
-      "e": "False. Storing a bit as charge on a capacitor is how DRAM works, not SRAM. An SRAM cell stores its bit in a latch made of cross-coupled inverters (typically six transistors), which actively holds the value as long as power is applied, so SRAM needs no refresh. Because the capacitor-charge description belongs to DRAM, the statement about SRAM is false."
-    },
-    {
-      "id": "ArcY8_0006",
       "q": "A word addressable memory means that it can store only one word at a time.",
       "t": [
         "2",
@@ -151,36 +51,7 @@
       "e": "False. Word-addressable describes how locations are addressed, not how much the memory can store. In a word-addressable memory each address refers to one whole word (for example, a 16-bit or 32-bit word) rather than to a single byte, and the memory contains many such addressed words. It does not mean the memory can store only one word at a time, so the statement is false."
     },
     {
-      "id": "ArcY8_0007",
-      "q": "All the following is <u>True</u> about SRAM except________",
-      "t": [
-        "2",
-        "Exam 2022 Model 2 Q2.3",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "It stores bits on cross-coupled inverters."
-        },
-        {
-          "i": "2",
-          "x": "It is less dense than DRAM."
-        },
-        {
-          "i": "3",
-          "x": "It is a volatile memory."
-        },
-        {
-          "i": "4",
-          "x": "It is used for main memory."
-        }
-      ],
-      "a": "4",
-      "e": "The exception is 'It is used for main memory.' SRAM cells are latches of cross-coupled inverters, SRAM is volatile because it loses its contents when power is removed, and it is less dense than DRAM because each SRAM cell uses several transistors instead of one transistor and one capacitor. Because SRAM is fast but expensive and low-density, it is used mainly for cache memory, while main memory is built from the cheaper, denser DRAM. So the claim that SRAM is used for main memory is the false statement."
-    },
-    {
-      "id": "ArcY8_0008",
+      "id": "ArcY8_0003",
       "q": "All the following is <u>True</u> about volatile memory except________\n[Note: A small change was made to this question. Please read the explanation.]",
       "t": [
         "2",
@@ -209,7 +80,7 @@
       "e": "ملحوظة: السؤال الأصلي كان اختيار الـexcept المقصود فيه It is used in embedded systems، لكن ده في الحقيقة صحيح لأن الـvolatile RAM بتستخدم فعلًا في الأنظمة المدمجة، فمكنش فيه اختيار غلط بوضوح. تم استبدال الاختيار ده بـIt retains its data without power، وهو الغلط فعلًا عن الـvolatile memory.\nThe exception is 'It retains its data without power.' Volatile memory loses its data when power is removed, so it needs a constant power supply to keep its data and can therefore serve only as temporary storage. DRAM is a standard example of volatile memory."
     },
     {
-      "id": "ArcY8_0009",
+      "id": "ArcY8_0004",
       "q": "In cache memory scheme, level n is smaller and faster than level n + 1.",
       "t": [
         "2",
@@ -230,7 +101,7 @@
       "e": "True. In the memory hierarchy, each level closer to the processor is smaller, faster, and more expensive per bit than the level below it. So in a multilevel cache, level n (for example L1) is smaller and faster than level n + 1 (for example L2), which in turn is smaller and faster than main memory. The small fast level acts as a staging area holding a subset of the data stored in the larger slower level."
     },
     {
-      "id": "ArcY8_0010",
+      "id": "ArcY8_0005",
       "q": "All the following is True about DRAM except —",
       "t": [
         "2",
@@ -259,7 +130,7 @@
       "e": "The exception is 'It is less dense than SRAM.' DRAM requires refresh circuitry because its capacitor charge leaks, it is volatile because it loses data without power, and it is the technology used for the physical main memory. However, DRAM is more dense than SRAM, not less: a DRAM cell is just one transistor and one capacitor, while an SRAM cell needs several transistors, so far more DRAM bits fit on a chip. That density and lower cost are why DRAM is used for main memory and SRAM for cache."
     },
     {
-      "id": "ArcY8_0011",
+      "id": "ArcY8_0006",
       "q": ".... is the time elapsed from the start of a read operation to the start of a subsequent read.",
       "t": [
         "2",
@@ -289,7 +160,7 @@
       "e": "Cycle time is defined as the time elapsed from the start of a read operation to the start of a subsequent read operation; it is the minimum interval between two successive accesses to the memory level. Latency is different: it is the delay from requesting information until the first bit is accessed. Access type describes the physical action during a read or write, and throughput (bandwidth) is a rate, measured in bits per second, not this interval between reads."
     },
     {
-      "id": "ArcY8_0012",
+      "id": "ArcY8_0007",
       "q": ".... is the time interval between the request for information and the access to the first bit of that information.",
       "t": [
         "2",
@@ -319,7 +190,7 @@
       "e": "Latency is the time interval between the request for information and the access to the first bit of that information; it measures how long you wait before data starts to arrive. Cycle time is the time from the start of one read to the start of the next read. Access type is the physical action that takes place during a read or write operation, and throughput is a data rate in bits per second, so neither of those matches this definition."
     },
     {
-      "id": "ArcY8_0013",
+      "id": "ArcY8_0008",
       "q": ".... stores boot or start-up program that a computer executes when powered on.",
       "t": [
         "2",
@@ -348,7 +219,7 @@
       "e": "ROM stores the boot or start-up program that the computer executes when it is powered on. This program must already be present before anything is loaded from disk, and it must survive power being switched off, so it is kept in nonvolatile ROM. RAM is volatile working memory that is empty of useful programs at power-on, the processor executes instructions rather than storing the boot program, and the accumulator is a single CPU register used during arithmetic, not a store for the start-up program."
     },
     {
-      "id": "ArcY8_0014",
+      "id": "ArcY8_0009",
       "q": "In ........... the chip does not have to be removed to be rewritten",
       "t": [
         "2",
@@ -375,64 +246,6 @@
       ],
       "a": "4",
       "e": "EEPROM (Electrically Erasable Programmable ROM) can be erased and rewritten electrically while it stays in the circuit, so the chip does not have to be removed to be rewritten, and only the portion being changed needs to be erased. A mask ROM cannot be rewritten at all, a PROM can be programmed only once, and an EPROM must be removed from the circuit and exposed to ultraviolet light in a special eraser, which erases the whole chip."
-    },
-    {
-      "id": "ArcY8_0015",
-      "q": "Which type of memory is typically used to store the BIOS of a computer?",
-      "t": [
-        "2",
-        "Exam 2026 Q33",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "RAM"
-        },
-        {
-          "i": "2",
-          "x": "ROM"
-        },
-        {
-          "i": "3",
-          "x": "Cache memory"
-        },
-        {
-          "i": "4",
-          "x": "Hard drive"
-        }
-      ],
-      "a": "2",
-      "e": "The BIOS is typically stored in ROM (in modern machines, a flash ROM form of it). The BIOS is the start-up firmware the computer executes when powered on, so it must be present immediately and must not be lost when power is off; that requires nonvolatile memory. RAM and cache memory are volatile and lose their contents without power, and although a hard drive is nonvolatile, the BIOS must run before the system can boot from a drive, so it is kept in ROM on the motherboard."
-    },
-    {
-      "id": "ArcY8_0016",
-      "q": "What is the primary difference between SRAM and DRAM?",
-      "t": [
-        "2",
-        "Exam 2026 Q37",
-        "RAM and ROM"
-      ],
-      "c": [
-        {
-          "i": "1",
-          "x": "SRAM is slower than DRAM"
-        },
-        {
-          "i": "2",
-          "x": "SRAM requires constant power to maintain data, while DRAM does not"
-        },
-        {
-          "i": "3",
-          "x": "SRAM is faster and more reliable than DRAM"
-        },
-        {
-          "i": "4",
-          "x": "Main memory is stored in SRAM, while cache memory is in DRAM"
-        }
-      ],
-      "a": "3",
-      "e": "SRAM is faster and more reliable than DRAM. SRAM stores bits in cross-coupled inverter latches, giving shorter access time and no need for refresh, which is why it is used for cache memory; DRAM stores bits as capacitor charge, needs periodic refresh, and has longer access time, but it is cheaper and denser, which is why it is used for main memory. So SRAM is not slower than DRAM, both SRAM and DRAM are volatile and require power to maintain data, and the roles in the last choice are reversed: main memory is DRAM and cache is SRAM."
     }
   ]
 }
