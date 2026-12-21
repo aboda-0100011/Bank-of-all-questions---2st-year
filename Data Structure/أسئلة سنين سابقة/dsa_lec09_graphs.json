@@ -1,0 +1,352 @@
+{
+  "qs": [
+    {
+      "id": "dsa9_0001",
+      "q": "<b>True or False:</b> A Graph consists of infinite set of <u>vertices</u> (or nodes) and set of Edges which connect a pair of nodes.",
+      "t": [
+        "2",
+        "2023 (A) Q1-14"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A graph is made of vertices (nodes).",
+        "Edges join pairs of those vertices.",
+        "The set of vertices is <b>finite</b>, not infinite.",
+        "The lecture writes $V$ for the number of vertices and $E$ for the number of edges.",
+        "It even stores the graph in an adjacency list of size $O(V+E)$, or in a $V \\times V$ adjacency matrix.",
+        "One wrong word makes the whole statement false, so the answer is <b>False</b>."
+      ]
+    },
+    {
+      "id": "dsa9_0002",
+      "q": "A ..... is a specific type of <b>graph</b> data structure.",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q1"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Stack"
+        },
+        {
+          "i": "2",
+          "x": "Queue"
+        },
+        {
+          "i": "3",
+          "x": "Tree"
+        },
+        {
+          "i": "4",
+          "x": "List"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The lecture opens with this idea:",
+        "every structure studied before graphs was a graph with rules,",
+        "and a graph itself is nodes and edges with no rules at all.",
+        "A <b>tree</b> is that special case: one root, one parent per node, and no cycles.",
+        "So a tree is a specific, restricted type of graph.",
+        "A stack, a queue and a list are linear structures defined by their access rules (LIFO, FIFO, position), not by vertices and edges."
+      ]
+    },
+    {
+      "id": "dsa9_0003",
+      "q": "In graphs, the <b>adjacency</b> of two vertices is determined by the presence of a ..... edge connecting them.",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q2"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Single"
+        },
+        {
+          "i": "2",
+          "x": "Multiple"
+        },
+        {
+          "i": "3",
+          "x": "Bi-directional"
+        },
+        {
+          "i": "4",
+          "x": "Weighted"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Two vertices are adjacent when an edge connects them.",
+        "In the adjacency list, each vertex stores the vertices it reaches.",
+        "In the adjacency matrix, cell $[i][j]$ is 1 exactly when there is an edge $i \\to j$.",
+        "So adjacency is decided by the presence of <b>one connecting edge</b> between the pair.",
+        "That is the intended answer: <b>Single</b>.",
+        "Multiple edges, a bi-directional edge, or a weighted edge describe kinds of edges; none of them is what makes two vertices adjacent in the first place."
+      ]
+    },
+    {
+      "id": "dsa9_0004",
+      "q": "A <b>non-connected graph</b> is a graph that is composed of ..... components.",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q3"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "non-connected"
+        },
+        {
+          "i": "2",
+          "x": "connected"
+        },
+        {
+          "i": "3",
+          "x": "directed"
+        },
+        {
+          "i": "4",
+          "x": "empty"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A connected component is a largest connected piece of the graph.",
+        "Inside one component, every vertex can reach every other.",
+        "A non-connected graph splits into several such pieces.",
+        "So it is composed of <b>connected components</b>.",
+        "That is why finding all components means starting a new BFS or DFS from every vertex not yet seen:",
+        "one search visits exactly one component."
+      ]
+    },
+    {
+      "id": "dsa9_0005",
+      "q": "In a Graph, what does <b>DFS</b> stand for?",
+      "t": [
+        "2",
+        "2025/26 Credits Q27"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Data First Search"
+        },
+        {
+          "i": "2",
+          "x": "Depth First Search"
+        },
+        {
+          "i": "3",
+          "x": "Distance First Search"
+        },
+        {
+          "i": "4",
+          "x": "Directed Flow Search"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "<b>DFS</b> stands for <b>Depth-First Search</b>.",
+        "It follows one path to its end before backing up.",
+        "It uses a stack (LIFO), or the call stack when written recursively.",
+        "Its counterpart is BFS, Breadth-First Search,",
+        "which visits in rings by distance using a queue."
+      ]
+    },
+    {
+      "id": "dsa9_0006",
+      "q": "Which search algorithm uses a <b>Queue</b> to visit neighbor nodes <b>level by level</b>?",
+      "t": [
+        "2",
+        "2025/26 Credits Q28"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "DFS"
+        },
+        {
+          "i": "2",
+          "x": "BFS"
+        },
+        {
+          "i": "3",
+          "x": "Binary Search"
+        },
+        {
+          "i": "4",
+          "x": "Linear Search"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "<b>BFS</b> (Breadth-First Search) uses a FIFO queue.",
+        "Mark a vertex when you enqueue it,",
+        "then dequeue vertices in the order they were discovered.",
+        "Because of the queue, vertices are visited in rings by distance from the start, level by level.",
+        "That is also why BFS finds shortest paths by edge count.",
+        "DFS uses a stack instead and goes deep first; binary and linear search work on sequences, not on graph neighbours."
+      ]
+    },
+    {
+      "id": "dsa9_0007",
+      "q": "The <b>Depth-First</b> traverses all linked vertices by using a .....",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q4"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Array"
+        },
+        {
+          "i": "2",
+          "x": "List"
+        },
+        {
+          "i": "3",
+          "x": "Stack"
+        },
+        {
+          "i": "4",
+          "x": "Queue"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Depth-First Search uses a <b>stack</b> (LIFO).",
+        "In the recursive version, that stack is the call stack.",
+        "In the iterative version, you keep your own stack.",
+        "The stack is what makes it follow the first branch to its end,",
+        "and only then back up and enter the next branch.",
+        "A queue (FIFO) gives the opposite behaviour, Breadth-First Search."
+      ]
+    },
+    {
+      "id": "dsa9_0008",
+      "q": "Solving a <b>maze</b> can be compared to performing a ..... search.",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q5"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Binary"
+        },
+        {
+          "i": "2",
+          "x": "Depth-First"
+        },
+        {
+          "i": "3",
+          "x": "Breadth-First"
+        },
+        {
+          "i": "4",
+          "x": "A*"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A maze is a graph:",
+        "open cells are vertices, and neighbouring cells are joined by edges.",
+        "Solving it the classic way means following one corridor to its end.",
+        "When it dead-ends, you back up and try the next branch.",
+        "That is exactly <b>Depth-First Search</b>, and the lecture lists mazes and backtracking among the things DFS is good for.",
+        "Binary search needs a sorted sequence, so it does not apply here.",
+        "Note: BFS on the same maze graph would also reach the exit and would give the shortest route by steps,",
+        "but the follow-a-path-and-backtrack comparison the question asks for is Depth-First."
+      ]
+    },
+    {
+      "id": "dsa9_0009",
+      "q": "What is the <b>Breadth-First</b> traversal sequence for the graph depicted in Figure (b), considering the initial node is a vertex (A)?\n```\nFigure (b) edges (undirected):\nA - B,  A - C,  A - D\nB - E,  B - F\nC - F\n```",
+      "t": [
+        "2",
+        "2025 Jan (M2) Q6"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "ABEFCD"
+        },
+        {
+          "i": "2",
+          "x": "ABFECD"
+        },
+        {
+          "i": "3",
+          "x": "ABCDEF"
+        },
+        {
+          "i": "4",
+          "x": "ADCFEB"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "BFS uses a FIFO queue and marks a vertex when it is enqueued.",
+        "Start: queue = [A].",
+        "Dequeue A and enqueue its neighbours B, C, D: queue = [B, C, D].",
+        "Recorded so far: A.",
+        "Dequeue B and enqueue its unvisited neighbours E, F: queue = [C, D, E, F].",
+        "Then C sees F already visited, and D has no new neighbours.",
+        "Dequeue C, D, E, F in queue order.",
+        "The full sequence is <b>ABCDEF</b>: A first, then all of A's neighbours, then the next ring E and F."
+      ]
+    },
+    {
+      "id": "dsa9_0010",
+      "q": "Write down the <b>adjacency matrix</b> for the graph depicted in Figure (a).\n```\nFigure (a) edges (directed):\nA -> B,  A -> C\nB -> D,  B -> E\nC -> D\nD -> A,  D -> E,  D -> D\n```\n<i>[Note: this was an essay question in the original exam, converted here into a multiple-choice question.]</i>",
+      "t": [
+        "2",
+        "2025 Jan (M2) Question Two (a) - Essay"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "```\n    A B C D E\nA   0 0 0 1 0\nB   1 0 0 0 0\nC   1 0 0 0 0\nD   0 1 1 1 0\nE   0 1 0 1 0\n```"
+        },
+        {
+          "i": "2",
+          "x": "```\n    A B C D E\nA   0 1 1 0 0\nB   0 0 0 1 1\nC   0 0 0 1 0\nD   1 0 0 1 1\nE   0 0 0 0 0\n```"
+        },
+        {
+          "i": "3",
+          "x": "```\n    A B C D E\nA   0 1 1 0 0\nB   0 0 0 1 1\nC   0 0 0 1 0\nD   1 0 0 0 1\nE   0 0 0 0 0\n```"
+        },
+        {
+          "i": "4",
+          "x": "```\n    A B C D E\nA   0 1 1 1 0\nB   1 0 0 1 1\nC   1 0 0 1 0\nD   1 1 1 1 1\nE   0 1 0 1 0\n```"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The adjacency matrix is a $V \\times V$ grid.",
+        "Cell $[i][j]$ is 1 when there is an edge $i \\to j$, and 0 otherwise.",
+        "Row A: A points to B and C, so the row is 0 1 1 0 0.",
+        "Row B: B points to D and E, so the row is 0 0 0 1 1.",
+        "Row C: C points to D only, so the row is 0 0 0 1 0.",
+        "Row D: D points to A, to E, and to itself, so the row is 1 0 0 1 1.",
+        "The self-loop D -> D is the 1 on the diagonal, in row D and column D.",
+        "Row E: E points nowhere, so the row is all zeros: 0 0 0 0 0.",
+        "The graph is directed, so the matrix is not symmetric: A -> B is 1, but B -> A is 0."
+      ]
+    }
+  ]
+}
