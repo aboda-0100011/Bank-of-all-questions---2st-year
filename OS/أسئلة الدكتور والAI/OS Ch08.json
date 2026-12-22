@@ -1,0 +1,1497 @@
+{
+  "qs": [
+    {
+      "id": "os8_0001v2",
+      "q": "What is a <b>race condition</b> in concurrent execution?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Several processes access and update the same shared resource concurrently"
+        },
+        {
+          "i": "2",
+          "x": "One process runs faster than the others on a shared processor core in this case"
+        },
+        {
+          "i": "3",
+          "x": "Two processes exchange messages through a shared communication channel at that point"
+        },
+        {
+          "i": "4",
+          "x": "A process waits for a resource that another process is using now under this setup"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A race condition needs concurrent access to shared data.",
+        "At least one side updates it, so the result depends on execution order."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os8_0002v2",
+      "q": "An ATM and net banking both read a balance of 1000, deduct 700, then write back. What can happen?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The balance becomes 300, because both deductions are applied in order"
+        },
+        {
+          "i": "2",
+          "x": "The balance becomes 300, because one write overwrites the other update"
+        },
+        {
+          "i": "3",
+          "x": "The balance becomes 600, because each transaction deducts only half under this setup"
+        },
+        {
+          "i": "4",
+          "x": "The balance stays 1000, because simultaneous writes cancel each other"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each transaction computes 1000 - 700 = 300 from the same old balance.",
+        "The second write overwrites the first, so 1400 was withdrawn against 1000."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os8_0003v2",
+      "q": "Which of the following is <b>NOT</b> a cause of data inconsistency here?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The scheduler switches rapidly between cooperating processes"
+        },
+        {
+          "i": "2",
+          "x": "Processes share data and access it at the same time in that state"
+        },
+        {
+          "i": "3",
+          "x": "A process reads its own private variables in its own memory"
+        },
+        {
+          "i": "4",
+          "x": "An update is split into several machine instructions for all of them"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Inconsistency comes from concurrent access to shared data.",
+        "Private variables are not shared, so no other process can corrupt them."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os8_0004v2",
+      "q": "The <b>critical section</b> of a process is the code segment that does what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Requests permission before entering the shared-data region in that state"
+        },
+        {
+          "i": "2",
+          "x": "Announces that the process has finished using shared data for all of them"
+        },
+        {
+          "i": "3",
+          "x": "Runs the rest of the program unrelated to shared data as described here"
+        },
+        {
+          "i": "4",
+          "x": "Accesses or updates a shared variable used by other processes"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The critical section is where shared data is accessed or updated.",
+        "Entry and exit sections surround it; the remainder section is unrelated."
+      ],
+      "ref": "Slide 12"
+    },
+    {
+      "id": "os8_0005v2",
+      "q": "No process is inside, several wait to enter, yet the choice of who enters is postponed forever. Which requirement fails?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Progress, because waiting processes are never allowed to proceed"
+        },
+        {
+          "i": "2",
+          "x": "Mutual exclusion, because two processes entered at the same time"
+        },
+        {
+          "i": "3",
+          "x": "Bounded waiting, because one process entered too many times as described here"
+        },
+        {
+          "i": "4",
+          "x": "Atomicity, because the critical section was split into steps in this scenario"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Progress requires that if the section is free, a waiting process is chosen.",
+        "Postponing the choice indefinitely violates progress."
+      ],
+      "ref": "Slide 14"
+    },
+    {
+      "id": "os8_0006v2",
+      "q": "<b>Bounded waiting</b> puts a limit on which of the following quantities?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The number of instructions inside one critical section as described here"
+        },
+        {
+          "i": "2",
+          "x": "The number of times others enter after a process requests entry"
+        },
+        {
+          "i": "3",
+          "x": "The total time a process may spend inside the critical section"
+        },
+        {
+          "i": "4",
+          "x": "The number of processes that may share one common resource at the same time"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "After a process requests entry, only a bounded number of others may enter first.",
+        "This prevents a process from waiting indefinitely."
+      ],
+      "ref": "Slide 14"
+    },
+    {
+      "id": "os8_0007v2",
+      "q": "Which of the following is <b>NOT</b> one of the three critical-section requirements?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Mutual exclusion: only one process inside at a time in this scenario"
+        },
+        {
+          "i": "2",
+          "x": "Progress: a free section must admit a waiting process at the same time"
+        },
+        {
+          "i": "3",
+          "x": "Priority inheritance: the holder inherits a waiter's priority"
+        },
+        {
+          "i": "4",
+          "x": "Bounded waiting: no process waits indefinitely to enter in this case"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The three requirements are mutual exclusion, progress, and bounded waiting.",
+        "Priority inheritance is a separate technique, not one of the three."
+      ],
+      "ref": "Slide 14"
+    },
+    {
+      "id": "os8_0008v2",
+      "q": "The producer-consumer problem is also known by which other name?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The dining-philosophers problem with shared chopsticks at the same time"
+        },
+        {
+          "i": "2",
+          "x": "The readers-writers problem with a shared database file in this case"
+        },
+        {
+          "i": "3",
+          "x": "The sleeping-barber problem with a waiting-room queue at that point"
+        },
+        {
+          "i": "4",
+          "x": "The bounded-buffer problem with a fixed-size shared buffer"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Producer and consumer share a fixed-size buffer used as a queue.",
+        "Hence its other name: the bounded-buffer problem."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os8_0009v2",
+      "q": "The buffer is full and the producer has a new item ready. What must it do?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Wait until the consumer removes an item and frees a slot"
+        },
+        {
+          "i": "2",
+          "x": "Overwrite the oldest item so the new item is not lost in this case"
+        },
+        {
+          "i": "3",
+          "x": "Place the item in the consumer's private memory instead"
+        },
+        {
+          "i": "4",
+          "x": "Increase the buffer size by one slot for this item only"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The producer must not add data to a full buffer.",
+        "It waits until the consumer frees a slot."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os8_0010v2",
+      "q": "Buffer size is 10 and `in` is 9. After the producer inserts one item, what is `in`?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "9, because the index stays on the slot just written"
+        },
+        {
+          "i": "2",
+          "x": "0, because $(9+1) \\bmod 10$ wraps back to the start"
+        },
+        {
+          "i": "3",
+          "x": "10, because the index moves one slot past the end"
+        },
+        {
+          "i": "4",
+          "x": "1, because the index restarts after the first slot"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The producer advances with `in = (in + 1) % bufferSize`.",
+        "$(9+1) \\bmod 10 = 0$, so it wraps to the first slot."
+      ],
+      "ref": "Slide 7"
+    },
+    {
+      "id": "os8_0011v2",
+      "q": "Initially `in = out = count = 0`, size 5. Producer adds 3, consumer removes 1, producer adds 4. What is `count`?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6, because three plus four minus one equals six items under this setup"
+        },
+        {
+          "i": "2",
+          "x": "4, because the last addition blocked on a full buffer in that state"
+        },
+        {
+          "i": "3",
+          "x": "5, because the buffer filled completely during the sequence"
+        },
+        {
+          "i": "4",
+          "x": "3, because only the first three additions were accepted for all of them"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "After 3 adds and 1 removal, count is 2 with 3 free slots.",
+        "Adding 4 more fills those 3 slots and the fourth add must wait, so count is 5."
+      ],
+      "ref": "Slide 8"
+    },
+    {
+      "id": "os8_0012v2",
+      "q": "`count = 5`. Producer loads 5, increments to 6; consumer loads 5, decrements to 4; producer stores, then consumer stores. Final `count`?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5, because one increment and one decrement cancel out in that state"
+        },
+        {
+          "i": "2",
+          "x": "6, because the producer stored its result first in time"
+        },
+        {
+          "i": "3",
+          "x": "3, because both updates were applied to the old value as described here"
+        },
+        {
+          "i": "4",
+          "x": "4, because the consumer's store overwrites the producer's"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Both loaded the old value 5 before either stored.",
+        "The consumer stores 4 last, overwriting the producer's 6."
+      ],
+      "ref": "Slide 9"
+    },
+    {
+      "id": "os8_0013v2",
+      "q": "At machine level, `count++` is executed as which sequence of steps?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Load count into a register, increment it, store it back"
+        },
+        {
+          "i": "2",
+          "x": "Increment count in memory, then copy it to a register"
+        },
+        {
+          "i": "3",
+          "x": "Lock count, increment it, then unlock it for others as described here"
+        },
+        {
+          "i": "4",
+          "x": "Compare count with zero, then jump to the next step in this scenario"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "count++ becomes load, modify, and store instructions.",
+        "A context switch between them is what allows the race."
+      ],
+      "ref": "Slide 9"
+    },
+    {
+      "id": "os8_0014v2",
+      "q": "True or false: if `count++` and `count--` each run without interruption, starting at 5 they must end at 5.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Run atomically, the increment makes 6 and the decrement returns it to 5.",
+        "Corruption only appears when the steps interleave."
+      ],
+      "ref": "Slide 9"
+    },
+    {
+      "id": "os8_0015v2",
+      "q": "Hardware synchronization instructions such as TestAndSet mainly provide what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A faster way to switch between processes on the processor"
+        },
+        {
+          "i": "2",
+          "x": "A larger shared memory for cooperating processes to use"
+        },
+        {
+          "i": "3",
+          "x": "An atomic instruction that cannot be interrupted midway"
+        },
+        {
+          "i": "4",
+          "x": "A scheduler that gives every process an equal time slice"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "TestAndSet and CompareAndSwap execute atomically.",
+        "Their goal is an uninterruptible step for building locks."
+      ],
+      "ref": "Slide 15"
+    },
+    {
+      "id": "os8_0016v2",
+      "q": "Which of the following is <b>NOT</b> a reason higher-level software tools were built?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Hardware solutions are complex for application programmers"
+        },
+        {
+          "i": "2",
+          "x": "Hardware instructions are not usually available to applications"
+        },
+        {
+          "i": "3",
+          "x": "Mutexes and semaphores are easier to use correctly at that point"
+        },
+        {
+          "i": "4",
+          "x": "Hardware instructions make critical sections run in parallel"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Hardware tools are complex and rarely exposed to applications.",
+        "They enforce exclusion; they never let sections run in parallel."
+      ],
+      "ref": "Slide 15"
+    },
+    {
+      "id": "os8_0017v2",
+      "q": "A <b>mutex lock</b> protects a critical section by guaranteeing what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Only one process holds the lock and enters at a time"
+        },
+        {
+          "i": "2",
+          "x": "Every waiting process enters in strict first-come order"
+        },
+        {
+          "i": "3",
+          "x": "The critical section runs faster than the remainder section"
+        },
+        {
+          "i": "4",
+          "x": "Waiting processes sleep instead of checking the lock again"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Mutex is short for mutual exclusion.",
+        "One holder enters; others wait until it releases."
+      ],
+      "ref": "Slide 21"
+    },
+    {
+      "id": "os8_0018v2",
+      "q": "Mutex `available` starts true. P1 acquires, P2 tries to acquire, P1 releases. What happens to P2?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "P2 enters immediately, sharing the section with P1"
+        },
+        {
+          "i": "2",
+          "x": "P2 busy-waits while available is false, then enters"
+        },
+        {
+          "i": "3",
+          "x": "P2 is terminated because the lock was already taken"
+        },
+        {
+          "i": "4",
+          "x": "P2 enters first, because it requested the lock later"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "P1 sets available to false, so P2 loops in acquire.",
+        "When P1 releases, available becomes true and P2 proceeds."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os8_0019v2",
+      "q": "A thread calls `lock()` on a mutex it already holds, with no release in between. What is the result?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It re-enters freely, because the same thread owns the lock"
+        },
+        {
+          "i": "2",
+          "x": "It releases the lock automatically and continues running"
+        },
+        {
+          "i": "3",
+          "x": "It deadlocks with itself, waiting for its own release"
+        },
+        {
+          "i": "4",
+          "x": "It shares the section with the next waiting thread instead"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The second lock waits for a release that can never happen.",
+        "Even one process can deadlock on itself this way."
+      ]
+    },
+    {
+      "id": "os8_0020v2",
+      "q": "How does a mutex differ from a counting semaphore in typical use?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A mutex counts free copies; a counting semaphore guards one section"
+        },
+        {
+          "i": "2",
+          "x": "A mutex wakes all waiters; a counting semaphore wakes none of them"
+        },
+        {
+          "i": "3",
+          "x": "A mutex needs hardware; a counting semaphore needs no atomic steps"
+        },
+        {
+          "i": "4",
+          "x": "A mutex guards one section; a counting semaphore counts free copies"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "A mutex is a boolean lock for mutual exclusion.",
+        "A counting semaphore tracks how many copies of a resource are free."
+      ],
+      "ref": "Slide 21"
+    },
+    {
+      "id": "os8_0021v2",
+      "q": "A <b>semaphore</b> is best described as which of the following?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "An integer variable accessed only through wait and signal"
+        },
+        {
+          "i": "2",
+          "x": "A boolean flag that only the operating system may change"
+        },
+        {
+          "i": "3",
+          "x": "A queue of processes waiting for the processor to free as described here"
+        },
+        {
+          "i": "4",
+          "x": "A hardware register holding the next process to schedule"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A semaphore is an integer signaling variable.",
+        "Only the atomic wait and signal operations may touch it."
+      ],
+      "ref": "Slide 27"
+    },
+    {
+      "id": "os8_0022v2",
+      "q": "Semaphore flag starts at 4. Four processes call wait, then a fifth calls wait. What happens?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The flag becomes -1 and all five processes proceed inside"
+        },
+        {
+          "i": "2",
+          "x": "The flag reaches 0 and the fifth process waits in wait"
+        },
+        {
+          "i": "3",
+          "x": "The flag stays 4 because wait never changes its value"
+        },
+        {
+          "i": "4",
+          "x": "The fifth process signals, raising the flag back to 1"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each wait decrements: 4 to 3 to 2 to 1 to 0.",
+        "At 0, the fifth wait loops until someone signals."
+      ],
+      "ref": "Slide 27"
+    },
+    {
+      "id": "os8_0023v2",
+      "q": "A <b>binary semaphore</b> differs from a counting semaphore in that it what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Starts at any positive value equal to the resource copies"
+        },
+        {
+          "i": "2",
+          "x": "Can be signaled only by the process that waited on it"
+        },
+        {
+          "i": "3",
+          "x": "Takes only the values 0 and 1, like a mutex lock"
+        },
+        {
+          "i": "4",
+          "x": "Never blocks a process that calls wait on it in this case"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Binary semaphores hold only 0 or 1.",
+        "Counting semaphores start at the number of available copies."
+      ],
+      "ref": "Slide 29"
+    },
+    {
+      "id": "os8_0024v2",
+      "q": "To run $S_2$ only after $S_1$, semaphore `synch` starts at 0. Which arrangement is correct?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$S_1$ waits on synch first; $S_2$ signals synch when done"
+        },
+        {
+          "i": "2",
+          "x": "Both statements signal synch before either one runs at all"
+        },
+        {
+          "i": "3",
+          "x": "Both statements wait on synch before either one runs at all"
+        },
+        {
+          "i": "4",
+          "x": "$S_1$ signals synch when done; $S_2$ waits on synch first"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "S2 waits first and blocks because synch is 0.",
+        "When S1 finishes it signals, waking S2 to run."
+      ],
+      "ref": "Slide 30"
+    },
+    {
+      "id": "os8_0025v2",
+      "q": "Which of the following is <b>NOT</b> true about wait and signal?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Any process may read and rewrite the flag directly"
+        },
+        {
+          "i": "2",
+          "x": "wait decrements the flag when a copy is available"
+        },
+        {
+          "i": "3",
+          "x": "signal increments the flag when a copy is released"
+        },
+        {
+          "i": "4",
+          "x": "Both operations must execute atomically to be correct"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The flag is touched only through atomic wait and signal.",
+        "Direct access would reintroduce the race condition."
+      ],
+      "ref": "Slide 27"
+    },
+    {
+      "id": "os8_0026v2",
+      "q": "<b>Busy waiting</b> means a waiting process does which of the following?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Sleeps in a waiting queue until it is woken up at that point"
+        },
+        {
+          "i": "2",
+          "x": "Loops repeatedly checking a condition, wasting CPU cycles"
+        },
+        {
+          "i": "3",
+          "x": "Releases all its resources and restarts from the beginning"
+        },
+        {
+          "i": "4",
+          "x": "Runs other useful work while it waits for its turn in that state"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The empty loop `while (flag == 0);` keeps checking.",
+        "The process burns CPU instead of sleeping."
+      ],
+      "ref": "Slide 31"
+    },
+    {
+      "id": "os8_0027v2",
+      "q": "In the no-busy-wait implementation, what does a blocked process do instead?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It spins faster so it notices the signal sooner"
+        },
+        {
+          "i": "2",
+          "x": "It takes the processor from the process inside in that state"
+        },
+        {
+          "i": "3",
+          "x": "It suspends itself in a waiting queue until woken"
+        },
+        {
+          "i": "4",
+          "x": "It increments the semaphore flag on its own behalf"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The process blocks itself and joins the semaphore's queue.",
+        "signal wakes one waiting process when a copy frees."
+      ],
+      "ref": "Slide 32"
+    },
+    {
+      "id": "os8_0028v2",
+      "q": "True or false: in `while (flag == 0); flag--;` the semicolon makes flag-- part of the loop body.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The semicolon is an empty loop body: do nothing and recheck.",
+        "flag-- runs only after the loop exits."
+      ],
+      "ref": "Slide 31"
+    },
+    {
+      "id": "os8_0029v2",
+      "q": "A <b>deadlock</b> is a situation in which processes are what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Waiting for events only another waiting process can cause"
+        },
+        {
+          "i": "2",
+          "x": "Running in circles, repeating steps without any progress"
+        },
+        {
+          "i": "3",
+          "x": "Taking turns on the processor in a fixed round-robin order"
+        },
+        {
+          "i": "4",
+          "x": "Competing for the processor with different priority levels"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Each deadlocked process waits for an event another waiter must cause.",
+        "None of them can proceed, so all stay blocked."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os8_0030v2",
+      "q": "P1 holds R1 and wants R2; P2 holds R2 and wants R1. Neither releases. This is an example of what?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Livelock, because both processes keep changing state"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock, because each waits for what the other holds"
+        },
+        {
+          "i": "3",
+          "x": "Starvation, because one process has lower priority in this scenario"
+        },
+        {
+          "i": "4",
+          "x": "Race condition, because both update the same variable"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each holds what the other needs and waits for it.",
+        "That circular waiting is a deadlock."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os8_0031v2",
+      "q": "Which of the following is <b>NOT</b> a necessary condition for deadlock?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Mutual exclusion on a non-shareable resource"
+        },
+        {
+          "i": "2",
+          "x": "Hold and wait for additional resources"
+        },
+        {
+          "i": "3",
+          "x": "Aging of waiting process priorities"
+        },
+        {
+          "i": "4",
+          "x": "No preemption of held resources in this case"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The four conditions are mutual exclusion, hold and wait, no preemption, circular wait.",
+        "Aging is a starvation remedy, not a deadlock condition."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os8_0032v2",
+      "q": "The <b>circular wait</b> condition means which of the following holds?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Processes take turns waiting in a circular ready queue at the same time"
+        },
+        {
+          "i": "2",
+          "x": "The scheduler cycles through processes waiting for the CPU in this case"
+        },
+        {
+          "i": "3",
+          "x": "Resources are requested again after being released once at that point"
+        },
+        {
+          "i": "4",
+          "x": "Each process waits for a resource held by the next in a cycle"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "T0 waits on T1, T1 on T2, and so on back to T0.",
+        "That closed chain is the circular wait condition."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os8_0033v2",
+      "q": "A system allows preempting resources from blocked processes. Which deadlock condition does this break?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "No preemption, because resources can be taken away"
+        },
+        {
+          "i": "2",
+          "x": "Mutual exclusion, because resources become shareable"
+        },
+        {
+          "i": "3",
+          "x": "Hold and wait, because processes hold nothing at all"
+        },
+        {
+          "i": "4",
+          "x": "Circular wait, because the waiting cycle is shortened"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "No preemption says only the holder releases voluntarily.",
+        "Forcibly taking resources breaks exactly that condition."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os8_0034v2",
+      "q": "Deadlock <b>prevention</b> works by doing which of the following?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Detecting a cycle in the graph and then recovering at that point"
+        },
+        {
+          "i": "2",
+          "x": "Designing the system so a necessary condition never holds"
+        },
+        {
+          "i": "3",
+          "x": "Ignoring deadlock and restarting stuck processes later under this setup"
+        },
+        {
+          "i": "4",
+          "x": "Knowing every future request a process will ever make in that state"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Prevention removes at least one necessary condition by design.",
+        "Detection plus recovery and avoidance are different families."
+      ],
+      "ref": "Slide 43"
+    },
+    {
+      "id": "os8_0035v2",
+      "q": "How does deadlock <b>avoidance</b> differ from prevention?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Avoidance breaks a necessary condition in the system design"
+        },
+        {
+          "i": "2",
+          "x": "Avoidance ignores deadlock until a user restarts the process"
+        },
+        {
+          "i": "3",
+          "x": "Avoidance needs advance knowledge of each process's requests"
+        },
+        {
+          "i": "4",
+          "x": "Avoidance kills one process whenever a cycle is detected for all of them"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Avoidance uses prior knowledge of maximum future requests.",
+        "Prevention instead designs out a necessary condition."
+      ],
+      "ref": "Slide 43"
+    },
+    {
+      "id": "os8_0036v2",
+      "q": "After detecting deadlock, the OS kills one stuck process so the others proceed. This recovery method is what?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Resource preemption from a blocked process in that state"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock avoidance using future request knowledge"
+        },
+        {
+          "i": "3",
+          "x": "Aging, raising the priority of waiting processes"
+        },
+        {
+          "i": "4",
+          "x": "Process termination to break the waiting cycle"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Terminating a process releases its resources and breaks the cycle.",
+        "The cost is that its work must be redone later."
+      ]
+    },
+    {
+      "id": "os8_0037v2",
+      "q": "In a Resource Allocation Graph, an edge $T_i \\to R_j$ means what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Thread $T_i$ is requesting an instance of resource $R_j$"
+        },
+        {
+          "i": "2",
+          "x": "Resource $R_j$ is currently allocated to thread $T_i$ for all of them"
+        },
+        {
+          "i": "3",
+          "x": "Thread $T_i$ has released resource $R_j$ to the system"
+        },
+        {
+          "i": "4",
+          "x": "Resource $R_j$ is waiting for thread $T_i$ to finish in this scenario"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Request edges point from thread to resource.",
+        "Assignment edges point from resource back to thread."
+      ],
+      "ref": "Slide 39"
+    },
+    {
+      "id": "os8_0038v2",
+      "q": "A RAG contains a cycle, but one resource in it has several instances, one held outside the cycle. Conclusion?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Deadlock is certain, because any cycle means deadlock"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock is possible, but a freed instance may break it"
+        },
+        {
+          "i": "3",
+          "x": "Deadlock is impossible, because cycles never matter here"
+        },
+        {
+          "i": "4",
+          "x": "Deadlock already ended, because instances were released"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "With multiple instances, a cycle is necessary but not sufficient.",
+        "An outside holder may release an instance and break the wait."
+      ],
+      "ref": "Slide 41"
+    },
+    {
+      "id": "os8_0039v2",
+      "q": "True or false: if a Resource Allocation Graph has no cycle, deadlock is definitely absent.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Deadlock requires a cycle in the graph.",
+        "No cycle means no circular wait, so no deadlock."
+      ],
+      "ref": "Slide 41"
+    },
+    {
+      "id": "os8_0040v2",
+      "q": "<b>Livelock</b> differs from deadlock mainly in that the processes are what?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Blocked forever, waiting for each other to release resources at the same time"
+        },
+        {
+          "i": "2",
+          "x": "Finished, but their results were never written to memory in this case"
+        },
+        {
+          "i": "3",
+          "x": "Running at different priorities on separate processor cores at that point"
+        },
+        {
+          "i": "4",
+          "x": "Actively repeating steps in response to each other, without progress"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Livelocked processes keep moving and changing state.",
+        "Unlike deadlock, they are running, just never progressing."
+      ]
+    },
+    {
+      "id": "os8_0041v2",
+      "q": "Two threads tryLock, fail on the second lock, release the first, and retry at the same moment forever. This is what?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Livelock, because both keep retrying without progressing"
+        },
+        {
+          "i": "2",
+          "x": "Deadlock, because both threads are permanently blocked"
+        },
+        {
+          "i": "3",
+          "x": "Starvation, because one thread has a lower priority at that point"
+        },
+        {
+          "i": "4",
+          "x": "Bounded waiting, because entry is limited for both under this setup"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Both threads stay active, releasing and retrying in sync.",
+        "That repeated motion without progress is livelock."
+      ]
+    },
+    {
+      "id": "os8_0042v2",
+      "q": "<b>Starvation</b> occurs when a process does which of the following?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Holds a resource that every other process is waiting for"
+        },
+        {
+          "i": "2",
+          "x": "Waits a very long time because its turn to run never comes"
+        },
+        {
+          "i": "3",
+          "x": "Runs repeatedly while other processes wait for the CPU under this setup"
+        },
+        {
+          "i": "4",
+          "x": "Waits in a cycle where each process holds one resource in that state"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A starved process is ready or waiting but never gets served.",
+        "Low priority or greedy competitors are typical causes."
+      ]
+    },
+    {
+      "id": "os8_0043v2",
+      "q": "Which of the following is <b>NOT</b> listed as a cause of starvation?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A deadlock or livelock blocking the process indefinitely"
+        },
+        {
+          "i": "2",
+          "x": "A greedy process holding the resource for a long time"
+        },
+        {
+          "i": "3",
+          "x": "A large time quantum shared equally by all processes"
+        },
+        {
+          "i": "4",
+          "x": "A permanently low priority in a dynamic request system"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Causes include deadlock, livelock, greedy holders, and low priority.",
+        "Equal sharing prevents starvation rather than causing it."
+      ]
+    },
+    {
+      "id": "os8_0044v2",
+      "q": "<b>Aging</b> prevents starvation by doing which of the following?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Lowering the priority of processes that run too often in that state"
+        },
+        {
+          "i": "2",
+          "x": "Giving every process the same fixed priority forever for all of them"
+        },
+        {
+          "i": "3",
+          "x": "Removing long-waiting processes from the ready queue as described here"
+        },
+        {
+          "i": "4",
+          "x": "Gradually raising the priority of processes that keep waiting"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "A waiting process's priority increases over time.",
+        "Eventually it outranks newcomers and gets served."
+      ]
+    },
+    {
+      "id": "os8_0045v2",
+      "q": "In <b>Round Robin</b> scheduling, each process receives what before returning to the queue?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A fixed time slice called the time quantum"
+        },
+        {
+          "i": "2",
+          "x": "The processor until it finishes or blocks on input"
+        },
+        {
+          "i": "3",
+          "x": "Priority based on how long it has been waiting"
+        },
+        {
+          "i": "4",
+          "x": "A number of slices equal to its burst time"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Round Robin cycles through the ready queue.",
+        "Each turn lasts one time quantum, then the process rejoins the tail."
+      ]
+    },
+    {
+      "id": "os8_0046v2",
+      "q": "The quantum is made extremely small in Round Robin. What is the main cost?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Starvation returns, because long processes never finish"
+        },
+        {
+          "i": "2",
+          "x": "Context switches multiply, wasting CPU time on overhead"
+        },
+        {
+          "i": "3",
+          "x": "Response time grows, because new processes wait longer"
+        },
+        {
+          "i": "4",
+          "x": "Throughput rises, because more processes finish each second"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Tiny quanta mean constant switching between processes.",
+        "The switching overhead eats the useful CPU time."
+      ]
+    },
+    {
+      "id": "os8_0047v2",
+      "q": "Round Robin is best described as which kind of scheduling algorithm?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The non-preemptive form of Shortest Job First in this scenario"
+        },
+        {
+          "i": "2",
+          "x": "A priority algorithm that always runs the oldest job"
+        },
+        {
+          "i": "3",
+          "x": "The preemptive form of FCFS, based on time sharing"
+        },
+        {
+          "i": "4",
+          "x": "A deadlock detection method using a resource graph"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Round Robin adds preemption by quantum to FCFS order.",
+        "It is built on time sharing among ready processes."
+      ]
+    },
+    {
+      "id": "os8_0048v2",
+      "q": "True or false: Round Robin is starvation-free because every ready process gets an equal CPU share.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Each ready process receives a quantum in turn.",
+        "No process can be passed over forever."
+      ]
+    }
+  ]
+}

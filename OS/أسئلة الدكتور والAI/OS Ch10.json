@@ -1,0 +1,1588 @@
+{
+  "qs": [
+    {
+      "id": "os10_0001v2",
+      "q": "What best defines a <b>file</b> from the operating system's viewpoint in this chapter?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A physical disk sector reserved exclusively for executable programs only"
+        },
+        {
+          "i": "2",
+          "x": "A directory entry containing only permissions, dates, and file size"
+        },
+        {
+          "i": "3",
+          "x": "A contiguous logical address space holding related data under one name"
+        },
+        {
+          "i": "4",
+          "x": "A process control block storing registers, stack, and scheduling data"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A file is a contiguous logical address space.",
+        "Its contents, defined by its creator, may be data (numeric, character, or binary) or a program."
+      ],
+      "ref": "Slide 2"
+    },
+    {
+      "id": "os10_0002v2",
+      "q": "Two files share a name in different places. Which attribute uniquely identifies each inside the file system?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The name, because it is kept in human-readable form for users"
+        },
+        {
+          "i": "2",
+          "x": "The location, because it points to where the file sits on device"
+        },
+        {
+          "i": "3",
+          "x": "The identifier, a unique tag or number assigned to the file"
+        },
+        {
+          "i": "4",
+          "x": "The protection, because it controls reading, writing, and executing"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The name is the human-readable information.",
+        "The identifier is the unique tag identifying the file within the file system."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os10_0003v2",
+      "q": "A user may open and run a script, but not change it. Which attribute records this read-and-execute-only control?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Identifier, which uniquely tags the file inside the file system"
+        },
+        {
+          "i": "2",
+          "x": "Location, which points to the file's place on the storage device"
+        },
+        {
+          "i": "3",
+          "x": "Protection, which controls who can read, write, or execute it"
+        },
+        {
+          "i": "4",
+          "x": "Type, which indicates the kind of data stored inside the file"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Protection controls reading, writing, and executing rights.",
+        "Here writing is denied while reading and executing are allowed."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os10_0004v2",
+      "q": "A file created on Monday is opened and read on Friday without any save. Which date changes on Friday?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Only the access date, because opening and reading count as access"
+        },
+        {
+          "i": "2",
+          "x": "Only the creation date, because the file was opened again on Friday"
+        },
+        {
+          "i": "3",
+          "x": "Only the modification date, because reading rewrites the file data"
+        },
+        {
+          "i": "4",
+          "x": "Both creation and modification dates, because access resets the file"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Creation records the first creation; modification records saved changes.",
+        "Opening or reading updates access, even without modification."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os10_0005v2",
+      "q": "After an operation, `report.txt` still exists with its path, but its size is now zero. Which operation was performed?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Delete, which removes the whole file and its directory entry too"
+        },
+        {
+          "i": "2",
+          "x": "Truncate, which deletes the old content and leaves an empty file"
+        },
+        {
+          "i": "3",
+          "x": "Reposition, which moves the read or write pointer to a new place"
+        },
+        {
+          "i": "4",
+          "x": "Close, which returns the open entry from memory to the directory"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Truncate empties the contents while keeping the file itself.",
+        "Delete would remove the file entirely; reposition (seek) only moves a pointer."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os10_0006v2",
+      "q": "What does <b>Open(F<sub>i</sub>)</b> do before a process can work with file F<sub>i</sub> efficiently?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It searches memory first and writes the entry back to the directory"
+        },
+        {
+          "i": "2",
+          "x": "It searches the directory on disk and moves the entry into memory"
+        },
+        {
+          "i": "3",
+          "x": "It deletes the old contents so the file becomes completely empty"
+        },
+        {
+          "i": "4",
+          "x": "It moves only the write pointer to the end of the existing file"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Open searches the directory structure on disk for the entry.",
+        "It then moves that entry's content into memory; Close reverses this."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os10_0007v2",
+      "q": "A file is opened three times, then closed twice by two processes. What is true about its open-file table entry?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It is removed, because two closes always clear the table entry fully"
+        },
+        {
+          "i": "2",
+          "x": "It remains, with file-open count one, until the last process closes it"
+        },
+        {
+          "i": "3",
+          "x": "It remains, with file-open count three, because closes never decrement it"
+        },
+        {
+          "i": "4",
+          "x": "It is removed, because the count reached zero after the second close"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The count starts at three and falls to one after two closes.",
+        "Data leaves the open-file table only at the last close; file pointer and access rights are per process."
+      ],
+      "ref": "Slide 6"
+    },
+    {
+      "id": "os10_0008v2",
+      "q": "Several processes must read one file together, but a writer needs it alone. Which lock pairing matches this need?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Exclusive lock for the concurrent readers, shared lock for the writer"
+        },
+        {
+          "i": "2",
+          "x": "Shared lock for both readers and writer, allowing all at once"
+        },
+        {
+          "i": "3",
+          "x": "Shared lock for the concurrent readers, exclusive lock for the writer"
+        },
+        {
+          "i": "4",
+          "x": "Exclusive lock for both readers and writer, allowing all at once"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A shared lock is like a reader lock: several processes can hold it.",
+        "An exclusive lock is like a writer lock: one process holds it alone."
+      ],
+      "ref": "Slide 7"
+    },
+    {
+      "id": "os10_0009v2",
+      "q": "A compiler translated each source file, but the results cannot run yet. What must happen to these object files next?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Truncation must empty them so the executable can be created anew"
+        },
+        {
+          "i": "2",
+          "x": "Journaling must log them before they become ready-to-run programs"
+        },
+        {
+          "i": "3",
+          "x": "Linking must combine the compiled object files into one executable"
+        },
+        {
+          "i": "4",
+          "x": "Indexing must point to them before the machine code can execute at all"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Object files are compiled machine language, not yet linked.",
+        "Linking combines them into a ready-to-run executable file."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os10_0010v2",
+      "q": "Why can many programs use a `.dll` library, while only the `.exe` is launched directly?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The library holds compiled routines, no `main`; the executable has `main`"
+        },
+        {
+          "i": "2",
+          "x": "The library holds source code with `main`; the executable has no code"
+        },
+        {
+          "i": "3",
+          "x": "The library is an archive of documents; the executable stores the routines"
+        },
+        {
+          "i": "4",
+          "x": "The library is a batch of commands; the executable is only a shortcut"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A library contains ready routines other programs can call.",
+        "Unlike an executable, it has no `main` entry point of its own."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os10_0011v2",
+      "q": "Extensions usually reveal a file's type. Which extension pairing is <u>NOT</u> correct for the type shown beside it?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Executable files normally use `exe`, `com`, or `bin` extensions"
+        },
+        {
+          "i": "2",
+          "x": "Archive files normally use `mp3`, `mov`, and `avi` extensions"
+        },
+        {
+          "i": "3",
+          "x": "Batch files normally use `bat` or `sh` command extensions"
+        },
+        {
+          "i": "4",
+          "x": "Source files normally use `c`, `java`, or `pas` extensions"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "`mp3`, `mov`, and `avi` are multimedia extensions.",
+        "Archives use extensions such as `arc`, `zip`, and `tar`."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os10_0012v2",
+      "q": "Student rows are stored as lines, some short and some long, like a small table. Which structure is this?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "No structure at all, merely a sequence of unrelated raw bytes"
+        },
+        {
+          "i": "2",
+          "x": "Complex structure, like a formatted document with strict rules"
+        },
+        {
+          "i": "3",
+          "x": "Direct structure, where every record must occupy a fixed block"
+        },
+        {
+          "i": "4",
+          "x": "Simple record structure with variable-length lines or records"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Rows or lines form a simple record structure.",
+        "Because the lines differ in length, they are variable length."
+      ],
+      "ref": "Slide 11"
+    },
+    {
+      "id": "os10_0013v2",
+      "q": "True or False: complex structures can be simulated with a plain byte sequence by inserting suitable control characters.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The plain sequence-of-bytes method is the base structure.",
+        "Inserting appropriate control characters can simulate record and complex structures; OS and program share the structure decision."
+      ],
+      "ref": "Slide 11"
+    },
+    {
+      "id": "os10_0014v2",
+      "q": "In sequential access, a process reads the first three records from the start. Which record does the next read return?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The third record again, because the pointer stays on the last read"
+        },
+        {
+          "i": "2",
+          "x": "The first record again, because sequential access restarts each time"
+        },
+        {
+          "i": "3",
+          "x": "The fourth record, because each read advances the pointer by one"
+        },
+        {
+          "i": "4",
+          "x": "Any chosen record, because sequential access jumps by block number"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Sequential access reads one record after another in order.",
+        "After three reads the pointer stands at the fourth record."
+      ],
+      "ref": "Slide 13"
+    },
+    {
+      "id": "os10_0015v2",
+      "q": "A `while` loop reads a file word by word without knowing its size first. How does it know when to stop?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The file system restarts the pointer automatically at the first word"
+        },
+        {
+          "i": "2",
+          "x": "The index returns block zero whenever the last record is finally reached"
+        },
+        {
+          "i": "3",
+          "x": "The directory deletes the entry as soon as reading reaches the end"
+        },
+        {
+          "i": "4",
+          "x": "The language signals end of file, such as `EOF` in C or `null` in Java"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "A `for` loop can count up to the file length or size.",
+        "A `while` loop instead tests the language's end-of-file signal."
+      ],
+      "ref": "Slide 13"
+    },
+    {
+      "id": "os10_0016v2",
+      "q": "Records differ greatly in length, yet direct access to any record is wanted. What requirement blocks this plan?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Direct access needs variable-size records; sequential access needs fixed size"
+        },
+        {
+          "i": "2",
+          "x": "Direct access needs an index file; sequential access needs fixed size"
+        },
+        {
+          "i": "3",
+          "x": "Direct access needs a header row; sequential access needs an index file"
+        },
+        {
+          "i": "4",
+          "x": "Direct access needs fixed-size records; sequential access does not"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Direct access is built on fixed-length logical records.",
+        "Sequential access imposes no fixed-size condition."
+      ],
+      "ref": "Slide 19"
+    },
+    {
+      "id": "os10_0017v2",
+      "q": "Direct access uses fixed $512$-byte records numbered from $0$. At what byte offset does relative record $n=9$ begin?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$9 \\times 512 = 4608$ bytes from the start of the file"
+        },
+        {
+          "i": "2",
+          "x": "$10 \\times 512 = 5120$ bytes from the start of the file"
+        },
+        {
+          "i": "3",
+          "x": "$9 \\times 256 = 2304$ bytes from the start of the file"
+        },
+        {
+          "i": "4",
+          "x": "$512 \\div 9 \\approx 57$ bytes from the start of the file"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Each record occupies exactly 512 bytes.",
+        "Record 9 starts after nine full records: $9 \\times 512 = 4608$ bytes."
+      ],
+      "ref": "Slide 19"
+    },
+    {
+      "id": "os10_0018v2",
+      "q": "Direct access jumps to a numbered block, yet has real costs. Which statement is <u>NOT</u> one of its disadvantages?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Its implementation is complex, needing structures to locate records"
+        },
+        {
+          "i": "2",
+          "x": "It carries storage overhead for pointers or address tables kept"
+        },
+        {
+          "i": "3",
+          "x": "Fixed-size blocks can waste space when records need less room"
+        },
+        {
+          "i": "4",
+          "x": "It must scan every earlier record before reaching the wanted one"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Direct access reaches a block by its number without scanning earlier ones, cutting access time.",
+        "Its costs are complex implementation and storage overhead."
+      ],
+      "ref": "Slide 14"
+    },
+    {
+      "id": "os10_0019v2",
+      "q": "To find record 200, a program first checks a separate file of pointers, then jumps to the record. Which method is this?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Pure sequential access, reading every record from the beginning onward"
+        },
+        {
+          "i": "2",
+          "x": "Index sequential access, built on top of sequential access with an index"
+        },
+        {
+          "i": "3",
+          "x": "Direct access alone, using only the relative block number that was given"
+        },
+        {
+          "i": "4",
+          "x": "Truncated access, emptying earlier records before reaching record 200"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The index, like a book index, holds pointers to blocks.",
+        "Searching it first gives fast lookup with both sequential and random access."
+      ],
+      "ref": "Slide 15"
+    },
+    {
+      "id": "os10_0020v2",
+      "q": "A CSV file begins `name,age` then `John Doe,30` and `Jane Doe,25`. What does the first line represent?",
+      "t": [
+        "0",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The first data row, holding a person named name aged age"
+        },
+        {
+          "i": "2",
+          "x": "A delimiter row separating the values inside every later row"
+        },
+        {
+          "i": "3",
+          "x": "The header row naming two columns: name and age"
+        },
+        {
+          "i": "4",
+          "x": "A quoted row storing one single value across both columns"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The first line names the columns, so it is the header row.",
+        "Each later line is a row, and the comma separates its two values."
+      ],
+      "ref": "Slide 17"
+    },
+    {
+      "id": "os10_0021v2",
+      "q": "A spreadsheet is exported as plain text, commas between values. Which statement about CSV files is <u>NOT</u> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A header row is compulsory and may appear anywhere in the file"
+        },
+        {
+          "i": "2",
+          "x": "The delimiter is usually a comma, but tabs or semicolons work"
+        },
+        {
+          "i": "3",
+          "x": "Quotes around values make it possible to store varied data"
+        },
+        {
+          "i": "4",
+          "x": "Values are plain text, often representing tabular spreadsheet data"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A header row is optional.",
+        "When present, it is the first row and names the columns."
+      ],
+      "ref": "Slide 18"
+    },
+    {
+      "id": "os10_0022v2",
+      "q": "NTFS, ext4, FAT32, and APFS sit between OS and disk. What is a <b>file system</b> in relation to that device?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A physical partition that can only be used raw, without formatting"
+        },
+        {
+          "i": "2",
+          "x": "An abstraction the OS uses to organize, store, and retrieve files"
+        },
+        {
+          "i": "3",
+          "x": "A single directory holding every user's files in one shared place"
+        },
+        {
+          "i": "4",
+          "x": "A boot sector storing the address of the operating system kernel"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The file system abstracts the storage device for the OS.",
+        "It manages how and where data is stored, accessed, and organized."
+      ],
+      "ref": "Slide 20"
+    },
+    {
+      "id": "os10_0023v2",
+      "q": "File systems differ, yet share common jobs. Which is <u>NOT</u> one of the common functions listed in the chapter?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Organizing data in a hierarchy of directories and files stored"
+        },
+        {
+          "i": "2",
+          "x": "Protecting data with permissions, locking, and file versioning"
+        },
+        {
+          "i": "3",
+          "x": "Scheduling processes onto the CPU using round-robin time slices"
+        },
+        {
+          "i": "4",
+          "x": "Sharing data with selected users through the access controls that are set"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Organizing, protection, sharing, compression, and backup are listed functions.",
+        "CPU scheduling belongs to process management, not the file system."
+      ],
+      "ref": "Slide 21"
+    },
+    {
+      "id": "os10_0024v2",
+      "q": "An application asks for `notes.txt` by name and never sees block locations. Which layer handles names and permissions?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The logical file system, managing metadata, names, directories, permissions"
+        },
+        {
+          "i": "2",
+          "x": "The physical file system, placing actual data blocks on the disk itself"
+        },
+        {
+          "i": "3",
+          "x": "The partition table, dividing the storage device into separate volumes"
+        },
+        {
+          "i": "4",
+          "x": "The boot loader, loading the kernel after the firmware checks have finished"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Users work with names and folders, not physical block positions.",
+        "The logical layer manages that metadata; the physical layer stores blocks."
+      ],
+      "ref": "Slide 22"
+    },
+    {
+      "id": "os10_0025v2",
+      "q": "Linux must open FAT, ext4, and NTFS volumes through one common interface. Which layer makes them coexist?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The virtual file system, an abstraction layer with a common API"
+        },
+        {
+          "i": "2",
+          "x": "The logical file system, storing each file name and its permissions"
+        },
+        {
+          "i": "3",
+          "x": "The physical file system, writing data blocks onto each partition"
+        },
+        {
+          "i": "4",
+          "x": "The master file table, recording metadata for every NTFS volume"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "VFS lets several file systems coexist under one interface.",
+        "Applications use a common API while VFS bridges the differences."
+      ],
+      "ref": "Slide 26"
+    },
+    {
+      "id": "os10_0026v2",
+      "q": "In a Unix-like system, what does a file's <b>inode</b> contain besides metadata such as dates and permissions?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The complete content itself, copied inside the inode structure"
+        },
+        {
+          "i": "2",
+          "x": "A list of every user currently reading the file at that moment"
+        },
+        {
+          "i": "3",
+          "x": "The names of all other files stored in the same directory"
+        },
+        {
+          "i": "4",
+          "x": "Pointers to the blocks that hold the file's actual content"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Saving a file stores metadata and content separately.",
+        "The inode holds metadata plus pointers to the content blocks."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os10_0027v2",
+      "q": "A $10$ KB file is saved with $4$ KB blocks. How many blocks does it occupy, and how much space is wasted?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$3$ blocks, with $2$ KB wasted inside the last block"
+        },
+        {
+          "i": "2",
+          "x": "$2$ blocks, with $2$ KB wasted inside the last block"
+        },
+        {
+          "i": "3",
+          "x": "$3$ blocks, with $4$ KB wasted inside the last block"
+        },
+        {
+          "i": "4",
+          "x": "$4$ blocks, with $6$ KB wasted inside the last block"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Two blocks hold 8 KB, so a third block is needed for the remaining 2 KB.",
+        "Three blocks provide 12 KB, leaving $12-10=2$ KB unused."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os10_0028v2",
+      "q": "Power fails midway through updating file metadata on NTFS. Why does journaling help recovery afterward?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Changes were copied to a new location before metadata was updated"
+        },
+        {
+          "i": "2",
+          "x": "Changes were logged before the actual writes, aiding recovery"
+        },
+        {
+          "i": "3",
+          "x": "Changes were compressed first, so the update finished much faster"
+        },
+        {
+          "i": "4",
+          "x": "Changes were shared with other users, so a copy survived elsewhere"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Journaling records metadata updates in a log before actual writes.",
+        "After a crash, the log shows what completed and helps prevent corruption."
+      ],
+      "ref": "Slide 26"
+    },
+    {
+      "id": "os10_0029v2",
+      "q": "On APFS, an edit written to a new location never finishes. What happens to the file under copy-on-write?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The half-written new location becomes the file's official address"
+        },
+        {
+          "i": "2",
+          "x": "The new location is ignored and the last stable old version remains"
+        },
+        {
+          "i": "3",
+          "x": "The old location is erased first, so the whole file is lost completely"
+        },
+        {
+          "i": "4",
+          "x": "The metadata is updated first, pointing at the unfinished new data"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "CoW writes changes to a new location before updating metadata.",
+        "If the edit does not complete, the old stable version is kept."
+      ],
+      "ref": "Slide 26"
+    },
+    {
+      "id": "os10_0030v2",
+      "q": "A floppy-era volume and a modern USB volume use different FAT variants. Which pairing of variant and limit is correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "FAT12 volumes reach 2 TB; a FAT32 file cannot exceed 32 MB"
+        },
+        {
+          "i": "2",
+          "x": "FAT32 volumes reach 32 MB; a FAT12 file cannot exceed 4 GB"
+        },
+        {
+          "i": "3",
+          "x": "FAT12 volumes reach 4 GB; a FAT32 file cannot exceed 2 TB"
+        },
+        {
+          "i": "4",
+          "x": "FAT12 volumes reach 32 MB; a FAT32 file cannot exceed 4 GB"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "FAT12 was made for floppy disks, with volumes up to 32 MB.",
+        "FAT32 volumes reach 2 TB, but one file is limited to 4 GB."
+      ],
+      "ref": "Slide 28"
+    },
+    {
+      "id": "os10_0031v2",
+      "q": "A single 6 GB video must go on a USB drive used across different systems. Why choose exFAT instead of FAT32 for it?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "FAT32 supports larger files, but exFAT is faster on internal drives"
+        },
+        {
+          "i": "2",
+          "x": "exFAT adds journaling and permissions that FAT32 already provides"
+        },
+        {
+          "i": "3",
+          "x": "FAT32 encrypts large files, while exFAT stores them as plain text"
+        },
+        {
+          "i": "4",
+          "x": "exFAT supports files over 4 GB on removable media"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "FAT32 rejects a single file larger than 4 GB.",
+        "exFAT was designed for flash drives and supports such files."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os10_0032v2",
+      "q": "FAT survives on removable media despite weaknesses. Which is <u>NOT</u> a limitation of the FAT family in the chapter?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Poor compatibility, working only on one operating system brand"
+        },
+        {
+          "i": "2",
+          "x": "No built-in file permissions for controlling individual users"
+        },
+        {
+          "i": "3",
+          "x": "No encryption support and no journaling for crash protection at all"
+        },
+        {
+          "i": "4",
+          "x": "Larger clusters on big volumes can waste space on small files"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "FAT is valued for universal compatibility across many devices; its allocation table maps clusters at the volume start.",
+        "Its limits are permissions, encryption, journaling, and FAT32 file size."
+      ],
+      "ref": "Slide 29"
+    },
+    {
+      "id": "os10_0033v2",
+      "q": "FAT32 theoretically supports 2 TB volumes, yet older Windows tools formatted only 32 GB. What explains this?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "FAT32 volumes truly stop at 32 GB on every operating system"
+        },
+        {
+          "i": "2",
+          "x": "The 2 TB figure applies to one single file, never to the whole volume"
+        },
+        {
+          "i": "3",
+          "x": "Windows converted every larger volume automatically into exFAT"
+        },
+        {
+          "i": "4",
+          "x": "The 32 GB cap was a Windows formatting limit, not the FAT32 limit"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The standard FAT32 volume limit is 2 TB with 512-byte sectors.",
+        "Older Windows formatting tools imposed their own 32 GB cap."
+      ],
+      "ref": "Slide 30"
+    },
+    {
+      "id": "os10_0034v2",
+      "q": "Every NTFS file and directory is recorded somewhere central. What is the <b>Master File Table (MFT)</b> in NTFS?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The core database with at least one metadata entry per file or directory"
+        },
+        {
+          "i": "2",
+          "x": "A table at the volume start mapping every cluster of a FAT volume"
+        },
+        {
+          "i": "3",
+          "x": "A log recording each change before it happens on the disk drive"
+        },
+        {
+          "i": "4",
+          "x": "A list of the users allowed to read, write, modify, or execute each file"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Every NTFS file and directory has at least one MFT entry.",
+        "It stores metadata such as size, timestamps, and data location."
+      ],
+      "ref": "Slide 31"
+    },
+    {
+      "id": "os10_0035v2",
+      "q": "An administrator grants a group read access on a folder, and its subfolders inherit it. Which NTFS feature is this?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Access control lists, with permissions inherited from parent folders"
+        },
+        {
+          "i": "2",
+          "x": "Disk quotas, limiting how much disk space each individual user may consume"
+        },
+        {
+          "i": "3",
+          "x": "Volume shadow copy, keeping snapshots for backup and recovery"
+        },
+        {
+          "i": "4",
+          "x": "The `$LogFile` journal, recording changes before they happen"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "ACLs give detailed per-user and per-group permissions.",
+        "Permissions can be inherited by contents of a parent folder."
+      ],
+      "ref": "Slide 31"
+    },
+    {
+      "id": "os10_0036v2",
+      "q": "NTFS is Windows' modern system with advanced features. Which capability is <u>NOT</u> provided by NTFS in the chapter?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Encryption of files and folders through the Encrypting File System"
+        },
+        {
+          "i": "2",
+          "x": "Native compression that decompresses files transparently on use"
+        },
+        {
+          "i": "3",
+          "x": "Disk quotas limiting space consumed by individual users here"
+        },
+        {
+          "i": "4",
+          "x": "Copy-on-write updates as its main crash-protection mechanism"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "NTFS protects consistency through journaling with its `$LogFile`.",
+        "Copy-on-write is the mechanism of APFS, ZFS, and Btrfs."
+      ],
+      "ref": "Slide 32"
+    },
+    {
+      "id": "os10_0037v2",
+      "q": "A drive formatted NTFS is attached to macOS and to Linux without extra software. What access is expected?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "macOS writes freely; Linux cannot even read the volume contents"
+        },
+        {
+          "i": "2",
+          "x": "macOS reads but does not write; Linux needs ntfs-3g to write"
+        },
+        {
+          "i": "3",
+          "x": "Both write freely, because NTFS is native to every system here"
+        },
+        {
+          "i": "4",
+          "x": "Neither can read it, because NTFS volumes are always encrypted"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "NTFS is native to Windows.",
+        "macOS reads it natively, while Linux writing uses the ntfs-3g driver."
+      ],
+      "ref": "Slide 32"
+    },
+    {
+      "id": "os10_0038v2",
+      "q": "True or False: ext2, ext3, and ext4 all provide journaling, so all are equally crash-resistant after power failure.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "ext3 and ext4 provide journaling.",
+        "ext2 has no journaling, so it is less crash-resistant."
+      ],
+      "ref": "Slide 35"
+    },
+    {
+      "id": "os10_0039v2",
+      "q": "In ext4 <b>ordered</b> journaling mode, what exactly is logged, and in what order is data written?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Both metadata and data are logged together before any writing"
+        },
+        {
+          "i": "2",
+          "x": "Only metadata is logged, with no ordering against data writes"
+        },
+        {
+          "i": "3",
+          "x": "Only metadata is logged, and the data itself is written first"
+        },
+        {
+          "i": "4",
+          "x": "Only the data is logged, while metadata is written first here"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Journal mode logs both metadata and data; writeback logs metadata unordered.",
+        "Ordered mode logs metadata only, after writing the data first."
+      ],
+      "ref": "Slide 34"
+    },
+    {
+      "id": "os10_0040v2",
+      "q": "An ext4 volume still has free space, yet creating new files fails. Which fixed-at-creation limit explains this?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The journal can hold only three modes, so creation must stop"
+        },
+        {
+          "i": "2",
+          "x": "Permissions allow only owner, group, and others to own files"
+        },
+        {
+          "i": "3",
+          "x": "The number of inodes was set when the file system was created"
+        },
+        {
+          "i": "4",
+          "x": "The maximum file size of 16 TB was already reached by the empty files"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Each file or directory needs its own inode.",
+        "That inode count is fixed at creation, regardless of free space; ext4 allows 16 TB files and Unix owner/group/others permissions."
+      ],
+      "ref": "Slide 34"
+    },
+    {
+      "id": "os10_0041v2",
+      "q": "Three internal drives need file systems: Windows, Linux, and macOS. Which assignment matches the chapter's advice?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "ext4 for Windows, APFS for Linux, and NTFS for macOS"
+        },
+        {
+          "i": "2",
+          "x": "NTFS for Windows, ext4 for Linux, and APFS for macOS"
+        },
+        {
+          "i": "3",
+          "x": "APFS for Windows, NTFS for Linux, and ext4 for macOS"
+        },
+        {
+          "i": "4",
+          "x": "FAT32 for all three, since internal drives need compatibility"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each system has a native default: NTFS, ext4, and APFS (Apple's successor to HFS).",
+        "FAT32 suits cross-platform removable drives with small files instead."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os10_0042v2",
+      "q": "A partition is formatted with a file system and tracks its own information. What is this entity called?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A raw partition, used directly without any file system at all"
+        },
+        {
+          "i": "2",
+          "x": "A slice of memory holding the pages that were swapped out from main memory"
+        },
+        {
+          "i": "3",
+          "x": "A single-level directory holding all users' files together here"
+        },
+        {
+          "i": "4",
+          "x": "A volume, also tracking info in a device directory or contents table"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Partitions may be raw or formatted with a file system.",
+        "The formatted entity containing a file system is a volume."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os10_0043v2",
+      "q": "Right-clicking a huge folder shows its size growing, then settling. Which directory operation is being performed?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Rename: changing the folder name while keeping all its contents"
+        },
+        {
+          "i": "2",
+          "x": "Traverse: visiting every file and subfolder recursively to total sizes"
+        },
+        {
+          "i": "3",
+          "x": "List: displaying only the names of entries stored directly inside the folder"
+        },
+        {
+          "i": "4",
+          "x": "Search: finding one named file somewhere inside the directory tree"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Traverse means looping over all elements to apply an operation; other directory operations are search, create, delete, list, and rename.",
+        "Here it recursively sums contents, so the displayed size settles last."
+      ],
+      "ref": "Slide 40"
+    },
+    {
+      "id": "os10_0044v2",
+      "q": "A shortcut gives one file a second name, while Java programs sit in their own folder. Which organization goals appear?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Efficiency only, because both tricks merely speed up file searching"
+        },
+        {
+          "i": "2",
+          "x": "Naming flexibility for several names, and grouping by file properties"
+        },
+        {
+          "i": "3",
+          "x": "Protection only, because shortcuts and folders control user access"
+        },
+        {
+          "i": "4",
+          "x": "Journaling only, because both of these actions are logged before any writing"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Good naming allows the same file to have several different names.",
+        "Grouping collects files logically by properties, such as all Java programs."
+      ],
+      "ref": "Slide 41"
+    },
+    {
+      "id": "os10_0045v2",
+      "q": "Two users each own `a.txt` without conflict, but neither can make subfolders to group files. Which scheme is this?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Two-level directory: a separate directory per user, no grouping"
+        },
+        {
+          "i": "2",
+          "x": "Single-level directory: one directory for all users and files"
+        },
+        {
+          "i": "3",
+          "x": "Tree-structured directory: nested folders with grouping capability"
+        },
+        {
+          "i": "4",
+          "x": "Index sequential directory: pointers stored in a separate index"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A master directory points to a separate directory for each user.",
+        "Same names are allowed across users, but grouping is not; single-level had both naming and grouping problems."
+      ],
+      "ref": "Slide 43"
+    },
+    {
+      "id": "os10_0046v2",
+      "q": "Users already reuse names under two-level directories. What does a tree-structured directory add that scheme lacks?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Separate user directories, so identical names never collide there"
+        },
+        {
+          "i": "2",
+          "x": "A single shared folder, so every file name stays unique overall"
+        },
+        {
+          "i": "3",
+          "x": "Fixed-size records, so any file can be reached directly by number"
+        },
+        {
+          "i": "4",
+          "x": "Grouping through nested folders, with efficient searching kept"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Nested folders let related files be grouped together.",
+        "Tree structure keeps efficient searching and adds grouping."
+      ],
+      "ref": "Slide 45"
+    },
+    {
+      "id": "os10_0047v2",
+      "q": "A project folder moves to another computer with its internal layout unchanged. Which path type keeps working, and why?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Absolute paths, because they always start from the system root itself"
+        },
+        {
+          "i": "2",
+          "x": "Absolute paths, because their meaning changes with the current folder"
+        },
+        {
+          "i": "3",
+          "x": "Relative paths, because they depend on the current folder, not the root"
+        },
+        {
+          "i": "4",
+          "x": "Relative paths, because they name the exact same place from any folder at all"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Relative paths describe locations from the current working directory; `~` means the user's home directory.",
+        "Moving the whole project preserves those relationships, while an absolute path gives certainty from the root."
+      ],
+      "ref": "Slide 46"
+    },
+    {
+      "id": "os10_0048v2",
+      "q": "Current directory is `D:\\Data\\Shapefiles\\Landuse`. Where does the relative path `.\\..\\Soils` lead from there?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "To `D:\\Data\\Final`, up two levels then down into the Final folder"
+        },
+        {
+          "i": "2",
+          "x": "To `D:\\Soils`, up three levels then down into the Soils folder there"
+        },
+        {
+          "i": "3",
+          "x": "To `D:\\Data\\Shapefiles\\Landuse\\Soils`, inside Landuse itself"
+        },
+        {
+          "i": "4",
+          "x": "To `D:\\Data\\Shapefiles\\Soils`, current, then up, into Soils"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "`.` stays in Landuse, then `..` moves up to its parent Shapefiles.",
+        "From Shapefiles, entering Soils gives `D:\\Data\\Shapefiles\\Soils`."
+      ],
+      "ref": "Slide 49"
+    },
+    {
+      "id": "os10_0049v2",
+      "q": "From `D:\\Data\\Shapefiles\\Landuse`, where does `..\\..\\Final\\..\\Shapefiles\\Landuse` finally lead?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "To `D:\\Data\\Final\\Shapefiles\\Landuse`, inside the Final folder"
+        },
+        {
+          "i": "2",
+          "x": "To `D:\\Shapefiles\\Landuse`, above the Data folder entirely here"
+        },
+        {
+          "i": "3",
+          "x": "Back to `D:\\Data\\Shapefiles\\Landuse`, the starting directory"
+        },
+        {
+          "i": "4",
+          "x": "To `D:\\Data\\Shapefiles\\Final\\Landuse`, beside the Soils folder"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Up twice reaches `D:\\Data`; entering Final then going up returns to Data.",
+        "Then Shapefiles and Landuse lead back to the starting directory."
+      ],
+      "ref": "Slide 49"
+    },
+    {
+      "id": "os10_0050v2",
+      "q": "Before a partition's files can be read, the opening sector matters. What is the <b>Master Boot Record (MBR)</b>?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The first sector, sector zero, holding data about starting the system"
+        },
+        {
+          "i": "2",
+          "x": "The last sector, storing a backup copy of every file on the drive"
+        },
+        {
+          "i": "3",
+          "x": "A directory listing all of the files contained in the root folder only"
+        },
+        {
+          "i": "4",
+          "x": "A table mapping clusters to files at the very start of a FAT volume"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The MBR is the first sector of the hard drive.",
+        "It is also called sector zero or the master boot block."
+      ],
+      "ref": "Slide 50"
+    }
+  ]
+}

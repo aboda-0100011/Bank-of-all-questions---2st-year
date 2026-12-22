@@ -1,0 +1,1599 @@
+{
+  "qs": [
+    {
+      "id": "os11_0001v2",
+      "q": "What best defines the <b>Command Line Interface (CLI)</b> used in the black Command Prompt window on Windows?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Controlling the computer by clicking icons and menus only"
+        },
+        {
+          "i": "2",
+          "x": "Controlling the computer through a touch-screen panel only"
+        },
+        {
+          "i": "3",
+          "x": "Controlling the computer by typing English-like commands"
+        },
+        {
+          "i": "4",
+          "x": "Controlling the computer by voice commands and gestures"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The CLI controls the computer by typing English-like commands.",
+        "This replaces clicking buttons, icons, and menus in a GUI."
+      ],
+      "ref": "Slide 2"
+    },
+    {
+      "id": "os11_0002v2",
+      "q": "A student asks why DOS commands are still taught in this course. Which statement about <b>DOS</b> is correct?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "DOS replaced Windows, and its commands are identical to modern Windows ones"
+        },
+        {
+          "i": "2",
+          "x": "DOS is a Linux shell, and its commands work unchanged in every Linux terminal"
+        },
+        {
+          "i": "3",
+          "x": "DOS was a graphical system, and clicking icons was its only control method"
+        },
+        {
+          "i": "4",
+          "x": "DOS predated Windows, and some tasks are easier or must be done at the prompt"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "DOS stands for Disk Operating System and predated Windows.",
+        "Modern Windows CLI commands are very similar, with some differences and new commands.",
+        "Some tasks must be done at the prompt; others are easier and faster there."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os11_0003v2",
+      "q": "A student moves from DOS to CMD, then to PowerShell, and later tries Bash on Linux. Which description fits?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Each Windows step removes commands; Bash is the newest Windows CLI"
+        },
+        {
+          "i": "2",
+          "x": "Each Windows step adds commands; Bash is a Linux CLI counterpart"
+        },
+        {
+          "i": "3",
+          "x": "CMD and PowerShell are Linux shells; Bash is the original DOS name"
+        },
+        {
+          "i": "4",
+          "x": "PowerShell came before DOS; Bash is a graphical Windows interface"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The Windows family developed DOS, then CMD, then PowerShell, adding commands and capabilities.",
+        "Bash (like sh and csh) is a Linux CLI counterpart of DOS; some commands are shared, many differ."
+      ]
+    },
+    {
+      "id": "os11_0004v2",
+      "q": "You stand in `C:\\DATA\\CLASSES\\HARDWARE` at the DOS prompt. Which relative path reaches `C:\\DATA\\BUDGET`?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`..\\..\\BUDGET`"
+        },
+        {
+          "i": "2",
+          "x": "`..\\BUDGET`"
+        },
+        {
+          "i": "3",
+          "x": "`\\..\\BUDGET`"
+        },
+        {
+          "i": "4",
+          "x": "`BUDGET\\..\\..`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "`..` is the parent directory, so `..\\..` climbs from HARDWARE to DATA.",
+        "Adding `BUDGET` then enters `C:\\DATA\\BUDGET`.",
+        "A relative pathname never begins with `\\` or a drive letter."
+      ],
+      "ref": "Slide 4"
+    },
+    {
+      "id": "os11_0005v2",
+      "q": "Under the old DOS <b>8.3</b> naming rule, which of these filenames fits the rule exactly without exceeding it?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`HARDWARE1.DOC`"
+        },
+        {
+          "i": "2",
+          "x": "`HARDWARE.DOC`"
+        },
+        {
+          "i": "3",
+          "x": "`LAB1.DOCX`"
+        },
+        {
+          "i": "4",
+          "x": "`MYLABFILE.TXT`"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "8.3 means at most 8 characters for the name and 3 for the extension.",
+        "HARDWARE is 8 characters and DOC is 3; the others exceed one of the limits."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os11_0006v2",
+      "q": "Compiled code must be shared so several different programs can call it. Which extension fits this library idea?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`.BAT` — batch file of commands"
+        },
+        {
+          "i": "2",
+          "x": "`.INI` — initialization file data"
+        },
+        {
+          "i": "3",
+          "x": "`.BAK` — backup copy of a file"
+        },
+        {
+          "i": "4",
+          "x": "`.DLL` — dynamic link library"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "A DLL is a dynamic link library: code compiled once and left ready for several programs to call.",
+        ".BAT holds DOS commands, .INI initialization data, and .BAK a backup."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os11_0007v2",
+      "q": "A student tries to create each file in DOS. Which filename is <b>allowed</b> under this chapter's naming rules?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`REPORT.TXT`"
+        },
+        {
+          "i": "2",
+          "x": "`MY:FILE.TXT`"
+        },
+        {
+          "i": "3",
+          "x": "`CON`"
+        },
+        {
+          "i": "4",
+          "x": "`A<B.TXT`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Symbols such as `: < > | * ? / \\` are illegal inside a filename.",
+        "CON, PRN, AUX, NUL, CLOCK$, COM1-COM4, and LPT1-LPT4 are reserved names.",
+        "REPORT.TXT uses neither an illegal symbol nor a reserved name."
+      ],
+      "ref": "Slide 6"
+    },
+    {
+      "id": "os11_0008v2",
+      "q": "True or false: DOS reserved `A:` and `B:` for the old floppy drives, and logical drives totaled 23 in all.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A: and B: were the old floppy drives; C: was the hard drive and D: a secondary hard drive.",
+        "The chapter gives the total number of logical drives as 23."
+      ],
+      "ref": "Slide 7"
+    },
+    {
+      "id": "os11_0009v2",
+      "q": "A disk already has four primary partitions and more partitions are needed. What does the chapter's solution imply?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "One primary is subdivided into a secondary that holds data only, not an OS"
+        },
+        {
+          "i": "2",
+          "x": "A fifth primary is added, and any partition can then hold an operating system"
+        },
+        {
+          "i": "3",
+          "x": "The secondary partition replaces the primary one and becomes the boot partition"
+        },
+        {
+          "i": "4",
+          "x": "Extra partitions are impossible once four primary partitions have been created"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "An operating system can be installed only on a primary partition (at most four).",
+        "To get more partitions, one primary is subdivided into a secondary partition.",
+        "A secondary partition holds data only; it cannot hold an operating system."
+      ]
+    },
+    {
+      "id": "os11_0010v2",
+      "q": "A long command is still running and no prompt reappeared. What does this tell you, and how may commands be typed?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The device finished long ago; commands must be typed in UPPERCASE letters only"
+        },
+        {
+          "i": "2",
+          "x": "The device is not ready for a new command; commands are generally case-insensitive"
+        },
+        {
+          "i": "3",
+          "x": "The prompt was deleted by the command; commands must be typed in lowercase only"
+        },
+        {
+          "i": "4",
+          "x": "The screen needs clearing with cls right now; command case changes every command's meaning"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The prompt (such as `C:\\>`) shows the device is ready; it returns only after the command finishes.",
+        "Commands may be UPPERCASE, lowercase, or MiXeDcAsE; only some options may occasionally differ by case."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os11_0011v2",
+      "q": "You know `dir` exists but not its options or forms. Which command gives detailed help about that one command?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`help`"
+        },
+        {
+          "i": "2",
+          "x": "`dir help`"
+        },
+        {
+          "i": "3",
+          "x": "`cls dir`"
+        },
+        {
+          "i": "4",
+          "x": "`help dir`"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "`help` alone lists all valid commands with a one-line summary of each.",
+        "`help <command>`, here `help dir`, explains that command and what its added letters do."
+      ],
+      "ref": "Slide 15"
+    },
+    {
+      "id": "os11_0012v2",
+      "q": "True or false: the `cls` command deletes the files in the current directory so the screen starts empty.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "CLS means Clear Screen: it clears the displayed text only.",
+        "No files are deleted; typing simply restarts from the top of the screen."
+      ],
+      "ref": "Slide 16"
+    },
+    {
+      "id": "os11_0013v2",
+      "q": "While paging through long output with `| more`, which keys show the next screen, one more line, and quit?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "ENTER for a screen, spacebar for a line, `q` to quit"
+        },
+        {
+          "i": "2",
+          "x": "Spacebar for a line, ENTER to quit, `q` for a screen"
+        },
+        {
+          "i": "3",
+          "x": "`q` for a screen, spacebar to quit, ENTER for a line"
+        },
+        {
+          "i": "4",
+          "x": "Spacebar for a screen, ENTER for a line, `q` to quit"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "`| more` displays one screenful at a time and asks `more?`.",
+        "Spacebar shows the next screenful, ENTER one more line, and `q` or Ctrl+C quits.",
+        "more moves forward only; going back needs a different command such as less."
+      ],
+      "ref": "Slide 19"
+    },
+    {
+      "id": "os11_0014v2",
+      "q": "A student confuses two similar commands. What is the difference between `type notes.txt` and `echo notes.txt`?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`type` prints the message itself; `echo` opens the file and displays its contents"
+        },
+        {
+          "i": "2",
+          "x": "`type` renames the file to that name; `echo` deletes the file with that name"
+        },
+        {
+          "i": "3",
+          "x": "`type` opens the file and displays its contents; `echo` prints the message itself"
+        },
+        {
+          "i": "4",
+          "x": "`type` lists the directory entries; `echo` clears the screen after printing"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "`type` takes a filename, opens that text file, and displays what is inside it.",
+        "`echo` takes a message (a string) and prints that message on the screen."
+      ],
+      "ref": "Slide 20"
+    },
+    {
+      "id": "os11_0015v2",
+      "q": "A DOS command hangs and will not finish. What does pressing <kbd>Ctrl</kbd>+<kbd>C</kbd> do in the CLI?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It copies the running command's output to the clipboard to paste later"
+        },
+        {
+          "i": "2",
+          "x": "It cancels/aborts the running command instead of copying anything"
+        },
+        {
+          "i": "3",
+          "x": "It pauses the command so it resumes automatically later on"
+        },
+        {
+          "i": "4",
+          "x": "It clears the screen while the command keeps on running"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "In the CLI, Ctrl+C is cancel (remember: c for cancel), not copy.",
+        "It terminates a hanging or over-long command at the moment it is pressed."
+      ],
+      "ref": "Slide 22"
+    },
+    {
+      "id": "os11_0016v2",
+      "q": "In `dir` output, one line shows `<DIR> notes` and another line shows `0 empty.txt`. What do they tell you?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "notes is an empty file; empty.txt is a directory holding zero folders"
+        },
+        {
+          "i": "2",
+          "x": "notes is a hidden file; empty.txt is a system file of zero importance here"
+        },
+        {
+          "i": "3",
+          "x": "notes is the parent folder; empty.txt is the current folder itself"
+        },
+        {
+          "i": "4",
+          "x": "notes is a directory; empty.txt is a file of zero bytes, so it is empty"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "A line with `<DIR>` is a directory (folder); directories show no size.",
+        "A line without `<DIR>` is a file, and the number is its size in bytes; 0 means empty.",
+        "The `.` entry is the current directory and `..` is its parent."
+      ],
+      "ref": "Slide 33"
+    },
+    {
+      "id": "os11_0017v2",
+      "q": "You stand in `C:\\` but run `DIR d:\\schoolWork\\accounting` at the prompt. What is displayed, and where do you remain?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The root of C: contents; you move into the accounting folder"
+        },
+        {
+          "i": "2",
+          "x": "The accounting folder's contents; you move into that folder"
+        },
+        {
+          "i": "3",
+          "x": "The accounting folder's contents; you remain standing in `C:\\`"
+        },
+        {
+          "i": "4",
+          "x": "The schoolWork folder's contents; you remain standing in `C:\\`"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "`dir` alone lists the current folder; `dir <path>` lists that path's contents.",
+        "Listing another folder does not change where you are standing."
+      ],
+      "ref": "Slide 28"
+    },
+    {
+      "id": "os11_0018v2",
+      "q": "A student adds switches to `dir` to change its output. Which pairing of switches with effects is correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`/a` all incl. hidden, `/p` page by page, `/w` wide, `/s` subdirectories"
+        },
+        {
+          "i": "2",
+          "x": "`/a` page by page, `/p` all incl. hidden, `/w` subdirectories, `/s` wide"
+        },
+        {
+          "i": "3",
+          "x": "`/a` wide format, `/p` subdirectories, `/w` page by page, `/s` all incl. hidden"
+        },
+        {
+          "i": "4",
+          "x": "`/a` subdirectories, `/p` wide format, `/w` all incl. hidden, `/s` page by page"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "`dir /a` shows all files including hidden ones; `dir /p` pages the output.",
+        "`dir /w` uses wide format; `dir /s` also lists subdirectory contents."
+      ],
+      "ref": "Slide 29"
+    },
+    {
+      "id": "os11_0019v2",
+      "q": "Two ways of paging long output were compared. Which statement about paging output is <b>NOT</b> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`dir /p` pages dir output because dir has that switch built in"
+        },
+        {
+          "i": "2",
+          "x": "`| more` is the general solution for commands lacking `/p`"
+        },
+        {
+          "i": "3",
+          "x": "Every command has a `/p` switch, so `| more` is never needed"
+        },
+        {
+          "i": "4",
+          "x": "`help | more` pages the long help list one screen at a time"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "`/p` is an option of dir; not every command has such an option.",
+        "That is exactly why `| more` matters: it pages almost any command's output."
+      ]
+    },
+    {
+      "id": "os11_0020v2",
+      "q": "You need a folder's whole hierarchy of subfolders and its total size. Which pairing matches the chapter?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`tree` draws the hierarchy; `dir /s` lists subfolders and totals the size"
+        },
+        {
+          "i": "2",
+          "x": "`tree` totals the size only; `dir /s` draws the hierarchy as a picture"
+        },
+        {
+          "i": "3",
+          "x": "`tree` deletes empty subfolders; `dir /s` creates the missing subfolders"
+        },
+        {
+          "i": "4",
+          "x": "`tree` shows one folder only; `dir /s` hides every nested subfolder inside"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "`tree` shows each folder with the child folders inside it, drawn as a hierarchy.",
+        "`dir /s` lists subdirectory contents too (similar meaning, different shape).",
+        "Its summary also gives the total size and file count of the folder."
+      ],
+      "ref": "Slide 27"
+    },
+    {
+      "id": "os11_0021v2",
+      "q": "At the `C:\\>` prompt you type `d:` with no spaces and press ENTER. What happens to your working drive?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "You switch to the D: drive and the prompt changes to show it"
+        },
+        {
+          "i": "2",
+          "x": "You list the D: drive contents but stay standing on C: drive"
+        },
+        {
+          "i": "3",
+          "x": "You create a new folder named d on the current C: drive"
+        },
+        {
+          "i": "4",
+          "x": "You delete the D: drive letter until the next restart time"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Typing a drive letter followed by a colon, with no space, switches drives.",
+        "The prompt changes to the new drive, and `dir` then lists its root."
+      ],
+      "ref": "Slide 35"
+    },
+    {
+      "id": "os11_0022v2",
+      "q": "From `C:\\DATA\\CLASSES\\HARDWARE` you run `cd ..` and then `cd \\`. In which directory do you finally end up?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "In `C:\\DATA\\CLASSES`, one level up"
+        },
+        {
+          "i": "2",
+          "x": "In `C:\\DATA`, two levels above HARDWARE"
+        },
+        {
+          "i": "3",
+          "x": "Still in HARDWARE, since both commands only display"
+        },
+        {
+          "i": "4",
+          "x": "At the root of the C: drive, `C:\\`"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "`cd ..` moves one level up to the parent, `C:\\DATA\\CLASSES`.",
+        "`cd \\` then changes straight to the root of the partition, `C:\\`.",
+        "(`cd` alone would only display the current directory.)"
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os11_0023v2",
+      "q": "At the DOS prompt, inside your current directory, you run the command `md test`. What has been created, and where?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A new empty folder named test inside the current directory"
+        },
+        {
+          "i": "2",
+          "x": "A new empty text file named test inside the current directory"
+        },
+        {
+          "i": "3",
+          "x": "A copy of the current directory renamed to the name test"
+        },
+        {
+          "i": "4",
+          "x": "A shortcut named test pointing back to the current directory"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "MD means make directory: it creates a new empty folder.",
+        "The folder is created inside the directory you are standing in."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os11_0024v2",
+      "q": "You run `rd test` and it replies the folder is not empty, and `deltree test` is not recognized. Why do both fail?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`rd` removes full folders only; deltree is internal and always present"
+        },
+        {
+          "i": "2",
+          "x": "`rd` needs the folder hidden first; deltree needs the folder empty first"
+        },
+        {
+          "i": "3",
+          "x": "`rd` removes empty folders only; deltree is external and may be absent"
+        },
+        {
+          "i": "4",
+          "x": "`rd` works on files not folders; deltree works only on the root folder"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "RD removes a directory only if it is empty; a non-empty one is refused.",
+        "DELTREE deletes a non-empty directory with its contents.",
+        "But deltree is an external command: some versions lack its definition files."
+      ],
+      "ref": "Slide 38"
+    },
+    {
+      "id": "os11_0025v2",
+      "q": "When searching for files with insufficient data about their names, what do the wildcards `*` and `?` stand for?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`*` exactly one single character; `?` any group of characters"
+        },
+        {
+          "i": "2",
+          "x": "`*` any group of digits only; `?` any group of letters only"
+        },
+        {
+          "i": "3",
+          "x": "`*` any group of characters; `?` exactly one single character"
+        },
+        {
+          "i": "4",
+          "x": "`*` the file extension part; `?` the file name part itself"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Wildcards locate files when you do not know the full name.",
+        "`*` replaces a group of characters of any number; `?` replaces one character exactly."
+      ],
+      "ref": "Slide 39"
+    },
+    {
+      "id": "os11_0026v2",
+      "q": "The chapter's own wildcard example is the command `DIR CIS199?.DOC`. Which one of these files will it list?",
+      "t": [
+        "0",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`CIS1991.DOC`"
+        },
+        {
+          "i": "2",
+          "x": "`CIS199.DOC`"
+        },
+        {
+          "i": "3",
+          "x": "`CIS19912.DOC`"
+        },
+        {
+          "i": "4",
+          "x": "`CIS1991.TXT`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The name must be 7 characters: the known CIS199 plus exactly one more character.",
+        "CIS199 is too short, CIS19912 is too long, and the extension must be DOC."
+      ],
+      "ref": "Slide 39"
+    },
+    {
+      "id": "os11_0027v2",
+      "q": "A folder mixes PDF and PowerPoint files. Which pattern lists files starting with `06`, any extension?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`dir 06?.*`"
+        },
+        {
+          "i": "2",
+          "x": "`dir 06*.*`"
+        },
+        {
+          "i": "3",
+          "x": "`dir *.06`"
+        },
+        {
+          "i": "4",
+          "x": "`dir 06.*`"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "After 06, `*` allows any further characters in the name.",
+        "The `.*` part allows any extension, so the pattern matches files of every type.",
+        "`06?.*` would allow exactly one extra character only."
+      ],
+      "ref": "Slide 39"
+    },
+    {
+      "id": "os11_0028v2",
+      "q": "A file must be protected so that nobody can modify it or erase it. Which file attribute gives that protection?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`A` — archive, to be backed up"
+        },
+        {
+          "i": "2",
+          "x": "`R` — read-only file protection"
+        },
+        {
+          "i": "3",
+          "x": "`H` — hidden from the directory"
+        },
+        {
+          "i": "4",
+          "x": "`S` — system file of DOS itself"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "R is read-only: the file cannot be modified or erased.",
+        "A marks files to be backed up, H hides them, and S marks DOS system files."
+      ],
+      "ref": "Slide 40"
+    },
+    {
+      "id": "os11_0029v2",
+      "q": "Using attribute filtering with the `dir` command, which command lists only files that are <b>not</b> read-only?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`DIR /A:-R`"
+        },
+        {
+          "i": "2",
+          "x": "`DIR /A:R`"
+        },
+        {
+          "i": "3",
+          "x": "`DIR /A:H`"
+        },
+        {
+          "i": "4",
+          "x": "`DIR /A:-H`"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "`attrib` displays or changes attributes; `+` enables one and `-` disables it.",
+        "The same letters filter `dir` output: `/A:R` read-only only, `/A:-R` not read-only."
+      ],
+      "ref": "Slide 41"
+    },
+    {
+      "id": "os11_0030v2",
+      "q": "When formatting a partition, why is <b>quick</b> format fast while <b>full</b> format takes much longer?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Quick wipes every data area; full erases only the file table"
+        },
+        {
+          "i": "2",
+          "x": "Quick formats half the partition; full formats the whole partition"
+        },
+        {
+          "i": "3",
+          "x": "Quick erases only the file table; full also wipes every data area"
+        },
+        {
+          "i": "4",
+          "x": "Quick skips the system files; full copies extra system files in"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A table at the start of the partition records where every file sits.",
+        "Quick format erases that table only; the old data remains until overwritten.",
+        "Full format re-initializes everything, wiping all data areas like new."
+      ]
+    },
+    {
+      "id": "os11_0031v2",
+      "q": "What does the command `FORMAT A:/s` add over a plain `FORMAT A:`, and what does `SYS A:` do on its own?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Both copy batch files to A: so the disk can run commands faster"
+        },
+        {
+          "i": "2",
+          "x": "Both hide system files on A: so the disk looks completely empty"
+        },
+        {
+          "i": "3",
+          "x": "Both put system files on A: so the disk can boot the machine"
+        },
+        {
+          "i": "4",
+          "x": "Both rename the A: drive so the disk gets a new drive letter"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "`/s` formats and then transfers the system files needed for booting.",
+        "In DOS these were COMMAND.COM, MSDOS.SYS, and IO.SYS.",
+        "`SYS A:` transfers those same system files to A:."
+      ],
+      "ref": "Slide 42"
+    },
+    {
+      "id": "os11_0032v2",
+      "q": "True or false: a fixed parameter (switch) begins with `/`, while `\\` is the backslash used inside Windows paths.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A parameter modifies or qualifies a command; a fixed one is called a switch.",
+        "Switches begin with the forward slash `/`, as in `DIR /P`.",
+        "The backslash `\\` separates folders in Windows paths."
+      ],
+      "ref": "Slide 45"
+    },
+    {
+      "id": "os11_0033v2",
+      "q": "You are about to write your first batch file in Notepad. Which is <b>NOT</b> a requirement of a batch file?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Its extension must be `.BAT` for DOS to run it as a batch"
+        },
+        {
+          "i": "2",
+          "x": "It must be compiled into a binary program before it can run"
+        },
+        {
+          "i": "3",
+          "x": "It must be an ASCII text file, readable with the TYPE command"
+        },
+        {
+          "i": "4",
+          "x": "Each line must contain only one DOS command to be executed"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "A batch file is a normal ASCII text file of DOS commands, one per line.",
+        "It is written with EDIT or Notepad and saved with the .BAT extension.",
+        "It is never compiled; DOS executes its lines directly in sequence."
+      ],
+      "ref": "Slide 49"
+    },
+    {
+      "id": "os11_0034v2",
+      "q": "The same five commands are typed by hand every morning. Why put them in `morning.bat`, and how is it run?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It hides them from DOS entirely; run it by typing `help morning` at the prompt"
+        },
+        {
+          "i": "2",
+          "x": "It automates them in sequence; run it by typing its name, with or without `.bat`"
+        },
+        {
+          "i": "3",
+          "x": "It converts them to a GUI program; run it by clicking its icon in the prompt"
+        },
+        {
+          "i": "4",
+          "x": "It stores them as a backup only; run it by typing `cls morning` at the prompt now"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Batch files minimize keystrokes and automate frequent, consistent procedures.",
+        "Typing the batch filename at the prompt runs its commands sequentially, no interaction needed.",
+        "Ctrl+C or Ctrl+Break stops it before it finishes."
+      ],
+      "ref": "Slide 48"
+    },
+    {
+      "id": "os11_0035v2",
+      "q": "`out.txt` already holds OLD. You run `dir > out.txt` then `help >> out.txt`. What does out.txt hold now?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "OLD, then the dir output, then the help output after it"
+        },
+        {
+          "i": "2",
+          "x": "The dir output followed by the help output; OLD is gone"
+        },
+        {
+          "i": "3",
+          "x": "The help output only, since the second command replaced it"
+        },
+        {
+          "i": "4",
+          "x": "OLD only, since output still appears on the screen instead"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "`>` overwrites: it empties the file first (like truncate), then writes the dir output.",
+        "`>>` appends: the help output is added after the dir output.",
+        "OLD was erased by the first redirection and never comes back."
+      ],
+      "ref": "Slide 61"
+    },
+    {
+      "id": "os11_0036v2",
+      "q": "Standard I/O can be redirected in several ways. Which statement about <b>redirection</b> is <b>NOT</b> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`command < file` reads input from a file instead of the keyboard"
+        },
+        {
+          "i": "2",
+          "x": "The pipe `|` redirects output into a file on the disk drive"
+        },
+        {
+          "i": "3",
+          "x": "`command > PRN` sends the output to a local printer device"
+        },
+        {
+          "i": "4",
+          "x": "Standard input is the keyboard and standard output is the screen"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Redirection changes standard I/O: `<` from a file, `>` to a file or printer (PRN, LPT1...).",
+        "The pipe is different: it sends one command's output into another command, not a file."
+      ],
+      "ref": "Slide 46"
+    },
+    {
+      "id": "os11_0037v2",
+      "q": "At the DOS prompt you run the combined command `dir | sort`. What happens to the listing, and what kind is `sort`?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Its lines are paged screen by screen; sort is a switch of the dir command"
+        },
+        {
+          "i": "2",
+          "x": "Its lines are saved into a file; sort is a redirection destination name"
+        },
+        {
+          "i": "3",
+          "x": "Its lines are hidden from view; sort is an attribute of the listed files"
+        },
+        {
+          "i": "4",
+          "x": "Its lines are sorted alphabetically; sort is a filter used with a pipe"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The pipe feeds dir's output as input to the next command.",
+        "Filter commands such as more and sort work with the pipe.",
+        "sort orders the lines alphabetically, comparing later characters when first ones match."
+      ],
+      "ref": "Slide 61"
+    },
+    {
+      "id": "os11_0038v2",
+      "q": "Inside a batch file you meet both a `REM` line and an `ECHO school` line. What is the difference between them?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`REM` prints its text for the user; `ECHO` documents the file silently instead"
+        },
+        {
+          "i": "2",
+          "x": "`REM` runs the next command twice; `ECHO` skips the next command entirely"
+        },
+        {
+          "i": "3",
+          "x": "`REM` pauses for a key press; `ECHO` jumps to a label named school instead"
+        },
+        {
+          "i": "4",
+          "x": "`REM` documents the file without executing; `ECHO` prints school for the user"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "REM (remarks) places comments that document the batch file: purpose, author, updates.",
+        "ECHO followed by text prints that text on the screen, like Console.WriteLine."
+      ],
+      "ref": "Slide 51"
+    },
+    {
+      "id": "os11_0039v2",
+      "q": "A batch file starts with plain `ECHO OFF`, yet those words appear when it runs. What is the fix, and why?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Start with `ECHO ON`; ON hides every command line from view"
+        },
+        {
+          "i": "2",
+          "x": "Start with `REM ECHO OFF`; REM executes it without showing it"
+        },
+        {
+          "i": "3",
+          "x": "Start with `@ECHO OFF`; the `@` hides that line itself too"
+        },
+        {
+          "i": "4",
+          "x": "Start with `PAUSE ECHO OFF`; PAUSE hides it until a key press"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "ECHO ON (the default) shows each command and its output; ECHO OFF shows output only.",
+        "But the ECHO OFF line itself was already displayed before it took effect.",
+        "`@ECHO OFF` suppresses displaying that very line as well."
+      ],
+      "ref": "Slide 52"
+    },
+    {
+      "id": "os11_0040v2",
+      "q": "A batch file run by double-click flashes its output and vanishes. Which command gives the user time to read?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`REM`, which waits and shows Press any key to continue at once"
+        },
+        {
+          "i": "2",
+          "x": "`GOTO`, which waits and shows Press any key to continue"
+        },
+        {
+          "i": "3",
+          "x": "`CALL`, which waits and shows Press any key to continue"
+        },
+        {
+          "i": "4",
+          "x": "`PAUSE`, which waits and shows Press any key to continue"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "PAUSE suspends batch processing so the user can read the output.",
+        "It displays Press any key to continue... and any key resumes execution."
+      ],
+      "ref": "Slide 53"
+    },
+    {
+      "id": "os11_0041v2",
+      "q": "What does this batch file from the chapter do?\n```\n@ECHO OFF\n:begin\nECHO Hello World\nGOTO :begin\n```",
+      "t": [
+        "0",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Prints Hello World once, then waits at the label for a key press there"
+        },
+        {
+          "i": "2",
+          "x": "Prints Hello World twice, then returns to the DOS prompt by itself"
+        },
+        {
+          "i": "3",
+          "x": "Prints Hello World forever in an infinite loop until Ctrl+C stops it"
+        },
+        {
+          "i": "4",
+          "x": "Prints begin and Hello World once each, then clears the screen"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "`:begin` is a label naming that line; it does not affect execution by itself.",
+        "ECHO prints Hello World, then GOTO jumps back to the label.",
+        "With no counter to stop it, this loops forever; Ctrl+C or Ctrl+Break stops it."
+      ],
+      "ref": "Slide 54"
+    },
+    {
+      "id": "os11_0042v2",
+      "q": "`phone.bat` echoes Start, runs `CALL at.bat` (which echoes school), then echoes End. What is printed, in order?",
+      "t": [
+        "0",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Start, then End, then school — at.bat runs after phone finishes"
+        },
+        {
+          "i": "2",
+          "x": "school only — calling another batch replaces the original one"
+        },
+        {
+          "i": "3",
+          "x": "Start, then school, then End — control returns to phone.bat"
+        },
+        {
+          "i": "4",
+          "x": "Start, then school — phone.bat stops once the call is made"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "CALL jumps to another batch program, runs it, and returns to the caller.",
+        "So phone.bat prints Start, at.bat prints school, then phone.bat prints End."
+      ],
+      "ref": "Slide 55"
+    },
+    {
+      "id": "os11_0043v2",
+      "q": "In the batch command `CHOICE /c YN /m \"Yes or No\"` from the chapter, what do `/c` and `/m` each specify?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`/c` the message shown first; `/m` the choices Y or N offered"
+        },
+        {
+          "i": "2",
+          "x": "`/c` the label to jump to; `/m` the file the answer is saved in"
+        },
+        {
+          "i": "3",
+          "x": "`/c` the number of retries; `/m` the minutes allowed to answer"
+        },
+        {
+          "i": "4",
+          "x": "`/c` the choices Y or N; `/m` the message shown before choosing"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "CHOICE offers the user a list of options to pick from.",
+        "`/c YN` sets the choice letters; `/m` sets the prompt message, here Yes or No [Y,N]?."
+      ],
+      "ref": "Slide 56"
+    },
+    {
+      "id": "os11_0044v2",
+      "q": "CHOICE offers Y, N, and F (errorlevels 1, 2, 3). Why must tests run `IF ERRORLEVEL 3`, then 2, then 1?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A test also matches larger values, so checking 1 first would catch every choice"
+        },
+        {
+          "i": "2",
+          "x": "A test matches exact values only, so the order of the tests never matters here"
+        },
+        {
+          "i": "3",
+          "x": "Errorlevel counts down by itself, so small values expire before they are tested"
+        },
+        {
+          "i": "4",
+          "x": "CHOICE returns the letters in reverse, so the last choice must be tested first"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The chosen option's position becomes the errorlevel: Y=1, N=2, F=3.",
+        "IF ERRORLEVEL n is true for that value or any larger one.",
+        "Testing 1 first would match all choices, so test from the largest down."
+      ]
+    },
+    {
+      "id": "os11_0045v2",
+      "q": "The chapter runs the command `MAKE.bat test hello test3` at the prompt. Inside the file, what are `%1`, `%2`, `%3`?",
+      "t": [
+        "0",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`%1`=MAKE, `%2`=test, `%3`=hello"
+        },
+        {
+          "i": "2",
+          "x": "`%1`=test, `%2`=hello, `%3`=test3"
+        },
+        {
+          "i": "3",
+          "x": "`%1`=hello, `%2`=test3, `%3`=test"
+        },
+        {
+          "i": "4",
+          "x": "`%1`=test3, `%2`=hello, `%3`=test"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Words after the batch filename are its replaceable variables, in order.",
+        "The first word test is %1, hello is %2, and test3 is %3."
+      ],
+      "ref": "Slide 57"
+    },
+    {
+      "id": "os11_0046v2",
+      "q": "Data can be passed to a batch file at call time. Which statement about <b>replaceable variables</b> is <b>NOT</b> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`%0` holds the first word typed after the batch filename"
+        },
+        {
+          "i": "2",
+          "x": "Up to nine inputs, `%1` to `%9`, can be passed to a batch file"
+        },
+        {
+          "i": "3",
+          "x": "The `%1` placeholders are written inside the batch file's code"
+        },
+        {
+          "i": "4",
+          "x": "Values are supplied after the filename when the batch is called"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "%1 to %9 are temporary holding spaces for the words passed at call time.",
+        "The placeholders live inside the code and can be used anywhere in it.",
+        "%0 is the batch file's own name, not the first passed word."
+      ],
+      "ref": "Slide 57"
+    },
+    {
+      "id": "os11_0047v2",
+      "q": "A batch file has `IF %1 == hello GOTO :right` then `GOTO :wrong`. It is called with the word test. What happens?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The condition is true, so execution jumps straight to the :right label"
+        },
+        {
+          "i": "2",
+          "x": "The condition is ignored, so both GOTO lines run one after the other"
+        },
+        {
+          "i": "3",
+          "x": "The condition is false, so execution falls through to `GOTO :wrong`"
+        },
+        {
+          "i": "4",
+          "x": "The batch file stops, since IF needs an ELSE line to work at all"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "%1 holds test, and test is not equal to hello, so the IF command is skipped.",
+        "Execution continues with the next line, GOTO :wrong.",
+        "This builds an if-else effect even though there is no ELSE."
+      ],
+      "ref": "Slide 58"
+    },
+    {
+      "id": "os11_0048v2",
+      "q": "The chapter's file tests `IF EXIST hello.txt`, types it if present, else EDITs it. The file is missing. What happens?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It jumps to :yes, TYPE displays hello.txt, then goes to :end directly"
+        },
+        {
+          "i": "2",
+          "x": "It jumps to :no, EDIT creates hello.txt for writing, then goes to :end"
+        },
+        {
+          "i": "3",
+          "x": "It stops with an error, since a missing file cannot be tested at all here"
+        },
+        {
+          "i": "4",
+          "x": "It jumps to :end at once, leaving hello.txt missing and unwritten"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "IF EXIST tests whether the named file exists on the device.",
+        "Missing means the jump to :yes is skipped and GOTO :no runs instead.",
+        "EDIT opens/creates the file so text can be written and saved, then GOTO :end."
+      ],
+      "ref": "Slide 59"
+    },
+    {
+      "id": "os11_0049v2",
+      "q": "You type a program's name while standing in any folder and it runs. How does <b>PATH</b> make that possible?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "DOS copies the program into every folder listed in the PATH variable"
+        },
+        {
+          "i": "2",
+          "x": "PATH renames the program to match the folder you stand in"
+        },
+        {
+          "i": "3",
+          "x": "PATH turns the program into an internal DOS command instead"
+        },
+        {
+          "i": "4",
+          "x": "DOS searches the PATH folders in order until it finds the program"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Environment variables are system-wide values, like global variables for all programs.",
+        "PATH lists folders containing programs you want reachable from anywhere.",
+        "DOS checks those folders one by one; if none holds it, the command is not found."
+      ],
+      "ref": "Slide 61"
+    },
+    {
+      "id": "os11_0050v2",
+      "q": "An environment variable already holds a stored value on the system. How does a batch file retrieve that value?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "By writing `%VarName%`, percent signs around the variable name"
+        },
+        {
+          "i": "2",
+          "x": "By writing `$VarName$`, dollar signs around the variable name itself"
+        },
+        {
+          "i": "3",
+          "x": "By writing `#VarName#`, hash signs around the variable name"
+        },
+        {
+          "i": "4",
+          "x": "By writing `@VarName@`, at signs around the variable name"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Environment variable values are retrieved as %VarName%.",
+        "The percent-wrapped name is replaced by the stored value when used."
+      ],
+      "ref": "Slide 61"
+    }
+  ]
+}

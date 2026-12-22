@@ -1,0 +1,1580 @@
+{
+  "qs": [
+    {
+      "id": "os9_0001v2",
+      "q": "What is <b>virtual memory</b> in the sense used in this chapter, as distinct from physical memory itself?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Separation of logical memory from physical memory"
+        },
+        {
+          "i": "2",
+          "x": "Separation of the CPU cache from the main memory unit"
+        },
+        {
+          "i": "3",
+          "x": "Separation of user programs from the operating system"
+        },
+        {
+          "i": "4",
+          "x": "Separation of disk storage from the file system tables"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Virtual memory separates the user's logical memory from physical memory.",
+        "Only part of a program then needs to be resident for execution."
+      ],
+      "ref": "Slide 9.2"
+    },
+    {
+      "id": "os9_0002v2",
+      "q": "A process uses a logical address space far larger than the installed RAM, yet it runs correctly. What makes this possible?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The whole program is compressed into the physical memory"
+        },
+        {
+          "i": "2",
+          "x": "The logical addresses are shortened to fit the RAM size"
+        },
+        {
+          "i": "3",
+          "x": "Only part of the program is resident in physical memory"
+        },
+        {
+          "i": "4",
+          "x": "The disk executes the pages that do not fit in the RAM"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The logical address space can exceed the physical address space.",
+        "Execution only requires the currently needed part to be resident."
+      ],
+      "ref": "Slide 9.2"
+    },
+    {
+      "id": "os9_0003v2",
+      "q": "Which of the following is <u>NOT</u> listed as a benefit that virtual memory gives to processes?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It allows address spaces to be shared by processes"
+        },
+        {
+          "i": "2",
+          "x": "It removes the need for address translation entirely"
+        },
+        {
+          "i": "3",
+          "x": "It allows more programs to run concurrently together"
+        },
+        {
+          "i": "4",
+          "x": "It reduces I/O needed to load or swap processes"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Sharing, concurrency, and less load/swap I/O are listed benefits.",
+        "Address translation is still required to map logical to physical addresses."
+      ],
+      "ref": "Slide 9.2"
+    },
+    {
+      "id": "os9_0004v2",
+      "q": "What does <b>demand paging</b> mean for how the pages of a process are loaded when it starts running?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The entire process is brought into memory at load time"
+        },
+        {
+          "i": "2",
+          "x": "Every page is copied to the cache before execution starts"
+        },
+        {
+          "i": "3",
+          "x": "Pages are loaded in order until physical memory is full"
+        },
+        {
+          "i": "4",
+          "x": "A page is brought into memory only when it is needed"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Demand paging does not load the entire process at load time.",
+        "Each page is loaded only when a reference needs it."
+      ],
+      "ref": "Slide 9.4"
+    },
+    {
+      "id": "os9_0005v2",
+      "q": "Which of the following is <u>NOT</u> an advantage that demand paging gives over loading everything?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It guarantees that no page fault will ever occur"
+        },
+        {
+          "i": "2",
+          "x": "It needs less memory for each running process overall"
+        },
+        {
+          "i": "3",
+          "x": "It avoids unnecessary I/O for unused pages"
+        },
+        {
+          "i": "4",
+          "x": "It gives a faster response and more users"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Demand paging reduces memory, I/O, and response time.",
+        "Page faults are exactly the mechanism that loads needed pages."
+      ],
+      "ref": "Slide 9.4"
+    },
+    {
+      "id": "os9_0006v2",
+      "q": "How do the related terms <b>lazy swapper</b> and <b>pager</b> differ in the way this chapter uses them?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Lazy swapper loads all pages; a pager swaps processes"
+        },
+        {
+          "i": "2",
+          "x": "Lazy swapper works on disk; a pager works in cache"
+        },
+        {
+          "i": "3",
+          "x": "Lazy swapper loads on need; a pager swaps pages"
+        },
+        {
+          "i": "4",
+          "x": "Lazy swapper is hardware; a pager is a user program"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A lazy swapper never swaps a page in unless it will be needed.",
+        "A swapper that deals with pages, rather than whole processes, is a pager."
+      ],
+      "ref": "Slide 9.4"
+    },
+    {
+      "id": "os9_0007v2",
+      "q": "In each page-table entry, what do the two values `v` and `i` of the valid-invalid bit tell the MMU?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`v` means modified on disk; `i` means unchanged on disk"
+        },
+        {
+          "i": "2",
+          "x": "`v` means resident in memory; `i` means not in memory"
+        },
+        {
+          "i": "3",
+          "x": "`v` means shared by processes; `i` means private page"
+        },
+        {
+          "i": "4",
+          "x": "`v` means recently used; `i` means not used recently"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "`v` marks a memory-resident page.",
+        "`i` marks a page that is not in memory."
+      ],
+      "ref": "Slide 9.5"
+    },
+    {
+      "id": "os9_0008v2",
+      "q": "Page table: `p0->f4 v`, `p1 i`, `p2->f6 v`, `p5->f9 v`. A reference to page 1 causes what?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A normal access through frame 1 of the memory"
+        },
+        {
+          "i": "2",
+          "x": "An immediate abort, because page 1 is illegal"
+        },
+        {
+          "i": "3",
+          "x": "A cache hit, because page 1 was used before"
+        },
+        {
+          "i": "4",
+          "x": "A page fault, because page 1 is not resident"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Page 1 has bit `i`, so it is not in main memory.",
+        "The reference traps to the OS as a page fault."
+      ],
+      "ref": "Slide 9.6"
+    },
+    {
+      "id": "os9_0009v2",
+      "q": "At process start all valid-invalid bits are set to `i`. Does the first reference therefore abort the whole process?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "No; a valid page is loaded and its bit becomes `v`"
+        },
+        {
+          "i": "2",
+          "x": "Yes; an `i` bit always means an illegal reference"
+        },
+        {
+          "i": "3",
+          "x": "No; the MMU ignores `i` bits on the first access"
+        },
+        {
+          "i": "4",
+          "x": "Yes; pages must be loaded before the process starts"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Initially every entry is set to `i`.",
+        "An `i` bit traps; if the reference is valid, the page is loaded and marked `v`."
+      ],
+      "ref": "Slide 9.5"
+    },
+    {
+      "id": "os9_0010v2",
+      "q": "What is a <b>page fault</b> as defined in this chapter, in terms of where the requested page is?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A requested page is found modified in main memory"
+        },
+        {
+          "i": "2",
+          "x": "A frame is written back to the disk storage area"
+        },
+        {
+          "i": "3",
+          "x": "A requested page is not found in main memory"
+        },
+        {
+          "i": "4",
+          "x": "A process requests more frames than it was given"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The first reference to a non-resident page traps to the OS.",
+        "That trap is the page fault."
+      ],
+      "ref": "Slide 9.7"
+    },
+    {
+      "id": "os9_0011v2",
+      "q": "A referenced valid page is missing from memory and a free frame exists. What is the correct page-fault handling order?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Set bit `v`, restart, find frame, swap page in"
+        },
+        {
+          "i": "2",
+          "x": "Find frame, swap page in, set bit `v`, restart"
+        },
+        {
+          "i": "3",
+          "x": "Restart, swap page in, find frame, set bit `v`"
+        },
+        {
+          "i": "4",
+          "x": "Swap page in, restart, set bit `v`, find frame"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "First find a free frame and swap the page into it.",
+        "Then reset the table with bit `v` and restart the instruction."
+      ],
+      "ref": "Slide 9.7"
+    },
+    {
+      "id": "os9_0012v2",
+      "q": "Two references trap: one is illegal, the other is to a valid but non-resident page. What happens in each case?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Illegal reference loads a page; valid page aborts"
+        },
+        {
+          "i": "2",
+          "x": "Both references abort the running process at once immediately"
+        },
+        {
+          "i": "3",
+          "x": "Both references load pages from the backing store"
+        },
+        {
+          "i": "4",
+          "x": "Illegal reference aborts; valid page is brought in"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "An invalid reference causes an abort.",
+        "A merely non-resident valid page is brought into memory."
+      ],
+      "ref": "Slide 9.4"
+    },
+    {
+      "id": "os9_0013v2",
+      "q": "All frames are used by process pages, the kernel, and I/O buffers, and a new page is referenced. What does the OS do?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A resident page not really in use is paged out"
+        },
+        {
+          "i": "2",
+          "x": "The process is terminated to free all its frames"
+        },
+        {
+          "i": "3",
+          "x": "The new page is executed directly from the disk"
+        },
+        {
+          "i": "4",
+          "x": "The reference is ignored until a frame is freed"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "With no free frame, page replacement selects a page to page out.",
+        "The goal is an algorithm giving the minimum page faults."
+      ],
+      "ref": "Slide 9.9"
+    },
+    {
+      "id": "os9_0014v2",
+      "q": "The chosen victim page was modified while resident, so its dirty bit is 1. Before its frame is reused, the OS must:",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Discard the victim page without any disk write"
+        },
+        {
+          "i": "2",
+          "x": "Copy the victim page into another free frame"
+        },
+        {
+          "i": "3",
+          "x": "Write the victim page back to disk first"
+        },
+        {
+          "i": "4",
+          "x": "Restart the faulting instruction immediately"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A dirty page differs from its disk copy.",
+        "Only modified pages are written to disk, reducing transfer overhead."
+      ],
+      "ref": "Slide 9.10"
+    },
+    {
+      "id": "os9_0015v2",
+      "q": "Why can a clean victim page be replaced more cheaply, in disk transfers, than a dirty victim page can?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Its frame is larger, so the new page fits into it easily"
+        },
+        {
+          "i": "2",
+          "x": "Its disk copy is current, so no write-back is needed"
+        },
+        {
+          "i": "3",
+          "x": "Its valid bit is `i`, so no table update is needed"
+        },
+        {
+          "i": "4",
+          "x": "Its page number is smaller, so lookup is faster"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The modify (dirty) bit shows whether the page changed in memory.",
+        "An unmodified page needs no disk write before its frame is reused."
+      ],
+      "ref": "Slide 9.10"
+    },
+    {
+      "id": "os9_0016v2",
+      "q": "During replacement, which page-table updates must accompany swapping the victim page out and the new page in?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Victim entry becomes `v`; new page entry becomes `i`"
+        },
+        {
+          "i": "2",
+          "x": "Both entries become `v` until the process ends"
+        },
+        {
+          "i": "3",
+          "x": "Both entries become `i` until the next reference"
+        },
+        {
+          "i": "4",
+          "x": "Victim entry becomes `i`; new page entry becomes `v`"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The victim is swapped out and its entry is changed to invalid.",
+        "The desired page is swapped in and its entry is reset to valid."
+      ],
+      "ref": "Slide 9.13"
+    },
+    {
+      "id": "os9_0017v2",
+      "q": "Frame allocation and page replacement are two separate decisions. How do the two algorithms differ in what they decide?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Allocation decides frame counts; replacement picks victims"
+        },
+        {
+          "i": "2",
+          "x": "Allocation picks victims; replacement decides frame counts"
+        },
+        {
+          "i": "3",
+          "x": "Allocation handles faults; replacement handles translation"
+        },
+        {
+          "i": "4",
+          "x": "Allocation works on disk; replacement works in cache"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Frame allocation determines how many frames each process gets.",
+        "Page replacement chooses which frame to replace, aiming at the lowest fault rate."
+      ],
+      "ref": "Slide 9.14"
+    },
+    {
+      "id": "os9_0018v2",
+      "q": "To evaluate a replacement algorithm fairly, a <b>reference string</b> records what information, and in what order?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Full memory addresses of the references, in sorted order"
+        },
+        {
+          "i": "2",
+          "x": "Frame numbers of resident pages, in loading order"
+        },
+        {
+          "i": "3",
+          "x": "Page numbers of memory references, in reference order"
+        },
+        {
+          "i": "4",
+          "x": "Page sizes of the process, in decreasing size order"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The string is just page numbers, not full addresses.",
+        "Faults are counted by running the algorithm on that string."
+      ],
+      "ref": "Slide 9.15"
+    },
+    {
+      "id": "os9_0019v2",
+      "q": "A page already resident in a frame is referenced three times in a row. How many page faults do these three references cause?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "One, because the first access always traps to the OS"
+        },
+        {
+          "i": "2",
+          "x": "None, because repeated access to a resident page hits"
+        },
+        {
+          "i": "3",
+          "x": "Three, because every reference is checked by the MMU"
+        },
+        {
+          "i": "4",
+          "x": "Two, because only the last access is treated as a hit"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Repeated access to the same resident page does not cause a page fault.",
+        "Results also depend on the number of frames available."
+      ],
+      "ref": "Slide 9.15"
+    },
+    {
+      "id": "os9_0020v2",
+      "q": "Frames hold pages loaded in order 7, 0, 1; page 0 was just referenced. FIFO needs a victim for page 2: which page leaves?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Page 0, because it was referenced most recently"
+        },
+        {
+          "i": "2",
+          "x": "Page 1, because it was loaded most recently"
+        },
+        {
+          "i": "3",
+          "x": "Page 2, because it caused the page fault itself"
+        },
+        {
+          "i": "4",
+          "x": "Page 7, the oldest loaded page in memory"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "FIFO evicts by arrival order, not by recent use.",
+        "Page 7 arrived first, so it is the victim; the hit on 0 changes nothing."
+      ],
+      "ref": "Slide 9.16"
+    },
+    {
+      "id": "os9_0021v2",
+      "q": "FIFO, 3 frames, reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1`. How many page faults occur?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "15 page faults"
+        },
+        {
+          "i": "2",
+          "x": "12 page faults"
+        },
+        {
+          "i": "3",
+          "x": "13 page faults"
+        },
+        {
+          "i": "4",
+          "x": "17 page faults"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Trace the queue: 7,0,1 load, then 2 evicts 7, 3 evicts 0, 0 evicts 1, and so on.",
+        "Counting every miss in the full trace gives 15 page faults."
+      ],
+      "ref": "Slide 9.16"
+    },
+    {
+      "id": "os9_0022v2",
+      "q": "FIFO, 3 frames, reference string `4,1,2,4,3,1,5,3,2,1`. How many page faults occur?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5 page faults"
+        },
+        {
+          "i": "2",
+          "x": "7 page faults"
+        },
+        {
+          "i": "3",
+          "x": "6 page faults"
+        },
+        {
+          "i": "4",
+          "x": "8 page faults"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Loads: 4,1,2 fault; 4 hits; 3 evicts oldest 4; 1 hits.",
+        "Then 5 evicts 1; 3 and 2 hit; 1 evicts 2: total 6 faults."
+      ],
+      "ref": "Slide 9.16"
+    },
+    {
+      "id": "os9_0023v2",
+      "q": "Which simple data structure naturally tracks the arrival age of resident pages for FIFO replacement?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A stack ordered by most recent page use"
+        },
+        {
+          "i": "2",
+          "x": "A FIFO queue ordered by page arrival time"
+        },
+        {
+          "i": "3",
+          "x": "A counter storing the last reference time"
+        },
+        {
+          "i": "4",
+          "x": "A table storing future reference distances"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "FIFO only needs arrival order.",
+        "A simple FIFO queue tracks which page entered first."
+      ],
+      "ref": "Slide 9.16"
+    },
+    {
+      "id": "os9_0024v2",
+      "q": "What exactly is <b>Belady's anomaly</b>, the unexpected behaviour named in the page-replacement slides?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "More frames always cause fewer page faults overall"
+        },
+        {
+          "i": "2",
+          "x": "Fewer frames can sometimes cause fewer page faults"
+        },
+        {
+          "i": "3",
+          "x": "More processes can sometimes cause more page faults"
+        },
+        {
+          "i": "4",
+          "x": "More frames can sometimes cause more page faults"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Normally more frames should reduce faults.",
+        "In the anomaly, increasing frames increases the fault count."
+      ],
+      "ref": "Slide 9.17"
+    },
+    {
+      "id": "os9_0025v2",
+      "q": "FIFO on `1,2,3,4,1,2,5,1,2,3,4,5`: faults with 3 frames versus 4 frames are respectively:",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "9 faults with 3 frames, 10 faults with 4 frames"
+        },
+        {
+          "i": "2",
+          "x": "10 faults with 3 frames, 9 faults with 4 frames"
+        },
+        {
+          "i": "3",
+          "x": "9 faults with 3 frames, 8 faults with 4 frames"
+        },
+        {
+          "i": "4",
+          "x": "12 faults with 3 frames, 10 faults with 4 frames"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "With 3 frames the trace faults 9 times; 1 and 2 reload before 5 and then hit.",
+        "With 4 frames it faults 10 times, demonstrating Belady's anomaly."
+      ],
+      "ref": "Slide 9.18"
+    },
+    {
+      "id": "os9_0026v2",
+      "q": "Which pair of page-replacement algorithms is named in the slides as exhibiting Belady's anomaly in some cases?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "LRU and optimal page replacement algorithms"
+        },
+        {
+          "i": "2",
+          "x": "FIFO and LRU page replacement algorithms"
+        },
+        {
+          "i": "3",
+          "x": "FIFO and random page replacement algorithms"
+        },
+        {
+          "i": "4",
+          "x": "Optimal and random page replacement algorithms"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The slides list FIFO and random replacement for the anomaly.",
+        "FIFO evicts by arrival order rather than recent usage."
+      ],
+      "ref": "Slide 9.17"
+    },
+    {
+      "id": "os9_0027v2",
+      "q": "Frames hold 2, 0, 3 and the recent references were 2, then 3, then 0. LRU needs a victim for page 4: which page leaves?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Page 0, because it was used most recently"
+        },
+        {
+          "i": "2",
+          "x": "Page 2, unused for the longest time"
+        },
+        {
+          "i": "3",
+          "x": "Page 3, because it sits between the others"
+        },
+        {
+          "i": "4",
+          "x": "Page 4, because it caused the page fault"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "LRU replaces the page not used for the most amount of time.",
+        "Page 2 is the least recently used of the three."
+      ],
+      "ref": "Slide 9.19"
+    },
+    {
+      "id": "os9_0028v2",
+      "q": "LRU, 3 frames, reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1`. How many page faults occur?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "10 page faults"
+        },
+        {
+          "i": "2",
+          "x": "15 page faults"
+        },
+        {
+          "i": "3",
+          "x": "9 page faults"
+        },
+        {
+          "i": "4",
+          "x": "12 page faults"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Each miss evicts the page whose last use is oldest.",
+        "The full trace gives 12 faults: better than FIFO's 15, but not optimal."
+      ],
+      "ref": "Slide 9.19"
+    },
+    {
+      "id": "os9_0029v2",
+      "q": "LRU, 4 frames, reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,3`. How many page faults occur?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6 page faults"
+        },
+        {
+          "i": "2",
+          "x": "5 page faults"
+        },
+        {
+          "i": "3",
+          "x": "8 page faults"
+        },
+        {
+          "i": "4",
+          "x": "12 page faults"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The first four references fault while frames fill; 0 then hits.",
+        "Misses on 3 and 4 follow, then all remaining references hit: 6 faults."
+      ],
+      "ref": "Slide 9.20"
+    },
+    {
+      "id": "os9_0030v2",
+      "q": "LRU, 3 frames, reference string `1,2,3,1,4,1,2,5,1,2`. How many page faults occur?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5 page faults"
+        },
+        {
+          "i": "2",
+          "x": "7 page faults"
+        },
+        {
+          "i": "3",
+          "x": "6 page faults"
+        },
+        {
+          "i": "4",
+          "x": "8 page faults"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "1,2,3 fault; 1 hits; 4 evicts LRU page 2; 1 hits.",
+        "2 evicts 3; 5 evicts 4; 1 and 2 hit: total 6 faults."
+      ],
+      "ref": "Slide 9.19"
+    },
+    {
+      "id": "os9_0031v2",
+      "q": "In the counter (timestamp) implementation of LRU, the victim chosen for replacement is the page whose counter holds what?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The largest timestamp value, meaning the newest last use"
+        },
+        {
+          "i": "2",
+          "x": "The smallest timestamp, meaning the oldest last use"
+        },
+        {
+          "i": "3",
+          "x": "A zero timestamp, meaning the page was modified"
+        },
+        {
+          "i": "4",
+          "x": "The average timestamp of all resident pages listed"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each reference copies the clock into the page entry's counter.",
+        "Replacement searches for the smallest value, the oldest use."
+      ],
+      "ref": "Slide 9.21"
+    },
+    {
+      "id": "os9_0032v2",
+      "q": "In the stack implementation of LRU, every referenced page moves to the top of the stack. Where is the next victim found?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "At the top of the stack, the most recently used page"
+        },
+        {
+          "i": "2",
+          "x": "In the middle of the stack, the average page"
+        },
+        {
+          "i": "3",
+          "x": "Outside the stack, among the non-resident pages"
+        },
+        {
+          "i": "4",
+          "x": "At the bottom of the stack, the least recent page"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Referenced pages move to the top of the doubly linked stack.",
+        "The bottom is least recently used, so no search is needed for replacement."
+      ],
+      "ref": "Slide 9.21"
+    },
+    {
+      "id": "os9_0033v2",
+      "q": "The <b>optimal</b> page-replacement algorithm chooses as victim the resident page that will be used again when?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Not for the longest duration in the future"
+        },
+        {
+          "i": "2",
+          "x": "Not for the longest duration in the past"
+        },
+        {
+          "i": "3",
+          "x": "Most frequently during the recent references"
+        },
+        {
+          "i": "4",
+          "x": "Least frequently during the recent references"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Optimal looks at future use, not past use.",
+        "It evicts the page whose next use is farthest away."
+      ],
+      "ref": "Slide 9.22"
+    },
+    {
+      "id": "os9_0034v2",
+      "q": "Optimal, 4 frames, reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,3`. How many page faults occur?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5 page faults"
+        },
+        {
+          "i": "2",
+          "x": "8 page faults"
+        },
+        {
+          "i": "3",
+          "x": "6 page faults"
+        },
+        {
+          "i": "4",
+          "x": "12 page faults"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Four initial faults fill the frames; 0 hits; 3 evicts a never-reused page.",
+        "4 evicts the other never-reused page; the rest hit: 6 faults."
+      ],
+      "ref": "Slide 9.22"
+    },
+    {
+      "id": "os9_0035v2",
+      "q": "Optimal, 3 frames, reference string `2,3,2,1,5,2,4,5,3,2`. How many page faults occur?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5 page faults"
+        },
+        {
+          "i": "2",
+          "x": "6 page faults"
+        },
+        {
+          "i": "3",
+          "x": "7 page faults"
+        },
+        {
+          "i": "4",
+          "x": "8 page faults"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "2,3 fault, 2 hits, 1 faults; 5 evicts 1, never used again; 2 hits.",
+        "4 evicts 2, whose next use is farthest; 5,3 hit; 2 faults: 6 total."
+      ],
+      "ref": "Slide 9.22"
+    },
+    {
+      "id": "os9_0036v2",
+      "q": "The optimal algorithm gives the fewest faults, so why can a real operating system not implement it directly?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It needs more frames than physical memory holds"
+        },
+        {
+          "i": "2",
+          "x": "It only works when every page is modified first"
+        },
+        {
+          "i": "3",
+          "x": "It requires a queue that hardware cannot provide"
+        },
+        {
+          "i": "4",
+          "x": "Future page references are not known in advance"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Optimal needs knowledge of future references.",
+        "That future is unknown, so it serves as a theoretical best benchmark."
+      ],
+      "ref": "Slide 9.22"
+    },
+    {
+      "id": "os9_0037v2",
+      "q": "Frames hold pages 1, 2, 3 and page 1 was the one just referenced. MRU needs a victim for page 4: which page leaves?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Page 1, the most recently used resident page"
+        },
+        {
+          "i": "2",
+          "x": "Page 2, the page loaded in the middle order"
+        },
+        {
+          "i": "3",
+          "x": "Page 3, the least recently used resident page"
+        },
+        {
+          "i": "4",
+          "x": "Page 4, the page that caused the page fault"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "MRU replaces the page used most recently.",
+        "That is the exact opposite choice from LRU here."
+      ],
+      "ref": "Slide 9.23"
+    },
+    {
+      "id": "os9_0038v2",
+      "q": "MRU, 4 frames, reference string `7,0,1,2,0,3,0,4,2,3,0,3,2,3`. How many page faults occur?",
+      "t": [
+        "0",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6 page faults"
+        },
+        {
+          "i": "2",
+          "x": "8 page faults"
+        },
+        {
+          "i": "3",
+          "x": "12 page faults"
+        },
+        {
+          "i": "4",
+          "x": "10 page faults"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "After the first four faults and a hit on 0, MRU keeps evicting the newest page.",
+        "The trace faults on almost every later reference: 12 faults in total."
+      ],
+      "ref": "Slide 9.23"
+    },
+    {
+      "id": "os9_0039v2",
+      "q": "Which statement about MRU replacement is <u>NOT</u> correct as described in this chapter?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "MRU evicts the most recently used resident page"
+        },
+        {
+          "i": "2",
+          "x": "MRU always gives fewer faults than LRU does"
+        },
+        {
+          "i": "3",
+          "x": "MRU can exhibit Belady's anomaly in some cases"
+        },
+        {
+          "i": "4",
+          "x": "MRU assumes a just-used page may be finished"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "MRU evicts the most recently used page and can show Belady's anomaly.",
+        "On the chapter example MRU gives 12 faults, far more than LRU or optimal."
+      ],
+      "ref": "Slide 9.23"
+    },
+    {
+      "id": "os9_0040v2",
+      "q": "What is the main goal of the <b>page buffering</b> algorithm as presented for virtual memory systems?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Increase disk capacity by compressing pages on disk"
+        },
+        {
+          "i": "2",
+          "x": "Reduce page size by splitting pages into smaller units"
+        },
+        {
+          "i": "3",
+          "x": "Increase frame count by borrowing frames from cache"
+        },
+        {
+          "i": "4",
+          "x": "Reduce disk I/O latency by buffering pages in memory"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Disk access is far slower than main-memory access.",
+        "Buffering frequently visited pages in memory minimizes disk I/O."
+      ],
+      "ref": "Slide 9.24"
+    },
+    {
+      "id": "os9_0041v2",
+      "q": "Which statement about applying replacement algorithms to a small fast CPU cache is <u>NOT</u> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Cache contents never need replacement once loaded"
+        },
+        {
+          "i": "2",
+          "x": "The cache stays small so that it can stay fast"
+        },
+        {
+          "i": "3",
+          "x": "Replacement ideas choose which cache copy leaves first"
+        },
+        {
+          "i": "4",
+          "x": "Only some memory pages can be copied into cache"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The cache must stay small to stay fast, so it holds only some pages.",
+        "Choosing what to evict from it uses the same replacement algorithms."
+      ],
+      "ref": "Slide 9.24"
+    },
+    {
+      "id": "os9_0042v2",
+      "q": "Process A takes a page fault and reuses a frame currently holding a resident page of process B. Which replacement is this?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Local replacement, using only its own allocated frames"
+        },
+        {
+          "i": "2",
+          "x": "Demand paging, loading a page only when needed"
+        },
+        {
+          "i": "3",
+          "x": "Global replacement, using frames from all processes"
+        },
+        {
+          "i": "4",
+          "x": "Page buffering, keeping visited pages in memory"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Global replacement selects from the set of all frames.",
+        "One process can therefore take a frame from another."
+      ],
+      "ref": "Slide 9.25"
+    },
+    {
+      "id": "os9_0043v2",
+      "q": "What trade-off does local replacement make when it is compared with global replacement across the whole system?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Higher total throughput, but variable execution time"
+        },
+        {
+          "i": "2",
+          "x": "Consistent per-process speed, but possible underuse"
+        },
+        {
+          "i": "3",
+          "x": "Fewer page faults, but more disk write-backs"
+        },
+        {
+          "i": "4",
+          "x": "Larger logical spaces, but smaller physical memory"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Local replacement keeps each process within its own frames.",
+        "Performance is more consistent, but memory may be underutilized."
+      ],
+      "ref": "Slide 9.25"
+    },
+    {
+      "id": "os9_0044v2",
+      "q": "Which statement about global replacement, as described in this chapter, is <u>NOT</u> correct?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It can take a frame from another process entirely"
+        },
+        {
+          "i": "2",
+          "x": "It generally gives greater overall system throughput"
+        },
+        {
+          "i": "3",
+          "x": "It is the more common replacement choice in practice"
+        },
+        {
+          "i": "4",
+          "x": "It guarantees consistent execution time per process"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Global replacement improves throughput and is more common.",
+        "But a process's execution time can vary greatly under it."
+      ],
+      "ref": "Slide 9.25"
+    },
+    {
+      "id": "os9_0045v2",
+      "q": "A process is said to be <b>thrashing</b> when it is busy doing what instead of making progress on its real work?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Swapping pages in and out of memory repeatedly"
+        },
+        {
+          "i": "2",
+          "x": "Waiting frozen for a resource held by another"
+        },
+        {
+          "i": "3",
+          "x": "Executing instructions from the disk directly"
+        },
+        {
+          "i": "4",
+          "x": "Sharing its address space with other processes"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Thrashing means the process is busy swapping pages in and out.",
+        "It happens when the process does not have enough pages."
+      ],
+      "ref": "Slide 9.26"
+    },
+    {
+      "id": "os9_0046v2",
+      "q": "During thrashing, the resulting low CPU utilization misleads the operating system into what harmful response?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Decreasing multiprogramming by removing a process"
+        },
+        {
+          "i": "2",
+          "x": "Increasing frame size for every running process"
+        },
+        {
+          "i": "3",
+          "x": "Increasing multiprogramming by adding a process"
+        },
+        {
+          "i": "4",
+          "x": "Decreasing page size for every running process"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Faults replace frames that are quickly needed back, so CPU use drops.",
+        "The OS adds another process, worsening the page shortage."
+      ],
+      "ref": "Slide 9.26"
+    },
+    {
+      "id": "os9_0047v2",
+      "q": "How does thrashing differ from a deadlock-like frozen wait, in the contrast the doctor drew in the lecture?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Thrashing stays frozen; deadlock keeps swapping busily"
+        },
+        {
+          "i": "2",
+          "x": "Thrashing keeps swapping busily; deadlock stays frozen"
+        },
+        {
+          "i": "3",
+          "x": "Thrashing needs no pages; deadlock needs many pages"
+        },
+        {
+          "i": "4",
+          "x": "Thrashing is in cache; deadlock is in main memory"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The thrashing process is active but makes no real progress, like livelock.",
+        "A deadlocked process is frozen and cannot proceed at all."
+      ],
+      "ref": "Slide 9.26"
+    },
+    {
+      "id": "os9_0048v2",
+      "q": "True or False: The same page may be brought into memory several times during execution.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A replaced page can fault again when referenced later.",
+        "So one page can be loaded into memory repeatedly."
+      ],
+      "ref": "Slide 9.9"
+    },
+    {
+      "id": "os9_0049v2",
+      "q": "True or False: Local replacement may select a victim frame belonging to another process.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Local replacement selects only from the process's own allocated frames.",
+        "Taking another process's frame is global replacement."
+      ],
+      "ref": "Slide 9.25"
+    },
+    {
+      "id": "os9_0050v2",
+      "q": "True or False: A dirty victim page can be discarded without writing it to disk.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "False"
+        },
+        {
+          "i": "2",
+          "x": "True"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "A dirty page was modified, so its disk copy is stale.",
+        "It must be written to disk before its frame is reused."
+      ],
+      "ref": "Slide 9.10"
+    }
+  ]
+}
