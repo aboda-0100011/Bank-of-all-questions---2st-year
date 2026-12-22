@@ -1,0 +1,1325 @@
+{
+  "qs": [
+    {
+      "id": "os7_0001",
+      "q": "A program needs 900 MB of code and data, but the machine has only 512 MB of RAM. The parts it actually uses at any moment fit comfortably in RAM. What does virtual memory allow here?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It waits until another 388 MB of RAM is physically added to the machine"
+        },
+        {
+          "i": "2",
+          "x": "It runs only if its code is rewritten to use less memory"
+        },
+        {
+          "i": "3",
+          "x": "It runs, loading only the needed parts into physical memory"
+        },
+        {
+          "i": "4",
+          "x": "It runs, compressing all 900 MB into the 512 MB of RAM"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Virtual memory does not require the complete program and data to be in physical memory.",
+        "Only the parts currently needed must be resident; the rest can stay out until referenced.",
+        "So the program can execute on a machine with less memory than its total size."
+      ],
+      "ref": "Slide 3"
+    },
+    {
+      "id": "os7_0002",
+      "q": "Two processes both access virtual address 0x2000, yet each reads completely different data and neither can see the other's memory. What makes this possible?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Each process runs on a separate CPU with its own memory bus"
+        },
+        {
+          "i": "2",
+          "x": "The address 0x2000 is duplicated in two physical locations"
+        },
+        {
+          "i": "3",
+          "x": "The OS copies the data whenever either process reads it"
+        },
+        {
+          "i": "4",
+          "x": "Each process has its own virtual-to-physical address mapping"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Virtual addresses are independent of physical location.",
+        "The OS maps each process's virtual addresses to its own physical locations.",
+        "The same virtual address can therefore point to different physical data per process."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os7_0003",
+      "q": "In the old scheme a program used physical addresses directly and ran alone. Multiprogramming wants several jobs in memory so one can use the CPU while another waits for I/O. Which new requirement follows directly?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Protecting each job from accessing the others' addresses"
+        },
+        {
+          "i": "2",
+          "x": "Giving every job the same physical starting address in memory"
+        },
+        {
+          "i": "3",
+          "x": "Loading each job only after the previous one finishes"
+        },
+        {
+          "i": "4",
+          "x": "Removing address translation to keep execution simple"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "With several jobs resident at once, a job must be restricted to its own addresses.",
+        "Fast translation and fast switching between jobs are also required.",
+        "Direct physical addressing with no protection cannot support this safely."
+      ],
+      "ref": "Slide 4"
+    },
+    {
+      "id": "os7_0004",
+      "q": "A CPU instruction references a virtual address. Which division of labour actually turns it into a physical address?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The disk controller translates it when the page is loaded"
+        },
+        {
+          "i": "2",
+          "x": "Hardware translates it, using tables the OS sets up and manages"
+        },
+        {
+          "i": "3",
+          "x": "The compiler translates it once when the program is built"
+        },
+        {
+          "i": "4",
+          "x": "The process translates it itself before every memory access"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Instructions issued by the CPU carry virtual addresses.",
+        "Hardware performs the translation to physical addresses.",
+        "The OS manages the mapping information the hardware uses."
+      ],
+      "ref": "Slide 5"
+    },
+    {
+      "id": "os7_0005",
+      "q": "Memory uses fixed partitions of 100 KB each. Three processes of 60 KB, 95 KB, and 30 KB occupy three partitions. How much memory is wasted inside the allocated partitions?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "40 KB"
+        },
+        {
+          "i": "2",
+          "x": "185 KB"
+        },
+        {
+          "i": "3",
+          "x": "115 KB"
+        },
+        {
+          "i": "4",
+          "x": "85 KB"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Waste per partition is partition size minus process size.",
+        "The wastes are $100-60=40$, $100-95=5$, and $100-30=70$ KB.",
+        "Total internal fragmentation is $40+5+70=115$ KB."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os7_0006",
+      "q": "Free holes of 40 KB, 10 KB, and 5 KB are scattered through memory, and a process needing 50 KB arrives under variable partitioning. What happens, and why?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It runs, because the holes total 55 KB of free memory"
+        },
+        {
+          "i": "2",
+          "x": "It runs, splitting itself across the three free holes"
+        },
+        {
+          "i": "3",
+          "x": "It cannot run, because 55 KB is less than the 50 KB needed"
+        },
+        {
+          "i": "4",
+          "x": "It cannot run, because no single hole is 50 KB contiguous"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The total free space is $40+10+5=55$ KB, which exceeds 50 KB.",
+        "But variable partitioning needs one contiguous block for the process.",
+        "The largest hole is only 40 KB, so this is external fragmentation."
+      ],
+      "ref": "Slide 8"
+    },
+    {
+      "id": "os7_0007",
+      "q": "System A wastes space inside allocated fixed blocks. System B has enough total free space but scattered in small holes. Which pairing is correct?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A: internal fragmentation — B: external fragmentation"
+        },
+        {
+          "i": "2",
+          "x": "A: external fragmentation — B: internal fragmentation"
+        },
+        {
+          "i": "3",
+          "x": "A: internal fragmentation — B: internal fragmentation"
+        },
+        {
+          "i": "4",
+          "x": "A: external fragmentation — B: external fragmentation"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Unused space inside an allocated block is internal fragmentation.",
+        "Free space that exists but is non-contiguous is external fragmentation.",
+        "The two systems show the two different problems."
+      ],
+      "ref": "Slide 9"
+    },
+    {
+      "id": "os7_0008",
+      "q": "Under fixed partitioning, a process's base register holds 4000 and it accesses virtual address 250. A second process later runs with base 8000 and accesses the same virtual address. What physical addresses result?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "250 for both, since the base is only for protection"
+        },
+        {
+          "i": "2",
+          "x": "4250 for the first process and 8250 for the second"
+        },
+        {
+          "i": "3",
+          "x": "4250 for both, since the virtual address is the same"
+        },
+        {
+          "i": "4",
+          "x": "3750 for the first process and 7750 for the second"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Physical address equals virtual address plus the base register.",
+        "First process: $4000+250=4250$.",
+        "Second process: $8000+250=8250$, so identical virtual addresses land in different partitions."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os7_0009",
+      "q": "Fixed partitions are 256 KB each and 1 MB is free in total, yet a 300 KB process cannot be loaded. What is the real obstacle?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The base register cannot hold any address above the 256 KB mark"
+        },
+        {
+          "i": "2",
+          "x": "Fixed partitions cannot hold processes larger than 128 KB"
+        },
+        {
+          "i": "3",
+          "x": "No single partition is large enough for the whole process"
+        },
+        {
+          "i": "4",
+          "x": "The total free memory is smaller than the process size"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A process must fit inside one fixed partition.",
+        "Every partition is 256 KB, smaller than the 300 KB process.",
+        "Total free memory does not help; one size does not fit all."
+      ],
+      "ref": "Slide 10"
+    },
+    {
+      "id": "os7_0010",
+      "q": "A process under variable partitioning has base 2000 and limit 500. It accesses virtual address 600. What should the hardware do?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Access physical address 2600, since base plus offset is valid"
+        },
+        {
+          "i": "2",
+          "x": "Access physical address 600, ignoring the base register"
+        },
+        {
+          "i": "3",
+          "x": "Wrap the address back to virtual address 100 and continue"
+        },
+        {
+          "i": "4",
+          "x": "Raise a protection fault, because 600 is beyond the limit"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The limit register bounds the offsets a process may use.",
+        "Offset 600 exceeds the limit of 500.",
+        "The access is outside the process's partition, so it faults for protection."
+      ],
+      "ref": "Slide 12"
+    },
+    {
+      "id": "os7_0011",
+      "q": "Variable partitioning allocates exactly the size each process needs, yet after jobs load and unload for a while, new jobs start failing despite free memory. What went wrong?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "External fragmentation: free holes are scattered and small"
+        },
+        {
+          "i": "2",
+          "x": "Internal fragmentation: allocated blocks contain unused space"
+        },
+        {
+          "i": "3",
+          "x": "The limit registers overflow after too many context switches"
+        },
+        {
+          "i": "4",
+          "x": "Processes grew larger than the partitions originally given"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Allocating exact sizes removes internal fragmentation.",
+        "Loading and unloading leaves empty holes scattered through memory.",
+        "Eventually no hole is large and contiguous enough: external fragmentation."
+      ],
+      "ref": "Slide 12"
+    },
+    {
+      "id": "os7_0012",
+      "q": "To cure severe external fragmentation, the OS copies processes together and adjusts their base registers. What price does compaction charge while it runs?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Virtual addresses change, so programs must be recompiled"
+        },
+        {
+          "i": "2",
+          "x": "Processes must be suspended while their memory is copied"
+        },
+        {
+          "i": "3",
+          "x": "Processes lose their data and must restart from the beginning"
+        },
+        {
+          "i": "4",
+          "x": "The page table must be rebuilt entry by entry afterwards"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Compaction copies process memory to coalesce the free space.",
+        "A process cannot run while its memory is being moved, so it is suspended.",
+        "That cost is why compaction is done only when fragmentation gets very bad."
+      ],
+      "ref": "Slide 16"
+    },
+    {
+      "id": "os7_0013",
+      "q": "Physical memory has free frames scattered everywhere but no large contiguous region. Why can paging still load a new process without copying anything?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The OS first compacts memory to make one large region"
+        },
+        {
+          "i": "2",
+          "x": "The process runs directly from disk until memory frees up"
+        },
+        {
+          "i": "3",
+          "x": "Its pages can occupy any free frames, contiguous or not"
+        },
+        {
+          "i": "4",
+          "x": "Its pages are compressed until they fit one free region"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Paging splits both address spaces into fixed-size units.",
+        "Each virtual page maps to any free physical frame.",
+        "Scattered frames are fine, so external fragmentation disappears."
+      ],
+      "ref": "Slide 17"
+    },
+    {
+      "id": "os7_0014",
+      "q": "A process needs 10,001 bytes and the page size is 4096 bytes. How much internal fragmentation does paging leave in its last page?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4095 bytes"
+        },
+        {
+          "i": "2",
+          "x": "1191 bytes"
+        },
+        {
+          "i": "3",
+          "x": "0 bytes"
+        },
+        {
+          "i": "4",
+          "x": "2287 bytes"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The process needs $\\lceil 10001/4096 \\rceil = 3$ pages.",
+        "Three pages provide $3 \\times 4096 = 12288$ bytes.",
+        "Waste is $12288-10001=2287$ bytes of internal fragmentation."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os7_0015",
+      "q": "Page sizes are always powers of two, such as 4096 or 8192 bytes. What hardware advantage does this choice buy?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Splitting an address into page and offset is simple bit slicing"
+        },
+        {
+          "i": "2",
+          "x": "Pages can then be stored on disk without needing any file system"
+        },
+        {
+          "i": "3",
+          "x": "The page table needs no entries for power-of-two sizes"
+        },
+        {
+          "i": "4",
+          "x": "Physical memory automatically becomes a power of two too"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Dividing or multiplying by $2^x$ is just a bitwise shift.",
+        "The offset is simply the low bits of the address.",
+        "This makes address translation extremely fast in hardware."
+      ],
+      "ref": "Slide 19"
+    },
+    {
+      "id": "os7_0016",
+      "q": "Page size is 1 KB. A process accesses virtual address 2500, and its page table maps that page to frame 7. What physical address is accessed?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "452"
+        },
+        {
+          "i": "2",
+          "x": "7620"
+        },
+        {
+          "i": "3",
+          "x": "2500"
+        },
+        {
+          "i": "4",
+          "x": "7168"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Page number is $\\lfloor 2500/1024 \\rfloor = 2$, offset is $2500-2048=452$.",
+        "Page 2 maps to frame 7, which starts at $7 \\times 1024 = 7168$.",
+        "Physical address is $7168+452=7620$; the offset never changes."
+      ],
+      "ref": "Slide 22"
+    },
+    {
+      "id": "os7_0017",
+      "q": "Two processes have these page tables (1 KB pages):\n```\nP1: page 0 -> frame 3,  page 1 -> frame 5\nP2: page 0 -> frame 7,  page 1 -> frame 5,  page 3 -> frame 1\n```\nWhat does the shared entry imply?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "P2's page 1 was copied from P1 when P2 was created"
+        },
+        {
+          "i": "2",
+          "x": "Frame 5 somehow holds two different pages at the very same time"
+        },
+        {
+          "i": "3",
+          "x": "Both processes' page 1 is the same physical page in frame 5"
+        },
+        {
+          "i": "4",
+          "x": "A conflict: two pages cannot ever occupy the same frame"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A frame holds exactly one physical page.",
+        "Both page tables point page 1 at frame 5.",
+        "So both processes share that physical page through their mappings."
+      ],
+      "ref": "Slide 23"
+    },
+    {
+      "id": "os7_0018",
+      "q": "A process references a page whose page-table entry has no frame (marked '-'), because that memory was never allocated to it. How does the OS react?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It silently maps the page to any free frame and continues"
+        },
+        {
+          "i": "2",
+          "x": "It lets the access through to physical address zero in memory instead"
+        },
+        {
+          "i": "3",
+          "x": "It swaps the whole process out and restarts it from scratch"
+        },
+        {
+          "i": "4",
+          "x": "It detects the invalid reference and does not allow the access"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Page tables are under the OS's control.",
+        "A missing entry tells the OS the process touched unallocated memory.",
+        "The access is not allowed; this is the page-fault protection path."
+      ],
+      "ref": "Slide 24"
+    },
+    {
+      "id": "os7_0019",
+      "q": "A page is mapped read-only in its protection bits. The process reads it many times, then attempts to write to it. Which outcome and bit state are correct?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The write is blocked; R is set, M remains clear"
+        },
+        {
+          "i": "2",
+          "x": "The write succeeds; both R and M become set"
+        },
+        {
+          "i": "3",
+          "x": "The write is blocked; M is set, R remains clear"
+        },
+        {
+          "i": "4",
+          "x": "The write succeeds; neither R nor M changes"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Protection bits say which operations are allowed; write is not among them.",
+        "Reads set the reference bit R.",
+        "No write ever occurred, so the modify bit M stays clear."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os7_0020",
+      "q": "A page has been read repeatedly but never written since it was loaded. Which PTE bit combination describes it, and what does it tell the OS?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "R = 0, M = 0: never accessed since it was loaded"
+        },
+        {
+          "i": "2",
+          "x": "R = 1, M = 0: accessed, but unchanged since loading"
+        },
+        {
+          "i": "3",
+          "x": "R = 0, M = 1: accessed, and changed since loading"
+        },
+        {
+          "i": "4",
+          "x": "R = 1, M = 1: accessed, and changed since loading"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The reference bit R is set on any read or write.",
+        "The modify bit M is set only when a write occurs.",
+        "Reads alone give R = 1 and M = 0: used but unmodified."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os7_0021",
+      "q": "A 32-bit virtual address space uses 4 KB pages. How many entries would a single-level page table need for one process?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$2^{32}$ entries, about four billion"
+        },
+        {
+          "i": "2",
+          "x": "$2^{10}$ entries, about one thousand"
+        },
+        {
+          "i": "3",
+          "x": "$2^{20}$ entries, about one million"
+        },
+        {
+          "i": "4",
+          "x": "$2^{12}$ entries, about four thousand"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "A 4 KB page needs a 12-bit offset.",
+        "That leaves $32-12=20$ bits of virtual page number.",
+        "A single-level table needs one entry per page: $2^{20}$, roughly a million."
+      ],
+      "ref": "Slide 26"
+    },
+    {
+      "id": "os7_0022",
+      "q": "In a two-level page table, a virtual address splits into master page number, secondary page number, and offset. What does each part do, in order?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Master selects the frame, secondary selects a table, offset locates the byte"
+        },
+        {
+          "i": "2",
+          "x": "Master locates the byte, secondary selects the frame, offset selects a table"
+        },
+        {
+          "i": "3",
+          "x": "Master selects a segment, secondary selects the frame, offset locates the byte"
+        },
+        {
+          "i": "4",
+          "x": "Master selects a secondary table, secondary selects the frame, offset locates the byte"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The master page table maps to a secondary page table.",
+        "The secondary table maps the page number to a physical frame.",
+        "The offset then gives the byte position inside that frame."
+      ],
+      "ref": "Slide 28"
+    },
+    {
+      "id": "os7_0023",
+      "q": "A 32-bit machine uses 1 KB pages with two-level paging, splitting the address as $p_1$ = 12 bits, $p_2$ = 10 bits, $d$ = 10 bits. Why is $d$ exactly 10 bits, and what is $p_2$ for?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "1 KB needs 10 offset bits; $p_2$ indexes within an inner table page"
+        },
+        {
+          "i": "2",
+          "x": "1 KB needs 10 offset bits; $p_2$ is the physical frame number itself"
+        },
+        {
+          "i": "3",
+          "x": "The offset is always 10 bits; $p_2$ indexes the outer page table"
+        },
+        {
+          "i": "4",
+          "x": "32 bits split evenly needs 10; $p_2$ holds the protection bits"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Page size 1 KB is $2^{10}$ bytes, so the offset field is 10 bits.",
+        "The remaining 22 page-number bits split into 12 and 10.",
+        "$p_1$ indexes the outer table and $p_2$ displaces within an inner table page."
+      ],
+      "ref": "Slide 31"
+    },
+    {
+      "id": "os7_0024",
+      "q": "With 64-bit addresses and 4 KB pages, even two-level paging leaves an outer table of $2^{42}$ entries. Adding another level fixes the size but introduces which cost?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Processes can no longer share pages with one another"
+        },
+        {
+          "i": "2",
+          "x": "More memory accesses are needed to translate one address"
+        },
+        {
+          "i": "3",
+          "x": "Pages must grow larger to match the deeper table structure"
+        },
+        {
+          "i": "4",
+          "x": "The offset field shrinks, so pages hold fewer bytes each"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Each extra level is another table lookup during translation.",
+        "The lecture notes possibly four memory accesses for one location.",
+        "Smaller tables are bought with slower translation."
+      ],
+      "ref": "Slide 33"
+    },
+    {
+      "id": "os7_0025",
+      "q": "Without any hardware cache, how many memory references does one paged access cost, and what is the lecture's remedy for that overhead?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Three references — table, frame, then data — remedied by larger pages"
+        },
+        {
+          "i": "2",
+          "x": "Two references — data, then table — remedied by compaction"
+        },
+        {
+          "i": "3",
+          "x": "Two references — table, then data — remedied by a hardware lookup cache"
+        },
+        {
+          "i": "4",
+          "x": "One reference — the table is free — so no remedy is needed at all"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Translation first reads the page table entry from memory.",
+        "Then the actual data access is a second memory reference.",
+        "A hardware cache of recent lookups avoids most table reads."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os7_0026",
+      "q": "A process needs more memory than physical memory holds. Under swapping, what exactly moves, and what becomes of the freed space?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The whole process moves to disk and can never return to RAM"
+        },
+        {
+          "i": "2",
+          "x": "Only the page table moves to disk, freeing its frames for data"
+        },
+        {
+          "i": "3",
+          "x": "Data is deleted from RAM and regenerated when needed again"
+        },
+        {
+          "i": "4",
+          "x": "Pages move to disk, and the freed frames can map other pages"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The page is the unit of swapping between memory and disk.",
+        "Moving pages out frees physical frames.",
+        "Those frames can then be mapped to other pages that need them."
+      ],
+      "ref": "Slide 37"
+    },
+    {
+      "id": "os7_0027",
+      "q": "A page was swapped out to disk earlier. When the process references it again, how does the system notice before using a stale frame number?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The valid bit in its PTE marks the entry as not currently usable"
+        },
+        {
+          "i": "2",
+          "x": "The modify bit is cleared whenever a page leaves memory"
+        },
+        {
+          "i": "3",
+          "x": "The frame number is replaced by the disk block address on the drive"
+        },
+        {
+          "i": "4",
+          "x": "The reference bit counts down to zero while it is on disk"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The valid bit says whether the PTE can currently be used.",
+        "It is checked every time the virtual address is used.",
+        "A swapped-out page is detected through this bit on reference."
+      ],
+      "ref": "Slide 35"
+    },
+    {
+      "id": "os7_0028",
+      "q": "A program is split into code, stack, heap, and a shared library routine, each sized to fit its contents. Which technique matches this structure, and why?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Variable partitioning, because each module gets one partition"
+        },
+        {
+          "i": "2",
+          "x": "Segmentation, because segments are logical units from the user's view"
+        },
+        {
+          "i": "3",
+          "x": "Paging, because pages are logical units from the user's view"
+        },
+        {
+          "i": "4",
+          "x": "Fixed partitioning, because partitions match program modules"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Segmentation partitions memory into logically related units.",
+        "Code, stack, and subroutines are natural segments.",
+        "A shared routine is a natural unit of sharing as a segment."
+      ],
+      "ref": "Slide 42"
+    },
+    {
+      "id": "os7_0029",
+      "q": "A segment has base 3000 and limit 800. The process accesses <segment, 900>, then <segment, 700>. What happens in each case?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "900 faults as beyond the limit; 700 also faults the same way"
+        },
+        {
+          "i": "2",
+          "x": "900 accesses physical 900; 700 accesses physical 700"
+        },
+        {
+          "i": "3",
+          "x": "900 faults as beyond the limit; 700 accesses physical 3700"
+        },
+        {
+          "i": "4",
+          "x": "900 accesses physical 3900; 700 accesses physical 3700"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The offset is checked against the segment limit first.",
+        "900 is not less than 800, so it raises a protection fault.",
+        "700 passes the check, giving physical address $3000+700=3700$."
+      ],
+      "ref": "Slide 46"
+    },
+    {
+      "id": "os7_0030",
+      "q": "Which contrast between paging and segmentation is stated correctly?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Paging: logical units, varying sizes — Segmentation: equal-size pages, linear view"
+        },
+        {
+          "i": "2",
+          "x": "Paging: equal-size pages, logical view — Segmentation: varying sizes, linear view"
+        },
+        {
+          "i": "3",
+          "x": "Paging: varying sizes, linear view — Segmentation: equal-size pages, logical view"
+        },
+        {
+          "i": "4",
+          "x": "Paging: equal-size pages, linear view — Segmentation: logical units, varying sizes"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Paging views the address space as a linear array split into equal pages.",
+        "Segmentation partitions it into logical units like stack and code.",
+        "Segment sizes vary with their contents; page sizes do not."
+      ],
+      "ref": "Slide 43"
+    },
+    {
+      "id": "os7_0031",
+      "q": "Segmentation with paging gives each segment its own page table, and an address becomes <segment #, page #, offset>. What problem does this combination remove?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "External fragmentation, since segments need no contiguous memory"
+        },
+        {
+          "i": "2",
+          "x": "Internal fragmentation, since pages now fit inside segments exactly"
+        },
+        {
+          "i": "3",
+          "x": "Translation overhead, since one lookup now reaches the data"
+        },
+        {
+          "i": "4",
+          "x": "Protection faults, since limits are no longer checked"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Segments are divided into fixed-size pages.",
+        "Pages can sit in any free frames, so allocation is easy again.",
+        "No contiguous allocation means no external fragmentation."
+      ],
+      "ref": "Slide 47"
+    },
+    {
+      "id": "os7_0032",
+      "q": "The OS keeps a free list of fixed-size frames. Why does this make both allocation and swapping unusually simple under paging?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Any frame can hold two pages, doubling the usable memory"
+        },
+        {
+          "i": "2",
+          "x": "Allocating is removing a frame from the list; all chunks are the same size"
+        },
+        {
+          "i": "3",
+          "x": "Allocating is searching for a large enough hole; chunks vary in size"
+        },
+        {
+          "i": "4",
+          "x": "Frames never need swapping because the free list holds them all"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Memory comes from a free list of fixed-size chunks.",
+        "Allocating a page is just removing one chunk from the list.",
+        "Equal chunk sizes also make swapping pages in and out simple."
+      ],
+      "ref": "Slide 35"
+    },
+    {
+      "id": "os7_0033",
+      "q": "On a context switch, fixed partitioning reloads one base register, while variable partitioning reloads base and limit. What does the extra register buy?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Sharing: two processes can use one partition safely"
+        },
+        {
+          "i": "2",
+          "x": "Compaction: holes merge automatically on every switch"
+        },
+        {
+          "i": "3",
+          "x": "Protection: offsets beyond the process's size are caught"
+        },
+        {
+          "i": "4",
+          "x": "Speed: translation can skip the addition step entirely each time"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The base register alone only relocates addresses.",
+        "The limit register bounds how far the process may reach.",
+        "That bound is what provides protection in variable partitioning."
+      ],
+      "ref": "Slide 12"
+    },
+    {
+      "id": "os7_0034",
+      "q": "A buggy process tries to write into another process's memory. Which mechanisms in this chapter are designed to stop it?",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Larger page sizes and a free list of fixed-size frames"
+        },
+        {
+          "i": "2",
+          "x": "Compaction of holes and swapping pages out to disk"
+        },
+        {
+          "i": "3",
+          "x": "Power-of-two page sizes and bitwise address shifting"
+        },
+        {
+          "i": "4",
+          "x": "Limit checks on offsets and protection bits in page-table entries"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Variable partitioning and segmentation check offset against limit.",
+        "Paging checks the protection bits of the page-table entry.",
+        "Both restrict which addresses and operations a process may use."
+      ],
+      "ref": "Slide 25"
+    },
+    {
+      "id": "os7_0035",
+      "q": "Memory suffers scattered holes under variable partitioning. Two cures are proposed: compaction, or switching to paging. Which statement about them is true?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Compaction copies processes and suspends them; paging remaps pages instead"
+        },
+        {
+          "i": "2",
+          "x": "Compaction remaps pages; paging copies processes and suspends them"
+        },
+        {
+          "i": "3",
+          "x": "Both copy processes around, but paging copies them far less often"
+        },
+        {
+          "i": "4",
+          "x": "Neither helps, because the holes are inside allocated blocks"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Compaction physically copies processes together, suspending them.",
+        "Paging solves external fragmentation by remapping VA to PA.",
+        "Pages simply occupy whatever frames are free, with no copying."
+      ],
+      "ref": "Slide 15"
+    },
+    {
+      "id": "os7_0036",
+      "q": "A designer halves the page size to reduce internal fragmentation. What side effect should she expect on the page table?",
+      "t": [
+        "1",
+        "hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The table disappears, because offsets now cover the address"
+        },
+        {
+          "i": "2",
+          "x": "More pages means more entries, so the table grows larger"
+        },
+        {
+          "i": "3",
+          "x": "Fewer pages means fewer entries, so the table shrinks"
+        },
+        {
+          "i": "4",
+          "x": "The table stays the same, since entries hold frame numbers"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Smaller pages waste less space inside the last page.",
+        "But the same address space now contains twice as many pages.",
+        "A single-level table needs an entry per page, so it grows."
+      ],
+      "ref": "Slide 26"
+    },
+    {
+      "id": "os7_0037",
+      "q": "A programmer sees one contiguous address space from 0 to N, while the pages actually sit scattered across physical frames. Why is this arrangement valuable?",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Scattered pages run faster because they avoid the page table"
+        },
+        {
+          "i": "2",
+          "x": "N must equal the physical memory size for programs to run"
+        },
+        {
+          "i": "3",
+          "x": "The mapping is invisible to the program, yet memory is used efficiently"
+        },
+        {
+          "i": "4",
+          "x": "The program can choose which frame each of its pages occupies"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Processes view memory as a contiguous virtual address space.",
+        "In reality pages are scattered, mapped by the page table.",
+        "The program never sees this, and external fragmentation vanishes."
+      ],
+      "ref": "Slide 18"
+    },
+    {
+      "id": "os7_0038",
+      "q": "True or false: paging eliminates fragmentation completely, so no memory is ever wasted inside a page.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "False"
+        },
+        {
+          "i": "2",
+          "x": "True"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Paging removes external fragmentation entirely.",
+        "But a process rarely fills its last page exactly.",
+        "The unused tail of that page is internal fragmentation."
+      ],
+      "ref": "Slide 36"
+    },
+    {
+      "id": "os7_0039",
+      "q": "True or false: because variable partitioning allocates exactly the size requested, it can never waste memory.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "False"
+        },
+        {
+          "i": "2",
+          "x": "True"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Exact allocation does remove internal fragmentation.",
+        "But loading and unloading leaves scattered free holes.",
+        "That external fragmentation still wastes usable memory."
+      ],
+      "ref": "Slide 12"
+    },
+    {
+      "id": "os7_0040",
+      "q": "True or false: during address translation the offset part of the address passes through unchanged into the physical address.",
+      "t": [
+        "1",
+        "easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Translation replaces the virtual page number with a frame number.",
+        "The offset identifies the byte inside the page.",
+        "Page and frame have the same size, so the offset is copied as-is."
+      ],
+      "ref": "Slide 22"
+    },
+    {
+      "id": "os7_0041",
+      "q": "True or false: in segmentation, an offset exactly equal to the segment limit is a valid access to the segment's last byte.",
+      "t": [
+        "1",
+        "medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "False"
+        },
+        {
+          "i": "2",
+          "x": "True"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The hardware checks whether the offset is less than the limit.",
+        "Valid offsets run from 0 up to limit minus one.",
+        "An offset equal to the limit is already outside the segment."
+      ],
+      "ref": "Slide 46"
+    }
+  ]
+}
