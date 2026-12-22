@@ -1,8 +1,8 @@
 {
   "qs": [
     {
-      "id": "os7_0001",
-      "q": "A program needs 900 MB of code and data, but the machine has only 512 MB of RAM. The parts it actually uses at any moment fit comfortably in RAM. What does virtual memory allow here?",
+      "id": "os7_0001v2",
+      "q": "A 900 MB program runs on 512 MB of RAM; its active parts fit. What does virtual memory allow?",
       "t": [
         "1",
         "medium"
@@ -34,8 +34,8 @@
       "ref": "Slide 3"
     },
     {
-      "id": "os7_0002",
-      "q": "Two processes both access virtual address 0x2000, yet each reads completely different data and neither can see the other's memory. What makes this possible?",
+      "id": "os7_0002v2",
+      "q": "Two processes access virtual address 0x2000 but read different data. What makes this possible?",
       "t": [
         "1",
         "easy"
@@ -67,8 +67,8 @@
       "ref": "Slide 5"
     },
     {
-      "id": "os7_0003",
-      "q": "In the old scheme a program used physical addresses directly and ran alone. Multiprogramming wants several jobs in memory so one can use the CPU while another waits for I/O. Which new requirement follows directly?",
+      "id": "os7_0003v2",
+      "q": "Multiprogramming keeps several jobs in memory at once. Which requirement follows directly?",
       "t": [
         "1",
         "medium"
@@ -100,7 +100,7 @@
       "ref": "Slide 4"
     },
     {
-      "id": "os7_0004",
+      "id": "os7_0004v2",
       "q": "A CPU instruction references a virtual address. Which division of labour actually turns it into a physical address?",
       "t": [
         "1",
@@ -133,8 +133,8 @@
       "ref": "Slide 5"
     },
     {
-      "id": "os7_0005",
-      "q": "Memory uses fixed partitions of 100 KB each. Three processes of 60 KB, 95 KB, and 30 KB occupy three partitions. How much memory is wasted inside the allocated partitions?",
+      "id": "os7_0005v2",
+      "q": "Fixed partitions are 100 KB. Processes of 60, 95, and 30 KB occupy three. How much is wasted inside them?",
       "t": [
         "1",
         "medium"
@@ -166,8 +166,8 @@
       "ref": "Slide 10"
     },
     {
-      "id": "os7_0006",
-      "q": "Free holes of 40 KB, 10 KB, and 5 KB are scattered through memory, and a process needing 50 KB arrives under variable partitioning. What happens, and why?",
+      "id": "os7_0006v2",
+      "q": "Free holes are 40, 10, and 5 KB. A 50 KB process arrives under variable partitioning. What happens?",
       "t": [
         "1",
         "easy"
@@ -199,8 +199,8 @@
       "ref": "Slide 8"
     },
     {
-      "id": "os7_0007",
-      "q": "System A wastes space inside allocated fixed blocks. System B has enough total free space but scattered in small holes. Which pairing is correct?",
+      "id": "os7_0007v2",
+      "q": "A wastes space inside fixed blocks; B has enough free space, scattered in holes. Which pairing is correct?",
       "t": [
         "1",
         "easy"
@@ -232,8 +232,8 @@
       "ref": "Slide 9"
     },
     {
-      "id": "os7_0008",
-      "q": "Under fixed partitioning, a process's base register holds 4000 and it accesses virtual address 250. A second process later runs with base 8000 and accesses the same virtual address. What physical addresses result?",
+      "id": "os7_0008v2",
+      "q": "Base registers are 4000, then 8000; both processes access virtual address 250. Which physical addresses result?",
       "t": [
         "1",
         "easy"
@@ -265,7 +265,7 @@
       "ref": "Slide 10"
     },
     {
-      "id": "os7_0009",
+      "id": "os7_0009v2",
       "q": "Fixed partitions are 256 KB each and 1 MB is free in total, yet a 300 KB process cannot be loaded. What is the real obstacle?",
       "t": [
         "1",
@@ -298,7 +298,7 @@
       "ref": "Slide 10"
     },
     {
-      "id": "os7_0010",
+      "id": "os7_0010v2",
       "q": "A process under variable partitioning has base 2000 and limit 500. It accesses virtual address 600. What should the hardware do?",
       "t": [
         "1",
@@ -331,8 +331,8 @@
       "ref": "Slide 12"
     },
     {
-      "id": "os7_0011",
-      "q": "Variable partitioning allocates exactly the size each process needs, yet after jobs load and unload for a while, new jobs start failing despite free memory. What went wrong?",
+      "id": "os7_0011v2",
+      "q": "Variable partitioning fits each job exactly, yet new jobs later fail despite free memory. Why?",
       "t": [
         "1",
         "medium"
@@ -364,8 +364,8 @@
       "ref": "Slide 12"
     },
     {
-      "id": "os7_0012",
-      "q": "To cure severe external fragmentation, the OS copies processes together and adjusts their base registers. What price does compaction charge while it runs?",
+      "id": "os7_0012v2",
+      "q": "Compaction copies processes together and adjusts base registers. What price does it charge while running?",
       "t": [
         "1",
         "medium"
@@ -397,8 +397,8 @@
       "ref": "Slide 16"
     },
     {
-      "id": "os7_0013",
-      "q": "Physical memory has free frames scattered everywhere but no large contiguous region. Why can paging still load a new process without copying anything?",
+      "id": "os7_0013v2",
+      "q": "Free frames are scattered, with no large contiguous region. Why can paging load a process without copying?",
       "t": [
         "1",
         "easy"
@@ -430,7 +430,7 @@
       "ref": "Slide 17"
     },
     {
-      "id": "os7_0014",
+      "id": "os7_0014v2",
       "q": "A process needs 10,001 bytes and the page size is 4096 bytes. How much internal fragmentation does paging leave in its last page?",
       "t": [
         "1",
@@ -463,7 +463,7 @@
       "ref": "Slide 36"
     },
     {
-      "id": "os7_0015",
+      "id": "os7_0015v2",
       "q": "Page sizes are always powers of two, such as 4096 or 8192 bytes. What hardware advantage does this choice buy?",
       "t": [
         "1",
@@ -496,8 +496,8 @@
       "ref": "Slide 19"
     },
     {
-      "id": "os7_0016",
-      "q": "Page size is 1 KB. A process accesses virtual address 2500, and its page table maps that page to frame 7. What physical address is accessed?",
+      "id": "os7_0016v2",
+      "q": "Page size is 1 KB; virtual address 2500 maps to frame 7. What physical address is accessed?",
       "t": [
         "1",
         "medium"
@@ -529,8 +529,8 @@
       "ref": "Slide 22"
     },
     {
-      "id": "os7_0017",
-      "q": "Two processes have these page tables (1 KB pages):\n```\nP1: page 0 -> frame 3,  page 1 -> frame 5\nP2: page 0 -> frame 7,  page 1 -> frame 5,  page 3 -> frame 1\n```\nWhat does the shared entry imply?",
+      "id": "os7_0017v2",
+      "q": "Page tables (1 KB pages):\n```\nP1: page 1 -> frame 5\nP2: page 1 -> frame 5\n```\nWhat does the shared entry imply?",
       "t": [
         "1",
         "hard"
@@ -562,8 +562,8 @@
       "ref": "Slide 23"
     },
     {
-      "id": "os7_0018",
-      "q": "A process references a page whose page-table entry has no frame (marked '-'), because that memory was never allocated to it. How does the OS react?",
+      "id": "os7_0018v2",
+      "q": "A referenced page-table entry has no frame (marked '-'); the memory was never allocated. How does the OS react?",
       "t": [
         "1",
         "medium"
@@ -595,8 +595,8 @@
       "ref": "Slide 24"
     },
     {
-      "id": "os7_0019",
-      "q": "A page is mapped read-only in its protection bits. The process reads it many times, then attempts to write to it. Which outcome and bit state are correct?",
+      "id": "os7_0019v2",
+      "q": "A read-only page is read many times, then written. Which outcome and bit state are correct?",
       "t": [
         "1",
         "hard"
@@ -628,8 +628,8 @@
       "ref": "Slide 25"
     },
     {
-      "id": "os7_0020",
-      "q": "A page has been read repeatedly but never written since it was loaded. Which PTE bit combination describes it, and what does it tell the OS?",
+      "id": "os7_0020v2",
+      "q": "A page is read repeatedly, never written since loading. Which PTE bits describe it, and what do they tell the OS?",
       "t": [
         "1",
         "medium"
@@ -661,7 +661,7 @@
       "ref": "Slide 25"
     },
     {
-      "id": "os7_0021",
+      "id": "os7_0021v2",
       "q": "A 32-bit virtual address space uses 4 KB pages. How many entries would a single-level page table need for one process?",
       "t": [
         "1",
@@ -694,8 +694,8 @@
       "ref": "Slide 26"
     },
     {
-      "id": "os7_0022",
-      "q": "In a two-level page table, a virtual address splits into master page number, secondary page number, and offset. What does each part do, in order?",
+      "id": "os7_0022v2",
+      "q": "In two-level paging, what do master page number, secondary page number, and offset each do, in order?",
       "t": [
         "1",
         "medium"
@@ -727,8 +727,8 @@
       "ref": "Slide 28"
     },
     {
-      "id": "os7_0023",
-      "q": "A 32-bit machine uses 1 KB pages with two-level paging, splitting the address as $p_1$ = 12 bits, $p_2$ = 10 bits, $d$ = 10 bits. Why is $d$ exactly 10 bits, and what is $p_2$ for?",
+      "id": "os7_0023v2",
+      "q": "32-bit addresses, 1 KB pages: $p_1$=12, $p_2$=10, $d$=10 bits. Why is $d$ 10 bits, and what is $p_2$ for?",
       "t": [
         "1",
         "hard"
@@ -760,8 +760,8 @@
       "ref": "Slide 31"
     },
     {
-      "id": "os7_0024",
-      "q": "With 64-bit addresses and 4 KB pages, even two-level paging leaves an outer table of $2^{42}$ entries. Adding another level fixes the size but introduces which cost?",
+      "id": "os7_0024v2",
+      "q": "64-bit addresses with 4 KB pages leave a $2^{42}$-entry outer table. Adding a level fixes size but costs what?",
       "t": [
         "1",
         "hard"
@@ -793,8 +793,8 @@
       "ref": "Slide 33"
     },
     {
-      "id": "os7_0025",
-      "q": "Without any hardware cache, how many memory references does one paged access cost, and what is the lecture's remedy for that overhead?",
+      "id": "os7_0025v2",
+      "q": "Without a hardware cache, how many memory references does one paged access cost, and what is the remedy?",
       "t": [
         "1",
         "easy"
@@ -826,7 +826,7 @@
       "ref": "Slide 36"
     },
     {
-      "id": "os7_0026",
+      "id": "os7_0026v2",
       "q": "A process needs more memory than physical memory holds. Under swapping, what exactly moves, and what becomes of the freed space?",
       "t": [
         "1",
@@ -859,8 +859,8 @@
       "ref": "Slide 37"
     },
     {
-      "id": "os7_0027",
-      "q": "A page was swapped out to disk earlier. When the process references it again, how does the system notice before using a stale frame number?",
+      "id": "os7_0027v2",
+      "q": "A swapped-out page is referenced again. How does the system notice before using a stale frame number?",
       "t": [
         "1",
         "medium"
@@ -892,8 +892,8 @@
       "ref": "Slide 35"
     },
     {
-      "id": "os7_0028",
-      "q": "A program is split into code, stack, heap, and a shared library routine, each sized to fit its contents. Which technique matches this structure, and why?",
+      "id": "os7_0028v2",
+      "q": "Code, stack, heap, and a shared library are each sized to fit their contents. Which technique matches, and why?",
       "t": [
         "1",
         "easy"
@@ -925,7 +925,7 @@
       "ref": "Slide 42"
     },
     {
-      "id": "os7_0029",
+      "id": "os7_0029v2",
       "q": "A segment has base 3000 and limit 800. The process accesses <segment, 900>, then <segment, 700>. What happens in each case?",
       "t": [
         "1",
@@ -958,7 +958,7 @@
       "ref": "Slide 46"
     },
     {
-      "id": "os7_0030",
+      "id": "os7_0030v2",
       "q": "Which contrast between paging and segmentation is stated correctly?",
       "t": [
         "1",
@@ -991,8 +991,8 @@
       "ref": "Slide 43"
     },
     {
-      "id": "os7_0031",
-      "q": "Segmentation with paging gives each segment its own page table, and an address becomes <segment #, page #, offset>. What problem does this combination remove?",
+      "id": "os7_0031v2",
+      "q": "Segmentation with paging uses <segment #, page #, offset>. What problem does the combination remove?",
       "t": [
         "1",
         "hard"
@@ -1024,7 +1024,7 @@
       "ref": "Slide 47"
     },
     {
-      "id": "os7_0032",
+      "id": "os7_0032v2",
       "q": "The OS keeps a free list of fixed-size frames. Why does this make both allocation and swapping unusually simple under paging?",
       "t": [
         "1",
@@ -1057,8 +1057,8 @@
       "ref": "Slide 35"
     },
     {
-      "id": "os7_0033",
-      "q": "On a context switch, fixed partitioning reloads one base register, while variable partitioning reloads base and limit. What does the extra register buy?",
+      "id": "os7_0033v2",
+      "q": "Fixed partitioning reloads base only; variable reloads base and limit. What does the extra register buy?",
       "t": [
         "1",
         "medium"
@@ -1090,7 +1090,7 @@
       "ref": "Slide 12"
     },
     {
-      "id": "os7_0034",
+      "id": "os7_0034v2",
       "q": "A buggy process tries to write into another process's memory. Which mechanisms in this chapter are designed to stop it?",
       "t": [
         "1",
@@ -1123,8 +1123,8 @@
       "ref": "Slide 25"
     },
     {
-      "id": "os7_0035",
-      "q": "Memory suffers scattered holes under variable partitioning. Two cures are proposed: compaction, or switching to paging. Which statement about them is true?",
+      "id": "os7_0035v2",
+      "q": "Scattered holes under variable partitioning: compaction, or paging. Which statement about them is true?",
       "t": [
         "1",
         "hard"
@@ -1156,7 +1156,7 @@
       "ref": "Slide 15"
     },
     {
-      "id": "os7_0036",
+      "id": "os7_0036v2",
       "q": "A designer halves the page size to reduce internal fragmentation. What side effect should she expect on the page table?",
       "t": [
         "1",
@@ -1189,8 +1189,8 @@
       "ref": "Slide 26"
     },
     {
-      "id": "os7_0037",
-      "q": "A programmer sees one contiguous address space from 0 to N, while the pages actually sit scattered across physical frames. Why is this arrangement valuable?",
+      "id": "os7_0037v2",
+      "q": "The programmer sees one space from 0 to N, yet pages sit scattered in frames. Why is this valuable?",
       "t": [
         "1",
         "easy"
@@ -1222,7 +1222,7 @@
       "ref": "Slide 18"
     },
     {
-      "id": "os7_0038",
+      "id": "os7_0038v2",
       "q": "True or false: paging eliminates fragmentation completely, so no memory is ever wasted inside a page.",
       "t": [
         "1",
@@ -1247,7 +1247,7 @@
       "ref": "Slide 36"
     },
     {
-      "id": "os7_0039",
+      "id": "os7_0039v2",
       "q": "True or false: because variable partitioning allocates exactly the size requested, it can never waste memory.",
       "t": [
         "1",
@@ -1272,7 +1272,7 @@
       "ref": "Slide 12"
     },
     {
-      "id": "os7_0040",
+      "id": "os7_0040v2",
       "q": "True or false: during address translation the offset part of the address passes through unchanged into the physical address.",
       "t": [
         "1",
@@ -1297,7 +1297,7 @@
       "ref": "Slide 22"
     },
     {
-      "id": "os7_0041",
+      "id": "os7_0041v2",
       "q": "True or false: in segmentation, an offset exactly equal to the segment limit is a valid access to the segment's last byte.",
       "t": [
         "1",
