@@ -1,0 +1,900 @@
+{
+ "qs": [
+  {
+   "id": "web11_ai_0001",
+   "q": "Which attribute of `<form>` identifies the file that receives the data?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`method`"
+    },
+    {
+     "i": "2",
+     "x": "`target`"
+    },
+    {
+     "i": "3",
+     "x": "`enctype`"
+    },
+    {
+     "i": "4",
+     "x": "`action`"
+    }
+   ],
+   "a": "4",
+   "e": "`action=\"welcome.php\"` names the processing file."
+  },
+  {
+   "id": "web11_ai_0002",
+   "q": "`$_REQUEST` contains the contents of __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_GET`, `$_POST`, `$_FILES`"
+    },
+    {
+     "i": "2",
+     "x": "`$_POST`, `$_ENV`, `$_SERVER`"
+    },
+    {
+     "i": "3",
+     "x": "`$_GET`, `$_POST`, `$_COOKIE`"
+    },
+    {
+     "i": "4",
+     "x": "`$_GET`, `$_SESSION`, `$_ENV`"
+    }
+   ],
+   "a": "3",
+   "e": "It merges GET, POST and cookie data."
+  },
+  {
+   "id": "web11_ai_0003",
+   "q": "By default, if a key exists in both GET and POST, `$_REQUEST` takes the value from __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_GET`"
+    },
+    {
+     "i": "2",
+     "x": "`$_POST`"
+    },
+    {
+     "i": "3",
+     "x": "`$_SERVER`"
+    },
+    {
+     "i": "4",
+     "x": "`$_ENV`"
+    }
+   ],
+   "a": "2",
+   "e": "POST values typically override GET values."
+  },
+  {
+   "id": "web11_ai_0004",
+   "q": "The merge order of `$_REQUEST` is set in __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "php.ini"
+    },
+    {
+     "i": "2",
+     "x": "the HTML form"
+    },
+    {
+     "i": "3",
+     "x": "the URL"
+    },
+    {
+     "i": "4",
+     "x": "the CSS file"
+    }
+   ],
+   "a": "1",
+   "e": "Directives: `request_order` and `variables_order`."
+  },
+  {
+   "id": "web11_ai_0005",
+   "q": "In `$_POST`, the array keys are the __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "values typed by the user"
+    },
+    {
+     "i": "2",
+     "x": "types of the form controls"
+    },
+    {
+     "i": "3",
+     "x": "ids of the submit buttons"
+    },
+    {
+     "i": "4",
+     "x": "names of the form controls"
+    }
+   ],
+   "a": "4",
+   "e": "Keys are control names; values are user input."
+  },
+  {
+   "id": "web11_ai_0006",
+   "q": "Which variable reads `<input name=\"email\">` sent with `method=\"get\"`?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_POST[\"email\"]`"
+    },
+    {
+     "i": "2",
+     "x": "`$_FORM[\"email\"]`"
+    },
+    {
+     "i": "3",
+     "x": "`$_GET[\"email\"]`"
+    },
+    {
+     "i": "4",
+     "x": "`$_URL[\"email\"]`"
+    }
+   ],
+   "a": "3",
+   "e": "GET data is read with `$_GET`."
+  },
+  {
+   "id": "web11_ai_0007",
+   "q": "`$_GET` is an array of variables passed via the __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "URL parameters"
+    },
+    {
+     "i": "2",
+     "x": "HTTP POST body"
+    },
+    {
+     "i": "3",
+     "x": "server files"
+    },
+    {
+     "i": "4",
+     "x": "browser cache"
+    }
+   ],
+   "a": "1",
+   "e": "GET data appears in the URL."
+  },
+  {
+   "id": "web11_ai_0008",
+   "q": "The GET method has a limit of about __________ characters.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "200"
+    },
+    {
+     "i": "2",
+     "x": "2000"
+    },
+    {
+     "i": "3",
+     "x": "20000"
+    },
+    {
+     "i": "4",
+     "x": "255"
+    }
+   ],
+   "a": "2",
+   "e": "The lecture states about 2000 characters."
+  },
+  {
+   "id": "web11_ai_0009",
+   "q": "Which method should be used to send a password?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "GET"
+    },
+    {
+     "i": "2",
+     "x": "POST"
+    },
+    {
+     "i": "3",
+     "x": "Either GET or POST"
+    },
+    {
+     "i": "4",
+     "x": "Neither GET nor POST"
+    }
+   ],
+   "a": "2",
+   "e": "GET shows the data in the URL."
+  },
+  {
+   "id": "web11_ai_0010",
+   "q": "A page with form results can be bookmarked when the method is __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "POST"
+    },
+    {
+     "i": "2",
+     "x": "both GET and POST"
+    },
+    {
+     "i": "3",
+     "x": "GET"
+    },
+    {
+     "i": "4",
+     "x": "neither GET nor POST"
+    }
+   ],
+   "a": "3",
+   "e": "GET variables are part of the URL."
+  },
+  {
+   "id": "web11_ai_0011",
+   "q": "Which method supports multi-part binary input for file uploads?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "GET"
+    },
+    {
+     "i": "2",
+     "x": "PUSH"
+    },
+    {
+     "i": "3",
+     "x": "SEND"
+    },
+    {
+     "i": "4",
+     "x": "POST"
+    }
+   ],
+   "a": "4",
+   "e": "Only POST supports it."
+  },
+  {
+   "id": "web11_ai_0012",
+   "q": "What does `$_SERVER[\"PHP_SELF\"]` return?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The filename of the running script"
+    },
+    {
+     "i": "2",
+     "x": "The address of the client computer"
+    },
+    {
+     "i": "3",
+     "x": "The method used to send the form"
+    },
+    {
+     "i": "4",
+     "x": "The name of the web server software"
+    }
+   ],
+   "a": "1",
+   "e": "It is used to submit a form to the same page."
+  },
+  {
+   "id": "web11_ai_0013",
+   "q": "Using `PHP_SELF` in the form `action` sends the data to __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a new window"
+    },
+    {
+     "i": "2",
+     "x": "the same page"
+    },
+    {
+     "i": "3",
+     "x": "the home page"
+    },
+    {
+     "i": "4",
+     "x": "the database"
+    }
+   ],
+   "a": "2",
+   "e": "Errors can then be shown beside the form."
+  },
+  {
+   "id": "web11_ai_0014",
+   "q": "Which function converts special characters to HTML entities?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`htmlspecialchars()`"
+    },
+    {
+     "i": "2",
+     "x": "`stripslashes()`"
+    },
+    {
+     "i": "3",
+     "x": "`htmlremovetags()`"
+    },
+    {
+     "i": "4",
+     "x": "`trim()`"
+    }
+   ],
+   "a": "1",
+   "e": "`<` becomes `&lt;` and `>` becomes `&gt;`."
+  },
+  {
+   "id": "web11_ai_0015",
+   "q": "What does `htmlspecialchars()` convert the character `<` into?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`&gt;`"
+    },
+    {
+     "i": "2",
+     "x": "`&amp;`"
+    },
+    {
+     "i": "3",
+     "x": "`&quot;`"
+    },
+    {
+     "i": "4",
+     "x": "`&lt;`"
+    }
+   ],
+   "a": "4",
+   "e": "`&lt;` means less than."
+  },
+  {
+   "id": "web11_ai_0016",
+   "q": "XSS stands for __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Cross-Server Security"
+    },
+    {
+     "i": "2",
+     "x": "Extra Style Sheets"
+    },
+    {
+     "i": "3",
+     "x": "Cross-Site Scripting"
+    },
+    {
+     "i": "4",
+     "x": "External Site Script"
+    }
+   ],
+   "a": "3",
+   "e": "It is a web security vulnerability."
+  },
+  {
+   "id": "web11_ai_0017",
+   "q": "XSS enables attackers to inject __________ script into web pages.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "server-side"
+    },
+    {
+     "i": "2",
+     "x": "database"
+    },
+    {
+     "i": "3",
+     "x": "client-side"
+    },
+    {
+     "i": "4",
+     "x": "operating-system"
+    }
+   ],
+   "a": "3",
+   "e": "The injected script runs in other users' browsers."
+  },
+  {
+   "id": "web11_ai_0018",
+   "q": "Which function strips extra spaces, tabs, and newlines from the input?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`trim()`"
+    },
+    {
+     "i": "2",
+     "x": "`stripslashes()`"
+    },
+    {
+     "i": "3",
+     "x": "`strip()`"
+    },
+    {
+     "i": "4",
+     "x": "`clean()`"
+    }
+   ],
+   "a": "1",
+   "e": "`trim()` removes unnecessary characters."
+  },
+  {
+   "id": "web11_ai_0019",
+   "q": "Which function removes backslashes from the input data?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`trim()`"
+    },
+    {
+     "i": "2",
+     "x": "`removeslashes()`"
+    },
+    {
+     "i": "3",
+     "x": "`htmlspecialchars()`"
+    },
+    {
+     "i": "4",
+     "x": "`stripslashes()`"
+    }
+   ],
+   "a": "4",
+   "e": "`stripslashes()` removes `\\`."
+  },
+  {
+   "id": "web11_ai_0020",
+   "q": "Which is the order of functions inside `test_input()` in the lecture?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`stripslashes`, `htmlspecialchars`, `trim`"
+    },
+    {
+     "i": "2",
+     "x": "`trim`, `stripslashes`, `htmlspecialchars`"
+    },
+    {
+     "i": "3",
+     "x": "`htmlspecialchars`, `trim`, `stripslashes`"
+    },
+    {
+     "i": "4",
+     "x": "`trim`, `htmlspecialchars`, `stripslashes`"
+    }
+   ],
+   "a": "2",
+   "e": "Trim first, then strip slashes, then escape."
+  },
+  {
+   "id": "web11_ai_0021",
+   "q": "Which expression checks that the form was submitted with POST?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_SERVER[\"REQUEST_METHOD\"] == \"POST\"`"
+    },
+    {
+     "i": "2",
+     "x": "`$_REQUEST[\"SERVER_METHOD\"] == \"POST\"`"
+    },
+    {
+     "i": "3",
+     "x": "`$_SERVER[\"FORM_METHOD\"] == \"POST\"`"
+    },
+    {
+     "i": "4",
+     "x": "`$_POST[\"REQUEST_METHOD\"] == \"SERVER\"`"
+    }
+   ],
+   "a": "1",
+   "e": "`REQUEST_METHOD` is a key of `$_SERVER`."
+  },
+  {
+   "id": "web11_ai_0022",
+   "q": "Which function checks whether a field was left blank?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`blank()`"
+    },
+    {
+     "i": "2",
+     "x": "`is_null_field()`"
+    },
+    {
+     "i": "3",
+     "x": "`empty()`"
+    },
+    {
+     "i": "4",
+     "x": "`required()`"
+    }
+   ],
+   "a": "3",
+   "e": "`empty($_POST[\"name\"])`."
+  },
+  {
+   "id": "web11_ai_0023",
+   "q": "Which of these fields is <b>optional</b> in the lecture's form?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Name"
+    },
+    {
+     "i": "2",
+     "x": "Website"
+    },
+    {
+     "i": "3",
+     "x": "E-mail"
+    },
+    {
+     "i": "4",
+     "x": "Gender"
+    }
+   ],
+   "a": "2",
+   "e": "Website and Comment are optional."
+  },
+  {
+   "id": "web11_ai_0024",
+   "q": "Which input type is used for the Gender field?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`checkbox`"
+    },
+    {
+     "i": "2",
+     "x": "`option`"
+    },
+    {
+     "i": "3",
+     "x": "`select`"
+    },
+    {
+     "i": "4",
+     "x": "`radio`"
+    }
+   ],
+   "a": "4",
+   "e": "Radio buttons allow one choice."
+  },
+  {
+   "id": "web11_ai_0025",
+   "q": "To make two radio buttons one group, they must have the same __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`value`"
+    },
+    {
+     "i": "2",
+     "x": "`id`"
+    },
+    {
+     "i": "3",
+     "x": "`label`"
+    },
+    {
+     "i": "4",
+     "x": "`name`"
+    }
+   ],
+   "a": "4",
+   "e": "Both use `name=\"gender\"`."
+  },
+  {
+   "id": "web11_ai_0026",
+   "q": "According to the lecture, what does `preg_match()` return when the pattern is <b>not</b> found?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "true"
+    },
+    {
+     "i": "2",
+     "x": "an empty array"
+    },
+    {
+     "i": "3",
+     "x": "false"
+    },
+    {
+     "i": "4",
+     "x": "the string"
+    }
+   ],
+   "a": "3",
+   "e": "The lecture says true if found, false otherwise. In real PHP it returns 0 when not found, and false only on error."
+  },
+  {
+   "id": "web11_ai_0027",
+   "q": "Which input passes the name check `/^[a-zA-Z- ' ]*$/`?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Ali O'Neil`"
+    },
+    {
+     "i": "2",
+     "x": "`Ali_Hassan`"
+    },
+    {
+     "i": "3",
+     "x": "`Ali2 Hassan`"
+    },
+    {
+     "i": "4",
+     "x": "`Ali.Hassan`"
+    }
+   ],
+   "a": "1",
+   "e": "Only letters, dashes, apostrophes and spaces are allowed."
+  },
+  {
+   "id": "web11_ai_0028",
+   "q": "Which function with `FILTER_VALIDATE_EMAIL` checks the e-mail format?",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`preg_replace()`"
+    },
+    {
+     "i": "2",
+     "x": "`filter_var()`"
+    },
+    {
+     "i": "3",
+     "x": "`validate_email()`"
+    },
+    {
+     "i": "4",
+     "x": "`check_input()`"
+    }
+   ],
+   "a": "2",
+   "e": "`filter_var($email, FILTER_VALIDATE_EMAIL)`."
+  },
+  {
+   "id": "web11_ai_0029",
+   "q": "Complete the code:\n```php\nif (empty($_POST[\"email\"])) {\n  ______ = \"Email is required\";\n}\n```",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$emailErr`"
+    },
+    {
+     "i": "2",
+     "x": "`$email`"
+    },
+    {
+     "i": "3",
+     "x": "`$_POST`"
+    },
+    {
+     "i": "4",
+     "x": "`$error[]`"
+    }
+   ],
+   "a": "1",
+   "e": "Error messages are stored in the `...Err` variables."
+  },
+  {
+   "id": "web11_ai_0030",
+   "q": "To keep a text value in the field after submit, we print it inside the __________ attribute.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`name`"
+    },
+    {
+     "i": "2",
+     "x": "`checked`"
+    },
+    {
+     "i": "3",
+     "x": "`value`"
+    },
+    {
+     "i": "4",
+     "x": "`type`"
+    }
+   ],
+   "a": "3",
+   "e": "`value=\"<?php echo $name;?>\"`."
+  },
+  {
+   "id": "web11_ai_0031",
+   "q": "To keep the text of a textarea, the PHP script is placed __________.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "inside the value attribute of the tag"
+    },
+    {
+     "i": "2",
+     "x": "inside the name attribute of the tag"
+    },
+    {
+     "i": "3",
+     "x": "after the closing tag of the form"
+    },
+    {
+     "i": "4",
+     "x": "between the opening and closing tags"
+    }
+   ],
+   "a": "4",
+   "e": "`<textarea><?php echo $comment;?></textarea>`."
+  },
+  {
+   "id": "web11_ai_0032",
+   "q": "To keep a radio button selected after submit, we use the __________ attribute.",
+   "t": [
+    "1",
+    "Lecture 11"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`selected`"
+    },
+    {
+     "i": "2",
+     "x": "`checked`"
+    },
+    {
+     "i": "3",
+     "x": "`value`"
+    },
+    {
+     "i": "4",
+     "x": "`active`"
+    }
+   ],
+   "a": "2",
+   "e": "`echo \"checked\";` when the value matches."
+  }
+ ]
+}

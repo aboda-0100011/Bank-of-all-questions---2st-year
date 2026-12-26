@@ -1,0 +1,30 @@
+{
+  "qs": [
+    {
+      "id": "web11_0001",
+      "q": "What does the attribute `method` do in the `<form>` tag?",
+      "t": ["2", "Lecture 11", "Final 2024 (B) Q19"],
+      "c": [
+        {"i": "1", "x": "To identify the PHP file that the data will be sent to"},
+        {"i": "2", "x": "To identify the way of sending"},
+        {"i": "3", "x": "To open the form in another window"},
+        {"i": "4", "x": "To verify the inputs"}
+      ],
+      "a": "2",
+      "e": "The `method` attribute specifies <b>how</b> the form data is sent: `method=\"get\"` sends it through the URL parameters (read with `$_GET`), while `method=\"post\"` sends it with the HTTP POST method (read with `$_POST`). The file that receives the data is identified by the `action` attribute, e.g. `action=\"welcome.php\"`."
+    },
+    {
+      "id": "web11_0002",
+      "q": "Which of the following tags is used to create a text area in an HTML form?",
+      "t": ["2", "Lecture 11", "Final 2024 (B) Q15"],
+      "c": [
+        {"i": "1", "x": "`<textarea> </textarea>`"},
+        {"i": "2", "x": "`<text></text>`"},
+        {"i": "3", "x": "`<input type=\"text\" />`"},
+        {"i": "4", "x": "`<input type=\"textarea\" />`"}
+      ],
+      "a": "1",
+      "e": "A multi-line input field is created with `<textarea>`, as in the lecture's Comment field: `<textarea name=\"comment\" rows=\"5\" cols=\"40\"></textarea>`. `<input type=\"text\">` creates a single-line field only, and there is no `textarea` input type or `<text>` form tag."
+    }
+  ]
+}

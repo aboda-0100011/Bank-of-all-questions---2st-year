@@ -1,0 +1,1012 @@
+{
+ "qs": [
+  {
+   "id": "web9_ai_0001",
+   "q": "MySQL is a database system that runs on a __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "browser"
+    },
+    {
+     "i": "2",
+     "x": "client side"
+    },
+    {
+     "i": "3",
+     "x": "web page"
+    },
+    {
+     "i": "4",
+     "x": "server"
+    }
+   ],
+   "a": "4",
+   "e": "MySQL runs on a server and is used on the web."
+  },
+  {
+   "id": "web9_ai_0002",
+   "q": "MySQL is developed, distributed, and supported by __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Microsoft"
+    },
+    {
+     "i": "2",
+     "x": "Google"
+    },
+    {
+     "i": "3",
+     "x": "Oracle"
+    },
+    {
+     "i": "4",
+     "x": "Apache"
+    }
+   ],
+   "a": "3",
+   "e": "Oracle Corporation develops and supports MySQL."
+  },
+  {
+   "id": "web9_ai_0003",
+   "q": "A __________ is a question or a request to a database.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "record"
+    },
+    {
+     "i": "2",
+     "x": "query"
+    },
+    {
+     "i": "3",
+     "x": "column"
+    },
+    {
+     "i": "4",
+     "x": "schema"
+    }
+   ],
+   "a": "2",
+   "e": "We query a database and get a record set back."
+  },
+  {
+   "id": "web9_ai_0004",
+   "q": "What does this query return?\n```sql\nSELECT LastName FROM Employees\n```",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "All data in the LastName column"
+    },
+    {
+     "i": "2",
+     "x": "The last row of the Employees table"
+    },
+    {
+     "i": "3",
+     "x": "All columns of the last employee"
+    },
+    {
+     "i": "4",
+     "x": "The LastName of one employee only"
+    }
+   ],
+   "a": "1",
+   "e": "It selects the whole `LastName` column from `Employees`."
+  },
+  {
+   "id": "web9_ai_0005",
+   "q": "The \"i\" in MySQLi stands for __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "internet"
+    },
+    {
+     "i": "2",
+     "x": "interface"
+    },
+    {
+     "i": "3",
+     "x": "improved"
+    },
+    {
+     "i": "4",
+     "x": "integrated"
+    }
+   ],
+   "a": "3",
+   "e": "MySQLi = MySQL improved."
+  },
+  {
+   "id": "web9_ai_0006",
+   "q": "PDO stands for __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PHP Data Objects"
+    },
+    {
+     "i": "2",
+     "x": "PHP Database Options"
+    },
+    {
+     "i": "3",
+     "x": "Personal Data Objects"
+    },
+    {
+     "i": "4",
+     "x": "PHP Driver Operations"
+    }
+   ],
+   "a": "1",
+   "e": "PDO means PHP Data Objects."
+  },
+  {
+   "id": "web9_ai_0007",
+   "q": "Which extension works with MySQL databases only?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PDO"
+    },
+    {
+     "i": "2",
+     "x": "Both MySQLi and PDO"
+    },
+    {
+     "i": "3",
+     "x": "Neither MySQLi nor PDO"
+    },
+    {
+     "i": "4",
+     "x": "MySQLi"
+    }
+   ],
+   "a": "4",
+   "e": "PDO works with 12 database systems; MySQLi works with MySQL only."
+  },
+  {
+   "id": "web9_ai_0008",
+   "q": "PDO can work on how many database systems?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "12"
+    },
+    {
+     "i": "3",
+     "x": "5"
+    },
+    {
+     "i": "4",
+     "x": "20"
+    }
+   ],
+   "a": "2",
+   "e": "The lecture states 12 different database systems."
+  },
+  {
+   "id": "web9_ai_0009",
+   "q": "Which line opens a MySQLi connection?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$conn = new mysqli($s, $u, $p);`"
+    },
+    {
+     "i": "2",
+     "x": "`$conn = new connect($s, $u, $p);`"
+    },
+    {
+     "i": "3",
+     "x": "`$conn = mysqli->open($s, $u, $p);`"
+    },
+    {
+     "i": "4",
+     "x": "`$conn = new database($s, $u, $p);`"
+    }
+   ],
+   "a": "1",
+   "e": "A connection is created with `new mysqli(...)`."
+  },
+  {
+   "id": "web9_ai_0010",
+   "q": "Which property holds the message of a failed connection?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`connect_fail`"
+    },
+    {
+     "i": "2",
+     "x": "`connect_error`"
+    },
+    {
+     "i": "3",
+     "x": "`error_connect`"
+    },
+    {
+     "i": "4",
+     "x": "`conn_message`"
+    }
+   ],
+   "a": "2",
+   "e": "Check `$conn->connect_error` after connecting."
+  },
+  {
+   "id": "web9_ai_0011",
+   "q": "In `die(\"Connection failed\")`, what does `die()` do?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Closes the browser and clears the page"
+    },
+    {
+     "i": "2",
+     "x": "Deletes the database and prints a message"
+    },
+    {
+     "i": "3",
+     "x": "Prints a message and stops the script"
+    },
+    {
+     "i": "4",
+     "x": "Restarts the connection with the server"
+    }
+   ],
+   "a": "3",
+   "e": "`die()` outputs the message and ends the script."
+  },
+  {
+   "id": "web9_ai_0012",
+   "q": "The MySQL connection is closed automatically when the __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "query runs"
+    },
+    {
+     "i": "2",
+     "x": "table is created"
+    },
+    {
+     "i": "3",
+     "x": "record is added"
+    },
+    {
+     "i": "4",
+     "x": "script ends"
+    }
+   ],
+   "a": "4",
+   "e": "Use `$conn->close();` only to close it earlier."
+  },
+  {
+   "id": "web9_ai_0013",
+   "q": "Which SQL statement creates a new database?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`CREATE DATABASE myDB`"
+    },
+    {
+     "i": "2",
+     "x": "`NEW DATABASE myDB`"
+    },
+    {
+     "i": "3",
+     "x": "`MAKE DATABASE myDB`"
+    },
+    {
+     "i": "4",
+     "x": "`ADD DATABASE myDB`"
+    }
+   ],
+   "a": "1",
+   "e": "`CREATE DATABASE` followed by the name."
+  },
+  {
+   "id": "web9_ai_0014",
+   "q": "Which method executes a single SQL statement in MySQLi?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$conn->run($sql)`"
+    },
+    {
+     "i": "2",
+     "x": "`$conn->query($sql)`"
+    },
+    {
+     "i": "3",
+     "x": "`$conn->send($sql)`"
+    },
+    {
+     "i": "4",
+     "x": "`$conn->do($sql)`"
+    }
+   ],
+   "a": "2",
+   "e": "`query()` sends the statement to the database."
+  },
+  {
+   "id": "web9_ai_0015",
+   "q": "Which constraint means each row must contain a value for that column?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "DEFAULT"
+    },
+    {
+     "i": "2",
+     "x": "UNSIGNED"
+    },
+    {
+     "i": "3",
+     "x": "UNIQUE KEY"
+    },
+    {
+     "i": "4",
+     "x": "NOT NULL"
+    }
+   ],
+   "a": "4",
+   "e": "`NOT NULL` does not allow null values."
+  },
+  {
+   "id": "web9_ai_0016",
+   "q": "Which attribute increases the value of a field by 1 for each new record?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`AUTO_UPDATE`"
+    },
+    {
+     "i": "2",
+     "x": "`INCREASE`"
+    },
+    {
+     "i": "3",
+     "x": "`AUTO_INCREMENT`"
+    },
+    {
+     "i": "4",
+     "x": "`NEXT_VALUE`"
+    }
+   ],
+   "a": "3",
+   "e": "MySQL increments the value automatically."
+  },
+  {
+   "id": "web9_ai_0017",
+   "q": "Which column setting is used to uniquely identify the rows in a table?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "FOREIGN KEY"
+    },
+    {
+     "i": "2",
+     "x": "NOT NULL"
+    },
+    {
+     "i": "3",
+     "x": "DEFAULT"
+    },
+    {
+     "i": "4",
+     "x": "PRIMARY KEY"
+    }
+   ],
+   "a": "4",
+   "e": "The primary key value must be unique for each record."
+  },
+  {
+   "id": "web9_ai_0018",
+   "q": "In `firstname VARCHAR(30)`, what is `VARCHAR(30)`?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The data type of the column"
+    },
+    {
+     "i": "2",
+     "x": "The default value of the column"
+    },
+    {
+     "i": "3",
+     "x": "The primary key of the table"
+    },
+    {
+     "i": "4",
+     "x": "The name of the column"
+    }
+   ],
+   "a": "1",
+   "e": "The data type specifies what data the column can hold."
+  },
+  {
+   "id": "web9_ai_0019",
+   "q": "In a PHP SQL query, which values must <b>not</b> be quoted?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "String values"
+    },
+    {
+     "i": "2",
+     "x": "Numeric values"
+    },
+    {
+     "i": "3",
+     "x": "Email values"
+    },
+    {
+     "i": "4",
+     "x": "Name values"
+    }
+   ],
+   "a": "2",
+   "e": "Numeric values and the word NULL are not quoted."
+  },
+  {
+   "id": "web9_ai_0020",
+   "q": "Which statement adds new records to a MySQL table?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`ADD INTO`"
+    },
+    {
+     "i": "2",
+     "x": "`UPDATE INTO`"
+    },
+    {
+     "i": "3",
+     "x": "`INSERT INTO`"
+    },
+    {
+     "i": "4",
+     "x": "`CREATE ROW`"
+    }
+   ],
+   "a": "3",
+   "e": "`INSERT INTO` adds new records."
+  },
+  {
+   "id": "web9_ai_0021",
+   "q": "Multiple SQL statements must be executed with __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`many_query()`"
+    },
+    {
+     "i": "2",
+     "x": "`multi_insert()`"
+    },
+    {
+     "i": "3",
+     "x": "`query_all()`"
+    },
+    {
+     "i": "4",
+     "x": "`multi_query()`"
+    }
+   ],
+   "a": "4",
+   "e": "Use `mysqli_multi_query()` or `$conn->multi_query()`."
+  },
+  {
+   "id": "web9_ai_0022",
+   "q": "In `$sql .= \"INSERT ...;\";` what does `.=` do?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Appends text to the string"
+    },
+    {
+     "i": "2",
+     "x": "Replaces the old string"
+    },
+    {
+     "i": "3",
+     "x": "Compares two strings"
+    },
+    {
+     "i": "4",
+     "x": "Executes the statement"
+    }
+   ],
+   "a": "1",
+   "e": "`.=` concatenates a new statement to `$sql`."
+  },
+  {
+   "id": "web9_ai_0023",
+   "q": "A prepared statement is mainly used to execute similar statements __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "once with low memory usage"
+    },
+    {
+     "i": "2",
+     "x": "without sending them to a server"
+    },
+    {
+     "i": "3",
+     "x": "repeatedly with high efficiency"
+    },
+    {
+     "i": "4",
+     "x": "without using any parameter values"
+    }
+   ],
+   "a": "3",
+   "e": "It is prepared once and executed many times."
+  },
+  {
+   "id": "web9_ai_0024",
+   "q": "In a prepared statement, the unspecified values are labeled __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`*`"
+    },
+    {
+     "i": "2",
+     "x": "`?`"
+    },
+    {
+     "i": "3",
+     "x": "`#`"
+    },
+    {
+     "i": "4",
+     "x": "`%`"
+    }
+   ],
+   "a": "2",
+   "e": "Parameters are marked with `?`."
+  },
+  {
+   "id": "web9_ai_0025",
+   "q": "Which is the correct order of using a prepared statement?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "bind, prepare, execute"
+    },
+    {
+     "i": "2",
+     "x": "prepare, bind, execute"
+    },
+    {
+     "i": "3",
+     "x": "execute, prepare, bind"
+    },
+    {
+     "i": "4",
+     "x": "prepare, execute, bind"
+    }
+   ],
+   "a": "2",
+   "e": "Prepare the template, bind the values, then execute."
+  },
+  {
+   "id": "web9_ai_0026",
+   "q": "In `bind_param()`, the letter `d` means the parameter is a __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "double"
+    },
+    {
+     "i": "2",
+     "x": "date"
+    },
+    {
+     "i": "3",
+     "x": "digit"
+    },
+    {
+     "i": "4",
+     "x": "decimal string"
+    }
+   ],
+   "a": "1",
+   "e": "The types are `i`, `d`, `s`, `b`."
+  },
+  {
+   "id": "web9_ai_0027",
+   "q": "Which `bind_param` type string fits (integer id, string name, double salary)?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`\"ids\"`"
+    },
+    {
+     "i": "2",
+     "x": "`\"sid\"`"
+    },
+    {
+     "i": "3",
+     "x": "`\"isd\"`"
+    },
+    {
+     "i": "4",
+     "x": "`\"isb\"`"
+    }
+   ],
+   "a": "3",
+   "e": "integer = `i`, string = `s`, double = `d`, in order."
+  },
+  {
+   "id": "web9_ai_0028",
+   "q": "Telling MySQL the data type of each parameter minimizes the risk of __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "server crashes"
+    },
+    {
+     "i": "2",
+     "x": "duplicate keys"
+    },
+    {
+     "i": "3",
+     "x": "null values"
+    },
+    {
+     "i": "4",
+     "x": "SQL injections"
+    }
+   ],
+   "a": "4",
+   "e": "This is a security benefit of prepared statements."
+  },
+  {
+   "id": "web9_ai_0029",
+   "q": "Which symbol selects all columns from a table?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`?`"
+    },
+    {
+     "i": "2",
+     "x": "`*`"
+    },
+    {
+     "i": "3",
+     "x": "`&`"
+    },
+    {
+     "i": "4",
+     "x": "`%`"
+    }
+   ],
+   "a": "2",
+   "e": "`SELECT * FROM table_name`."
+  },
+  {
+   "id": "web9_ai_0030",
+   "q": "Which clause is used to filter records?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ORDER BY"
+    },
+    {
+     "i": "2",
+     "x": "LIMIT"
+    },
+    {
+     "i": "3",
+     "x": "WHERE"
+    },
+    {
+     "i": "4",
+     "x": "FILTER BY"
+    }
+   ],
+   "a": "3",
+   "e": "`WHERE` extracts records that satisfy a condition."
+  },
+  {
+   "id": "web9_ai_0031",
+   "q": "By default, the `ORDER BY` clause sorts records in __________ order.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ascending"
+    },
+    {
+     "i": "2",
+     "x": "descending"
+    },
+    {
+     "i": "3",
+     "x": "random"
+    },
+    {
+     "i": "4",
+     "x": "insertion"
+    }
+   ],
+   "a": "1",
+   "e": "Use `DESC` for descending order."
+  },
+  {
+   "id": "web9_ai_0032",
+   "q": "Complete the query to delete the record with id 3:\n```sql\nDELETE FROM MyGuests ______ id=3\n```",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "WHEN"
+    },
+    {
+     "i": "2",
+     "x": "HAVING"
+    },
+    {
+     "i": "3",
+     "x": "LIMIT"
+    },
+    {
+     "i": "4",
+     "x": "WHERE"
+    }
+   ],
+   "a": "4",
+   "e": "`WHERE` specifies which record to delete."
+  },
+  {
+   "id": "web9_ai_0033",
+   "q": "Which query updates the last name of the record with id 2?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`UPDATE MyGuests lastname='Doe' WHERE id=2 SET`"
+    },
+    {
+     "i": "2",
+     "x": "`SET MyGuests UPDATE lastname='Doe' WHERE id=2`"
+    },
+    {
+     "i": "3",
+     "x": "`UPDATE SET MyGuests lastname='Doe' WHERE id=2`"
+    },
+    {
+     "i": "4",
+     "x": "`UPDATE MyGuests SET lastname='Doe' WHERE id=2`"
+    }
+   ],
+   "a": "4",
+   "e": "Syntax: `UPDATE table SET column=value WHERE condition`."
+  },
+  {
+   "id": "web9_ai_0034",
+   "q": "In PDO, which method returns the number of updated records?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`num_rows()`"
+    },
+    {
+     "i": "2",
+     "x": "`countRows()`"
+    },
+    {
+     "i": "3",
+     "x": "`rowCount()`"
+    },
+    {
+     "i": "4",
+     "x": "`updated()`"
+    }
+   ],
+   "a": "3",
+   "e": "`$stmt->rowCount()` returns the affected rows."
+  },
+  {
+   "id": "web9_ai_0035",
+   "q": "Which query returns records 16 to 25 (inclusive)?",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`SELECT * FROM Orders LIMIT 10 OFFSET 15`"
+    },
+    {
+     "i": "2",
+     "x": "`SELECT * FROM Orders LIMIT 15 OFFSET 10`"
+    },
+    {
+     "i": "3",
+     "x": "`SELECT * FROM Orders LIMIT 25 OFFSET 16`"
+    },
+    {
+     "i": "4",
+     "x": "`SELECT * FROM Orders LIMIT 10 OFFSET 16`"
+    }
+   ],
+   "a": "1",
+   "e": "Skip 15 records, then take 10."
+  },
+  {
+   "id": "web9_ai_0036",
+   "q": "`LIMIT 15, 10` is the same as __________.",
+   "t": [
+    "1",
+    "Lecture 9"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`LIMIT 15 OFFSET 10`"
+    },
+    {
+     "i": "2",
+     "x": "`LIMIT 10 OFFSET 15`"
+    },
+    {
+     "i": "3",
+     "x": "`LIMIT 25 OFFSET 15`"
+    },
+    {
+     "i": "4",
+     "x": "`LIMIT 15 OFFSET 25`"
+    }
+   ],
+   "a": "2",
+   "e": "With a comma, the offset comes first."
+  }
+ ]
+}

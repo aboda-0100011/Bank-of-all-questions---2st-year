@@ -1,0 +1,1012 @@
+{
+ "qs": [
+  {
+   "id": "web8_ai_0001",
+   "q": "PHP scripts are executed on the __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "browser"
+    },
+    {
+     "i": "2",
+     "x": "server"
+    },
+    {
+     "i": "3",
+     "x": "client"
+    },
+    {
+     "i": "4",
+     "x": "database"
+    }
+   ],
+   "a": "2",
+   "e": "PHP runs on the server, and only the result is returned to the browser."
+  },
+  {
+   "id": "web8_ai_0002",
+   "q": "The result of a PHP script is returned to the browser as __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PHP source"
+    },
+    {
+     "i": "2",
+     "x": "machine code"
+    },
+    {
+     "i": "3",
+     "x": "SQL queries"
+    },
+    {
+     "i": "4",
+     "x": "plain HTML"
+    }
+   ],
+   "a": "4",
+   "e": "The server executes the PHP code and sends plain HTML to the browser."
+  },
+  {
+   "id": "web8_ai_0003",
+   "q": "What is the file extension of PHP files?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`.phps`"
+    },
+    {
+     "i": "2",
+     "x": "`.html`"
+    },
+    {
+     "i": "3",
+     "x": "`.php`"
+    },
+    {
+     "i": "4",
+     "x": "`.ph`"
+    }
+   ],
+   "a": "3",
+   "e": "PHP files have the extension `.php`."
+  },
+  {
+   "id": "web8_ai_0004",
+   "q": "Which of the following can PHP do?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Send and receive cookies"
+    },
+    {
+     "i": "2",
+     "x": "Run inside the browser"
+    },
+    {
+     "i": "3",
+     "x": "Compile into Java code"
+    },
+    {
+     "i": "4",
+     "x": "Replace the CSS engine"
+    }
+   ],
+   "a": "1",
+   "e": "PHP can send and receive cookies, collect form data and work with files and databases."
+  },
+  {
+   "id": "web8_ai_0005",
+   "q": "PHP statements end with which symbol?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`:`"
+    },
+    {
+     "i": "2",
+     "x": "`;`"
+    },
+    {
+     "i": "3",
+     "x": "`.`"
+    },
+    {
+     "i": "4",
+     "x": "`,`"
+    }
+   ],
+   "a": "2",
+   "e": "Every PHP statement ends with a semicolon."
+  },
+  {
+   "id": "web8_ai_0006",
+   "q": "Which of the following is case-sensitive in PHP?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Variable names"
+    },
+    {
+     "i": "2",
+     "x": "Function names"
+    },
+    {
+     "i": "3",
+     "x": "Class names"
+    },
+    {
+     "i": "4",
+     "x": "Keyword names"
+    }
+   ],
+   "a": "1",
+   "e": "Only variable names are case-sensitive; keywords, classes and functions are not."
+  },
+  {
+   "id": "web8_ai_0007",
+   "q": "What is the output of this code?\n```php\n$color = \"red\";\necho \"My car is \" . $COLOR;\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`My car is red` and an undefined variable warning"
+    },
+    {
+     "i": "2",
+     "x": "`My car is COLOR` without any warning"
+    },
+    {
+     "i": "3",
+     "x": "`My car is ` and an undefined variable warning"
+    },
+    {
+     "i": "4",
+     "x": "`My car is $color` without any warning"
+    }
+   ],
+   "a": "3",
+   "e": "`$COLOR` and `$color` are different variables, so `$COLOR` is undefined."
+  },
+  {
+   "id": "web8_ai_0008",
+   "q": "Which operator joins two strings in PHP?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`+`"
+    },
+    {
+     "i": "2",
+     "x": "`&`"
+    },
+    {
+     "i": "3",
+     "x": "`,`"
+    },
+    {
+     "i": "4",
+     "x": "`.`"
+    }
+   ],
+   "a": "4",
+   "e": "The dot operator concatenates strings, as in `\"I love \" . $txt`."
+  },
+  {
+   "id": "web8_ai_0009",
+   "q": "What is the output?\n```php\n$txt = \"PHP\";\necho \"I love $txt!\";\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`I love PHP!`"
+    },
+    {
+     "i": "2",
+     "x": "`I love $txt!`"
+    },
+    {
+     "i": "3",
+     "x": "`I love txt!`"
+    },
+    {
+     "i": "4",
+     "x": "`I love .PHP.!`"
+    }
+   ],
+   "a": "1",
+   "e": "Variables inside double quotes are replaced by their values."
+  },
+  {
+   "id": "web8_ai_0010",
+   "q": "PHP is a __________ typed language.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "strongly"
+    },
+    {
+     "i": "2",
+     "x": "statically"
+    },
+    {
+     "i": "3",
+     "x": "strictly"
+    },
+    {
+     "i": "4",
+     "x": "loosely"
+    }
+   ],
+   "a": "4",
+   "e": "PHP assigns the data type automatically according to the value."
+  },
+  {
+   "id": "web8_ai_0011",
+   "q": "Which keyword keeps a local variable from being deleted after the function ends?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`global`"
+    },
+    {
+     "i": "2",
+     "x": "`const`"
+    },
+    {
+     "i": "3",
+     "x": "`static`"
+    },
+    {
+     "i": "4",
+     "x": "`local`"
+    }
+   ],
+   "a": "3",
+   "e": "A `static` local variable keeps its value between calls."
+  },
+  {
+   "id": "web8_ai_0012",
+   "q": "What is the output?\n```php\nfunction test() {\n  static $x = 0;\n  echo $x;\n  $x++;\n}\ntest(); test(); test();\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`000`"
+    },
+    {
+     "i": "2",
+     "x": "`012`"
+    },
+    {
+     "i": "3",
+     "x": "`123`"
+    },
+    {
+     "i": "4",
+     "x": "`111`"
+    }
+   ],
+   "a": "2",
+   "e": "`$x` is static, so it keeps its value: 0, then 1, then 2."
+  },
+  {
+   "id": "web8_ai_0013",
+   "q": "Which keyword is used to access a global variable from within a function?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`static`"
+    },
+    {
+     "i": "2",
+     "x": "`global`"
+    },
+    {
+     "i": "3",
+     "x": "`public`"
+    },
+    {
+     "i": "4",
+     "x": "`extern`"
+    }
+   ],
+   "a": "2",
+   "e": "Write `global $x;` inside the function."
+  },
+  {
+   "id": "web8_ai_0014",
+   "q": "What is the output?\n```php\n$x = 4; $y = 6;\nfunction add() {\n  $GLOBALS['y'] = $GLOBALS['x'] + $GLOBALS['y'];\n}\nadd();\necho $y;\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`6`"
+    },
+    {
+     "i": "2",
+     "x": "`4`"
+    },
+    {
+     "i": "3",
+     "x": "`46`"
+    },
+    {
+     "i": "4",
+     "x": "`10`"
+    }
+   ],
+   "a": "4",
+   "e": "`$GLOBALS` updates the global `$y` to 4 + 6 = 10."
+  },
+  {
+   "id": "web8_ai_0015",
+   "q": "Which statement has a return value of 1?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`print`"
+    },
+    {
+     "i": "2",
+     "x": "`echo`"
+    },
+    {
+     "i": "3",
+     "x": "`printf_r`"
+    },
+    {
+     "i": "4",
+     "x": "`define`"
+    }
+   ],
+   "a": "1",
+   "e": "`print` returns 1, so it can be used in expressions; `echo` returns nothing."
+  },
+  {
+   "id": "web8_ai_0016",
+   "q": "Which statement can take multiple parameters?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`print`"
+    },
+    {
+     "i": "2",
+     "x": "`count`"
+    },
+    {
+     "i": "3",
+     "x": "`echo`"
+    },
+    {
+     "i": "4",
+     "x": "`static`"
+    }
+   ],
+   "a": "3",
+   "e": "`echo` can take several parameters, while `print` takes one."
+  },
+  {
+   "id": "web8_ai_0017",
+   "q": "Which of the following is a PHP data type?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Character"
+    },
+    {
+     "i": "2",
+     "x": "Decimal"
+    },
+    {
+     "i": "3",
+     "x": "Pointer"
+    },
+    {
+     "i": "4",
+     "x": "Resource"
+    }
+   ],
+   "a": "4",
+   "e": "PHP types: String, Integer, Float, Boolean, Array, Object, NULL, Resource."
+  },
+  {
+   "id": "web8_ai_0018",
+   "q": "A valid constant name in PHP starts __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "with a dollar sign or letter"
+    },
+    {
+     "i": "2",
+     "x": "with a letter or underscore"
+    },
+    {
+     "i": "3",
+     "x": "with a number or underscore"
+    },
+    {
+     "i": "4",
+     "x": "with a dollar sign or number"
+    }
+   ],
+   "a": "2",
+   "e": "Constant names have no `$` and start with a letter or underscore."
+  },
+  {
+   "id": "web8_ai_0019",
+   "q": "Which function returns the number of elements in an array?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`length()`"
+    },
+    {
+     "i": "2",
+     "x": "`size_of_array()`"
+    },
+    {
+     "i": "3",
+     "x": "`count()`"
+    },
+    {
+     "i": "4",
+     "x": "`total()`"
+    }
+   ],
+   "a": "3",
+   "e": "`count($cars)` returns the array length."
+  },
+  {
+   "id": "web8_ai_0020",
+   "q": "Arrays with named keys are called __________ arrays.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "associative"
+    },
+    {
+     "i": "2",
+     "x": "indexed"
+    },
+    {
+     "i": "3",
+     "x": "multidimensional"
+    },
+    {
+     "i": "4",
+     "x": "sequential"
+    }
+   ],
+   "a": "1",
+   "e": "Associative arrays use named keys that you assign."
+  },
+  {
+   "id": "web8_ai_0021",
+   "q": "In an indexed array, the automatic index starts at __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "-1"
+    },
+    {
+     "i": "3",
+     "x": "any number"
+    },
+    {
+     "i": "4",
+     "x": "0"
+    }
+   ],
+   "a": "4",
+   "e": "Automatic indexing always starts at 0."
+  },
+  {
+   "id": "web8_ai_0022",
+   "q": "What is the output?\n```php\n$cars = array(\"Volvo\", \"BMW\", \"Toyota\");\necho $cars[1];\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Volvo`"
+    },
+    {
+     "i": "2",
+     "x": "`BMW`"
+    },
+    {
+     "i": "3",
+     "x": "`Toyota`"
+    },
+    {
+     "i": "4",
+     "x": "`Array`"
+    }
+   ],
+   "a": "2",
+   "e": "Index 1 is the second element."
+  },
+  {
+   "id": "web8_ai_0023",
+   "q": "Which line creates an associative array correctly?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$age = array(\"Ali\"=>\"20\");`"
+    },
+    {
+     "i": "2",
+     "x": "`$age = array(\"Ali\"->\"20\");`"
+    },
+    {
+     "i": "3",
+     "x": "`$age = array(\"Ali\"==\"20\");`"
+    },
+    {
+     "i": "4",
+     "x": "`$age = array(\"Ali\":\"20\");`"
+    }
+   ],
+   "a": "1",
+   "e": "The `=>` operator links a key with its value."
+  },
+  {
+   "id": "web8_ai_0024",
+   "q": "Which loop is made to loop through each key/value pair of an array?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`do...while`"
+    },
+    {
+     "i": "2",
+     "x": "`while`"
+    },
+    {
+     "i": "3",
+     "x": "`foreach`"
+    },
+    {
+     "i": "4",
+     "x": "`switch`"
+    }
+   ],
+   "a": "3",
+   "e": "`foreach` works only on arrays."
+  },
+  {
+   "id": "web8_ai_0025",
+   "q": "To access an element in a two-dimensional array, you need __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one index: the row number"
+    },
+    {
+     "i": "2",
+     "x": "three indices: row, column, depth"
+    },
+    {
+     "i": "3",
+     "x": "two keys: array name and size"
+    },
+    {
+     "i": "4",
+     "x": "two indices: row and column"
+    }
+   ],
+   "a": "4",
+   "e": "For example `$cars[0][1]`."
+  },
+  {
+   "id": "web8_ai_0026",
+   "q": "What is the output?\n```php\n$m = array(\n  array(\"Volvo\",22,18),\n  array(\"BMW\",15,13));\necho $m[1][2];\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`13`"
+    },
+    {
+     "i": "2",
+     "x": "`15`"
+    },
+    {
+     "i": "3",
+     "x": "`18`"
+    },
+    {
+     "i": "4",
+     "x": "`22`"
+    }
+   ],
+   "a": "1",
+   "e": "Row 1 is BMW, column 2 is 13."
+  },
+  {
+   "id": "web8_ai_0027",
+   "q": "Which function sorts an associative array in ascending order according to the key?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`asort()`"
+    },
+    {
+     "i": "2",
+     "x": "`ksort()`"
+    },
+    {
+     "i": "3",
+     "x": "`krsort()`"
+    },
+    {
+     "i": "4",
+     "x": "`sort()`"
+    }
+   ],
+   "a": "2",
+   "e": "`k` = key; `krsort()` is the descending version."
+  },
+  {
+   "id": "web8_ai_0028",
+   "q": "Which function sorts an array in descending order?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`sort()`"
+    },
+    {
+     "i": "2",
+     "x": "`asort()`"
+    },
+    {
+     "i": "3",
+     "x": "`rsort()`"
+    },
+    {
+     "i": "4",
+     "x": "`ksort()`"
+    }
+   ],
+   "a": "3",
+   "e": "`rsort()` sorts in reverse (descending) order."
+  },
+  {
+   "id": "web8_ai_0029",
+   "q": "In a `switch` statement, which part runs when no case matches?",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`else`"
+    },
+    {
+     "i": "2",
+     "x": "`default`"
+    },
+    {
+     "i": "3",
+     "x": "`break`"
+    },
+    {
+     "i": "4",
+     "x": "`finally`"
+    }
+   ],
+   "a": "2",
+   "e": "The `default` block runs if no label matches."
+  },
+  {
+   "id": "web8_ai_0030",
+   "q": "How many times is the body executed?\n```php\n$x = 8;\ndo {\n  $x++;\n} while ($x <= 5);\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "0"
+    },
+    {
+     "i": "3",
+     "x": "5"
+    },
+    {
+     "i": "4",
+     "x": "8"
+    }
+   ],
+   "a": "1",
+   "e": "`do...while` executes the body once before testing the condition."
+  },
+  {
+   "id": "web8_ai_0031",
+   "q": "What is the output?\n```php\nfunction h($n = 50) { echo $n; }\nh(20);\nh();\n```",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`5050`"
+    },
+    {
+     "i": "2",
+     "x": "`2020`"
+    },
+    {
+     "i": "3",
+     "x": "`20`"
+    },
+    {
+     "i": "4",
+     "x": "`2050`"
+    }
+   ],
+   "a": "4",
+   "e": "The first call prints 20; the second uses the default value 50."
+  },
+  {
+   "id": "web8_ai_0032",
+   "q": "Arguments of a PHP function are separated by __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a semicolon"
+    },
+    {
+     "i": "2",
+     "x": "a colon"
+    },
+    {
+     "i": "3",
+     "x": "a comma"
+    },
+    {
+     "i": "4",
+     "x": "a dot"
+    }
+   ],
+   "a": "3",
+   "e": "Arguments are listed inside parentheses, separated by commas."
+  },
+  {
+   "id": "web8_ai_0033",
+   "q": "In a relation, each cell contains exactly __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one list of values"
+    },
+    {
+     "i": "2",
+     "x": "two related values"
+    },
+    {
+     "i": "3",
+     "x": "one nested table"
+    },
+    {
+     "i": "4",
+     "x": "one atomic value"
+    }
+   ],
+   "a": "4",
+   "e": "Each cell holds a single atomic value."
+  },
+  {
+   "id": "web8_ai_0034",
+   "q": "The candidate key selected to identify tuples uniquely is the __________ key.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "foreign"
+    },
+    {
+     "i": "2",
+     "x": "primary"
+    },
+    {
+     "i": "3",
+     "x": "composite"
+    },
+    {
+     "i": "4",
+     "x": "alternate"
+    }
+   ],
+   "a": "2",
+   "e": "This is the definition of the primary key."
+  },
+  {
+   "id": "web8_ai_0035",
+   "q": "__________ integrity states that no attribute of a primary key can be null.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Referential"
+    },
+    {
+     "i": "2",
+     "x": "Domain"
+    },
+    {
+     "i": "3",
+     "x": "Entity"
+    },
+    {
+     "i": "4",
+     "x": "General"
+    }
+   ],
+   "a": "3",
+   "e": "Entity integrity applies to primary keys in base relations."
+  },
+  {
+   "id": "web8_ai_0036",
+   "q": "A foreign key value must match a candidate key value or be __________.",
+   "t": [
+    "1",
+    "Lecture 8"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "wholly null"
+    },
+    {
+     "i": "2",
+     "x": "partly null"
+    },
+    {
+     "i": "3",
+     "x": "always unique"
+    },
+    {
+     "i": "4",
+     "x": "always zero"
+    }
+   ],
+   "a": "1",
+   "e": "This is the referential integrity rule."
+  }
+ ]
+}

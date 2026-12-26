@@ -1,0 +1,1068 @@
+{
+ "qs": [
+  {
+   "id": "web10_ai_0001",
+   "q": "Variables that are always accessible regardless of scope are called __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "superglobals"
+    },
+    {
+     "i": "2",
+     "x": "constants"
+    },
+    {
+     "i": "3",
+     "x": "static variables"
+    },
+    {
+     "i": "4",
+     "x": "local variables"
+    }
+   ],
+   "a": "1",
+   "e": "Superglobals can be accessed from any function, class or file."
+  },
+  {
+   "id": "web10_ai_0002",
+   "q": "Which of the following is a PHP superglobal?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_UPLOADS`"
+    },
+    {
+     "i": "2",
+     "x": "`$_FILES`"
+    },
+    {
+     "i": "3",
+     "x": "`$_DOCUMENTS`"
+    },
+    {
+     "i": "4",
+     "x": "`$_DOWNLOADS`"
+    }
+   ],
+   "a": "2",
+   "e": "`$_FILES` holds information about uploaded files."
+  },
+  {
+   "id": "web10_ai_0003",
+   "q": "For file uploads, which form method is supported?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "GET"
+    },
+    {
+     "i": "2",
+     "x": "Both GET and POST"
+    },
+    {
+     "i": "3",
+     "x": "POST"
+    },
+    {
+     "i": "4",
+     "x": "Neither GET nor POST"
+    }
+   ],
+   "a": "3",
+   "e": "Only POST requests are supported for file uploads."
+  },
+  {
+   "id": "web10_ai_0004",
+   "q": "Which `enctype` value is required for uploading files?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`multipart/file-upload`"
+    },
+    {
+     "i": "2",
+     "x": "`application/octet-stream`"
+    },
+    {
+     "i": "3",
+     "x": "`application/form-files`"
+    },
+    {
+     "i": "4",
+     "x": "`multipart/form-data`"
+    }
+   ],
+   "a": "4",
+   "e": "It allows the form to send files as binary data."
+  },
+  {
+   "id": "web10_ai_0005",
+   "q": "What does the `enctype` attribute specify?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "How form data is encoded"
+    },
+    {
+     "i": "2",
+     "x": "Where form data is sent"
+    },
+    {
+     "i": "3",
+     "x": "Which file types are allowed"
+    },
+    {
+     "i": "4",
+     "x": "How large a file can be"
+    }
+   ],
+   "a": "1",
+   "e": "It specifies the encoding of the data when submitted."
+  },
+  {
+   "id": "web10_ai_0006",
+   "q": "If `enctype` is omitted, the form uses __________ by default.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`multipart/form-data`"
+    },
+    {
+     "i": "2",
+     "x": "`text/html`"
+    },
+    {
+     "i": "3",
+     "x": "`application/x-www-form-multipart-data`"
+    },
+    {
+     "i": "4",
+     "x": "`application/x-www-form-urlencoded`"
+    }
+   ],
+   "a": "4",
+   "e": "The default encoding can't handle binary files."
+  },
+  {
+   "id": "web10_ai_0007",
+   "q": "Which `input` type allows the user to select a file?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`upload`"
+    },
+    {
+     "i": "2",
+     "x": "`file`"
+    },
+    {
+     "i": "3",
+     "x": "`browse`"
+    },
+    {
+     "i": "4",
+     "x": "`attach`"
+    }
+   ],
+   "a": "2",
+   "e": "`<input type=\"file\">`."
+  },
+  {
+   "id": "web10_ai_0008",
+   "q": "A MIME type consists of a type and a subtype separated by __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a comma"
+    },
+    {
+     "i": "2",
+     "x": "a dot"
+    },
+    {
+     "i": "3",
+     "x": "a slash"
+    },
+    {
+     "i": "4",
+     "x": "a colon"
+    }
+   ],
+   "a": "3",
+   "e": "Example: `image/jpeg`."
+  },
+  {
+   "id": "web10_ai_0009",
+   "q": "Which attribute restricts the type of files that can be selected?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`allow`"
+    },
+    {
+     "i": "2",
+     "x": "`filter`"
+    },
+    {
+     "i": "3",
+     "x": "`limit`"
+    },
+    {
+     "i": "4",
+     "x": "`accept`"
+    }
+   ],
+   "a": "4",
+   "e": "`accept` takes one or more MIME types."
+  },
+  {
+   "id": "web10_ai_0010",
+   "q": "Which value of `accept` allows all types of images?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`*/image`"
+    },
+    {
+     "i": "2",
+     "x": "`image/*`"
+    },
+    {
+     "i": "3",
+     "x": "`image/all`"
+    },
+    {
+     "i": "4",
+     "x": "`images`"
+    }
+   ],
+   "a": "2",
+   "e": "`*` as a subtype means any image type."
+  },
+  {
+   "id": "web10_ai_0011",
+   "q": "Restricting file types with `accept` alone is __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "not enough; validate on the server too"
+    },
+    {
+     "i": "2",
+     "x": "enough; users can never bypass it"
+    },
+    {
+     "i": "3",
+     "x": "enough; PHP reads it automatically"
+    },
+    {
+     "i": "4",
+     "x": "not allowed for image files"
+    }
+   ],
+   "a": "1",
+   "e": "Client-side restrictions can be bypassed."
+  },
+  {
+   "id": "web10_ai_0012",
+   "q": "Which key of `$_FILES['image']` holds the temporary location on the server?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`temp_path`"
+    },
+    {
+     "i": "2",
+     "x": "`location`"
+    },
+    {
+     "i": "3",
+     "x": "`tmp_name`"
+    },
+    {
+     "i": "4",
+     "x": "`name`"
+    }
+   ],
+   "a": "3",
+   "e": "`name` is the original name; `tmp_name` is the temporary path."
+  },
+  {
+   "id": "web10_ai_0013",
+   "q": "The `size` key in `$_FILES` gives the file size in __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "bytes"
+    },
+    {
+     "i": "2",
+     "x": "bits"
+    },
+    {
+     "i": "3",
+     "x": "kilobytes"
+    },
+    {
+     "i": "4",
+     "x": "megabytes"
+    }
+   ],
+   "a": "1",
+   "e": "Size is measured in bytes."
+  },
+  {
+   "id": "web10_ai_0014",
+   "q": "Which error code means the file was uploaded successfully?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "4"
+    },
+    {
+     "i": "3",
+     "x": "0"
+    },
+    {
+     "i": "4",
+     "x": "8"
+    }
+   ],
+   "a": "3",
+   "e": "0 = `UPLOAD_ERR_OK`."
+  },
+  {
+   "id": "web10_ai_0015",
+   "q": "Error `UPLOAD_ERR_NO_FILE` means __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the file is too large"
+    },
+    {
+     "i": "2",
+     "x": "no file was uploaded"
+    },
+    {
+     "i": "3",
+     "x": "the upload was partial"
+    },
+    {
+     "i": "4",
+     "x": "the disk write failed"
+    }
+   ],
+   "a": "2",
+   "e": "Its code is 4."
+  },
+  {
+   "id": "web10_ai_0016",
+   "q": "Which error means the file exceeds `upload_max_filesize` in php.ini?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`UPLOAD_ERR_FORM_SIZE`"
+    },
+    {
+     "i": "2",
+     "x": "`UPLOAD_ERR_PARTIAL`"
+    },
+    {
+     "i": "3",
+     "x": "`UPLOAD_ERR_CANT_WRITE`"
+    },
+    {
+     "i": "4",
+     "x": "`UPLOAD_ERR_INI_SIZE`"
+    }
+   ],
+   "a": "4",
+   "e": "`FORM_SIZE` refers to `MAX_FILE_SIZE` in the HTML form."
+  },
+  {
+   "id": "web10_ai_0017",
+   "q": "Files left in the temporary location are __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "moved to the uploads folder"
+    },
+    {
+     "i": "2",
+     "x": "kept until the server restarts"
+    },
+    {
+     "i": "3",
+     "x": "deleted after the script finishes"
+    },
+    {
+     "i": "4",
+     "x": "sent back to the browser"
+    }
+   ],
+   "a": "3",
+   "e": "Move them to keep them."
+  },
+  {
+   "id": "web10_ai_0018",
+   "q": "Which function moves an uploaded file to a permanent directory?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`move_uploaded_file()`"
+    },
+    {
+     "i": "2",
+     "x": "`copy_temp_file()`"
+    },
+    {
+     "i": "3",
+     "x": "`save_uploaded_file()`"
+    },
+    {
+     "i": "4",
+     "x": "`transfer_file()`"
+    }
+   ],
+   "a": "1",
+   "e": "Syntax: `move_uploaded_file($from, $to)`."
+  },
+  {
+   "id": "web10_ai_0019",
+   "q": "`move_uploaded_file()` returns __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the file size"
+    },
+    {
+     "i": "2",
+     "x": "the new path"
+    },
+    {
+     "i": "3",
+     "x": "an error code"
+    },
+    {
+     "i": "4",
+     "x": "true or false"
+    }
+   ],
+   "a": "4",
+   "e": "Its return type is `bool`."
+  },
+  {
+   "id": "web10_ai_0020",
+   "q": "Which function can be used to get the extension of a file?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`fileinfo_ext()`"
+    },
+    {
+     "i": "2",
+     "x": "`pathinfo()`"
+    },
+    {
+     "i": "3",
+     "x": "`extension()`"
+    },
+    {
+     "i": "4",
+     "x": "`basename_ext()`"
+    }
+   ],
+   "a": "2",
+   "e": "Use it with `PATHINFO_EXTENSION`."
+  },
+  {
+   "id": "web10_ai_0021",
+   "q": "Which function checks whether an extension is in the allowed list?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`is_array()`"
+    },
+    {
+     "i": "2",
+     "x": "`array_has()`"
+    },
+    {
+     "i": "3",
+     "x": "`in_array()`"
+    },
+    {
+     "i": "4",
+     "x": "`array_check()`"
+    }
+   ],
+   "a": "3",
+   "e": "`in_array($ext, $allowed)`."
+  },
+  {
+   "id": "web10_ai_0022",
+   "q": "Which function detects the MIME type from the file itself?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`mime_content_type()`"
+    },
+    {
+     "i": "2",
+     "x": "`get_mime_header()`"
+    },
+    {
+     "i": "3",
+     "x": "`file_type_name()`"
+    },
+    {
+     "i": "4",
+     "x": "`content_mime()`"
+    }
+   ],
+   "a": "1",
+   "e": "It takes the file path (`tmp_name`)."
+  },
+  {
+   "id": "web10_ai_0023",
+   "q": "Compared with the extension, the MIME type check is __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "less reliable"
+    },
+    {
+     "i": "2",
+     "x": "more reliable"
+    },
+    {
+     "i": "3",
+     "x": "exactly the same"
+    },
+    {
+     "i": "4",
+     "x": "never useful"
+    }
+   ],
+   "a": "2",
+   "e": "Extensions can be easily changed or faked."
+  },
+  {
+   "id": "web10_ai_0024",
+   "q": "What does this code print if the file size is 6000000 bytes?\n```php\n$max = 5000000;\nif ($_FILES['image']['size'] <= $max) echo \"OK\";\nelse echo \"Too large\";\n```",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`OK`"
+    },
+    {
+     "i": "2",
+     "x": "`6000000`"
+    },
+    {
+     "i": "3",
+     "x": "Nothing"
+    },
+    {
+     "i": "4",
+     "x": "`Too large`"
+    }
+   ],
+   "a": "4",
+   "e": "6000000 is greater than the limit."
+  },
+  {
+   "id": "web10_ai_0025",
+   "q": "A filename such as `../../etc/passwd` is an example of __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SQL injection"
+    },
+    {
+     "i": "2",
+     "x": "path manipulation"
+    },
+    {
+     "i": "3",
+     "x": "file overwriting"
+    },
+    {
+     "i": "4",
+     "x": "rate limiting"
+    }
+   ],
+   "a": "2",
+   "e": "It tries to traverse directories."
+  },
+  {
+   "id": "web10_ai_0026",
+   "q": "Which function replaces unwanted characters in a filename using a regular expression?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`str_search()`"
+    },
+    {
+     "i": "2",
+     "x": "`preg_match()`"
+    },
+    {
+     "i": "3",
+     "x": "`preg_replace()`"
+    },
+    {
+     "i": "4",
+     "x": "`regex_clean()`"
+    }
+   ],
+   "a": "3",
+   "e": "Unsafe characters are replaced by `_`."
+  },
+  {
+   "id": "web10_ai_0027",
+   "q": "Which function is used in the lecture to make a filename unique?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`date_id()`"
+    },
+    {
+     "i": "2",
+     "x": "`unique()`"
+    },
+    {
+     "i": "3",
+     "x": "`clock()`"
+    },
+    {
+     "i": "4",
+     "x": "`time()`"
+    }
+   ],
+   "a": "4",
+   "e": "The timestamp is appended to the basename."
+  },
+  {
+   "id": "web10_ai_0028",
+   "q": "To upload multiple files, which attribute is added to the file input?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`multiple`"
+    },
+    {
+     "i": "2",
+     "x": "`many`"
+    },
+    {
+     "i": "3",
+     "x": "`array`"
+    },
+    {
+     "i": "4",
+     "x": "`repeat`"
+    }
+   ],
+   "a": "1",
+   "e": "It allows selecting more than one file."
+  },
+  {
+   "id": "web10_ai_0029",
+   "q": "Which `name` is correct for a multiple-file input?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`images()`"
+    },
+    {
+     "i": "2",
+     "x": "`images{}`"
+    },
+    {
+     "i": "3",
+     "x": "`images*`"
+    },
+    {
+     "i": "4",
+     "x": "`images[]`"
+    }
+   ],
+   "a": "4",
+   "e": "`[]` makes PHP receive an array."
+  },
+  {
+   "id": "web10_ai_0030",
+   "q": "Which expression gives the name of the second uploaded file?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$_FILES['images'][1]['name']`"
+    },
+    {
+     "i": "2",
+     "x": "`$_FILES['images']['name'][1]`"
+    },
+    {
+     "i": "3",
+     "x": "`$_FILES['name']['images'][1]`"
+    },
+    {
+     "i": "4",
+     "x": "`$_FILES[1]['images']['name']`"
+    }
+   ],
+   "a": "2",
+   "e": "The key comes first, then the file index."
+  },
+  {
+   "id": "web10_ai_0031",
+   "q": "Which function reads a file and writes it to the output buffer?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`fopen()`"
+    },
+    {
+     "i": "2",
+     "x": "`fclose()`"
+    },
+    {
+     "i": "3",
+     "x": "`readfile()`"
+    },
+    {
+     "i": "4",
+     "x": "`filesize()`"
+    }
+   ],
+   "a": "3",
+   "e": "It is commonly used to serve downloads."
+  },
+  {
+   "id": "web10_ai_0032",
+   "q": "`readfile()` returns __________ if an error occurs.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "false"
+    },
+    {
+     "i": "2",
+     "x": "0"
+    },
+    {
+     "i": "3",
+     "x": "null"
+    },
+    {
+     "i": "4",
+     "x": "-1"
+    }
+   ],
+   "a": "1",
+   "e": "Otherwise it returns the number of bytes read."
+  },
+  {
+   "id": "web10_ai_0033",
+   "q": "Which function sends HTTP headers to the browser?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`headers_add()`"
+    },
+    {
+     "i": "2",
+     "x": "`send_header()`"
+    },
+    {
+     "i": "3",
+     "x": "`header()`"
+    },
+    {
+     "i": "4",
+     "x": "`http()`"
+    }
+   ],
+   "a": "3",
+   "e": "Headers tell the browser how to treat the content."
+  },
+  {
+   "id": "web10_ai_0034",
+   "q": "Which header tells the browser to download the file and gives its name?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Content-Description`"
+    },
+    {
+     "i": "2",
+     "x": "`Content-Disposition`"
+    },
+    {
+     "i": "3",
+     "x": "`Content-Transfer`"
+    },
+    {
+     "i": "4",
+     "x": "`Content-Length`"
+    }
+   ],
+   "a": "2",
+   "e": "`Content-Disposition: attachment; filename=...`"
+  },
+  {
+   "id": "web10_ai_0035",
+   "q": "To limit the download rate, `readfile()` is not used because it __________.",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "sends the file immediately"
+    },
+    {
+     "i": "2",
+     "x": "works only with images"
+    },
+    {
+     "i": "3",
+     "x": "cannot send headers"
+    },
+    {
+     "i": "4",
+     "x": "reads only 100 bytes"
+    }
+   ],
+   "a": "1",
+   "e": "The file must be sent in chunks with a delay."
+  },
+  {
+   "id": "web10_ai_0036",
+   "q": "In the rate-limiting loop, which function checks for the end of the file?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`fread()`"
+    },
+    {
+     "i": "2",
+     "x": "`flush()`"
+    },
+    {
+     "i": "3",
+     "x": "`fend()`"
+    },
+    {
+     "i": "4",
+     "x": "`feof()`"
+    }
+   ],
+   "a": "4",
+   "e": "Loop while `!feof($file)`."
+  },
+  {
+   "id": "web10_ai_0037",
+   "q": "Which setting in php.ini enables or disables HTTP file uploads?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`upload_enable`"
+    },
+    {
+     "i": "2",
+     "x": "`allow_uploads`"
+    },
+    {
+     "i": "3",
+     "x": "`file_uploads`"
+    },
+    {
+     "i": "4",
+     "x": "`http_uploads`"
+    }
+   ],
+   "a": "3",
+   "e": "Set `file_uploads=On`."
+  },
+  {
+   "id": "web10_ai_0038",
+   "q": "Which php.ini setting limits the number of files per request?",
+   "t": [
+    "1",
+    "Lecture 10"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`upload_max_filesize`"
+    },
+    {
+     "i": "2",
+     "x": "`upload_max_count`"
+    },
+    {
+     "i": "3",
+     "x": "`max_input_files`"
+    },
+    {
+     "i": "4",
+     "x": "`max_file_uploads`"
+    }
+   ],
+   "a": "4",
+   "e": "`upload_max_filesize` limits the size of one file."
+  }
+ ]
+}
