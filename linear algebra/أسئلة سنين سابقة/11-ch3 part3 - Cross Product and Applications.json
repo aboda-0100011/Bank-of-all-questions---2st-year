@@ -1,0 +1,651 @@
+{
+ "qs": [
+  {
+   "id": "la_ch3_0056",
+   "q": "If $u=(1,2,0)$ and $v=(0,1,1)$, then $u\\times v = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(0,0,0)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-1,1,-1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(2,-1,1)$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\times v=(u_2v_3-u_3v_2,\\ u_3v_1-u_1v_3,\\ u_1v_2-u_2v_1)$.",
+    "First component: $(2)(1)-(0)(1)=2$.",
+    "Second: $(0)(0)-(1)(1)=-1$.",
+    "Third: $(1)(1)-(2)(0)=1$. So $u\\times v=(2,-1,1)$."
+   ],
+   "ref": "Mar 2021 Q27"
+  },
+  {
+   "id": "la_ch3_0057",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then $u\\times v$ is ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "orthogonal to $u$ and $v$"
+    },
+    {
+     "i": "2",
+     "x": "orthogonal to $u$ and not orthogonal to $v$"
+    },
+    {
+     "i": "3",
+     "x": "neither orthogonal to $u$ nor $v$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "A main property of the cross product: $u\\cdot(u\\times v)=0$.",
+    "Also $v\\cdot(u\\times v)=0$.",
+    "So $u\\times v$ is orthogonal to both $u$ and $v$."
+   ],
+   "ref": "Jan 2022 Q19"
+  },
+  {
+   "id": "la_ch3_0058",
+   "q": "If the area of the parallelogram determined by $u$ and $v$ is equal to $2$ and $u=(4,1)$, then $v = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(2,1)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-2,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(2,-1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "In 2-space, Area $=|u_1v_2-u_2v_1|$.",
+    "For $v=(2,1)$: $|4(1)-1(2)|=2$.",
+    "For $v=(-2,1)$: $|4+2|=6$.",
+    "For $v=(2,-1)$: $|-4-2|=6$.",
+    "So $v=(2,1)$."
+   ],
+   "ref": "Jan 2022 Q28"
+  },
+  {
+   "id": "la_ch3_0059",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then $(u+kv)\\times v = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u\\times v+kv^2$"
+    },
+    {
+     "i": "2",
+     "x": "$u\\times v$"
+    },
+    {
+     "i": "3",
+     "x": "$u\\times v+k$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Distribute: $(u+kv)\\times v=u\\times v+k(v\\times v)$.",
+    "Any vector crossed with itself is zero: $v\\times v=0$.",
+    "So the result is $u\\times v$."
+   ],
+   "ref": "Jan 2022 G2 Q3"
+  },
+  {
+   "id": "la_ch3_0060",
+   "q": "If $u=(1,2,1)$, $v=(2,0,0)$ and $w=(1,2,0)$, then the volume of the parallelepiped determined by $u$, $v$ and $w$ is equal to ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$8$"
+    },
+    {
+     "i": "2",
+     "x": "$4$"
+    },
+    {
+     "i": "3",
+     "x": "$7$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Volume $=|u\\cdot(v\\times w)|$.",
+    "$v\\times w=(0\\cdot 0-0\\cdot 2,\\ 0\\cdot 1-2\\cdot 0,\\ 2\\cdot 2-0\\cdot 1)=(0,0,4)$.",
+    "$u\\cdot(v\\times w)=(1)(0)+(2)(0)+(1)(4)=4$.",
+    "Volume $=4$."
+   ],
+   "ref": "Jan 2022 G2 Q4"
+  },
+  {
+   "id": "la_ch3_0061",
+   "q": "If $u=(1,2,0)$ and $v=(2,6,0)$, then the area of the parallelogram determined by $u$ and $v$ is equal to ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4$"
+    },
+    {
+     "i": "2",
+     "x": "$1$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "Area $=\\|u\\times v\\|$.",
+    "Both vectors lie in the xy-plane, so $u\\times v=(0,0,(1)(6)-(2)(2))=(0,0,2)$.",
+    "Area $=2$."
+   ],
+   "ref": "May 2023 P2 Q9"
+  },
+  {
+   "id": "la_ch3_0062",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then $(ku+v)\\times v = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u\\times v+kv^2$"
+    },
+    {
+     "i": "2",
+     "x": "$k(u\\times v)$"
+    },
+    {
+     "i": "3",
+     "x": "$k+u\\times v$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Distribute: $(ku+v)\\times v=(ku)\\times v+v\\times v$.",
+    "$(ku)\\times v=k(u\\times v)$.",
+    "$v\\times v=0$, so the result is $k(u\\times v)$."
+   ],
+   "ref": "May 2023 P2 Q14"
+  },
+  {
+   "id": "la_ch3_0063",
+   "q": "If $u=(-1,2)$ and $v=(2,4)$, then the area of the parallelogram determined by $u$ and $v$ is equal to ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4$"
+    },
+    {
+     "i": "2",
+     "x": "$8$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "In 2-space, Area $=\\left|\\det\\begin{bmatrix}-1&2\\\\2&4\\end{bmatrix}\\right|$.",
+    "Determinant $=(-1)(4)-(2)(2)=-8$.",
+    "Area is the absolute value: $8$."
+   ],
+   "ref": "2024 P2 Q7"
+  },
+  {
+   "id": "la_ch3_0064",
+   "q": "If $u=(1,2,1)$ and $v=(2,0,1)$, then $\\|u\\times v\\| = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\sqrt{6}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{5}$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt{21}$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\times v=(2\\cdot 1-1\\cdot 0,\\ 1\\cdot 2-1\\cdot 1,\\ 1\\cdot 0-2\\cdot 2)$.",
+    "$u\\times v=(2,1,-4)$.",
+    "$\\|u\\times v\\|=\\sqrt{4+1+16}=\\sqrt{21}$."
+   ],
+   "ref": "2024 P2 Q11"
+  },
+  {
+   "id": "la_ch3_0065",
+   "q": "If $u=(1,2,1)$ and $v=(2,1,2)$, then $\\|u\\times v\\| = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\sqrt{3}$"
+    },
+    {
+     "i": "2",
+     "x": "$9$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt{18}$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\times v=(2\\cdot 2-1\\cdot 1,\\ 1\\cdot 2-1\\cdot 2,\\ 1\\cdot 1-2\\cdot 2)$.",
+    "$u\\times v=(3,0,-3)$.",
+    "$\\|u\\times v\\|=\\sqrt{9+0+9}=\\sqrt{18}$."
+   ],
+   "ref": "Jan 2025 Q12"
+  },
+  {
+   "id": "la_ch3_0066",
+   "q": "If $u=(1,2,-1)$ and $v=(2,-1,0)$, then the area of the rectangle determined by $u$ and $v$ is equal to ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\sqrt{3}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{30}$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot v=2-2+0=0$, so the vectors are perpendicular and form a rectangle.",
+    "Area $=\\|u\\|\\,\\|v\\|$.",
+    "$\\|u\\|=\\sqrt{6}$ and $\\|v\\|=\\sqrt{5}$.",
+    "Area $=\\sqrt{30}$."
+   ],
+   "ref": "Jan 2025 Q22"
+  },
+  {
+   "id": "la_ch3_0067",
+   "q": "If $u=(-1,1,-2)$ and $v=(-1,4,0)$, then $(u\\times v)\\times v = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(12,4,0)$"
+    },
+    {
+     "i": "2",
+     "x": "$5u-v$"
+    },
+    {
+     "i": "3",
+     "x": "$5v-17u$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "Use $(u\\times v)\\times w=(u\\cdot w)v-(v\\cdot w)u$ with $w=v$.",
+    "$(u\\times v)\\times v=(u\\cdot v)v-(v\\cdot v)u$.",
+    "$u\\cdot v=1+4+0=5$.",
+    "$v\\cdot v=1+16+0=17$.",
+    "Result: $5v-17u$."
+   ],
+   "ref": "Jan 2025 Q25"
+  },
+  {
+   "id": "la_ch3_0068",
+   "q": "If $u=(1,0,3)$ and $v=(1,4,-1)$, then $u\\times v = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$-2$"
+    },
+    {
+     "i": "2",
+     "x": "$(-12,-4,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$4(-3,1,1)$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\times v=(0(-1)-3(4),\\ 3(1)-1(-1),\\ 1(4)-0(1))$.",
+    "$u\\times v=(-12,4,4)$.",
+    "Take 4 as a common factor: $4(-3,1,1)$."
+   ],
+   "ref": "Jan 2025 Q27"
+  },
+  {
+   "id": "la_ch3_0069",
+   "q": "The area of the triangle determined by the points $p_1(2,2,0)$, $p_2(-1,0,2)$ and $p_3(0,4,3)$ is equal to ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$14$"
+    },
+    {
+     "i": "2",
+     "x": "$15$"
+    },
+    {
+     "i": "3",
+     "x": "$7.5$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$\\overrightarrow{p_1p_2}=(-3,-2,2)$ and $\\overrightarrow{p_1p_3}=(-2,2,3)$.",
+    "Their cross product is $(-10,5,-10)$.",
+    "Its norm is $\\sqrt{100+25+100}=15$, which is the parallelogram area.",
+    "The triangle is half of it: $7.5$."
+   ],
+   "ref": "Jan 2025 Q28"
+  },
+  {
+   "id": "la_ch3_0070",
+   "q": "If $\\theta$ is the angle between the two vectors $u$ and $v$, then $\\tan\\theta = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\frac{\\|u\\times v\\|}{u\\cdot v}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\frac{u\\cdot v}{\\|u\\times v\\|}$"
+    },
+    {
+     "i": "3",
+     "x": "$-\\frac{u\\cdot v}{\\|u\\times v\\|}$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\times v\\|=\\|u\\|\\,\\|v\\|\\sin\\theta$.",
+    "$u\\cdot v=\\|u\\|\\,\\|v\\|\\cos\\theta$.",
+    "Divide the first by the second (for $u\\cdot v\\neq 0$): $\\tan\\theta=\\frac{\\|u\\times v\\|}{u\\cdot v}$."
+   ],
+   "ref": "Jan 2025 Q29"
+  },
+  {
+   "id": "la_ch3_0071",
+   "q": "Suppose $u\\cdot(v\\times w)=4$, then $w\\cdot(u\\times v) = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4$"
+    },
+    {
+     "i": "2",
+     "x": "$-4$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The scalar triple product does not change under a cyclic rotation of the vectors.",
+    "$u\\cdot(v\\times w)=w\\cdot(u\\times v)=v\\cdot(w\\times u)$.",
+    "So $w\\cdot(u\\times v)=4$."
+   ],
+   "ref": "Jan 2025 Q30"
+  },
+  {
+   "id": "la_ch3_0072",
+   "q": "Let $u=(3,2,-1)$, $v=(1,0,2)$ and $w=(1,2,1)$, then $(u\\times v)+w = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(1,5,-2)$"
+    },
+    {
+     "i": "2",
+     "x": "$(5,-5,-1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(4,-6,-2)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\times v=(2\\cdot 2-(-1)\\cdot 0,\\ (-1)\\cdot 1-3\\cdot 2,\\ 3\\cdot 0-2\\cdot 1)$.",
+    "$u\\times v=(4,-7,-2)$.",
+    "Add $w$: $(4+1,\\ -7+2,\\ -2+1)=(5,-5,-1)$."
+   ],
+   "ref": "Jan 2025 Q31"
+  },
+  {
+   "id": "la_ch3_0073",
+   "q": "If $u=(-2,1,1)$ and $v=(2,3,4)$, then $\\|u\\times v\\|^2 = 6\\times 29 - ($----$)$",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$3$"
+    },
+    {
+     "i": "2",
+     "x": "$9$"
+    },
+    {
+     "i": "3",
+     "x": "$5$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Lagrange's identity: $\\|u\\times v\\|^2=\\|u\\|^2\\|v\\|^2-(u\\cdot v)^2$.",
+    "$\\|u\\|^2=6$ and $\\|v\\|^2=29$.",
+    "$u\\cdot v=-4+3+4=3$.",
+    "The missing term is $(u\\cdot v)^2=9$."
+   ],
+   "ref": "Credit 2025 Q10"
+  },
+  {
+   "id": "la_ch3_0074",
+   "q": "If $u=(3,2,0)$ and $v=(1,0,2)$, then $u\\times 2v = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$-2(4,-6,-2)$"
+    },
+    {
+     "i": "2",
+     "x": "$2(4,-6,-2)$"
+    },
+    {
+     "i": "3",
+     "x": "$(4,-6,-2)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\times 2v=2(u\\times v)$.",
+    "$u\\times v=(2\\cdot 2-0\\cdot 0,\\ 0\\cdot 1-3\\cdot 2,\\ 3\\cdot 0-2\\cdot 1)=(4,-6,-2)$.",
+    "So $u\\times 2v=2(4,-6,-2)$."
+   ],
+   "ref": "Credit 2025 Q26"
+  },
+  {
+   "id": "la_ch3_0075",
+   "q": "If $u=(1,1,2)$ and $v=(1,4,0)$, then $(u\\times v)\\cdot v = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(0,4,0)$"
+    },
+    {
+     "i": "2",
+     "x": "$0$"
+    },
+    {
+     "i": "3",
+     "x": "$16$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\times v$ is orthogonal to both $u$ and $v$.",
+    "The dot product of orthogonal vectors is zero.",
+    "So $(u\\times v)\\cdot v=0$ with no calculation needed."
+   ],
+   "ref": "Credit 2025 Q30"
+  },
+  {
+   "id": "la_ch3_0076",
+   "q": "If $u$ and $v$ are two vectors, then $(u\\times v)\\times v = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(u\\cdot v)v-\\|v\\|^2u$"
+    },
+    {
+     "i": "2",
+     "x": "$(u\\cdot v)u-\\|u\\|^2v$"
+    },
+    {
+     "i": "3",
+     "x": "$(u\\cdot v)v-\\|u\\|^2u$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Use $(u\\times v)\\times w=(u\\cdot w)v-(v\\cdot w)u$.",
+    "Put $w=v$: $(u\\cdot v)v-(v\\cdot v)u$.",
+    "Since $v\\cdot v=\\|v\\|^2$, the result is $(u\\cdot v)v-\\|v\\|^2u$."
+   ],
+   "ref": "Credit 2025 Q31"
+  },
+  {
+   "id": "la_ch3_0077",
+   "q": "If $u=(1,2,1)$ and $v=(1,4,3)$, then the area of the parallelogram determined by $u$ and $v$ is equal to ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$2\\sqrt{3}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{3}$"
+    },
+    {
+     "i": "3",
+     "x": "$12$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\times v=(2\\cdot 3-1\\cdot 4,\\ 1\\cdot 1-1\\cdot 3,\\ 1\\cdot 4-2\\cdot 1)=(2,-2,2)$.",
+    "Area $=\\|u\\times v\\|=\\sqrt{4+4+4}$.",
+    "Area $=\\sqrt{12}=2\\sqrt{3}$."
+   ],
+   "ref": "Credit 2025 Q38"
+  }
+ ]
+}

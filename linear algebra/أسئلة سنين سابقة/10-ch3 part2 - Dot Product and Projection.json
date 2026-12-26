@@ -1,0 +1,804 @@
+{
+ "qs": [
+  {
+   "id": "la_ch3_0029",
+   "q": "If $u\\cdot v=1$, then the angle between $u$ and $v$ is ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "right"
+    },
+    {
+     "i": "2",
+     "x": "acute"
+    },
+    {
+     "i": "3",
+     "x": "obtuse"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$\\cos\\theta=\\frac{u\\cdot v}{\\|u\\|\\|v\\|}$, and the denominator is positive.",
+    "$u\\cdot v=1>0$, so $\\cos\\theta>0$.",
+    "Therefore $\\theta<\\frac{\\pi}{2}$: the angle is acute."
+   ],
+   "ref": "Mar 2021 Q25"
+  },
+  {
+   "id": "la_ch3_0030",
+   "q": "If $u=(1,2,3)$ and $v=(2,4,6)$, then $u\\cdot v = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(0,0,0)$"
+    },
+    {
+     "i": "2",
+     "x": "$28$"
+    },
+    {
+     "i": "3",
+     "x": "$0$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot v=u_1v_1+u_2v_2+u_3v_3$.",
+    "$u\\cdot v=(1)(2)+(2)(4)+(3)(6)=2+8+18=28$.",
+    "The dot product is a scalar, not a vector."
+   ],
+   "ref": "Mar 2021 Q29"
+  },
+  {
+   "id": "la_ch3_0031",
+   "q": "$u$ and $v$ are two <u>not</u> orthogonal vectors such that $u\\cdot v=0$, then ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u=0$ and $v\\neq 0$"
+    },
+    {
+     "i": "2",
+     "x": "$u=0$ and $v=0$"
+    },
+    {
+     "i": "3",
+     "x": "$u=0$ or $v=0$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "For two non-zero vectors, $u\\cdot v=0$ means they are orthogonal.",
+    "The question says they are not orthogonal, so at least one of them must be the zero vector.",
+    "Hence $u=0$ or $v=0$ (this includes the case where both are zero)."
+   ],
+   "ref": "Jan 2022 Q15"
+  },
+  {
+   "id": "la_ch3_0032",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then $|u\\cdot v|$ ---- $\\|u\\|\\,\\|v\\|$.",
+   "t": [
+    "2",
+    "4",
+    "Jan 2022",
+    "May 2023",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\le$"
+    },
+    {
+     "i": "2",
+     "x": "$=$"
+    },
+    {
+     "i": "3",
+     "x": "$\\ge$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot v=\\|u\\|\\,\\|v\\|\\cos\\theta$.",
+    "So $|u\\cdot v|=\\|u\\|\\,\\|v\\|\\,|\\cos\\theta|$.",
+    "Since $|\\cos\\theta|\\le 1$, we get $|u\\cdot v|\\le\\|u\\|\\,\\|v\\|$ (Cauchy–Schwarz inequality).",
+    "The Jan 2025 version writes it reversed: $\\|u\\|\\,\\|v\\|\\ge|u\\cdot v|$."
+   ],
+   "ref": "22 Q17, 23 P2-Q20, 25 Q11"
+  },
+  {
+   "id": "la_ch3_0033",
+   "q": "Let $u$ and $v$ be two orthogonal unit vectors, then $\\|u-v\\| = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$0$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{2}$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$\\|u-v\\|^2=\\|u\\|^2-2\\,u\\cdot v+\\|v\\|^2$.",
+    "Unit vectors: $\\|u\\|=\\|v\\|=1$. Orthogonal: $u\\cdot v=0$.",
+    "$\\|u-v\\|^2=1-0+1=2$, so $\\|u-v\\|=\\sqrt{2}$."
+   ],
+   "ref": "Jan 2022 Q30"
+  },
+  {
+   "id": "la_ch3_0034",
+   "q": "If $\\theta$ is the angle between the two vectors $u=(1,2)$ and $v=(2,3)$, then $\\theta$ is ----",
+   "t": [
+    "2",
+    "3",
+    "Jan 2022",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "acute"
+    },
+    {
+     "i": "2",
+     "x": "obtuse"
+    },
+    {
+     "i": "3",
+     "x": "right"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot v=(1)(2)+(2)(3)=8$.",
+    "The sign of $u\\cdot v$ equals the sign of $\\cos\\theta$.",
+    "$8>0$, so $\\theta$ is acute."
+   ],
+   "ref": "22 G2-Q1, 23 P2-Q12"
+  },
+  {
+   "id": "la_ch3_0035",
+   "q": "The distance between the point $p(1,5)$ and the line $3x+4y-3=0$ is equal to ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$20$"
+    },
+    {
+     "i": "2",
+     "x": "$4$"
+    },
+    {
+     "i": "3",
+     "x": "$5$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$D=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$.",
+    "Numerator: $|3(1)+4(5)-3|=|20|=20$.",
+    "Denominator: $\\sqrt{9+16}=5$.",
+    "$D=\\frac{20}{5}=4$."
+   ],
+   "ref": "Jan 2022 G2 Q2"
+  },
+  {
+   "id": "la_ch3_0036",
+   "q": "If $u=(-5,5,1)$ and $a=(3,4,0)$, then $\\|proj_a u\\| = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$7$"
+    },
+    {
+     "i": "3",
+     "x": "$5$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|proj_a u\\|=\\frac{|u\\cdot a|}{\\|a\\|}$.",
+    "$u\\cdot a=(-5)(3)+(5)(4)+(1)(0)=5$.",
+    "$\\|a\\|=\\sqrt{9+16}=5$.",
+    "$\\|proj_a u\\|=\\frac{5}{5}=1$."
+   ],
+   "ref": "Jan 2022 G2 Q5"
+  },
+  {
+   "id": "la_ch3_0037",
+   "q": "Let $u$ and $v$ be two orthogonal unit vectors, then $\\|u+v\\| = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1/2$"
+    },
+    {
+     "i": "2",
+     "x": "$2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt{2}$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$\\|u+v\\|^2=\\|u\\|^2+2\\,u\\cdot v+\\|v\\|^2$.",
+    "$\\|u\\|=\\|v\\|=1$ and $u\\cdot v=0$.",
+    "$\\|u+v\\|^2=2$, so $\\|u+v\\|=\\sqrt{2}$."
+   ],
+   "ref": "May 2023 P1 Q9"
+  },
+  {
+   "id": "la_ch3_0038",
+   "q": "The distance between the point $p(3,4)$ and the line $x+2y+4=0$ is equal to ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$3$"
+    },
+    {
+     "i": "2",
+     "x": "$3\\sqrt{5}$"
+    },
+    {
+     "i": "3",
+     "x": "$15/\\sqrt{11}$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$D=\\frac{|ax_0+by_0+c|}{\\sqrt{a^2+b^2}}$ with $a=1,\\ b=2,\\ c=4$.",
+    "Numerator: $|3+8+4|=15$.",
+    "Denominator: $\\sqrt{1+4}=\\sqrt{5}$.",
+    "$D=\\frac{15}{\\sqrt{5}}=3\\sqrt{5}$."
+   ],
+   "ref": "May 2023 P1 Q11"
+  },
+  {
+   "id": "la_ch3_0039",
+   "q": "If $u=(5,5,5)$ and $a=(3,0,4)$, then $\\|proj_a u\\| = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$7$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$\\frac{35}{3}\\sqrt{5}$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot a=15+0+20=35$.",
+    "$\\|a\\|=\\sqrt{9+0+16}=5$.",
+    "$\\|proj_a u\\|=\\frac{|u\\cdot a|}{\\|a\\|}=\\frac{35}{5}=7$."
+   ],
+   "ref": "May 2023 P2 Q17"
+  },
+  {
+   "id": "la_ch3_0040",
+   "q": "If $u=(0,1,3)$ and $v=(1,4,0)$, then $u\\cdot v = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$0$"
+    },
+    {
+     "i": "2",
+     "x": "$4$"
+    },
+    {
+     "i": "3",
+     "x": "$(0,4,0)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot v=(0)(1)+(1)(4)+(3)(0)=4$.",
+    "The result is a scalar, so $(0,4,0)$ is wrong."
+   ],
+   "ref": "May 2023 P2 Q19"
+  },
+  {
+   "id": "la_ch3_0041",
+   "q": "If $u$ and $v$ are two orthogonal vectors, then $\\|u+v\\|$ ---- $\\|u-v\\|$.",
+   "t": [
+    "2",
+    "3",
+    "May 2023",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\le$"
+    },
+    {
+     "i": "2",
+     "x": "$\\ge$"
+    },
+    {
+     "i": "3",
+     "x": "$=$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$\\|u+v\\|^2=\\|u\\|^2+2\\,u\\cdot v+\\|v\\|^2$.",
+    "$\\|u-v\\|^2=\\|u\\|^2-2\\,u\\cdot v+\\|v\\|^2$.",
+    "Orthogonal vectors have $u\\cdot v=0$, so both equal $\\|u\\|^2+\\|v\\|^2$.",
+    "Therefore $\\|u+v\\|=\\|u-v\\|$."
+   ],
+   "ref": "23 P2-Q21, Credit Q9"
+  },
+  {
+   "id": "la_ch3_0042",
+   "q": "If $u=(1,2,0)$ and $a=(0,1,1)$, then $\\|proj_a u\\| = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$2$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{2}$"
+    },
+    {
+     "i": "3",
+     "x": "$2\\sqrt{2}$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot a=0+2+0=2$.",
+    "$\\|a\\|=\\sqrt{0+1+1}=\\sqrt{2}$.",
+    "$\\|proj_a u\\|=\\frac{|u\\cdot a|}{\\|a\\|}=\\frac{2}{\\sqrt{2}}=\\sqrt{2}$."
+   ],
+   "ref": "2024 P2 Q8"
+  },
+  {
+   "id": "la_ch3_0043",
+   "q": "If $u=(1,2,0)$ and $a=(0,1,1)$, then the angle between $u$ and $a$ is ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "right"
+    },
+    {
+     "i": "2",
+     "x": "acute"
+    },
+    {
+     "i": "3",
+     "x": "obtuse"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot a=(1)(0)+(2)(1)+(0)(1)=2$.",
+    "The dot product is positive, so $\\cos\\theta>0$.",
+    "Therefore the angle is acute.",
+    "Note: the exam wrote $v$ instead of $a$, which is a typo."
+   ],
+   "ref": "2024 P2 Q9"
+  },
+  {
+   "id": "la_ch3_0044",
+   "q": "If $3x+4y-5z=2$ and $ax+(2-a)y=0$ are two perpendicular planes, then $a = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$-2$"
+    },
+    {
+     "i": "2",
+     "x": "$8$"
+    },
+    {
+     "i": "3",
+     "x": "$1$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "The normals are $n_1=(3,4,-5)$ and $n_2=(a,\\ 2-a,\\ 0)$.",
+    "Planes are perpendicular when their normals are orthogonal: $n_1\\cdot n_2=0$.",
+    "$3a+4(2-a)+0=0$, so $8-a=0$.",
+    "Therefore $a=8$."
+   ],
+   "ref": "2024 P2 Q10"
+  },
+  {
+   "id": "la_ch3_0045",
+   "q": "The distance between the point $p(1,2)$ and the line $8x+6y=-10$ is equal to ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$3$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Write the line in the form $ax+by+c=0$: $8x+6y+10=0$.",
+    "Numerator: $|8(1)+6(2)+10|=30$.",
+    "Denominator: $\\sqrt{64+36}=10$.",
+    "$D=\\frac{30}{10}=3$."
+   ],
+   "ref": "Jan 2025 Q9"
+  },
+  {
+   "id": "la_ch3_0046",
+   "q": "If $u$ and $v$ are two vectors, then $\\|u+v\\|^2-\\|u-v\\|^2 = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u\\cdot v$"
+    },
+    {
+     "i": "2",
+     "x": "$4(u\\cdot v)$"
+    },
+    {
+     "i": "3",
+     "x": "$(u\\cdot v)^2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$\\|u+v\\|^2=\\|u\\|^2+2\\,u\\cdot v+\\|v\\|^2$.",
+    "$\\|u-v\\|^2=\\|u\\|^2-2\\,u\\cdot v+\\|v\\|^2$.",
+    "Subtracting, the squared norms cancel and we get $4(u\\cdot v)$."
+   ],
+   "ref": "Jan 2025 Q21"
+  },
+  {
+   "id": "la_ch3_0047",
+   "q": "If $\\theta$ is the angle between the two vectors $u=(-6,2)$ and $v=(1,-1)$, then $\\theta$ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "is acute"
+    },
+    {
+     "i": "2",
+     "x": "is obtuse"
+    },
+    {
+     "i": "3",
+     "x": "is right"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u\\cdot v=(-6)(1)+(2)(-1)=-8$.",
+    "A negative dot product means $\\cos\\theta<0$.",
+    "Therefore $\\theta$ is obtuse."
+   ],
+   "ref": "Jan 2025 Q23"
+  },
+  {
+   "id": "la_ch3_0048",
+   "q": "If the distance between the point $p(a,2)$ and the line $-3x+4y+5=0$ is equal to $2$, then $a = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$3$"
+    },
+    {
+     "i": "3",
+     "x": "$2$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$D=\\frac{|-3a+4(2)+5|}{\\sqrt{9+16}}=\\frac{|13-3a|}{5}$.",
+    "Set $D=2$: $|13-3a|=10$.",
+    "So $13-3a=10$ giving $a=1$, or $13-3a=-10$ giving $a=\\frac{23}{3}$.",
+    "Among the choices, $a=1$.",
+    "Note: the distance value was missing from the uploaded copy. The value 2 is inferred from the choices, so check it against the original paper."
+   ],
+   "ref": "Credit 2025 Q11"
+  },
+  {
+   "id": "la_ch3_0049",
+   "q": "If $\\theta$ is the angle between the two vectors $u=(2,2)$ and $v=(0,1)$, then $\\theta = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\pi/3$"
+    },
+    {
+     "i": "2",
+     "x": "$\\pi/2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\pi/4$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\cdot v=0+2=2$.",
+    "$\\|u\\|=\\sqrt{8}=2\\sqrt{2}$ and $\\|v\\|=1$.",
+    "$\\cos\\theta=\\frac{2}{2\\sqrt{2}}=\\frac{1}{\\sqrt{2}}$.",
+    "So $\\theta=\\frac{\\pi}{4}$."
+   ],
+   "ref": "Credit 2025 Q23"
+  },
+  {
+   "id": "la_ch3_0050",
+   "q": "If $u$ and $v$ are two vectors in 2-space, then $(u+v)\\cdot(u-v) = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\|u\\|^2-\\|v\\|^2$"
+    },
+    {
+     "i": "2",
+     "x": "$\\|u\\|^2\\,\\|v\\|^2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\|u\\|^2+\\|v\\|^2$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Distribute: $(u+v)\\cdot(u-v)=u\\cdot u-u\\cdot v+v\\cdot u-v\\cdot v$.",
+    "Since $u\\cdot v=v\\cdot u$, the middle terms cancel.",
+    "The result is $\\|u\\|^2-\\|v\\|^2$."
+   ],
+   "ref": "Credit 2025 Q25"
+  },
+  {
+   "id": "la_ch3_0051",
+   "q": "If $u=(5,2,5)$ and $a=(1,1,1)$, then $proj_a u$ = ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4(1,1,1)$"
+    },
+    {
+     "i": "2",
+     "x": "$7(1,1,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$5(1,1,1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$proj_a u=\\frac{u\\cdot a}{\\|a\\|^2}a$.",
+    "$u\\cdot a=5+2+5=12$.",
+    "$\\|a\\|^2=1+1+1=3$.",
+    "$proj_a u=\\frac{12}{3}(1,1,1)=4(1,1,1)$."
+   ],
+   "ref": "Credit 2025 Q28"
+  },
+  {
+   "id": "la_ch3_0052",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then $\\|u+v\\|^2+\\|u-v\\|^2 = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\|u\\|^2+\\|v\\|^2$"
+    },
+    {
+     "i": "2",
+     "x": "$2\\|u\\|^2+2\\|v\\|^2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\|u\\|^2-\\|v\\|^2$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$\\|u+v\\|^2=\\|u\\|^2+2\\,u\\cdot v+\\|v\\|^2$.",
+    "$\\|u-v\\|^2=\\|u\\|^2-2\\,u\\cdot v+\\|v\\|^2$.",
+    "Adding, the dot product terms cancel: $2\\|u\\|^2+2\\|v\\|^2$ (parallelogram law)."
+   ],
+   "ref": "Credit 2025 Q32"
+  },
+  {
+   "id": "la_ch3_0053",
+   "q": "If $u=(a,3,-4)$, $v=(5,4,-2)$ and $u\\perp v$, then $a = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$-4$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "Perpendicular vectors satisfy $u\\cdot v=0$.",
+    "$5a+(3)(4)+(-4)(-2)=0$.",
+    "$5a+20=0$, so $a=-4$."
+   ],
+   "ref": "Credit 2025 Q37"
+  },
+  {
+   "id": "la_ch3_0054",
+   "q": "If $u=(1,2,1)$ and $v=(1,4,3)$, then $u\\cdot v = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$2\\sqrt{3}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{3}$"
+    },
+    {
+     "i": "3",
+     "x": "$12$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$u\\cdot v=(1)(1)+(2)(4)+(1)(3)$.",
+    "$u\\cdot v=1+8+3=12$."
+   ],
+   "ref": "Credit 2025 Q39"
+  },
+  {
+   "id": "la_ch3_0055",
+   "q": "If $u=(u_1,u_2,u_3)$, then $\\|-u\\|^2\\neq$ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u\\cdot u$"
+    },
+    {
+     "i": "2",
+     "x": "$-u\\cdot u$"
+    },
+    {
+     "i": "3",
+     "x": "$(-u)\\cdot(-u)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$\\|-u\\|^2=(-u)\\cdot(-u)$ because $v\\cdot v=\\|v\\|^2$.",
+    "$(-u)\\cdot(-u)=u\\cdot u$.",
+    "$-u\\cdot u=-\\|u\\|^2$, which is negative for any $u\\neq 0$, so it is not equal."
+   ],
+   "ref": "Credit 2025 Q40"
+  }
+ ]
+}

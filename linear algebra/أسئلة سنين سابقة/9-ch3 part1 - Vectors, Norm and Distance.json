@@ -1,0 +1,810 @@
+{
+ "qs": [
+  {
+   "id": "la_ch3_0001",
+   "q": "If $u=(3,4)$, then $\\|u\\| = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "7"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "1"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "The norm of a vector in 2-space is $\\|u\\|=\\sqrt{u_1^2+u_2^2}$.",
+    "$\\|u\\|=\\sqrt{3^2+4^2}=\\sqrt{9+16}=\\sqrt{25}$.",
+    "So $\\|u\\|=5$. (7 is the wrong idea of just adding the components.)"
+   ],
+   "ref": "Mar 2021 Q23"
+  },
+  {
+   "id": "la_ch3_0002",
+   "q": "If $u=(a,3)$, $v=(5,7)$ and $u+v=(10,10)$, then $a = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "15"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "0"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Vectors are added component by component: $u+v=(a+5,\\ 3+7)=(a+5,\\ 10)$.",
+    "Two vectors are equal only if their corresponding components are equal, so $a+5=10$.",
+    "Therefore $a=5$."
+   ],
+   "ref": "Mar 2021 Q24"
+  },
+  {
+   "id": "la_ch3_0003",
+   "q": "If $u=(3,a)$ and $\\|u\\|=5$, then the negative value of $a$ equals ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "-4"
+    },
+    {
+     "i": "2",
+     "x": "-5"
+    },
+    {
+     "i": "3",
+     "x": "-6"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\|=\\sqrt{3^2+a^2}=5$.",
+    "Square both sides: $9+a^2=25$, so $a^2=16$.",
+    "$a=\\pm 4$, and the negative value is $a=-4$."
+   ],
+   "ref": "Mar 2021 Q26"
+  },
+  {
+   "id": "la_ch3_0004",
+   "q": "If $u=(3,2)$ and $v=(0,-2)$, then $d(u,v) = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "6"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "The distance between two vectors is $d(u,v)=\\|u-v\\|$.",
+    "$u-v=(3-0,\\ 2-(-2))=(3,4)$.",
+    "$d(u,v)=\\sqrt{3^2+4^2}=\\sqrt{25}=5$."
+   ],
+   "ref": "Mar 2021 Q28"
+  },
+  {
+   "id": "la_ch3_0005",
+   "q": "If $u=(u_1,u_2,u_3)$, then $\\|-2u\\| = $ ----",
+   "t": [
+    "2",
+    "Mar 2021"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$2\\|u\\|$"
+    },
+    {
+     "i": "2",
+     "x": "$-2\\|u\\|$"
+    },
+    {
+     "i": "3",
+     "x": "$0.5\\|u\\|$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "For any scalar $k$: $\\|ku\\|=|k|\\,\\|u\\|$.",
+    "Here $k=-2$, so $\\|-2u\\|=|-2|\\,\\|u\\|=2\\|u\\|$.",
+    "A norm can never be negative, so $-2\\|u\\|$ is impossible for $u\\neq 0$."
+   ],
+   "ref": "Mar 2021 Q30"
+  },
+  {
+   "id": "la_ch3_0006",
+   "q": "If $u$ has initial point $A(1,2)$ and terminal point $B(2,5)$, then $-u = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(1,3)$"
+    },
+    {
+     "i": "2",
+     "x": "$(3,7)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-1,-3)$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "Components = terminal point minus initial point: $u=(2-1,\\ 5-2)=(1,3)$.",
+    "The negative vector changes the sign of every component: $-u=(-1,-3)$."
+   ],
+   "ref": "Jan 2022 Q12"
+  },
+  {
+   "id": "la_ch3_0007",
+   "q": "If $u=(0,2,3)$ and $v=(1,2,0)$, then $u+v = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(1,4,-3)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-1,-4,-3)$"
+    },
+    {
+     "i": "3",
+     "x": "$-(-1,-4,-3)$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "Add component by component: $u+v=(0+1,\\ 2+2,\\ 3+0)=(1,4,3)$.",
+    "Check the last choice: $-(-1,-4,-3)=(1,4,3)$, which equals $u+v$."
+   ],
+   "ref": "Jan 2022 Q13"
+  },
+  {
+   "id": "la_ch3_0008",
+   "q": "If $\\|u\\|=\\|v+w\\|$, then ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u=v+w$"
+    },
+    {
+     "i": "2",
+     "x": "$u$ may be equal to $v+w$"
+    },
+    {
+     "i": "3",
+     "x": "$u\\neq v+w$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Equal norms only mean equal lengths. They say nothing about direction.",
+    "Example where they are equal: $u=(1,0)$ and $v+w=(1,0)$.",
+    "Example where they are not: $u=(1,0)$ and $v+w=(0,1)$.",
+    "So $u$ <b>may</b> be equal to $v+w$."
+   ],
+   "ref": "Jan 2022 Q14"
+  },
+  {
+   "id": "la_ch3_0009",
+   "q": "If $u=(1,2,3)$ and $v=(1,2,0)$, then $2u+v = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(1,0,4)$"
+    },
+    {
+     "i": "2",
+     "x": "$(3,6,6)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-1,3,6)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Scalar multiplication first: $2u=(2,4,6)$.",
+    "Then add: $2u+v=(2+1,\\ 4+2,\\ 6+0)=(3,6,6)$."
+   ],
+   "ref": "Jan 2022 Q16"
+  },
+  {
+   "id": "la_ch3_0010",
+   "q": "If $u$ and $v$ are two vectors in 3-space, then the following statement is true ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\|u+v\\|=\\|u\\|+\\|v\\|$"
+    },
+    {
+     "i": "2",
+     "x": "$\\|u+v\\|\\le\\|u\\|+\\|v\\|$"
+    },
+    {
+     "i": "3",
+     "x": "$\\|u+v\\|\\ge\\|u\\|+\\|v\\|$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "This is the triangle inequality: one side of a triangle is never longer than the sum of the other two sides.",
+    "$u$, $v$ and $u+v$ form such a triangle, so $\\|u+v\\|\\le\\|u\\|+\\|v\\|$.",
+    "Equality happens only when one vector is zero or both have the same direction."
+   ],
+   "ref": "Jan 2022 Q18"
+  },
+  {
+   "id": "la_ch3_0011",
+   "q": "If $u=(1,1,2)$ and $v=(2,2,3)$, then $\\|u-v\\|^2 = $ ----",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$3$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{3}$"
+    },
+    {
+     "i": "3",
+     "x": "$9$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u-v=(1-2,\\ 1-2,\\ 2-3)=(-1,-1,-1)$.",
+    "The squared norm is the sum of squared components: $\\|u-v\\|^2=1+1+1=3$.",
+    "$\\sqrt{3}$ is the norm itself, not its square."
+   ],
+   "ref": "Jan 2022 Q27"
+  },
+  {
+   "id": "la_ch3_0012",
+   "q": "Let $u$ and $v$ be vectors in $R^3$. Which of the following statements is <u>not</u> true?",
+   "t": [
+    "2",
+    "Jan 2022"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\|u-v\\|\\ge 0$"
+    },
+    {
+     "i": "2",
+     "x": "$\\|u-v\\|=-\\|v-u\\|$"
+    },
+    {
+     "i": "3",
+     "x": "$\\|u-u\\|=0$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "A norm is always non-negative, so $\\|u-v\\|\\ge 0$ is true.",
+    "$\\|u-u\\|=\\|0\\|=0$ is true.",
+    "$\\|u-v\\|=\\|(-1)(v-u)\\|=\\|v-u\\|$, not $-\\|v-u\\|$. So that statement is not true."
+   ],
+   "ref": "Jan 2022 Q29"
+  },
+  {
+   "id": "la_ch3_0013",
+   "q": "If $\\|u\\|=\\|v\\|$, then ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$u$ may be equal to $v$"
+    },
+    {
+     "i": "2",
+     "x": "$u=v$"
+    },
+    {
+     "i": "3",
+     "x": "$u\\neq v$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "A vector is determined by both magnitude and direction.",
+    "Equal norms give equal magnitudes only. $(1,0)$ and $(0,1)$ have the same norm but are different.",
+    "So $u$ <b>may</b> be equal to $v$, but not necessarily."
+   ],
+   "ref": "May 2023 P1 Q8"
+  },
+  {
+   "id": "la_ch3_0014",
+   "q": "If $u=(0,2,3)$ and $v=(2,3,5)$, then $[d(u,v)]^2 = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$9$"
+    },
+    {
+     "i": "2",
+     "x": "$3$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt{3}$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u-v=(0-2,\\ 2-3,\\ 3-5)=(-2,-1,-2)$.",
+    "$[d(u,v)]^2=\\|u-v\\|^2=4+1+4=9$.",
+    "Note that 3 is the distance itself, not its square."
+   ],
+   "ref": "May 2023 P1 Q10"
+  },
+  {
+   "id": "la_ch3_0015",
+   "q": "Let $u$ and $v$ be vectors in $R^3$. Which of the following statements is true?",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$d(u,v)\\ge 0$"
+    },
+    {
+     "i": "2",
+     "x": "$d(u,v)=-d(v,u)$"
+    },
+    {
+     "i": "3",
+     "x": "$d(u,u)\\neq 0$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$d(u,v)=\\|u-v\\|$, and a norm is always greater than or equal to zero.",
+    "Distance is symmetric: $d(u,v)=d(v,u)$, so the second statement is false.",
+    "$d(u,u)=\\|0\\|=0$, so the third statement is false."
+   ],
+   "ref": "May 2023 P2 Q10"
+  },
+  {
+   "id": "la_ch3_0016",
+   "q": "If $u=(1,2,3)$ and $v=(1,2,0)$, then $2u-v = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(0,2,6)$"
+    },
+    {
+     "i": "2",
+     "x": "$(3,4,6)$"
+    },
+    {
+     "i": "3",
+     "x": "$(1,2,6)$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$2u=(2,4,6)$.",
+    "$2u-v=(2-1,\\ 4-2,\\ 6-0)=(1,2,6)$."
+   ],
+   "ref": "May 2023 P2 Q15"
+  },
+  {
+   "id": "la_ch3_0017",
+   "q": "If $u$ has initial point $(1,2,3)$ and terminal point $(2,5,7)$, then $u = $ ----",
+   "t": [
+    "2",
+    "May 2023"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-1,-3,4)$"
+    },
+    {
+     "i": "2",
+     "x": "$(1,3,4)$"
+    },
+    {
+     "i": "3",
+     "x": "$(3,7,10)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "Components = terminal point minus initial point.",
+    "$u=(2-1,\\ 5-2,\\ 7-3)=(1,3,4)$."
+   ],
+   "ref": "May 2023 P2 Q16"
+  },
+  {
+   "id": "la_ch3_0018",
+   "q": "If $u=(3,2,-2)$ and $\\|ku\\|^2=68$, then $k = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4$"
+    },
+    {
+     "i": "2",
+     "x": "$2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\pm 2$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$\\|ku\\|^2=k^2\\|u\\|^2$.",
+    "$\\|u\\|^2=9+4+4=17$.",
+    "$17k^2=68$, so $k^2=4$.",
+    "Therefore $k=\\pm 2$ (both signs give the same norm)."
+   ],
+   "ref": "2024 P1 Q17"
+  },
+  {
+   "id": "la_ch3_0019",
+   "q": "If $u=(a,b)$, $v=(5,7)$ and $u+2v=(10,10)$, then $a = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$15$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$0$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$2v=(10,14)$.",
+    "$u+2v=(a+10,\\ b+14)=(10,10)$.",
+    "From the first component: $a+10=10$, so $a=0$ (and $b=-4$)."
+   ],
+   "ref": "2024 P1 Q18"
+  },
+  {
+   "id": "la_ch3_0020",
+   "q": "If $u=(3,4)$ and $v=(0,-2)$, then $\\|u\\|\\cdot\\|v\\| = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$4$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$10$"
+    }
+   ],
+   "a": "3",
+   "e": [
+    "$\\|u\\|=\\sqrt{9+16}=5$.",
+    "$\\|v\\|=\\sqrt{0+4}=2$.",
+    "$\\|u\\|\\cdot\\|v\\|=5\\times 2=10$."
+   ],
+   "ref": "2024 P1 Q19"
+  },
+  {
+   "id": "la_ch3_0021",
+   "q": "If $u=(3,4,2\\sqrt{6})$, then $\\|u\\| = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$7$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$1$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\|=\\sqrt{3^2+4^2+(2\\sqrt{6})^2}$.",
+    "$(2\\sqrt{6})^2=4\\times 6=24$.",
+    "$\\|u\\|=\\sqrt{9+16+24}=\\sqrt{49}=7$."
+   ],
+   "ref": "2024 P1 Q20"
+  },
+  {
+   "id": "la_ch3_0022",
+   "q": "If $u=(2,3,5)$ and $v=(5,-1,5)$, then $\\|u-v\\| = $ ----",
+   "t": [
+    "2",
+    "2024"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$10$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$4$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u-v=(2-5,\\ 3-(-1),\\ 5-5)=(-3,4,0)$.",
+    "$\\|u-v\\|=\\sqrt{9+16+0}=5$."
+   ],
+   "ref": "2024 P1 Q21"
+  },
+  {
+   "id": "la_ch3_0023",
+   "q": "If $u=(2,2,3)$ and $v=(-2,-1,3)$, then $d(u,v) = $ ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$4$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u-v=(2-(-2),\\ 2-(-1),\\ 3-3)=(4,3,0)$.",
+    "$d(u,v)=\\sqrt{16+9+0}=\\sqrt{25}=5$."
+   ],
+   "ref": "Jan 2025 Q24"
+  },
+  {
+   "id": "la_ch3_0024",
+   "q": "If $u$ and $v$ are vectors in $R^3$ and $d(v,u)=0$, then ----",
+   "t": [
+    "2",
+    "Jan 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$-u=v$"
+    },
+    {
+     "i": "2",
+     "x": "$u=v$"
+    },
+    {
+     "i": "3",
+     "x": "$u\\neq v$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$d(v,u)=\\|v-u\\|=0$.",
+    "A norm is zero only for the zero vector, so $v-u=0$.",
+    "Therefore $u=v$."
+   ],
+   "ref": "Jan 2025 Q26"
+  },
+  {
+   "id": "la_ch3_0025",
+   "q": "If $u\\neq 0$ is a vector, then ---- is a unit vector.",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\|u\\|\\,u$"
+    },
+    {
+     "i": "2",
+     "x": "$\\frac{1}{\\|u\\|}u$"
+    },
+    {
+     "i": "3",
+     "x": "$\\frac{1}{\\|u\\|^2}u$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "A unit vector has norm 1.",
+    "$\\left\\|\\frac{1}{\\|u\\|}u\\right\\|=\\frac{1}{\\|u\\|}\\|u\\|=1$.",
+    "The other choices have norms $\\|u\\|^2$ and $\\frac{1}{\\|u\\|}$, which are not 1 in general."
+   ],
+   "ref": "Credit 2025 Q8"
+  },
+  {
+   "id": "la_ch3_0026",
+   "q": "If $u=(2,-2,1)$ and $v=(2,5,-1)$, then $\\|u+v\\| = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$"
+    },
+    {
+     "i": "2",
+     "x": "$5$"
+    },
+    {
+     "i": "3",
+     "x": "$4$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u+v=(2+2,\\ -2+5,\\ 1-1)=(4,3,0)$.",
+    "$\\|u+v\\|=\\sqrt{16+9+0}=5$."
+   ],
+   "ref": "Credit 2025 Q20"
+  },
+  {
+   "id": "la_ch3_0027",
+   "q": "If $u$ and $v$ are vectors in $R^3$, then $d(kv,ku) = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$-k\\,d(u,v)$"
+    },
+    {
+     "i": "2",
+     "x": "$|k|\\,d(u,v)$"
+    },
+    {
+     "i": "3",
+     "x": "$k\\,d(v,u)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$d(kv,ku)=\\|kv-ku\\|=\\|k(v-u)\\|$.",
+    "$\\|k(v-u)\\|=|k|\\,\\|v-u\\|=|k|\\,d(u,v)$.",
+    "The absolute value is needed because a distance cannot be negative when $k<0$."
+   ],
+   "ref": "Credit 2025 Q21"
+  },
+  {
+   "id": "la_ch3_0028",
+   "q": "If $u=(1,2,3)$ and $v=(2,5,0)$, then $d(u,v) = $ ----",
+   "t": [
+    "2",
+    "Credit Final 2025"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$12$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{19}$"
+    },
+    {
+     "i": "3",
+     "x": "$(-1,-3,3)$"
+    }
+   ],
+   "a": "2",
+   "e": [
+    "$u-v=(-1,-3,3)$.",
+    "$d(u,v)=\\sqrt{1+9+9}=\\sqrt{19}$.",
+    "A distance is a number, so the vector $(-1,-3,3)$ cannot be the answer."
+   ],
+   "ref": "Credit 2025 Q27"
+  }
+ ]
+}
