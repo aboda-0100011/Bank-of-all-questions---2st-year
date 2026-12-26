@@ -1,0 +1,409 @@
+{
+ "qs": [
+  {
+   "id": "math_ch3_vec_dot_ex1a",
+   "q": "$u=(0,0,2)$, $v=(4,0,4)$ and the angle between them is $45^\\circ$. Find $u\\cdot v$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$8$"
+    },
+    {
+     "i": "2",
+     "x": "$8\\sqrt{2}$"
+    },
+    {
+     "i": "3",
+     "x": "$4\\sqrt{2}$"
+    },
+    {
+     "i": "4",
+     "x": "$0$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\|=2$",
+    "$\\|v\\|=\\sqrt{32}=4\\sqrt2$",
+    "$u\\cdot v=\\|u\\|\\|v\\|\\cos\\theta=8\\sqrt2\\cdot\\frac{\\sqrt2}{2}=8$"
+   ],
+   "ref": "Ch3 - p.18"
+  },
+  {
+   "id": "math_ch3_vec_dot_ex1b",
+   "q": "$u=(0,2,-1)$, $v=(-1,1,2)$ and the angle between them is $90^\\circ$. Find $u\\cdot v$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$0$"
+    },
+    {
+     "i": "2",
+     "x": "$\\sqrt{30}$"
+    },
+    {
+     "i": "3",
+     "x": "$4$"
+    },
+    {
+     "i": "4",
+     "x": "$-2$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\|=\\sqrt5$, $\\|v\\|=\\sqrt6$",
+    "$\\cos 90^\\circ=0$",
+    "$u\\cdot v=\\sqrt{30}\\cdot 0=0$"
+   ],
+   "ref": "Ch3 - p.18"
+  },
+  {
+   "id": "math_ch3_vec_angle_ex2a",
+   "q": "Find the angle between $a=(3,-2)$ and $b=(2,3)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$90^\\circ$"
+    },
+    {
+     "i": "2",
+     "x": "$0^\\circ$"
+    },
+    {
+     "i": "3",
+     "x": "$60^\\circ$"
+    },
+    {
+     "i": "4",
+     "x": "$45^\\circ$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$a\\cdot b=6-6=0$",
+    "$\\|a\\|=\\|b\\|=\\sqrt{13}$",
+    "$\\cos\\theta=\\frac{0}{13}=0$",
+    "$\\theta=90^\\circ$, so they are orthogonal."
+   ],
+   "ref": "Ch3 - p.21"
+  },
+  {
+   "id": "math_ch3_vec_angle_ex2b",
+   "q": "Find the angle between $u=(1,-1,0)$ and $v=(1,0,1)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$60^\\circ$"
+    },
+    {
+     "i": "2",
+     "x": "$30^\\circ$"
+    },
+    {
+     "i": "3",
+     "x": "$45^\\circ$"
+    },
+    {
+     "i": "4",
+     "x": "$90^\\circ$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot v=1+0+0=1$",
+    "$\\|u\\|=\\|v\\|=\\sqrt2$",
+    "$\\cos\\theta=\\frac12$",
+    "$\\theta=60^\\circ$"
+   ],
+   "ref": "Ch3 - p.21"
+  },
+  {
+   "id": "math_ch3_vec_dotprop_ex3a",
+   "q": "For $u=(4,-3)$, find $u\\cdot u$ and $\\|u\\|^2$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$25$ and $25$"
+    },
+    {
+     "i": "2",
+     "x": "$7$ and $7$"
+    },
+    {
+     "i": "3",
+     "x": "$5$ and $25$"
+    },
+    {
+     "i": "4",
+     "x": "$25$ and $5$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot u=16+9=25$",
+    "$\\|u\\|^2=4^2+(-3)^2=25$",
+    "This confirms $u\\cdot u=\\|u\\|^2$."
+   ],
+   "ref": "Ch3 - p.23"
+  },
+  {
+   "id": "math_ch3_vec_dotprop_ex3b",
+   "q": "For $u=(4,-3)$ and $w=(4,10)$, find $u\\cdot w$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$-14$"
+    },
+    {
+     "i": "2",
+     "x": "$46$"
+    },
+    {
+     "i": "3",
+     "x": "$14$"
+    },
+    {
+     "i": "4",
+     "x": "$-30$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Multiply matching components: $(4)(4)=16$, $(-3)(10)=-30$",
+    "Add: $16-30=-14$",
+    "Negative means the angle is obtuse."
+   ],
+   "ref": "Ch3 - p.23"
+  },
+  {
+   "id": "math_ch3_vec_dotprop_ex3c",
+   "q": "For $u=(4,-3)$ and $v=(0,5)$, find $(-2u)\\cdot v$ and $u\\cdot(-2v)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$30$ and $30$"
+    },
+    {
+     "i": "2",
+     "x": "$-30$ and $-30$"
+    },
+    {
+     "i": "3",
+     "x": "$30$ and $-30$"
+    },
+    {
+     "i": "4",
+     "x": "$15$ and $15$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$-2u=(-8,6)$, $-2v=(0,-10)$",
+    "$(-2u)\\cdot v=0+30=30$",
+    "$u\\cdot(-2v)=0+30=30$",
+    "This illustrates $(cu)\\cdot v=u\\cdot(cv)$."
+   ],
+   "ref": "Ch3 - p.23"
+  },
+  {
+   "id": "math_ch3_vec_pointnormal_line",
+   "q": "What does $4(x-2)+3(y-5)=0$ represent in $R^2$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "Line through $(2,5)$ with normal $(4,3)$"
+    },
+    {
+     "i": "2",
+     "x": "Line through $(-2,-5)$ with normal $(4,3)$"
+    },
+    {
+     "i": "3",
+     "x": "Line through $(4,3)$ with normal $(2,5)$"
+    },
+    {
+     "i": "4",
+     "x": "Line through $(2,5)$ with normal $(3,4)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Point-normal form: $a(x-x_0)+b(y-y_0)=0$",
+    "Point: $(x_0,y_0)=(2,5)$",
+    "Normal: $n=(a,b)=(4,3)$"
+   ],
+   "ref": "Ch3 - p.24"
+  },
+  {
+   "id": "math_ch3_vec_pointnormal_plane",
+   "q": "What does $4(x-3)+3y-2(z-7)=0$ represent in $R^3$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "Plane through $(3,0,7)$ with normal $(4,3,-2)$"
+    },
+    {
+     "i": "2",
+     "x": "Plane through $(-3,0,-7)$ with normal $(4,3,-2)$"
+    },
+    {
+     "i": "3",
+     "x": "Plane through $(3,0,7)$ with normal $(4,3,2)$"
+    },
+    {
+     "i": "4",
+     "x": "Plane through $(3,3,7)$ with normal $(4,0,-2)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Form: $a(x-x_0)+b(y-y_0)+c(z-z_0)=0$",
+    "$3y=3(y-0)$, so $y_0=0$",
+    "Point $(3,0,7)$, normal $(4,3,-2)$"
+   ],
+   "ref": "Ch3 - p.25"
+  },
+  {
+   "id": "math_ch3_vec_ortho_line",
+   "q": "Why is $n_1=(a,b)$ orthogonal to the line $ax+by=0$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "Every $(x,y)$ on the line satisfies $n_1\\cdot(x,y)=0$"
+    },
+    {
+     "i": "2",
+     "x": "Every $(x,y)$ on the line is a multiple of $n_1$"
+    },
+    {
+     "i": "3",
+     "x": "Every $(x,y)$ on the line satisfies $n_1\\cdot(x,y)=1$"
+    },
+    {
+     "i": "4",
+     "x": "The norm of $n_1$ is always zero"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Rewrite $ax+by=0$ as $(a,b)\\cdot(x,y)=0$.",
+    "So $n_1\\cdot(x,y)=0$ for every vector on the line.",
+    "A zero dot product means orthogonal."
+   ],
+   "ref": "Ch3 - p.25"
+  },
+  {
+   "id": "math_ch3_vec_ortho_plane",
+   "q": "Why is $n_2=(a,b,c)$ orthogonal to the plane $ax+by+cz=0$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "Every $(x,y,z)$ in the plane satisfies $n_2\\cdot(x,y,z)=0$"
+    },
+    {
+     "i": "2",
+     "x": "Every $(x,y,z)$ in the plane is parallel to $n_2$"
+    },
+    {
+     "i": "3",
+     "x": "The plane does not pass through the origin"
+    },
+    {
+     "i": "4",
+     "x": "$n_2$ lies inside the plane"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Rewrite as $(a,b,c)\\cdot(x,y,z)=0$.",
+    "This holds for every vector in the plane.",
+    "So $n_2$ is a normal of the plane."
+   ],
+   "ref": "Ch3 - p.25"
+  },
+  {
+   "id": "math_ch3_vec_distance_point_line",
+   "q": "Which formula gives the distance $D$ from $P_0(x_0,y_0)$ to the line $ax+by+c=0$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\frac{"
+    },
+    {
+     "i": "2",
+     "x": "ax_0+by_0+c"
+    },
+    {
+     "i": "3",
+     "x": "}{\\sqrt{a^2+b^2}}$"
+    },
+    {
+     "i": "4",
+     "x": "$\\frac{"
+    },
+    {
+     "i": "5",
+     "x": "ax_0+by_0+c"
+    },
+    {
+     "i": "6",
+     "x": "}{a^2+b^2}$"
+    },
+    {
+     "i": "7",
+     "x": "$\\frac{ax_0+by_0}{\\sqrt{a^2+b^2+c^2}}$"
+    },
+    {
+     "i": "8",
+     "x": "$"
+    },
+    {
+     "i": "9",
+     "x": "ax_0+by_0+c"
+    },
+    {
+     "i": "10",
+     "x": "$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Take any point $Q(x_1,y_1)$ on the line and the normal $n=(a,b)$.",
+    "$D=\\|proj_n\\overrightarrow{QP_0}\\|=\\frac{|\\overrightarrow{QP_0}\\cdot n|}{\\|n\\|}$",
+    "Expand: $\\frac{|a(x_0-x_1)+b(y_0-y_1)|}{\\sqrt{a^2+b^2}}$",
+    "Since $ax_1+by_1+c=0$, replace $-ax_1-by_1$ with $c$."
+   ],
+   "ref": "Ch3 - p.42"
+  },
+  {
+   "id": "math_ch3_vec_forex_normal_equation",
+   "q": "A line or plane passes through $P_0$ and has normal $n$. Which vector equation represents it for any point $P$ on it?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$n\\cdot\\overrightarrow{P_0P}=0$"
+    },
+    {
+     "i": "2",
+     "x": "$n\\times\\overrightarrow{P_0P}=0$"
+    },
+    {
+     "i": "3",
+     "x": "$n\\cdot\\overrightarrow{P_0P}=1$"
+    },
+    {
+     "i": "4",
+     "x": "$n+\\overrightarrow{P_0P}=0$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\overrightarrow{P_0P}$ lies along the line or in the plane.",
+    "The normal $n$ is orthogonal to it.",
+    "Orthogonal vectors have a zero dot product: $n\\cdot\\overrightarrow{P_0P}=0$."
+   ],
+   "ref": "Ch3 - p.23"
+  }
+ ]
+}

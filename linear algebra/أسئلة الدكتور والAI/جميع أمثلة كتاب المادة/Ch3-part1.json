@@ -1,0 +1,482 @@
+{
+ "qs": [
+  {
+   "id": "math_ch3_vec_basics_ex1",
+   "q": "Find the vector $v$ from $A=(4,-2,6)$ to $B=(-7,0,9)$, and the vector $w$ from $B$ to $A$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$v=(-11,2,3)$, $w=(11,-2,-3)$"
+    },
+    {
+     "i": "2",
+     "x": "$v=(11,-2,-3)$, $w=(-11,2,3)$"
+    },
+    {
+     "i": "3",
+     "x": "$v=(-3,-2,15)$, $w=(3,2,-15)$"
+    },
+    {
+     "i": "4",
+     "x": "$v=(-11,-2,3)$, $w=(11,2,-3)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "<b>Rule:</b> subtract the initial point from the terminal point.",
+    "$v=\\overrightarrow{AB}=(-7-4,\\;0-(-2),\\;9-6)=(-11,2,3)$",
+    "$w=\\overrightarrow{BA}=(4-(-7),\\;-2-0,\\;6-9)=(11,-2,-3)$",
+    "<b>Notice:</b> $v=-w$."
+   ],
+   "ref": "Ch3 - p.5"
+  },
+  {
+   "id": "math_ch3_vec_arith_ex2a",
+   "q": "Given $u=(1,-2,6)$, compute $-u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-1,2,-6)$"
+    },
+    {
+     "i": "2",
+     "x": "$(1,2,-6)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-1,-2,-6)$"
+    },
+    {
+     "i": "4",
+     "x": "$(6,-2,1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The negative is the scalar multiple $(-1)u$.",
+    "Flip the sign of every component: $-u=(-1,2,-6)$."
+   ],
+   "ref": "Ch3 - p.11"
+  },
+  {
+   "id": "math_ch3_vec_arith_ex2b",
+   "q": "Given $a=(4,-6)$ and $b=(-3,-7)$, compute $a+b$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(1,-13)$"
+    },
+    {
+     "i": "2",
+     "x": "$(7,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(1,1)$"
+    },
+    {
+     "i": "4",
+     "x": "$(-12,42)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Add matching components.",
+    "$x$: $4+(-3)=1$",
+    "$y$: $-6+(-7)=-13$",
+    "Result: $(1,-13)$."
+   ],
+   "ref": "Ch3 - p.11"
+  },
+  {
+   "id": "math_ch3_vec_arith_ex2c",
+   "q": "Given $a=(4,-6)$ and $c=(-1,5)$, compute $a-c$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(5,-11)$"
+    },
+    {
+     "i": "2",
+     "x": "$(3,-1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-5,11)$"
+    },
+    {
+     "i": "4",
+     "x": "$(5,-1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Subtract matching components.",
+    "$x$: $4-(-1)=5$",
+    "$y$: $-6-5=-11$",
+    "Result: $(5,-11)$."
+   ],
+   "ref": "Ch3 - p.11"
+  },
+  {
+   "id": "math_ch3_vec_arith_ex2d",
+   "q": "Given $a=(4,-6)$, $b=(-3,-7)$, $c=(-1,5)$, compute $a+3b+c$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-6,-22)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-4,-22)$"
+    },
+    {
+     "i": "3",
+     "x": "$(0,-8)$"
+    },
+    {
+     "i": "4",
+     "x": "$(-6,-32)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Scale first: $3b=(-9,-21)$.",
+    "$x$: $4-9-1=-6$",
+    "$y$: $-6-21+5=-22$",
+    "<b>Note:</b> the chapter has a typo here ($10c$ instead of $c$)."
+   ],
+   "ref": "Ch3 - p.12"
+  },
+  {
+   "id": "math_ch3_vec_arith_ex2e",
+   "q": "Given $u=(1,-2,6)$, $v=(0,4,-1)$, $w=(9,2,-3)$, compute $u-v+2w$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(19,-2,1)$"
+    },
+    {
+     "i": "2",
+     "x": "$(19,6,-1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(10,-4,4)$"
+    },
+    {
+     "i": "4",
+     "x": "$(19,-2,-1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Scale first: $2w=(18,4,-6)$.",
+    "$x$: $1-0+18=19$",
+    "$y$: $-2-4+4=-2$",
+    "$z$: $6-(-1)+(-6)=1$",
+    "<b>Note:</b> the chapter prints $(19,6,-1)$, which is a mistake."
+   ],
+   "ref": "Ch3 - p.12"
+  },
+  {
+   "id": "math_ch3_vec_norm_ex3a",
+   "q": "Find $\\|u\\|$ for $u=(5,9,3)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\sqrt{115}$"
+    },
+    {
+     "i": "2",
+     "x": "$17$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt{97}$"
+    },
+    {
+     "i": "4",
+     "x": "$115$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|u\\|=\\sqrt{u_1^2+u_2^2+u_3^2}$",
+    "Squares: $25,\\;81,\\;9$",
+    "Sum $=115$, so $\\|u\\|=\\sqrt{115}$."
+   ],
+   "ref": "Ch3 - p.13"
+  },
+  {
+   "id": "math_ch3_vec_norm_ex3b",
+   "q": "Find $\\|v\\|$ for $v=(0,-1,0)$. Is it a unit vector?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$1$, yes"
+    },
+    {
+     "i": "2",
+     "x": "$-1$, no"
+    },
+    {
+     "i": "3",
+     "x": "$0$, no"
+    },
+    {
+     "i": "4",
+     "x": "$\\sqrt{3}$, no"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|v\\|=\\sqrt{0^2+(-1)^2+0^2}=1$",
+    "A unit vector has norm $1$, so $v$ is a unit vector."
+   ],
+   "ref": "Ch3 - p.14"
+  },
+  {
+   "id": "math_ch3_vec_norm_ex3c",
+   "q": "For $w=(-3,-4)$, find $\\|w\\|$ and $\\|\\frac{1}{5}w\\|$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$5$ and $1$"
+    },
+    {
+     "i": "2",
+     "x": "$7$ and $\\frac{7}{5}$"
+    },
+    {
+     "i": "3",
+     "x": "$25$ and $5$"
+    },
+    {
+     "i": "4",
+     "x": "$5$ and $\\frac{1}{5}$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\|w\\|=\\sqrt{9+16}=5$",
+    "<b>Method 1:</b> $\\frac15 w=(-\\frac35,-\\frac45)$, so the norm is $\\sqrt{\\frac{9}{25}+\\frac{16}{25}}=1$.",
+    "<b>Method 2:</b> $\\|cv\\|=|c|\\,\\|v\\|$ gives $\\frac15\\cdot5=1$.",
+    "So $\\frac15 w$ is a unit vector, but $w$ is not."
+   ],
+   "ref": "Ch3 - p.14"
+  },
+  {
+   "id": "math_ch3_vec_unit_ex4a",
+   "q": "Find a unit vector in the <b>same</b> direction as $v=(8,-6,0)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(\\frac{8}{10},-\\frac{6}{10},0)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-\\frac{8}{10},\\frac{6}{10},0)$"
+    },
+    {
+     "i": "3",
+     "x": "$(\\frac{8}{100},-\\frac{6}{100},0)$"
+    },
+    {
+     "i": "4",
+     "x": "$(\\frac{8}{14},-\\frac{6}{14},0)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Norm: $\\|v\\|=\\sqrt{64+36+0}=10$",
+    "Divide by the norm: $u=\\frac{1}{10}v$",
+    "$u=(\\frac{8}{10},-\\frac{6}{10},0)$"
+   ],
+   "ref": "Ch3 - p.15"
+  },
+  {
+   "id": "math_ch3_vec_unit_ex4b",
+   "q": "Find a unit vector in the <b>opposite</b> direction to $v=(8,-6,0)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-\\frac{8}{10},\\frac{6}{10},0)$"
+    },
+    {
+     "i": "2",
+     "x": "$(\\frac{8}{10},-\\frac{6}{10},0)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-8,6,0)$"
+    },
+    {
+     "i": "4",
+     "x": "$(-\\frac{8}{10},-\\frac{6}{10},0)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The same-direction unit vector is $u=(\\frac{8}{10},-\\frac{6}{10},0)$.",
+    "Negate it: $-u=(-\\frac{8}{10},\\frac{6}{10},0)$.",
+    "This equals dividing $v$ by $-\\|v\\|$."
+   ],
+   "ref": "Ch3 - p.16"
+  },
+  {
+   "id": "math_ch3_vec_comp_p1p2",
+   "q": "Find the components of $\\overrightarrow{P_1P_2}$ with $P_1(2,-1,4)$ and $P_2(7,5,-8)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(5,6,-12)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-5,-6,12)$"
+    },
+    {
+     "i": "3",
+     "x": "$(9,4,-4)$"
+    },
+    {
+     "i": "4",
+     "x": "$(5,4,-12)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$\\overrightarrow{P_1P_2}=\\overrightarrow{OP_2}-\\overrightarrow{OP_1}$",
+    "$x$: $7-2=5$",
+    "$y$: $5-(-1)=6$",
+    "$z$: $-8-4=-12$"
+   ],
+   "ref": "Ch3 - p.17"
+  },
+  {
+   "id": "math_ch3_vec_stdunit_inline",
+   "q": "Write $(1,2,3)$ and $(-1,5,-2)$ using the standard unit vectors.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$i+2j+3k$ and $-i+5j-2k$"
+    },
+    {
+     "i": "2",
+     "x": "$3i+2j+k$ and $-2i+5j-k$"
+    },
+    {
+     "i": "3",
+     "x": "$i+2j+3k$ and $i+5j+2k$"
+    },
+    {
+     "i": "4",
+     "x": "$6k$ and $2k$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$i=(1,0,0)$, $j=(0,1,0)$, $k=(0,0,1)$",
+    "Any vector: $u=u_1i+u_2j+u_3k$",
+    "Use each component, with its sign, as a coefficient."
+   ],
+   "ref": "Ch3 - p.31"
+  },
+  {
+   "id": "math_ch3_vec_forex_notation",
+   "q": "A vector $v$ has initial point $A$ and terminal point $B$. How is it written?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$v=\\overrightarrow{AB}$"
+    },
+    {
+     "i": "2",
+     "x": "$v=\\overrightarrow{BA}$"
+    },
+    {
+     "i": "3",
+     "x": "$v=A\\cdot B$"
+    },
+    {
+     "i": "4",
+     "x": "$v=\\"
+    },
+    {
+     "i": "5",
+     "x": "AB\\"
+    },
+    {
+     "i": "6",
+     "x": "$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The initial point is listed first.",
+    "The terminal point is listed second.",
+    "So $v=\\overrightarrow{AB}$."
+   ],
+   "ref": "Ch3 - p.1"
+  },
+  {
+   "id": "math_ch3_vec_forex_components",
+   "q": "A vector $v$ in 2-space starts at the origin and ends at $(v_1,v_2)$. What are its components?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$v=(v_1,v_2)$"
+    },
+    {
+     "i": "2",
+     "x": "$v=(v_2,v_1)$"
+    },
+    {
+     "i": "3",
+     "x": "$v=(-v_1,-v_2)$"
+    },
+    {
+     "i": "4",
+     "x": "$v=(0,0)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The initial point is $(0,0)$.",
+    "The components are the coordinates of the terminal point.",
+    "So $v=(v_1,v_2)$."
+   ],
+   "ref": "Ch3 - p.2"
+  },
+  {
+   "id": "math_ch3_vec_forex_position_vectors",
+   "q": "Which expression equals $\\overrightarrow{P_1P_2}$, where $O$ is the origin?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$\\overrightarrow{OP_2}-\\overrightarrow{OP_1}$"
+    },
+    {
+     "i": "2",
+     "x": "$\\overrightarrow{OP_1}-\\overrightarrow{OP_2}$"
+    },
+    {
+     "i": "3",
+     "x": "$\\overrightarrow{OP_1}+\\overrightarrow{OP_2}$"
+    },
+    {
+     "i": "4",
+     "x": "$\\overrightarrow{OP_1}\\cdot\\overrightarrow{OP_2}$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Take the terminal position vector.",
+    "Subtract the initial position vector.",
+    "$\\overrightarrow{P_1P_2}=(x_2-x_1,\\;y_2-y_1)$"
+   ],
+   "ref": "Ch3 - p.16"
+  }
+ ]
+}

@@ -1,0 +1,363 @@
+{
+ "qs": [
+  {
+   "id": "math_ch3_vec_proj_ex4a",
+   "q": "For $u=(-2,1)$, $a=(-3,2)$: find $proj_a u$ and $u-proj_a u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-\\frac{24}{13},\\frac{16}{13})$ and $(-\\frac{2}{13},-\\frac{3}{13})$"
+    },
+    {
+     "i": "2",
+     "x": "$(-\\frac{24}{13},\\frac{16}{13})$ and $(-\\frac{2}{13},-\\frac{3}{53})$"
+    },
+    {
+     "i": "3",
+     "x": "$(-\\frac{16}{5},\\frac{8}{5})$ and $(\\frac{6}{5},-\\frac{3}{5})$"
+    },
+    {
+     "i": "4",
+     "x": "$(-\\frac{2}{13},-\\frac{3}{13})$ and $(-\\frac{24}{13},\\frac{16}{13})$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot a=6+2=8$, $\\|a\\|^2=13$",
+    "$proj_a u=\\frac{8}{13}(-3,2)=(-\\frac{24}{13},\\frac{16}{13})$",
+    "$u-proj_a u=(-\\frac{2}{13},-\\frac{3}{13})$",
+    "<b>Note:</b> the chapter prints $-\\frac{3}{53}$, which is a typo."
+   ],
+   "ref": "Ch3 - p.28"
+  },
+  {
+   "id": "math_ch3_vec_proj_ex4b",
+   "q": "For $u=(4,1,1)$, $a=(3,0,0)$: find $proj_a u$ and $u-proj_a u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(4,0,0)$ and $(0,1,1)$"
+    },
+    {
+     "i": "2",
+     "x": "$(\\frac13,0,0)$ and $(\\frac{11}{3},1,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(12,0,0)$ and $(-8,1,1)$"
+    },
+    {
+     "i": "4",
+     "x": "$(0,1,1)$ and $(4,0,0)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot a=12$, $\\|a\\|^2=9$",
+    "$proj_a u=\\frac{12}{9}(3,0,0)=(4,0,0)$",
+    "$u-proj_a u=(0,1,1)$",
+    "<b>Note:</b> the chapter uses $u\\cdot a=1$, which is a mistake."
+   ],
+   "ref": "Ch3 - p.28"
+  },
+  {
+   "id": "math_ch3_vec_proj_ex5a",
+   "q": "For $u=(4,2)$, $a=(1,1)$: find $proj_a u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(3,3)$"
+    },
+    {
+     "i": "2",
+     "x": "$(6,6)$"
+    },
+    {
+     "i": "3",
+     "x": "$(\\frac65,\\frac35)$"
+    },
+    {
+     "i": "4",
+     "x": "$(4,2)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot a=4+2=6$",
+    "$\\|a\\|^2=2$",
+    "$proj_a u=\\frac62(1,1)=(3,3)$"
+   ],
+   "ref": "Ch3 - p.29"
+  },
+  {
+   "id": "math_ch3_vec_proj_ex5b",
+   "q": "For $u=(4,2)$, $a=(1,1)$: find $proj_u a$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(\\frac65,\\frac35)$"
+    },
+    {
+     "i": "2",
+     "x": "$(\\frac43,\\frac23)$"
+    },
+    {
+     "i": "3",
+     "x": "$(3,3)$"
+    },
+    {
+     "i": "4",
+     "x": "$(\\frac35,\\frac65)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$a\\cdot u=6$",
+    "$\\|u\\|^2=16+4=20$",
+    "$proj_u a=\\frac{6}{20}(4,2)=(\\frac65,\\frac35)$",
+    "So $proj_u a\\neq proj_a u$.",
+    "<b>Note:</b> the chapter uses $18$ instead of $20$."
+   ],
+   "ref": "Ch3 - p.30"
+  },
+  {
+   "id": "math_ch3_vec_cross_ex6",
+   "q": "Compute $u\\times v$ for $u=(4,-9,1)$, $v=(3,-2,7)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-61,-25,19)$"
+    },
+    {
+     "i": "2",
+     "x": "$(-61,25,19)$"
+    },
+    {
+     "i": "3",
+     "x": "$(61,25,-19)$"
+    },
+    {
+     "i": "4",
+     "x": "$(-65,-25,-35)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$i$: $(-9)(7)-(1)(-2)=-61$",
+    "$j$: $(1)(3)-(4)(7)=-25$",
+    "$k$: $(4)(-2)-(-9)(3)=19$",
+    "Result: $-61i-25j+19k$"
+   ],
+   "ref": "Ch3 - p.32"
+  },
+  {
+   "id": "math_ch3_vec_cross_ex7a",
+   "q": "For $u=(1,-1,0)$, $v=(1,0,1)$: find $u\\times v$ and $v\\times u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(-1,-1,1)$ and $(1,1,-1)$"
+    },
+    {
+     "i": "2",
+     "x": "$(1,1,-1)$ and $(-1,-1,1)$"
+    },
+    {
+     "i": "3",
+     "x": "$(-1,1,1)$ and $(1,-1,-1)$"
+    },
+    {
+     "i": "4",
+     "x": "$(-1,-1,1)$ and $(-1,-1,1)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\times v=(-1-0,\\;0-1,\\;0+1)=(-1,-1,1)$",
+    "Swapping the order flips the sign.",
+    "$v\\times u=(1,1,-1)$"
+   ],
+   "ref": "Ch3 - p.35"
+  },
+  {
+   "id": "math_ch3_vec_cross_ex7b",
+   "q": "For $u=(1,-1,0)$, find $u\\times u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(0,0,0)$"
+    },
+    {
+     "i": "2",
+     "x": "$(1,1,0)$"
+    },
+    {
+     "i": "3",
+     "x": "$(0,0,2)$"
+    },
+    {
+     "i": "4",
+     "x": "$(2,-2,0)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "The determinant has two identical rows.",
+    "So every component is zero.",
+    "Also $\\sin 0^\\circ=0$."
+   ],
+   "ref": "Ch3 - p.35"
+  },
+  {
+   "id": "math_ch3_vec_cross_ex7c",
+   "q": "For $u=(1,-1,0)$, $v=(1,0,1)$: find $u\\cdot(u\\times v)$ and $v\\cdot(u\\times v)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$0$ and $0$"
+    },
+    {
+     "i": "2",
+     "x": "$1$ and $1$"
+    },
+    {
+     "i": "3",
+     "x": "$-2$ and $2$"
+    },
+    {
+     "i": "4",
+     "x": "$0$ and $2$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\times v=(-1,-1,1)$",
+    "$u\\cdot(u\\times v)=-1+1+0=0$",
+    "$v\\cdot(u\\times v)=-1+0+1=0$",
+    "The cross product is orthogonal to both vectors."
+   ],
+   "ref": "Ch3 - p.35"
+  },
+  {
+   "id": "math_ch3_vec_cross_ex8",
+   "q": "For $u=(1,-1,0)$, $v=(0,-2,0)$: verify $\\|u\\times v\\|=\\|u\\|\\|v\\|\\sin\\theta$. What is the common value?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$2$"
+    },
+    {
+     "i": "2",
+     "x": "$2\\sqrt2$"
+    },
+    {
+     "i": "3",
+     "x": "$\\sqrt2$"
+    },
+    {
+     "i": "4",
+     "x": "$4$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\times v=(0,0,-2)$, so $\\|u\\times v\\|=2$",
+    "$\\|u\\|=\\sqrt2$, $\\|v\\|=2$",
+    "$\\cos\\theta=\\frac{2}{2\\sqrt2}$, so $\\theta=45^\\circ$",
+    "$\\sqrt2\\cdot2\\cdot\\frac{\\sqrt2}{2}=2$. Verified."
+   ],
+   "ref": "Ch3 - p.36"
+  },
+  {
+   "id": "math_ch3_vec_proj_summary",
+   "q": "For $u=(1,-1,0)$, $a=(2,-1,2)$: find $proj_a u$ and $u-proj_a u$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$(\\frac23,-\\frac13,\\frac23)$ and $(\\frac13,-\\frac23,-\\frac23)$"
+    },
+    {
+     "i": "2",
+     "x": "$(\\frac65,-\\frac35,\\frac65)$ and $(-\\frac15,-\\frac25,-\\frac65)$"
+    },
+    {
+     "i": "3",
+     "x": "$(2,-1,2)$ and $(-1,0,-2)$"
+    },
+    {
+     "i": "4",
+     "x": "$(\\frac13,-\\frac23,-\\frac23)$ and $(\\frac23,-\\frac13,\\frac23)$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$u\\cdot a=2+1+0=3$",
+    "$\\|a\\|^2=9$",
+    "$proj_a u=\\frac13 a=(\\frac23,-\\frac13,\\frac23)$",
+    "$u-proj_a u=(\\frac13,-\\frac23,-\\frac23)$",
+    "<b>Note:</b> the chapter's printed answer is wrong."
+   ],
+   "ref": "Ch3 - p.42"
+  },
+  {
+   "id": "math_ch3_vec_cross_summary",
+   "q": "Compute $u\\times v$ for $u=(1,1,-2)$, $v=(1,0,1)$.",
+   "c": [
+    {
+     "i": "1",
+     "x": "$i-3j-k$"
+    },
+    {
+     "i": "2",
+     "x": "$i-2j-k$"
+    },
+    {
+     "i": "3",
+     "x": "$i+3j-k$"
+    },
+    {
+     "i": "4",
+     "x": "$-i+3j+k$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "$i$: $(1)(1)-(-2)(0)=1$",
+    "$j$: $(-2)(1)-(1)(1)=-3$",
+    "$k$: $(1)(0)-(1)(1)=-1$",
+    "<b>Note:</b> the chapter prints $i-2j-k$, which is a mistake."
+   ],
+   "ref": "Ch3 - p.43"
+  },
+  {
+   "id": "math_ch3_vec_forex_decomposition",
+   "q": "$u$ and $a$ start at point $Q$, and $w_1$ runs from $Q$ to the foot of the perpendicular from the tip of $u$ to the line through $a$. How is $w_2$ defined so that $u=w_1+w_2$?",
+   "c": [
+    {
+     "i": "1",
+     "x": "$w_2=u-w_1$"
+    },
+    {
+     "i": "2",
+     "x": "$w_2=w_1-u$"
+    },
+    {
+     "i": "3",
+     "x": "$w_2=u+w_1$"
+    },
+    {
+     "i": "4",
+     "x": "$w_2=a-w_1$"
+    }
+   ],
+   "a": "1",
+   "e": [
+    "Drop a perpendicular from the tip of $u$ to the line through $a$.",
+    "$w_1$ is a scalar multiple of $a$.",
+    "Set $w_2=u-w_1$, so $w_1+w_2=u$.",
+    "$w_2$ is orthogonal to $a$."
+   ],
+   "ref": "Ch3 - p.26"
+  }
+ ]
+}
