@@ -1,0 +1,1300 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch1_0001",
+   "q": "_____ define the ways in which system resources are used to solve user problems.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Device drivers"
+    },
+    {
+     "i": "2",
+     "x": "Operating systems"
+    },
+    {
+     "i": "3",
+     "x": "Application programs"
+    },
+    {
+     "i": "4",
+     "x": "System programs"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Application programs</b> define how resources are used to solve user problems."
+  },
+  {
+   "id": "ai_os_ch1_0002",
+   "q": "When the operating system is viewed as a _____, it manages resources and decides how to allocate them.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "control program"
+    },
+    {
+     "i": "2",
+     "x": "command interpreter"
+    },
+    {
+     "i": "3",
+     "x": "resident monitor"
+    },
+    {
+     "i": "4",
+     "x": "resource allocator"
+    }
+   ],
+   "a": "4",
+   "e": "As a <b>resource allocator</b> the OS manages resources and allocates them to programs and users."
+  },
+  {
+   "id": "ai_os_ch1_0003",
+   "q": "As a _____, the operating system manages the execution of user programs to prevent errors and improper use.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "resource allocator"
+    },
+    {
+     "i": "2",
+     "x": "control program"
+    },
+    {
+     "i": "3",
+     "x": "bootstrap program"
+    },
+    {
+     "i": "4",
+     "x": "system program"
+    }
+   ],
+   "a": "2",
+   "e": "A <b>control program</b> controls I/O devices and user programs to prevent errors and misuse."
+  },
+  {
+   "id": "ai_os_ch1_0004",
+   "q": "The _____ is the one program running at all times on the computer.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device driver"
+    },
+    {
+     "i": "2",
+     "x": "bootstrap program"
+    },
+    {
+     "i": "3",
+     "x": "kernel"
+    },
+    {
+     "i": "4",
+     "x": "system program"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>kernel</b> runs at all times."
+  },
+  {
+   "id": "ai_os_ch1_0005",
+   "q": "Which of the following is <u>not</u> associated with the operating system?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The operating system kernel"
+    },
+    {
+     "i": "2",
+     "x": "Application programs"
+    },
+    {
+     "i": "3",
+     "x": "System programs"
+    },
+    {
+     "i": "4",
+     "x": "Device drivers"
+    }
+   ],
+   "a": "2",
+   "e": "Application programs are not associated with the OS."
+  },
+  {
+   "id": "ai_os_ch1_0006",
+   "q": "The _____ synchronizes access to the shared memory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "system bus"
+    },
+    {
+     "i": "2",
+     "x": "memory driver"
+    },
+    {
+     "i": "3",
+     "x": "memory controller"
+    },
+    {
+     "i": "4",
+     "x": "device controller"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>memory controller</b> synchronizes access to shared memory between the CPU and device controllers."
+  },
+  {
+   "id": "ai_os_ch1_0007",
+   "q": "The bootstrap program is stored in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "RAM or cache"
+    },
+    {
+     "i": "2",
+     "x": "CPU registers"
+    },
+    {
+     "i": "3",
+     "x": "hard disk or SSD"
+    },
+    {
+     "i": "4",
+     "x": "ROM or EEPROM"
+    }
+   ],
+   "a": "4",
+   "e": "It is firmware stored in <b>ROM or EEPROM</b>."
+  },
+  {
+   "id": "ai_os_ch1_0008",
+   "q": "The bootstrap program is also known by the general term _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hardware"
+    },
+    {
+     "i": "2",
+     "x": "firmware"
+    },
+    {
+     "i": "3",
+     "x": "freeware"
+    },
+    {
+     "i": "4",
+     "x": "middleware"
+    }
+   ],
+   "a": "2",
+   "e": "A program stored in ROM/EEPROM is called <b>firmware</b>."
+  },
+  {
+   "id": "ai_os_ch1_0009",
+   "q": "A software-generated interrupt is called a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "signal"
+    },
+    {
+     "i": "2",
+     "x": "handler"
+    },
+    {
+     "i": "3",
+     "x": "trap"
+    },
+    {
+     "i": "4",
+     "x": "vector"
+    }
+   ],
+   "a": "3",
+   "e": "A software interrupt is a <b>trap</b>."
+  },
+  {
+   "id": "ai_os_ch1_0010",
+   "q": "A software-generated interrupt occurs by executing a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "load instruction"
+    },
+    {
+     "i": "2",
+     "x": "store instruction"
+    },
+    {
+     "i": "3",
+     "x": "context switch"
+    },
+    {
+     "i": "4",
+     "x": "system call"
+    }
+   ],
+   "a": "4",
+   "e": "Software interrupts occur by executing a <b>system call</b>."
+  },
+  {
+   "id": "ai_os_ch1_0011",
+   "q": "The interrupt vector is stored in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the CPU registers"
+    },
+    {
+     "i": "2",
+     "x": "low memory"
+    },
+    {
+     "i": "3",
+     "x": "cache memory"
+    },
+    {
+     "i": "4",
+     "x": "high memory"
+    }
+   ],
+   "a": "2",
+   "e": "The interrupt vector is kept in <b>low memory</b>."
+  },
+  {
+   "id": "ai_os_ch1_0012",
+   "q": "The CPU can load instructions only from _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the device buffer"
+    },
+    {
+     "i": "2",
+     "x": "secondary storage"
+    },
+    {
+     "i": "3",
+     "x": "tertiary storage"
+    },
+    {
+     "i": "4",
+     "x": "main memory"
+    }
+   ],
+   "a": "4",
+   "e": "Instructions must be in <b>main memory</b> (RAM) to be loaded."
+  },
+  {
+   "id": "ai_os_ch1_0013",
+   "q": "The _____ instruction moves the content of a CPU register to main memory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "push"
+    },
+    {
+     "i": "2",
+     "x": "fetch"
+    },
+    {
+     "i": "3",
+     "x": "store"
+    },
+    {
+     "i": "4",
+     "x": "load"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Store</b> moves register content to RAM; load does the opposite."
+  },
+  {
+   "id": "ai_os_ch1_0014",
+   "q": "Main memory is usually implemented as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SRAM"
+    },
+    {
+     "i": "2",
+     "x": "ROM"
+    },
+    {
+     "i": "3",
+     "x": "DRAM"
+    },
+    {
+     "i": "4",
+     "x": "EEPROM"
+    }
+   ],
+   "a": "3",
+   "e": "RAM is implemented as <b>DRAM</b>."
+  },
+  {
+   "id": "ai_os_ch1_0015",
+   "q": "In the instruction cycle, the instruction is stored in the instruction register during the _____ step.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "decode"
+    },
+    {
+     "i": "2",
+     "x": "store"
+    },
+    {
+     "i": "3",
+     "x": "execute"
+    },
+    {
+     "i": "4",
+     "x": "fetch"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Fetch</b> reads the instruction from memory into the instruction register."
+  },
+  {
+   "id": "ai_os_ch1_0016",
+   "q": "Fetching operands from memory into internal registers may be required by the _____ step.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "decode"
+    },
+    {
+     "i": "2",
+     "x": "fetch"
+    },
+    {
+     "i": "3",
+     "x": "execute"
+    },
+    {
+     "i": "4",
+     "x": "interrupt"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Decoding</b> may require fetching operands."
+  },
+  {
+   "id": "ai_os_ch1_0017",
+   "q": "Which of the following is a volatile storage?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "cache"
+    },
+    {
+     "i": "2",
+     "x": "optical disk"
+    },
+    {
+     "i": "3",
+     "x": "hard-disk drive"
+    },
+    {
+     "i": "4",
+     "x": "magnetic tape"
+    }
+   ],
+   "a": "1",
+   "e": "Registers, cache and main memory are volatile."
+  },
+  {
+   "id": "ai_os_ch1_0018",
+   "q": "Optical disks and magnetic tapes are considered _____ storage.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "volatile"
+    },
+    {
+     "i": "2",
+     "x": "tertiary"
+    },
+    {
+     "i": "3",
+     "x": "primary"
+    },
+    {
+     "i": "4",
+     "x": "secondary"
+    }
+   ],
+   "a": "2",
+   "e": "They are <b>tertiary</b> storage."
+  },
+  {
+   "id": "ai_os_ch1_0019",
+   "q": "Which of the following has the fastest access time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "nonvolatile memory"
+    },
+    {
+     "i": "2",
+     "x": "registers"
+    },
+    {
+     "i": "3",
+     "x": "main memory"
+    },
+    {
+     "i": "4",
+     "x": "cache"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Registers</b> are at the top of the storage hierarchy."
+  },
+  {
+   "id": "ai_os_ch1_0020",
+   "q": "The main requirement for secondary storage is to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "lose data when powered off"
+    },
+    {
+     "i": "2",
+     "x": "be faster than main memory"
+    },
+    {
+     "i": "3",
+     "x": "be directly run by the CPU"
+    },
+    {
+     "i": "4",
+     "x": "hold large data permanently"
+    }
+   ],
+   "a": "4",
+   "e": "Secondary storage holds large quantities of data permanently."
+  },
+  {
+   "id": "ai_os_ch1_0021",
+   "q": "The operating system provides a _____ that presents a uniform interface to the device.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device driver"
+    },
+    {
+     "i": "2",
+     "x": "local buffer"
+    },
+    {
+     "i": "3",
+     "x": "device controller"
+    },
+    {
+     "i": "4",
+     "x": "system call"
+    }
+   ],
+   "a": "1",
+   "e": "A <b>device driver</b> understands the controller and gives a uniform interface."
+  },
+  {
+   "id": "ai_os_ch1_0022",
+   "q": "In an I/O operation, the device driver starts by loading the _____ within the device controller.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "local buffer"
+    },
+    {
+     "i": "2",
+     "x": "registers"
+    },
+    {
+     "i": "3",
+     "x": "instructions"
+    },
+    {
+     "i": "4",
+     "x": "interrupt vector"
+    }
+   ],
+   "a": "2",
+   "e": "The driver loads the controller's <b>registers</b>."
+  },
+  {
+   "id": "ai_os_ch1_0023",
+   "q": "In DMA, the device controller generates one interrupt per _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "instruction"
+    },
+    {
+     "i": "2",
+     "x": "byte"
+    },
+    {
+     "i": "3",
+     "x": "word"
+    },
+    {
+     "i": "4",
+     "x": "block"
+    }
+   ],
+   "a": "4",
+   "e": "DMA gives <b>one interrupt per block</b> rather than per byte."
+  },
+  {
+   "id": "ai_os_ch1_0024",
+   "q": "A _____ processor has a limited instruction set and cannot execute user processes.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "multicore"
+    },
+    {
+     "i": "2",
+     "x": "special-purpose"
+    },
+    {
+     "i": "3",
+     "x": "symmetric"
+    },
+    {
+     "i": "4",
+     "x": "general-purpose"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Special-purpose</b> processors (disk, keyboard, graphics) have limited instruction sets."
+  },
+  {
+   "id": "ai_os_ch1_0025",
+   "q": "A single-processor system has only one _____ processor.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device-specific"
+    },
+    {
+     "i": "2",
+     "x": "general-purpose"
+    },
+    {
+     "i": "3",
+     "x": "special-purpose"
+    },
+    {
+     "i": "4",
+     "x": "graphics"
+    }
+   ],
+   "a": "2",
+   "e": "It may have special-purpose processors but only one general-purpose CPU."
+  },
+  {
+   "id": "ai_os_ch1_0026",
+   "q": "Multiprocessor systems are also known as _____ systems.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "distributed"
+    },
+    {
+     "i": "2",
+     "x": "loosely-coupled"
+    },
+    {
+     "i": "3",
+     "x": "clustered"
+    },
+    {
+     "i": "4",
+     "x": "tightly-coupled"
+    }
+   ],
+   "a": "4",
+   "e": "They are <b>parallel</b> or <b>tightly-coupled</b> systems."
+  },
+  {
+   "id": "ai_os_ch1_0027",
+   "q": "Sharing peripherals and power supplies in multiprocessor systems is an advantage called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "economy of scale"
+    },
+    {
+     "i": "2",
+     "x": "increased throughput"
+    },
+    {
+     "i": "3",
+     "x": "graceful degradation"
+    },
+    {
+     "i": "4",
+     "x": "increased reliability"
+    }
+   ],
+   "a": "1",
+   "e": "Sharing means less cost: <b>economy of scale</b>."
+  },
+  {
+   "id": "ai_os_ch1_0028",
+   "q": "_____ is the ability to continue providing service proportional to the level of surviving hardware.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Graceful degradation"
+    },
+    {
+     "i": "2",
+     "x": "Fault tolerance"
+    },
+    {
+     "i": "3",
+     "x": "High availability"
+    },
+    {
+     "i": "4",
+     "x": "Load balancing"
+    }
+   ],
+   "a": "1",
+   "e": "This is <b>graceful degradation</b>."
+  },
+  {
+   "id": "ai_os_ch1_0029",
+   "q": "A _____ system requires a mechanism to detect, diagnose, and correct failures.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "time-sharing"
+    },
+    {
+     "i": "2",
+     "x": "real-time"
+    },
+    {
+     "i": "3",
+     "x": "multiprogrammed"
+    },
+    {
+     "i": "4",
+     "x": "fault tolerant"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Fault tolerance</b> needs detection, diagnosis and correction."
+  },
+  {
+   "id": "ai_os_ch1_0030",
+   "q": "In _____ multiprocessing, a boss processor schedules and allocates work to worker processors.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "symmetric"
+    },
+    {
+     "i": "2",
+     "x": "asymmetric"
+    },
+    {
+     "i": "3",
+     "x": "multicore"
+    },
+    {
+     "i": "4",
+     "x": "clustered"
+    }
+   ],
+   "a": "2",
+   "e": "Boss-worker is <b>asymmetric</b> multiprocessing."
+  },
+  {
+   "id": "ai_os_ch1_0031",
+   "q": "In SMP systems, all processors are _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "nodes"
+    },
+    {
+     "i": "2",
+     "x": "workers"
+    },
+    {
+     "i": "3",
+     "x": "bosses"
+    },
+    {
+     "i": "4",
+     "x": "peers"
+    }
+   ],
+   "a": "4",
+   "e": "In <b>SMP</b> every processor can perform any task."
+  },
+  {
+   "id": "ai_os_ch1_0032",
+   "q": "Which statement about multicore systems is <u>correct</u>?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "They are multiprocessor systems"
+    },
+    {
+     "i": "2",
+     "x": "Their cores are linked through a LAN"
+    },
+    {
+     "i": "3",
+     "x": "They use more power than many chips"
+    },
+    {
+     "i": "4",
+     "x": "They always have one computing core"
+    }
+   ],
+   "a": "1",
+   "e": "Multicore systems are multiprocessor systems, but not the reverse."
+  },
+  {
+   "id": "ai_os_ch1_0033",
+   "q": "Clustered systems are also known as _____ systems.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "embedded"
+    },
+    {
+     "i": "2",
+     "x": "tightly-coupled"
+    },
+    {
+     "i": "3",
+     "x": "loosely-coupled"
+    },
+    {
+     "i": "4",
+     "x": "parallel"
+    }
+   ],
+   "a": "3",
+   "e": "Clusters are <b>loosely-coupled</b>."
+  },
+  {
+   "id": "ai_os_ch1_0034",
+   "q": "In _____ clustering, two or more nodes run applications and monitor each other.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "asymmetric"
+    },
+    {
+     "i": "2",
+     "x": "client-server"
+    },
+    {
+     "i": "3",
+     "x": "symmetric"
+    },
+    {
+     "i": "4",
+     "x": "hot-standby"
+    }
+   ],
+   "a": "3",
+   "e": "This is <b>symmetric clustering</b>."
+  },
+  {
+   "id": "ai_os_ch1_0035",
+   "q": "_____ divides a program into separate components that run in parallel on cluster nodes.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Virtualization"
+    },
+    {
+     "i": "2",
+     "x": "Caching"
+    },
+    {
+     "i": "3",
+     "x": "Parallelization"
+    },
+    {
+     "i": "4",
+     "x": "Multiprogramming"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Parallelization</b> splits a program into parallel components."
+  },
+  {
+   "id": "ai_os_ch1_0036",
+   "q": "In dual-mode operation, the mode bit value _____ indicates kernel mode.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "3"
+    },
+    {
+     "i": "3",
+     "x": "0"
+    },
+    {
+     "i": "4",
+     "x": "2"
+    }
+   ],
+   "a": "3",
+   "e": "Kernel = 0, user = 1."
+  },
+  {
+   "id": "ai_os_ch1_0037",
+   "q": "When a user process calls a system call, the mode bit changes from _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1 to 0"
+    },
+    {
+     "i": "2",
+     "x": "1 to 2"
+    },
+    {
+     "i": "3",
+     "x": "0 to 1"
+    },
+    {
+     "i": "4",
+     "x": "0 to 2"
+    }
+   ],
+   "a": "1",
+   "e": "The trap switches from user (1) to kernel (0)."
+  },
+  {
+   "id": "ai_os_ch1_0038",
+   "q": "The virtual machine manager mode has _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the same privileges as user mode"
+    },
+    {
+     "i": "2",
+     "x": "more privileges than kernel mode"
+    },
+    {
+     "i": "3",
+     "x": "the same privileges as kernel mode"
+    },
+    {
+     "i": "4",
+     "x": "more privileges than user mode"
+    }
+   ],
+   "a": "4",
+   "e": "VMM mode is between user and kernel."
+  },
+  {
+   "id": "ai_os_ch1_0039",
+   "q": "The _____ prevents a user program from running too long by interrupting the system.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "timer"
+    },
+    {
+     "i": "2",
+     "x": "mode bit"
+    },
+    {
+     "i": "3",
+     "x": "dispatcher"
+    },
+    {
+     "i": "4",
+     "x": "interrupt vector"
+    }
+   ],
+   "a": "1",
+   "e": "The <b>timer</b> returns control to the OS."
+  },
+  {
+   "id": "ai_os_ch1_0040",
+   "q": "Instructions that modify the content of the timer are _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "privileged"
+    },
+    {
+     "i": "2",
+     "x": "unprivileged"
+    },
+    {
+     "i": "3",
+     "x": "cached"
+    },
+    {
+     "i": "4",
+     "x": "user-level"
+    }
+   ],
+   "a": "1",
+   "e": "Only the OS may modify the timer, so these instructions are <b>privileged</b>."
+  },
+  {
+   "id": "ai_os_ch1_0041",
+   "q": "A _____ is used in mobile devices to detect orientation with respect to the ground.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "gyroscope"
+    },
+    {
+     "i": "2",
+     "x": "GPS receiver"
+    },
+    {
+     "i": "3",
+     "x": "accelerometer"
+    },
+    {
+     "i": "4",
+     "x": "timer"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Gyroscopes</b> detect orientation; accelerometers measure linear acceleration."
+  },
+  {
+   "id": "ai_os_ch1_0042",
+   "q": "A _____ connects computer nodes within a city.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PAN"
+    },
+    {
+     "i": "2",
+     "x": "WAN"
+    },
+    {
+     "i": "3",
+     "x": "MAN"
+    },
+    {
+     "i": "4",
+     "x": "LAN"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Metropolitan-area network</b>."
+  },
+  {
+   "id": "ai_os_ch1_0043",
+   "q": "A _____ allows clients to create, update, read, and delete files.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "peer node"
+    },
+    {
+     "i": "2",
+     "x": "web client"
+    },
+    {
+     "i": "3",
+     "x": "file-server"
+    },
+    {
+     "i": "4",
+     "x": "compute-server"
+    }
+   ],
+   "a": "3",
+   "e": "This is a <b>file-server</b>."
+  },
+  {
+   "id": "ai_os_ch1_0044",
+   "q": "In client-server systems, the _____ is considered a bottleneck.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "network node"
+    },
+    {
+     "i": "2",
+     "x": "device driver"
+    },
+    {
+     "i": "3",
+     "x": "server"
+    },
+    {
+     "i": "4",
+     "x": "client"
+    }
+   ],
+   "a": "3",
+   "e": "P2P avoids this by having several nodes provide the service."
+  },
+  {
+   "id": "ai_os_ch1_0045",
+   "q": "In a _____ system, a node must first join and may act as both a client and a server.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "peer-to-peer"
+    },
+    {
+     "i": "2",
+     "x": "clustered"
+    },
+    {
+     "i": "3",
+     "x": "multiprocessor"
+    },
+    {
+     "i": "4",
+     "x": "client-server"
+    }
+   ],
+   "a": "1",
+   "e": "All nodes are <b>peers</b>."
+  },
+  {
+   "id": "ai_os_ch1_0046",
+   "q": "In virtualization, the _____ runs the guest machines and protects each one from the others.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "guest operating system"
+    },
+    {
+     "i": "2",
+     "x": "host application program"
+    },
+    {
+     "i": "3",
+     "x": "device driver"
+    },
+    {
+     "i": "4",
+     "x": "virtual machine manager"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>VMM</b> manages guests and isolates them."
+  },
+  {
+   "id": "ai_os_ch1_0047",
+   "q": "A _____ cloud includes both public and private cloud components.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hybrid"
+    },
+    {
+     "i": "2",
+     "x": "public"
+    },
+    {
+     "i": "3",
+     "x": "community"
+    },
+    {
+     "i": "4",
+     "x": "private"
+    }
+   ],
+   "a": "1",
+   "e": "A <b>hybrid</b> cloud combines both."
+  },
+  {
+   "id": "ai_os_ch1_0048",
+   "q": "Google Docs is an example of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "VMM"
+    },
+    {
+     "i": "2",
+     "x": "SaaS"
+    },
+    {
+     "i": "3",
+     "x": "IaaS"
+    },
+    {
+     "i": "4",
+     "x": "PaaS"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Software as a service</b> provides applications."
+  }
+ ]
+}

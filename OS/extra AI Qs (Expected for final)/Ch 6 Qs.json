@@ -1,0 +1,1084 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch6_0001",
+   "q": "Process execution begins and ends with a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "context switch"
+    },
+    {
+     "i": "2",
+     "x": "I/O burst"
+    },
+    {
+     "i": "3",
+     "x": "time quantum"
+    },
+    {
+     "i": "4",
+     "x": "CPU burst"
+    }
+   ],
+   "a": "4",
+   "e": "Execution is a cycle of CPU and I/O bursts."
+  },
+  {
+   "id": "ai_os_ch6_0002",
+   "q": "The CPU scheduler selects a process for execution from the _____ queue.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device"
+    },
+    {
+     "i": "2",
+     "x": "job"
+    },
+    {
+     "i": "3",
+     "x": "ready"
+    },
+    {
+     "i": "4",
+     "x": "wait"
+    }
+   ],
+   "a": "3",
+   "e": "It picks from the <b>ready queue</b>."
+  },
+  {
+   "id": "ai_os_ch6_0003",
+   "q": "Switching to user mode and jumping to the proper location in the program is done by the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "CPU scheduler"
+    },
+    {
+     "i": "2",
+     "x": "device driver"
+    },
+    {
+     "i": "3",
+     "x": "interrupt vector"
+    },
+    {
+     "i": "4",
+     "x": "dispatcher"
+    }
+   ],
+   "a": "4",
+   "e": "These are the <b>dispatcher</b> functions."
+  },
+  {
+   "id": "ai_os_ch6_0004",
+   "q": "The time taken by the dispatcher to stop one process and start another is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "response time"
+    },
+    {
+     "i": "2",
+     "x": "waiting time"
+    },
+    {
+     "i": "3",
+     "x": "dispatch latency"
+    },
+    {
+     "i": "4",
+     "x": "turnaround time"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Dispatch latency</b>."
+  },
+  {
+   "id": "ai_os_ch6_0005",
+   "q": "In _____ scheduling, no process can be forced to stop while it is running.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "preemptive"
+    },
+    {
+     "i": "2",
+     "x": "round-robin"
+    },
+    {
+     "i": "3",
+     "x": "multilevel feedback"
+    },
+    {
+     "i": "4",
+     "x": "non-preemptive"
+    }
+   ],
+   "a": "4",
+   "e": "Also called cooperative scheduling."
+  },
+  {
+   "id": "ai_os_ch6_0006",
+   "q": "Non-preemptive scheduling is also known as _____ scheduling.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "competitive"
+    },
+    {
+     "i": "2",
+     "x": "real-time"
+    },
+    {
+     "i": "3",
+     "x": "priority"
+    },
+    {
+     "i": "4",
+     "x": "cooperative"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Cooperative</b> scheduling."
+  },
+  {
+   "id": "ai_os_ch6_0007",
+   "q": "The number of processes completed per time unit is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "turnaround time"
+    },
+    {
+     "i": "2",
+     "x": "CPU utilization"
+    },
+    {
+     "i": "3",
+     "x": "throughput"
+    },
+    {
+     "i": "4",
+     "x": "response time"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Throughput</b>."
+  },
+  {
+   "id": "ai_os_ch6_0008",
+   "q": "The time spent by a process in the ready queue is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "response time"
+    },
+    {
+     "i": "2",
+     "x": "dispatch latency"
+    },
+    {
+     "i": "3",
+     "x": "waiting time"
+    },
+    {
+     "i": "4",
+     "x": "turnaround time"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Waiting time</b>."
+  },
+  {
+   "id": "ai_os_ch6_0009",
+   "q": "Response time is calculated as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "start time − arrival time"
+    },
+    {
+     "i": "2",
+     "x": "turnaround time − burst time"
+    },
+    {
+     "i": "3",
+     "x": "completion time − arrival time"
+    },
+    {
+     "i": "4",
+     "x": "completion time − start time"
+    }
+   ],
+   "a": "1",
+   "e": "From submission to the first response."
+  },
+  {
+   "id": "ai_os_ch6_0010",
+   "q": "Waiting time is calculated as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "start time − completion time"
+    },
+    {
+     "i": "2",
+     "x": "burst time − response time"
+    },
+    {
+     "i": "3",
+     "x": "turnaround time − burst time"
+    },
+    {
+     "i": "4",
+     "x": "completion time − arrival time"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Waiting = turnaround − burst</b>."
+  },
+  {
+   "id": "ai_os_ch6_0011",
+   "q": "The ready queue of the FCFS algorithm can be implemented using a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "binary tree"
+    },
+    {
+     "i": "2",
+     "x": "LIFO stack"
+    },
+    {
+     "i": "3",
+     "x": "hash table"
+    },
+    {
+     "i": "4",
+     "x": "FIFO queue"
+    }
+   ],
+   "a": "4",
+   "e": "New PCBs are linked to the tail."
+  },
+  {
+   "id": "ai_os_ch6_0012",
+   "q": "Short processes waiting for one big process to get off the CPU is known as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "dispatch latency"
+    },
+    {
+     "i": "2",
+     "x": "aging"
+    },
+    {
+     "i": "3",
+     "x": "starvation"
+    },
+    {
+     "i": "4",
+     "x": "convoy effect"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>convoy effect</b> of FCFS."
+  },
+  {
+   "id": "ai_os_ch6_0013",
+   "q": "The preemptive version of SJF is known as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "multilevel queue scheduling"
+    },
+    {
+     "i": "2",
+     "x": "longest-remaining-time-first"
+    },
+    {
+     "i": "3",
+     "x": "shortest-remaining-time-first"
+    },
+    {
+     "i": "4",
+     "x": "first-come first-served"
+    }
+   ],
+   "a": "3",
+   "e": "<b>SRTF</b>."
+  },
+  {
+   "id": "ai_os_ch6_0014",
+   "q": "The main difficulty of SJF in practice is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "choosing a suitable time quantum"
+    },
+    {
+     "i": "2",
+     "x": "assigning static queue priorities"
+    },
+    {
+     "i": "3",
+     "x": "implementing a FIFO ready queue"
+    },
+    {
+     "i": "4",
+     "x": "knowing the next CPU burst length"
+    }
+   ],
+   "a": "4",
+   "e": "It can only be estimated."
+  },
+  {
+   "id": "ai_os_ch6_0015",
+   "q": "Using exponential averaging with α = 0.5, previous prediction 10, and last actual burst 6, the next prediction is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "16"
+    },
+    {
+     "i": "4",
+     "x": "10"
+    }
+   ],
+   "a": "1",
+   "e": "0.5×6 + 0.5×10 = <b>8</b>."
+  },
+  {
+   "id": "ai_os_ch6_0016",
+   "q": "Using exponential averaging with α = 0.8, previous prediction 10, and last actual burst 5, the next prediction is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "7.5"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "9"
+    }
+   ],
+   "a": "2",
+   "e": "0.8×5 + 0.2×10 = <b>6</b>."
+  },
+  {
+   "id": "ai_os_ch6_0017",
+   "q": "In exponential averaging, if α = 0, then the next prediction equals _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the last actual burst"
+    },
+    {
+     "i": "2",
+     "x": "zero"
+    },
+    {
+     "i": "3",
+     "x": "the average of both"
+    },
+    {
+     "i": "4",
+     "x": "the previous prediction"
+    }
+   ],
+   "a": "4",
+   "e": "τ(n+1) = τ(n), recent history is ignored."
+  },
+  {
+   "id": "ai_os_ch6_0018",
+   "q": "In round robin with 5 processes and quantum 20 ms, no process waits more than _____ ms.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "100"
+    },
+    {
+     "i": "2",
+     "x": "25"
+    },
+    {
+     "i": "3",
+     "x": "80"
+    },
+    {
+     "i": "4",
+     "x": "20"
+    }
+   ],
+   "a": "3",
+   "e": "(n − 1) × q = 4 × 20 = <b>80</b>."
+  },
+  {
+   "id": "ai_os_ch6_0019",
+   "q": "If the round-robin time quantum is extremely small, the system suffers from _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a lack of any preemption"
+    },
+    {
+     "i": "2",
+     "x": "starvation of long processes"
+    },
+    {
+     "i": "3",
+     "x": "the FCFS convoy behavior"
+    },
+    {
+     "i": "4",
+     "x": "too many context switches"
+    }
+   ],
+   "a": "4",
+   "e": "Overhead degrades performance."
+  },
+  {
+   "id": "ai_os_ch6_0020",
+   "q": "SJF is a special case of _____ scheduling.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "priority"
+    },
+    {
+     "i": "2",
+     "x": "round-robin"
+    },
+    {
+     "i": "3",
+     "x": "FCFS"
+    },
+    {
+     "i": "4",
+     "x": "multilevel queue"
+    }
+   ],
+   "a": "1",
+   "e": "The priority is for the shortest job."
+  },
+  {
+   "id": "ai_os_ch6_0021",
+   "q": "The technique of gradually increasing the priority of waiting processes is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "aging"
+    },
+    {
+     "i": "2",
+     "x": "demotion"
+    },
+    {
+     "i": "3",
+     "x": "preemption"
+    },
+    {
+     "i": "4",
+     "x": "starvation"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Aging</b> solves starvation."
+  },
+  {
+   "id": "ai_os_ch6_0022",
+   "q": "In multilevel queue scheduling, fixed-priority scheduling between queues may cause _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "starvation"
+    },
+    {
+     "i": "2",
+     "x": "aging"
+    },
+    {
+     "i": "3",
+     "x": "deadlock"
+    },
+    {
+     "i": "4",
+     "x": "convoy effect"
+    }
+   ],
+   "a": "1",
+   "e": "Lower queues may never be served."
+  },
+  {
+   "id": "ai_os_ch6_0023",
+   "q": "In _____ scheduling, a process can move between the various ready queues.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fixed multilevel queue"
+    },
+    {
+     "i": "2",
+     "x": "priority"
+    },
+    {
+     "i": "3",
+     "x": "round-robin"
+    },
+    {
+     "i": "4",
+     "x": "multilevel feedback queue"
+    }
+   ],
+   "a": "4",
+   "e": "This allows aging."
+  },
+  {
+   "id": "ai_os_ch6_0024",
+   "q": "Which is <u>not</u> a parameter of a multilevel feedback queue?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Method used to demote a process"
+    },
+    {
+     "i": "2",
+     "x": "Algorithm used in each queue"
+    },
+    {
+     "i": "3",
+     "x": "Burst time of each process"
+    },
+    {
+     "i": "4",
+     "x": "Number of the ready queues"
+    }
+   ],
+   "a": "3",
+   "e": "Parameters describe queues and movement rules."
+  },
+  {
+   "id": "ai_os_ch6_0025",
+   "q": "In an MLFQ with Q0 (RR, 8), Q1 (RR, 16) and Q2 (FCFS), a process with burst 30 ms finishes in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Q1"
+    },
+    {
+     "i": "2",
+     "x": "Q2"
+    },
+    {
+     "i": "3",
+     "x": "Q0"
+    },
+    {
+     "i": "4",
+     "x": "the wait queue"
+    }
+   ],
+   "a": "2",
+   "e": "8 in Q0 + 16 in Q1, the last 6 in <b>Q2</b>."
+  },
+  {
+   "id": "ai_os_ch6_0026",
+   "q": "Consider the following processes (a smaller number means a higher priority):\n```\nProcess  Arrival  Burst  Priority\nP1       0        6      3\nP2       1        4      2\nP3       2        2      1\nP4       3        3      4\n```\nUsing preemptive priority scheduling, what is the exit time of P1?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "6"
+    },
+    {
+     "i": "2",
+     "x": "7"
+    },
+    {
+     "i": "3",
+     "x": "12"
+    },
+    {
+     "i": "4",
+     "x": "15"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-4, P2 4-7, P1 7-12, P4 12-15."
+  },
+  {
+   "id": "ai_os_ch6_0027",
+   "q": "Consider the following processes (a smaller number means a higher priority):\n```\nProcess  Arrival  Burst  Priority\nP1       0        6      3\nP2       1        4      2\nP3       2        2      1\nP4       3        3      4\n```\nUsing preemptive priority scheduling, what is the average turnaround time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4.25"
+    },
+    {
+     "i": "2",
+     "x": "8.75"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "9"
+    }
+   ],
+   "a": "3",
+   "e": "Turnaround: 12, 6, 2, 12 → 32/4 = <b>8</b>."
+  },
+  {
+   "id": "ai_os_ch6_0028",
+   "q": "Consider the following processes (a smaller number means a higher priority):\n```\nProcess  Arrival  Burst  Priority\nP1       0        6      3\nP2       1        4      2\nP3       2        2      1\nP4       3        3      4\n```\nUsing non-preemptive priority scheduling, what is the waiting time of P2?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5"
+    },
+    {
+     "i": "2",
+     "x": "2"
+    },
+    {
+     "i": "3",
+     "x": "11"
+    },
+    {
+     "i": "4",
+     "x": "7"
+    }
+   ],
+   "a": "4",
+   "e": "P1 0-6, P3 6-8, P2 8-12: waiting = 8 − 1 = <b>7</b>."
+  },
+  {
+   "id": "ai_os_ch6_0029",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the exit time of process P2?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "6"
+    },
+    {
+     "i": "2",
+     "x": "18"
+    },
+    {
+     "i": "3",
+     "x": "12"
+    },
+    {
+     "i": "4",
+     "x": "8"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. P2 finishes at <b>12</b>."
+  },
+  {
+   "id": "ai_os_ch6_0030",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the turnaround time of process P1?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "12"
+    },
+    {
+     "i": "2",
+     "x": "18"
+    },
+    {
+     "i": "3",
+     "x": "11"
+    },
+    {
+     "i": "4",
+     "x": "7"
+    }
+   ],
+   "a": "2",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. 18 − 0 = <b>18</b>."
+  },
+  {
+   "id": "ai_os_ch6_0031",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the waiting time of process P2?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "7"
+    },
+    {
+     "i": "2",
+     "x": "11"
+    },
+    {
+     "i": "3",
+     "x": "6"
+    },
+    {
+     "i": "4",
+     "x": "5"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. (12 − 1) − 5 = <b>6</b>."
+  },
+  {
+   "id": "ai_os_ch6_0032",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the response time of process P5?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "3"
+    },
+    {
+     "i": "4",
+     "x": "0"
+    }
+   ],
+   "a": "1",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. 6 − 5 = <b>1</b>."
+  },
+  {
+   "id": "ai_os_ch6_0033",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the average turnaround time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "6.2"
+    },
+    {
+     "i": "2",
+     "x": "8.6"
+    },
+    {
+     "i": "3",
+     "x": "7.4"
+    },
+    {
+     "i": "4",
+     "x": "3.8"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. (18+11+3+2+3)/5 = <b>7.4</b>."
+  },
+  {
+   "id": "ai_os_ch6_0034",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        7\nP2       1        5\nP3       2        3\nP4       4        1\nP5       5        2\n```\nUsing the preemptive version of Shortest Job First (SRTF), what is the average waiting time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "7.4"
+    },
+    {
+     "i": "2",
+     "x": "4.6"
+    },
+    {
+     "i": "3",
+     "x": "2.4"
+    },
+    {
+     "i": "4",
+     "x": "3.8"
+    }
+   ],
+   "a": "4",
+   "e": "Gantt: P1 0-1, P2 1-2, P3 2-5, P4 5-6, P5 6-8, P2 8-12, P1 12-18. (11+6+0+1+1)/5 = <b>3.8</b>."
+  },
+  {
+   "id": "ai_os_ch6_0035",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the exit time of process P2?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "19"
+    },
+    {
+     "i": "2",
+     "x": "13"
+    },
+    {
+     "i": "3",
+     "x": "18"
+    },
+    {
+     "i": "4",
+     "x": "17"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). P2 finishes at <b>18</b>."
+  },
+  {
+   "id": "ai_os_ch6_0036",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the turnaround time of process P4?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "19"
+    },
+    {
+     "i": "2",
+     "x": "7"
+    },
+    {
+     "i": "3",
+     "x": "11"
+    },
+    {
+     "i": "4",
+     "x": "16"
+    }
+   ],
+   "a": "3",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). 19 − 8 = <b>11</b>."
+  },
+  {
+   "id": "ai_os_ch6_0037",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the waiting time of process P1?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "6"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "3"
+    }
+   ],
+   "a": "2",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). 10 − 5 = <b>5</b>."
+  },
+  {
+   "id": "ai_os_ch6_0038",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the response time of process P4?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "7"
+    }
+   ],
+   "a": "2",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). 13 − 8 = <b>5</b>."
+  },
+  {
+   "id": "ai_os_ch6_0039",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the average turnaround time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "9.2"
+    },
+    {
+     "i": "2",
+     "x": "10"
+    },
+    {
+     "i": "3",
+     "x": "6.2"
+    },
+    {
+     "i": "4",
+     "x": "11.4"
+    }
+   ],
+   "a": "2",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). (10+17+5+11+7)/5 = <b>10</b>."
+  },
+  {
+   "id": "ai_os_ch6_0040",
+   "q": "Consider the following 5 processes with their arrival and burst times:\n```\nProcess  Arrival  Burst\nP1       0        5\nP2       1        7\nP3       3        2\nP4       8        4\nP5       10       1\n```\nUsing Round Robin with time quantum = 3, what is the average waiting time?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5.4"
+    },
+    {
+     "i": "2",
+     "x": "6.2"
+    },
+    {
+     "i": "3",
+     "x": "7.0"
+    },
+    {
+     "i": "4",
+     "x": "10"
+    }
+   ],
+   "a": "2",
+   "e": "Gantt: P1 0-3, P2 3-6, P3 6-8, P1 8-10, P2 10-13, P4 13-16, P5 16-17, P2 17-18, P4 18-19 (a new arrival is queued before a preempted process). (5+10+3+7+6)/5 = <b>6.2</b>."
+  }
+ ]
+}

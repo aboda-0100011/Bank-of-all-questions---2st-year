@@ -1,0 +1,841 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch2_0001",
+   "q": "Which operating system service allows user processes to exchange information?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Error detection"
+    },
+    {
+     "i": "2",
+     "x": "Program execution"
+    },
+    {
+     "i": "3",
+     "x": "Resource allocation"
+    },
+    {
+     "i": "4",
+     "x": "Communications"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Communications</b> is done via shared memory or message passing."
+  },
+  {
+   "id": "ai_os_ch2_0002",
+   "q": "_____ ensures correct computing by detecting problems in hardware or user programs.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Error detection"
+    },
+    {
+     "i": "2",
+     "x": "Resource allocation"
+    },
+    {
+     "i": "3",
+     "x": "Protection"
+    },
+    {
+     "i": "4",
+     "x": "Logging"
+    }
+   ],
+   "a": "1",
+   "e": "This is the <b>error detection</b> service."
+  },
+  {
+   "id": "ai_os_ch2_0003",
+   "q": "User processes cannot execute _____ directly, so the OS must provide a means to perform them.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "arithmetic operations"
+    },
+    {
+     "i": "2",
+     "x": "I/O operations"
+    },
+    {
+     "i": "3",
+     "x": "logical operations"
+    },
+    {
+     "i": "4",
+     "x": "function calls"
+    }
+   ],
+   "a": "2",
+   "e": "I/O is performed through the OS."
+  },
+  {
+   "id": "ai_os_ch2_0004",
+   "q": "_____ ensures that all access to system resources is controlled.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Protection"
+    },
+    {
+     "i": "2",
+     "x": "Error detection"
+    },
+    {
+     "i": "3",
+     "x": "Logging"
+    },
+    {
+     "i": "4",
+     "x": "Communication"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Protection</b> controls access; security defends against outsiders."
+  },
+  {
+   "id": "ai_os_ch2_0005",
+   "q": "System calls are available as functions written in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Python and PHP"
+    },
+    {
+     "i": "2",
+     "x": "C and C++"
+    },
+    {
+     "i": "3",
+     "x": "Java and C#"
+    },
+    {
+     "i": "4",
+     "x": "HTML and SQL"
+    }
+   ],
+   "a": "2",
+   "e": "Some low-level tasks may use assembly."
+  },
+  {
+   "id": "ai_os_ch2_0006",
+   "q": "When a process executes a system call, the system _____ to the operating system.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "links"
+    },
+    {
+     "i": "2",
+     "x": "boots"
+    },
+    {
+     "i": "3",
+     "x": "traps"
+    },
+    {
+     "i": "4",
+     "x": "polls"
+    }
+   ],
+   "a": "3",
+   "e": "A system call causes a <b>trap</b>."
+  },
+  {
+   "id": "ai_os_ch2_0007",
+   "q": "The OS provides application programmers with _____ to invoke its services.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "API"
+    },
+    {
+     "i": "2",
+     "x": "PCB"
+    },
+    {
+     "i": "3",
+     "x": "GUI"
+    },
+    {
+     "i": "4",
+     "x": "LKM"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Application Programming Interface</b>."
+  },
+  {
+   "id": "ai_os_ch2_0008",
+   "q": "The simplest method of passing parameters to a system call is to pass them in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "secondary storage"
+    },
+    {
+     "i": "2",
+     "x": "a mailbox"
+    },
+    {
+     "i": "3",
+     "x": "CPU registers"
+    },
+    {
+     "i": "4",
+     "x": "the text section"
+    }
+   ],
+   "a": "3",
+   "e": "Method 1 uses <b>registers</b>."
+  },
+  {
+   "id": "ai_os_ch2_0009",
+   "q": "When parameters are stored in a memory block, what is passed in a register?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The values in the block"
+    },
+    {
+     "i": "2",
+     "x": "The number of the parameters"
+    },
+    {
+     "i": "3",
+     "x": "The address of the block"
+    },
+    {
+     "i": "4",
+     "x": "The size of the block"
+    }
+   ],
+   "a": "3",
+   "e": "The block's <b>address</b> is passed."
+  },
+  {
+   "id": "ai_os_ch2_0010",
+   "q": "In the stack method, parameters are popped off the stack by the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device controller"
+    },
+    {
+     "i": "2",
+     "x": "user process"
+    },
+    {
+     "i": "3",
+     "x": "compiler"
+    },
+    {
+     "i": "4",
+     "x": "operating system"
+    }
+   ],
+   "a": "4",
+   "e": "The process pushes and the <b>OS</b> pops."
+  },
+  {
+   "id": "ai_os_ch2_0011",
+   "q": "Creating, loading, and terminating processes belong to _____ system calls.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device management"
+    },
+    {
+     "i": "2",
+     "x": "file management"
+    },
+    {
+     "i": "3",
+     "x": "communications"
+    },
+    {
+     "i": "4",
+     "x": "process control"
+    }
+   ],
+   "a": "4",
+   "e": "These are <b>process control</b> calls."
+  },
+  {
+   "id": "ai_os_ch2_0012",
+   "q": "Allocating and freeing memory are examples of _____ system calls.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "process control"
+    },
+    {
+     "i": "2",
+     "x": "information maintenance"
+    },
+    {
+     "i": "3",
+     "x": "file management"
+    },
+    {
+     "i": "4",
+     "x": "device management"
+    }
+   ],
+   "a": "1",
+   "e": "They are listed under <b>process control</b>."
+  },
+  {
+   "id": "ai_os_ch2_0013",
+   "q": "Getting and setting the time or date belong to _____ system calls.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "process control and execution"
+    },
+    {
+     "i": "2",
+     "x": "information maintenance"
+    },
+    {
+     "i": "3",
+     "x": "device management"
+    },
+    {
+     "i": "4",
+     "x": "communications"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Information maintenance</b>."
+  },
+  {
+   "id": "ai_os_ch2_0014",
+   "q": "Sending and receiving messages belong to _____ system calls.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "process control"
+    },
+    {
+     "i": "2",
+     "x": "information maintenance"
+    },
+    {
+     "i": "3",
+     "x": "file management"
+    },
+    {
+     "i": "4",
+     "x": "communications"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Communications</b> system calls."
+  },
+  {
+   "id": "ai_os_ch2_0015",
+   "q": "Opening, repositioning, and closing a file are _____ system calls.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "process control"
+    },
+    {
+     "i": "2",
+     "x": "information maintenance"
+    },
+    {
+     "i": "3",
+     "x": "file management"
+    },
+    {
+     "i": "4",
+     "x": "device management"
+    }
+   ],
+   "a": "3",
+   "e": "<b>File management</b>."
+  },
+  {
+   "id": "ai_os_ch2_0016",
+   "q": "Attaching or detaching a remote device is a _____ system call.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "communications"
+    },
+    {
+     "i": "2",
+     "x": "process control"
+    },
+    {
+     "i": "3",
+     "x": "file management"
+    },
+    {
+     "i": "4",
+     "x": "device management"
+    }
+   ],
+   "a": "1",
+   "e": "Remote device attach/detach is listed under <b>communications</b>."
+  },
+  {
+   "id": "ai_os_ch2_0017",
+   "q": "System boot is the process of starting a computer by loading the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "kernel"
+    },
+    {
+     "i": "2",
+     "x": "system call"
+    },
+    {
+     "i": "3",
+     "x": "user process"
+    },
+    {
+     "i": "4",
+     "x": "compiler"
+    }
+   ],
+   "a": "1",
+   "e": "Boot loads the <b>kernel</b>."
+  },
+  {
+   "id": "ai_os_ch2_0018",
+   "q": "Which of the following is the <u>last</u> step of the boot process?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Loading the kernel into memory"
+    },
+    {
+     "i": "2",
+     "x": "Locating the kernel image"
+    },
+    {
+     "i": "3",
+     "x": "Mounting the root file system"
+    },
+    {
+     "i": "4",
+     "x": "Initializing the hardware devices"
+    }
+   ],
+   "a": "3",
+   "e": "Order: locate, load and start, initialize hardware, mount root file system."
+  },
+  {
+   "id": "ai_os_ch2_0019",
+   "q": "In the _____ approach, the kernel is a single static binary file running in a single address space.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hybrid"
+    },
+    {
+     "i": "2",
+     "x": "micro-kernel"
+    },
+    {
+     "i": "3",
+     "x": "layered"
+    },
+    {
+     "i": "4",
+     "x": "monolithic"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Monolithic</b> kernel."
+  },
+  {
+   "id": "ai_os_ch2_0020",
+   "q": "Linux, UNIX, and Windows use the _____ approach, which has very little system-call overhead.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "layered"
+    },
+    {
+     "i": "2",
+     "x": "micro-kernel"
+    },
+    {
+     "i": "3",
+     "x": "client-server"
+    },
+    {
+     "i": "4",
+     "x": "monolithic"
+    }
+   ],
+   "a": "4",
+   "e": "They use a <b>monolithic</b> structure for performance."
+  },
+  {
+   "id": "ai_os_ch2_0021",
+   "q": "In the layered approach, the bottom layer (layer 0) is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "user interface"
+    },
+    {
+     "i": "2",
+     "x": "kernel"
+    },
+    {
+     "i": "3",
+     "x": "hardware"
+    },
+    {
+     "i": "4",
+     "x": "device driver"
+    }
+   ],
+   "a": "3",
+   "e": "Layer 0 is hardware; layer N is the user interface."
+  },
+  {
+   "id": "ai_os_ch2_0022",
+   "q": "In the layered approach, each layer uses the functions of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "any other layer"
+    },
+    {
+     "i": "2",
+     "x": "lower-level layers only"
+    },
+    {
+     "i": "3",
+     "x": "higher-level layers only"
+    },
+    {
+     "i": "4",
+     "x": "its own layer only"
+    }
+   ],
+   "a": "2",
+   "e": "Only <b>lower-level</b> layers are used."
+  },
+  {
+   "id": "ai_os_ch2_0023",
+   "q": "The difficulty of defining what each level should do is a drawback of the _____ approach.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "monolithic"
+    },
+    {
+     "i": "2",
+     "x": "modules"
+    },
+    {
+     "i": "3",
+     "x": "micro-kernel"
+    },
+    {
+     "i": "4",
+     "x": "layered"
+    }
+   ],
+   "a": "4",
+   "e": "A layer can use only lower ones, so defining layers is hard."
+  },
+  {
+   "id": "ai_os_ch2_0024",
+   "q": "In the micro-kernel approach, services communicate through _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "message passing"
+    },
+    {
+     "i": "2",
+     "x": "global variables"
+    },
+    {
+     "i": "3",
+     "x": "shared libraries"
+    },
+    {
+     "i": "4",
+     "x": "direct calls"
+    }
+   ],
+   "a": "1",
+   "e": "Communication is via <b>message passing</b>."
+  },
+  {
+   "id": "ai_os_ch2_0025",
+   "q": "Which of the following remains inside a microkernel?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "file system"
+    },
+    {
+     "i": "2",
+     "x": "CPU scheduling"
+    },
+    {
+     "i": "3",
+     "x": "device driver"
+    },
+    {
+     "i": "4",
+     "x": "web browser"
+    }
+   ],
+   "a": "2",
+   "e": "The microkernel keeps IPC, memory management and CPU scheduling."
+  },
+  {
+   "id": "ai_os_ch2_0026",
+   "q": "Which is an advantage of the micro-kernel approach?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Better security and reliability"
+    },
+    {
+     "i": "2",
+     "x": "A larger kernel with more services"
+    },
+    {
+     "i": "3",
+     "x": "Faster communication of services"
+    },
+    {
+     "i": "4",
+     "x": "No need for any message passing"
+    }
+   ],
+   "a": "1",
+   "e": "Most services run in user mode, so a failure does not affect the rest."
+  },
+  {
+   "id": "ai_os_ch2_0027",
+   "q": "Linking services dynamically using modules is preferable to _____ the kernel after every change.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "reinstalling"
+    },
+    {
+     "i": "2",
+     "x": "debugging"
+    },
+    {
+     "i": "3",
+     "x": "rebooting"
+    },
+    {
+     "i": "4",
+     "x": "recompiling"
+    }
+   ],
+   "a": "4",
+   "e": "Modules avoid <b>recompiling</b> the kernel."
+  },
+  {
+   "id": "ai_os_ch2_0028",
+   "q": "Unlike the layered approach, in the modules approach _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "modules use only lower modules"
+    },
+    {
+     "i": "2",
+     "x": "services run only in user mode"
+    },
+    {
+     "i": "3",
+     "x": "modules have no defined interface"
+    },
+    {
+     "i": "4",
+     "x": "any module can call any other"
+    }
+   ],
+   "a": "4",
+   "e": "This makes it <b>more flexible</b>."
+  },
+  {
+   "id": "ai_os_ch2_0029",
+   "q": "Unlike microkernels, kernel modules do not need _____ to communicate.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "message passing"
+    },
+    {
+     "i": "2",
+     "x": "function calls"
+    },
+    {
+     "i": "3",
+     "x": "memory addresses"
+    },
+    {
+     "i": "4",
+     "x": "defined interfaces"
+    }
+   ],
+   "a": "1",
+   "e": "Modules run in kernel space and call each other directly."
+  },
+  {
+   "id": "ai_os_ch2_0030",
+   "q": "An OS that combines different structures is called a _____ system.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "monolithic"
+    },
+    {
+     "i": "2",
+     "x": "layered"
+    },
+    {
+     "i": "3",
+     "x": "hybrid"
+    },
+    {
+     "i": "4",
+     "x": "distributed"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Hybrid</b> systems address performance, security and usability."
+  },
+  {
+   "id": "ai_os_ch2_0031",
+   "q": "Linux is monolithic to provide efficient performance and modular to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "run all services in user mode"
+    },
+    {
+     "i": "2",
+     "x": "remove the need for a kernel"
+    },
+    {
+     "i": "3",
+     "x": "add functionality dynamically"
+    },
+    {
+     "i": "4",
+     "x": "divide the kernel into layers"
+    }
+   ],
+   "a": "3",
+   "e": "Modules add functionality at run time."
+  }
+ ]
+}

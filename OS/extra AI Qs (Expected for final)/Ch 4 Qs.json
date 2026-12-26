@@ -1,0 +1,814 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch4_0001",
+   "q": "A thread is the basic unit of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "memory allocation"
+    },
+    {
+     "i": "2",
+     "x": "data storage"
+    },
+    {
+     "i": "3",
+     "x": "disk scheduling"
+    },
+    {
+     "i": "4",
+     "x": "CPU utilization"
+    }
+   ],
+   "a": "4",
+   "e": "The thread is the basic unit of <b>CPU utilization</b>."
+  },
+  {
+   "id": "ai_os_ch4_0002",
+   "q": "Which of the following is <u>not</u> a multi-core programming challenge?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Data dependency"
+    },
+    {
+     "i": "2",
+     "x": "Thread cancellation"
+    },
+    {
+     "i": "3",
+     "x": "Identifying tasks"
+    },
+    {
+     "i": "4",
+     "x": "Testing and debugging"
+    }
+   ],
+   "a": "2",
+   "e": "Cancellation is a threading issue, not one of the listed programming challenges."
+  },
+  {
+   "id": "ai_os_ch4_0003",
+   "q": "Which of the following is private to each thread?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data section"
+    },
+    {
+     "i": "2",
+     "x": "stack"
+    },
+    {
+     "i": "3",
+     "x": "code section"
+    },
+    {
+     "i": "4",
+     "x": "open files"
+    }
+   ],
+   "a": "2",
+   "e": "Each thread has its own ID, PC, register set and stack."
+  },
+  {
+   "id": "ai_os_ch4_0004",
+   "q": "A thread does <u>not</u> comprise its own _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "register set"
+    },
+    {
+     "i": "2",
+     "x": "stack"
+    },
+    {
+     "i": "3",
+     "x": "data section"
+    },
+    {
+     "i": "4",
+     "x": "program counter"
+    }
+   ],
+   "a": "3",
+   "e": "The data section is shared."
+  },
+  {
+   "id": "ai_os_ch4_0005",
+   "q": "\"A blocked thread does not block the process\" describes the _____ benefit.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "scalability"
+    },
+    {
+     "i": "2",
+     "x": "economy"
+    },
+    {
+     "i": "3",
+     "x": "responsiveness"
+    },
+    {
+     "i": "4",
+     "x": "resource sharing"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Responsiveness</b>."
+  },
+  {
+   "id": "ai_os_ch4_0006",
+   "q": "Thread creation has less overhead than process creation. This benefit is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "responsiveness"
+    },
+    {
+     "i": "2",
+     "x": "resource sharing"
+    },
+    {
+     "i": "3",
+     "x": "economy"
+    },
+    {
+     "i": "4",
+     "x": "scalability"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Economy</b>."
+  },
+  {
+   "id": "ai_os_ch4_0007",
+   "q": "The ability of threads to run in parallel on a multiprocessor machine is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "balance"
+    },
+    {
+     "i": "2",
+     "x": "responsiveness"
+    },
+    {
+     "i": "3",
+     "x": "scalability"
+    },
+    {
+     "i": "4",
+     "x": "economy"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Scalability</b>."
+  },
+  {
+   "id": "ai_os_ch4_0008",
+   "q": "Ensuring that tasks perform equal work of equal value is the _____ challenge.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data splitting"
+    },
+    {
+     "i": "2",
+     "x": "balance"
+    },
+    {
+     "i": "3",
+     "x": "identifying tasks"
+    },
+    {
+     "i": "4",
+     "x": "data dependency"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Balance</b>."
+  },
+  {
+   "id": "ai_os_ch4_0009",
+   "q": "Dividing data among tasks that run on separate cores is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data splitting"
+    },
+    {
+     "i": "2",
+     "x": "balance"
+    },
+    {
+     "i": "3",
+     "x": "identifying tasks"
+    },
+    {
+     "i": "4",
+     "x": "data dependency"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Data splitting</b>."
+  },
+  {
+   "id": "ai_os_ch4_0010",
+   "q": "Examining the data accessed by tasks to see whether one relies on another addresses _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data dependency"
+    },
+    {
+     "i": "2",
+     "x": "balance"
+    },
+    {
+     "i": "3",
+     "x": "testing and debugging"
+    },
+    {
+     "i": "4",
+     "x": "data splitting"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Data dependency</b>."
+  },
+  {
+   "id": "ai_os_ch4_0011",
+   "q": "_____ threads are managed without operating system support.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Target"
+    },
+    {
+     "i": "2",
+     "x": "Daemon"
+    },
+    {
+     "i": "3",
+     "x": "User"
+    },
+    {
+     "i": "4",
+     "x": "Kernel"
+    }
+   ],
+   "a": "3",
+   "e": "<b>User threads</b> are managed at user level."
+  },
+  {
+   "id": "ai_os_ch4_0012",
+   "q": "_____ threads are supported and managed directly by the operating system.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Kernel"
+    },
+    {
+     "i": "2",
+     "x": "User"
+    },
+    {
+     "i": "3",
+     "x": "Pooled"
+    },
+    {
+     "i": "4",
+     "x": "Implicit"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Kernel threads</b>."
+  },
+  {
+   "id": "ai_os_ch4_0013",
+   "q": "In the many-to-one model, thread management is done by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a hardware device controller"
+    },
+    {
+     "i": "2",
+     "x": "the kernel in kernel space"
+    },
+    {
+     "i": "3",
+     "x": "the CPU scheduler of the OS"
+    },
+    {
+     "i": "4",
+     "x": "a thread library in user space"
+    }
+   ],
+   "a": "4",
+   "e": "Done by a user-space <b>thread library</b>."
+  },
+  {
+   "id": "ai_os_ch4_0014",
+   "q": "In which model can threads <u>not</u> run in parallel on a multicore system?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "two-level"
+    },
+    {
+     "i": "2",
+     "x": "one-to-one"
+    },
+    {
+     "i": "3",
+     "x": "many-to-many"
+    },
+    {
+     "i": "4",
+     "x": "many-to-one"
+    }
+   ],
+   "a": "4",
+   "e": "Only one user thread accesses the kernel at a time."
+  },
+  {
+   "id": "ai_os_ch4_0015",
+   "q": "The _____ model creates a kernel thread for every user thread.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "many-to-many"
+    },
+    {
+     "i": "2",
+     "x": "one-to-many"
+    },
+    {
+     "i": "3",
+     "x": "one-to-one"
+    },
+    {
+     "i": "4",
+     "x": "many-to-one"
+    }
+   ],
+   "a": "3",
+   "e": "<b>One-to-one</b>."
+  },
+  {
+   "id": "ai_os_ch4_0016",
+   "q": "The main drawback of the one-to-one model is that creating many kernel threads can _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "prevent parallel execution"
+    },
+    {
+     "i": "2",
+     "x": "block the entire process"
+    },
+    {
+     "i": "3",
+     "x": "remove kernel support"
+    },
+    {
+     "i": "4",
+     "x": "burden system performance"
+    }
+   ],
+   "a": "4",
+   "e": "Each user thread needs a kernel thread."
+  },
+  {
+   "id": "ai_os_ch4_0017",
+   "q": "In the many-to-many model, the number of kernel threads is _____ the number of user threads.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "always exactly double"
+    },
+    {
+     "i": "2",
+     "x": "less than or equal to"
+    },
+    {
+     "i": "3",
+     "x": "greater than"
+    },
+    {
+     "i": "4",
+     "x": "always exactly half of"
+    }
+   ],
+   "a": "2",
+   "e": "Kernel threads are <b>≤</b> user threads."
+  },
+  {
+   "id": "ai_os_ch4_0018",
+   "q": "Most operating systems use the _____ model.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one-to-one"
+    },
+    {
+     "i": "2",
+     "x": "many-to-many"
+    },
+    {
+     "i": "3",
+     "x": "many-to-one"
+    },
+    {
+     "i": "4",
+     "x": "one-to-many"
+    }
+   ],
+   "a": "1",
+   "e": "Many-to-many is hard to implement in practice."
+  },
+  {
+   "id": "ai_os_ch4_0019",
+   "q": "Modern concurrency libraries use the _____ model to map tasks to kernel threads.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one-to-many"
+    },
+    {
+     "i": "2",
+     "x": "many-to-one"
+    },
+    {
+     "i": "3",
+     "x": "many-to-many"
+    },
+    {
+     "i": "4",
+     "x": "one-to-one"
+    }
+   ],
+   "a": "3",
+   "e": "Libraries use <b>many-to-many</b>."
+  },
+  {
+   "id": "ai_os_ch4_0020",
+   "q": "In explicit threading, the number of threads that can be created _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "is fixed at startup"
+    },
+    {
+     "i": "2",
+     "x": "has no upper bound"
+    },
+    {
+     "i": "3",
+     "x": "is limited by a pool"
+    },
+    {
+     "i": "4",
+     "x": "equals the core count"
+    }
+   ],
+   "a": "2",
+   "e": "Too many threads can exhaust resources."
+  },
+  {
+   "id": "ai_os_ch4_0021",
+   "q": "In implicit threading, threads are created and managed by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "application programmers"
+    },
+    {
+     "i": "2",
+     "x": "device controllers"
+    },
+    {
+     "i": "3",
+     "x": "run-time libraries"
+    },
+    {
+     "i": "4",
+     "x": "the end users"
+    }
+   ],
+   "a": "3",
+   "e": "Programmers only identify tasks."
+  },
+  {
+   "id": "ai_os_ch4_0022",
+   "q": "In implicit threading, the programmer writes a task as a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "system call"
+    },
+    {
+     "i": "2",
+     "x": "thread ID"
+    },
+    {
+     "i": "3",
+     "x": "function"
+    },
+    {
+     "i": "4",
+     "x": "process"
+    }
+   ],
+   "a": "3",
+   "e": "A task is written as a <b>function</b>."
+  },
+  {
+   "id": "ai_os_ch4_0023",
+   "q": "When a thread pool has no free thread, a new request is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "queued until one is free"
+    },
+    {
+     "i": "2",
+     "x": "rejected by the server"
+    },
+    {
+     "i": "3",
+     "x": "run by the main thread"
+    },
+    {
+     "i": "4",
+     "x": "given to a new process"
+    }
+   ],
+   "a": "1",
+   "e": "The task waits in a queue."
+  },
+  {
+   "id": "ai_os_ch4_0024",
+   "q": "After completing a request, a pool thread _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "becomes a new process"
+    },
+    {
+     "i": "2",
+     "x": "is removed by the kernel"
+    },
+    {
+     "i": "3",
+     "x": "is terminated at once"
+    },
+    {
+     "i": "4",
+     "x": "returns to the pool"
+    }
+   ],
+   "a": "4",
+   "e": "It is reused."
+  },
+  {
+   "id": "ai_os_ch4_0025",
+   "q": "A thread pool works well for tasks that are _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "synchronous"
+    },
+    {
+     "i": "2",
+     "x": "asynchronous"
+    },
+    {
+     "i": "3",
+     "x": "cooperating"
+    },
+    {
+     "i": "4",
+     "x": "dependent"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Independent (asynchronous)</b> tasks."
+  },
+  {
+   "id": "ai_os_ch4_0026",
+   "q": "The _____ approach works well for synchronous, cooperating tasks.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fork-join"
+    },
+    {
+     "i": "2",
+     "x": "thread pool"
+    },
+    {
+     "i": "3",
+     "x": "many-to-one"
+    },
+    {
+     "i": "4",
+     "x": "explicit threading"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Fork-join</b>."
+  },
+  {
+   "id": "ai_os_ch4_0027",
+   "q": "In fork-join, after forking, the parent thread _____ its children to terminate.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "waits for"
+    },
+    {
+     "i": "2",
+     "x": "ignores"
+    },
+    {
+     "i": "3",
+     "x": "forces"
+    },
+    {
+     "i": "4",
+     "x": "cancels"
+    }
+   ],
+   "a": "1",
+   "e": "Then it joins and combines results."
+  },
+  {
+   "id": "ai_os_ch4_0028",
+   "q": "A _____ thread pool can adjust the number of threads in the pool.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "dynamic"
+    },
+    {
+     "i": "2",
+     "x": "bounded"
+    },
+    {
+     "i": "3",
+     "x": "deferred"
+    },
+    {
+     "i": "4",
+     "x": "static"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Dynamic thread pool</b>."
+  },
+  {
+   "id": "ai_os_ch4_0029",
+   "q": "A thread that is to be terminated before completing is called the _____ thread.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "parent"
+    },
+    {
+     "i": "2",
+     "x": "daemon"
+    },
+    {
+     "i": "3",
+     "x": "target"
+    },
+    {
+     "i": "4",
+     "x": "pooled"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Target thread</b>."
+  },
+  {
+   "id": "ai_os_ch4_0030",
+   "q": "In _____ cancellation, the target thread periodically checks whether it should terminate.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "cascading"
+    },
+    {
+     "i": "2",
+     "x": "asynchronous"
+    },
+    {
+     "i": "3",
+     "x": "immediate"
+    },
+    {
+     "i": "4",
+     "x": "deferred"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Deferred</b> cancellation allows orderly termination."
+  }
+ ]
+}

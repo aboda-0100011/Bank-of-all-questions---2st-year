@@ -1,0 +1,1030 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch3_0001",
+   "q": "A process is a program in _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "suspension"
+    },
+    {
+     "i": "2",
+     "x": "execution"
+    },
+    {
+     "i": "3",
+     "x": "compilation"
+    },
+    {
+     "i": "4",
+     "x": "installation"
+    }
+   ],
+   "a": "2",
+   "e": "A <b>process</b> is a program in execution."
+  },
+  {
+   "id": "ai_os_ch3_0002",
+   "q": "Historically, a process was also known as a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "module"
+    },
+    {
+     "i": "2",
+     "x": "job"
+    },
+    {
+     "i": "3",
+     "x": "task block"
+    },
+    {
+     "i": "4",
+     "x": "thread"
+    }
+   ],
+   "a": "2",
+   "e": "Processes were called <b>jobs</b>."
+  },
+  {
+   "id": "ai_os_ch3_0003",
+   "q": "The _____ section of a process contains the executable code.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data"
+    },
+    {
+     "i": "2",
+     "x": "text"
+    },
+    {
+     "i": "3",
+     "x": "heap"
+    },
+    {
+     "i": "4",
+     "x": "stack"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Text</b> section."
+  },
+  {
+   "id": "ai_os_ch3_0004",
+   "q": "Global variables of a process are stored in the _____ section.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "stack"
+    },
+    {
+     "i": "2",
+     "x": "heap"
+    },
+    {
+     "i": "3",
+     "x": "data"
+    },
+    {
+     "i": "4",
+     "x": "text"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Data</b> section."
+  },
+  {
+   "id": "ai_os_ch3_0005",
+   "q": "In the _____ state, the process is being created.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "new"
+    },
+    {
+     "i": "2",
+     "x": "ready"
+    },
+    {
+     "i": "3",
+     "x": "waiting"
+    },
+    {
+     "i": "4",
+     "x": "running"
+    }
+   ],
+   "a": "1",
+   "e": "<b>New</b> state."
+  },
+  {
+   "id": "ai_os_ch3_0006",
+   "q": "A process that requests I/O moves from the running state to the _____ state.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ready"
+    },
+    {
+     "i": "2",
+     "x": "new"
+    },
+    {
+     "i": "3",
+     "x": "terminated"
+    },
+    {
+     "i": "4",
+     "x": "waiting"
+    }
+   ],
+   "a": "4",
+   "e": "It waits for the I/O event."
+  },
+  {
+   "id": "ai_os_ch3_0007",
+   "q": "When a running process is interrupted, it moves to the _____ state.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "terminated"
+    },
+    {
+     "i": "2",
+     "x": "ready"
+    },
+    {
+     "i": "3",
+     "x": "new"
+    },
+    {
+     "i": "4",
+     "x": "waiting"
+    }
+   ],
+   "a": "2",
+   "e": "An interrupt returns it to <b>ready</b>."
+  },
+  {
+   "id": "ai_os_ch3_0008",
+   "q": "When an I/O operation completes, the process moves from waiting to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ready"
+    },
+    {
+     "i": "2",
+     "x": "running"
+    },
+    {
+     "i": "3",
+     "x": "new"
+    },
+    {
+     "i": "4",
+     "x": "terminated"
+    }
+   ],
+   "a": "1",
+   "e": "It must be scheduled again, so it goes to <b>ready</b>."
+  },
+  {
+   "id": "ai_os_ch3_0009",
+   "q": "The PCB is also known as the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "memory control block"
+    },
+    {
+     "i": "2",
+     "x": "thread control table"
+    },
+    {
+     "i": "3",
+     "x": "task control block"
+    },
+    {
+     "i": "4",
+     "x": "device status block"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Task control block</b>."
+  },
+  {
+   "id": "ai_os_ch3_0010",
+   "q": "Each process is represented in the operating system by a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "mailbox"
+    },
+    {
+     "i": "2",
+     "x": "PCB"
+    },
+    {
+     "i": "3",
+     "x": "socket"
+    },
+    {
+     "i": "4",
+     "x": "stub"
+    }
+   ],
+   "a": "2",
+   "e": "The <b>Process Control Block</b>."
+  },
+  {
+   "id": "ai_os_ch3_0011",
+   "q": "The process priority is part of the _____ information in the PCB.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "memory-management"
+    },
+    {
+     "i": "2",
+     "x": "I/O status"
+    },
+    {
+     "i": "3",
+     "x": "CPU-scheduling"
+    },
+    {
+     "i": "4",
+     "x": "accounting"
+    }
+   ],
+   "a": "3",
+   "e": "Scheduling parameters such as priority."
+  },
+  {
+   "id": "ai_os_ch3_0012",
+   "q": "The list of open files of a process is part of the _____ information.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "accounting"
+    },
+    {
+     "i": "2",
+     "x": "CPU-scheduling"
+    },
+    {
+     "i": "3",
+     "x": "memory-management"
+    },
+    {
+     "i": "4",
+     "x": "I/O status"
+    }
+   ],
+   "a": "4",
+   "e": "<b>I/O status information</b> includes devices and open files."
+  },
+  {
+   "id": "ai_os_ch3_0013",
+   "q": "Time limits and process numbers are stored as _____ information in the PCB.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "CPU-scheduling"
+    },
+    {
+     "i": "2",
+     "x": "I/O status"
+    },
+    {
+     "i": "3",
+     "x": "accounting"
+    },
+    {
+     "i": "4",
+     "x": "memory-management"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Accounting information</b>."
+  },
+  {
+   "id": "ai_os_ch3_0014",
+   "q": "The _____ selects a ready process from memory for execution.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "loader"
+    },
+    {
+     "i": "2",
+     "x": "CPU scheduler"
+    },
+    {
+     "i": "3",
+     "x": "dispatcher"
+    },
+    {
+     "i": "4",
+     "x": "device driver"
+    }
+   ],
+   "a": "2",
+   "e": "<b>CPU scheduler</b> does the selection."
+  },
+  {
+   "id": "ai_os_ch3_0015",
+   "q": "The number of processes in memory is called the degree of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "parallelism"
+    },
+    {
+     "i": "2",
+     "x": "multiprogramming"
+    },
+    {
+     "i": "3",
+     "x": "multithreading"
+    },
+    {
+     "i": "4",
+     "x": "multiprocessing"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Degree of multiprogramming</b>."
+  },
+  {
+   "id": "ai_os_ch3_0016",
+   "q": "A process that spends more of its time doing computations is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "I/O-bound"
+    },
+    {
+     "i": "2",
+     "x": "cooperating"
+    },
+    {
+     "i": "3",
+     "x": "CPU-bound"
+    },
+    {
+     "i": "4",
+     "x": "independent"
+    }
+   ],
+   "a": "3",
+   "e": "<b>CPU-bound</b> process."
+  },
+  {
+   "id": "ai_os_ch3_0017",
+   "q": "Processes waiting for a certain event to occur are placed in the _____ queue.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "message"
+    },
+    {
+     "i": "2",
+     "x": "job"
+    },
+    {
+     "i": "3",
+     "x": "wait"
+    },
+    {
+     "i": "4",
+     "x": "ready"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Wait queue</b>."
+  },
+  {
+   "id": "ai_os_ch3_0018",
+   "q": "Switching the CPU to another process is called a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "cascading switch"
+    },
+    {
+     "i": "2",
+     "x": "system call"
+    },
+    {
+     "i": "3",
+     "x": "process creation"
+    },
+    {
+     "i": "4",
+     "x": "context switch"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Context switch</b>."
+  },
+  {
+   "id": "ai_os_ch3_0019",
+   "q": "Context switch time is considered _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "I/O burst time"
+    },
+    {
+     "i": "2",
+     "x": "useful user work"
+    },
+    {
+     "i": "3",
+     "x": "pure overhead"
+    },
+    {
+     "i": "4",
+     "x": "response time"
+    }
+   ],
+   "a": "3",
+   "e": "No useful work is done while switching."
+  },
+  {
+   "id": "ai_os_ch3_0020",
+   "q": "The process that creates a new process is called the _____ process.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "parent"
+    },
+    {
+     "i": "2",
+     "x": "independent"
+    },
+    {
+     "i": "3",
+     "x": "cooperating"
+    },
+    {
+     "i": "4",
+     "x": "child"
+    }
+   ],
+   "a": "1",
+   "e": "The creator is the <b>parent</b>."
+  },
+  {
+   "id": "ai_os_ch3_0021",
+   "q": "Which is a possible execution relationship between a parent and its children?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Parent waits for the children"
+    },
+    {
+     "i": "2",
+     "x": "Only one child can ever execute"
+    },
+    {
+     "i": "3",
+     "x": "Children wait for a new parent"
+    },
+    {
+     "i": "4",
+     "x": "Parent is replaced by the children"
+    }
+   ],
+   "a": "1",
+   "e": "Or the parent runs concurrently with them."
+  },
+  {
+   "id": "ai_os_ch3_0022",
+   "q": "A process asks the operating system to delete it using the _____ system call.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "exit"
+    },
+    {
+     "i": "2",
+     "x": "wait"
+    },
+    {
+     "i": "3",
+     "x": "abort"
+    },
+    {
+     "i": "4",
+     "x": "delete"
+    }
+   ],
+   "a": "1",
+   "e": "<b>exit</b> ends the process."
+  },
+  {
+   "id": "ai_os_ch3_0023",
+   "q": "A child process may output data to its parent using the _____ system call.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "abort"
+    },
+    {
+     "i": "2",
+     "x": "wait"
+    },
+    {
+     "i": "3",
+     "x": "exit"
+    },
+    {
+     "i": "4",
+     "x": "fork"
+    }
+   ],
+   "a": "2",
+   "e": "As stated: through <b>wait</b>."
+  },
+  {
+   "id": "ai_os_ch3_0024",
+   "q": "Terminating all children when their parent terminates is called _____ termination.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "asynchronous"
+    },
+    {
+     "i": "2",
+     "x": "deferred"
+    },
+    {
+     "i": "3",
+     "x": "abnormal"
+    },
+    {
+     "i": "4",
+     "x": "cascading"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Cascading termination</b>."
+  },
+  {
+   "id": "ai_os_ch3_0025",
+   "q": "A process that does not share data with other processes is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "CPU-bound"
+    },
+    {
+     "i": "2",
+     "x": "I/O-bound"
+    },
+    {
+     "i": "3",
+     "x": "cooperating"
+    },
+    {
+     "i": "4",
+     "x": "independent"
+    }
+   ],
+   "a": "4",
+   "e": "An <b>independent</b> process."
+  },
+  {
+   "id": "ai_os_ch3_0026",
+   "q": "Breaking a task into parallel sub-tasks is a cooperation reason called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "computation speedup"
+    },
+    {
+     "i": "2",
+     "x": "convenience"
+    },
+    {
+     "i": "3",
+     "x": "modularity"
+    },
+    {
+     "i": "4",
+     "x": "information sharing"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Computation speedup</b>."
+  },
+  {
+   "id": "ai_os_ch3_0027",
+   "q": "In shared memory, who is responsible for avoiding simultaneous writes to the same location?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The operating system kernel"
+    },
+    {
+     "i": "2",
+     "x": "The memory controller chip"
+    },
+    {
+     "i": "3",
+     "x": "The CPU scheduler module"
+    },
+    {
+     "i": "4",
+     "x": "The communicating processes"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>processes</b> are responsible."
+  },
+  {
+   "id": "ai_os_ch3_0028",
+   "q": "_____ messages are easier to implement at the system level.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Fixed-sized"
+    },
+    {
+     "i": "2",
+     "x": "Buffered"
+    },
+    {
+     "i": "3",
+     "x": "Variable-sized"
+    },
+    {
+     "i": "4",
+     "x": "Asynchronous"
+    }
+   ],
+   "a": "1",
+   "e": "But they restrict the application programmer."
+  },
+  {
+   "id": "ai_os_ch3_0029",
+   "q": "In asymmetric addressing, only the _____ names the other process.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "receiver"
+    },
+    {
+     "i": "2",
+     "x": "kernel"
+    },
+    {
+     "i": "3",
+     "x": "sender"
+    },
+    {
+     "i": "4",
+     "x": "mailbox owner"
+    }
+   ],
+   "a": "3",
+   "e": "receive(id, message) accepts from any process."
+  },
+  {
+   "id": "ai_os_ch3_0030",
+   "q": "In direct communication, a link is associated with exactly _____ processes.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "many"
+    },
+    {
+     "i": "2",
+     "x": "three"
+    },
+    {
+     "i": "3",
+     "x": "two"
+    },
+    {
+     "i": "4",
+     "x": "one"
+    }
+   ],
+   "a": "3",
+   "e": "Exactly <b>two</b> processes."
+  },
+  {
+   "id": "ai_os_ch3_0031",
+   "q": "In indirect communication, a link is established by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "opening a socket on both sides"
+    },
+    {
+     "i": "2",
+     "x": "creating and sharing a mailbox"
+    },
+    {
+     "i": "3",
+     "x": "naming the receiving process"
+    },
+    {
+     "i": "4",
+     "x": "calling a remote procedure"
+    }
+   ],
+   "a": "2",
+   "e": "Via a shared <b>mailbox</b> or port."
+  },
+  {
+   "id": "ai_os_ch3_0032",
+   "q": "A mailbox _____ is the process that can receive messages from the mailbox.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "user"
+    },
+    {
+     "i": "2",
+     "x": "parent"
+    },
+    {
+     "i": "3",
+     "x": "sender"
+    },
+    {
+     "i": "4",
+     "x": "owner"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>owner</b> receives."
+  },
+  {
+   "id": "ai_os_ch3_0033",
+   "q": "In _____ send, the process sends the message and resumes immediately.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "blocking"
+    },
+    {
+     "i": "2",
+     "x": "synchronous"
+    },
+    {
+     "i": "3",
+     "x": "non-blocking"
+    },
+    {
+     "i": "4",
+     "x": "zero-capacity"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Non-blocking (asynchronous)</b> send."
+  },
+  {
+   "id": "ai_os_ch3_0034",
+   "q": "In non-blocking receive, the receiver gets a valid message or _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a null"
+    },
+    {
+     "i": "2",
+     "x": "a stub"
+    },
+    {
+     "i": "3",
+     "x": "an error"
+    },
+    {
+     "i": "4",
+     "x": "a signal"
+    }
+   ],
+   "a": "1",
+   "e": "It never waits."
+  },
+  {
+   "id": "ai_os_ch3_0035",
+   "q": "With _____ capacity buffering, the sender never blocks.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fixed"
+    },
+    {
+     "i": "2",
+     "x": "zero"
+    },
+    {
+     "i": "3",
+     "x": "unbounded"
+    },
+    {
+     "i": "4",
+     "x": "bounded"
+    }
+   ],
+   "a": "3",
+   "e": "The queue length is infinite."
+  },
+  {
+   "id": "ai_os_ch3_0036",
+   "q": "A client-side _____ hides the communication details of an RPC.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "port"
+    },
+    {
+     "i": "2",
+     "x": "socket"
+    },
+    {
+     "i": "3",
+     "x": "daemon"
+    },
+    {
+     "i": "4",
+     "x": "stub"
+    }
+   ],
+   "a": "4",
+   "e": "A <b>stub</b> lets the remote call look local."
+  },
+  {
+   "id": "ai_os_ch3_0037",
+   "q": "An RPC _____ listens to a port on the remote system.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "client"
+    },
+    {
+     "i": "2",
+     "x": "stub"
+    },
+    {
+     "i": "3",
+     "x": "daemon"
+    },
+    {
+     "i": "4",
+     "x": "mailbox"
+    }
+   ],
+   "a": "3",
+   "e": "<b>RPC daemon</b>."
+  },
+  {
+   "id": "ai_os_ch3_0038",
+   "q": "Which of the following is a possible problem of remote procedure calls?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "They only run on the same host"
+    },
+    {
+     "i": "2",
+     "x": "They cannot pass any parameters"
+    },
+    {
+     "i": "3",
+     "x": "They must use shared memory"
+    },
+    {
+     "i": "4",
+     "x": "They may execute more than once"
+    }
+   ],
+   "a": "4",
+   "e": "Network errors may cause failure or duplicate execution."
+  }
+ ]
+}
