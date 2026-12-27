@@ -1,0 +1,1040 @@
+{
+ "qs": [
+  {
+   "id": "web7_ai_0001",
+   "q": "A JavaScript `Map` stores collections of __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "indexed values"
+    },
+    {
+     "i": "2",
+     "x": "CSS rules"
+    },
+    {
+     "i": "3",
+     "x": "key-value pairs"
+    },
+    {
+     "i": "4",
+     "x": "HTML elements"
+    }
+   ],
+   "a": "3",
+   "e": "It is similar to a dictionary."
+  },
+  {
+   "id": "web7_ai_0002",
+   "q": "The keys of a `Map` can be of __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "any type"
+    },
+    {
+     "i": "2",
+     "x": "strings only"
+    },
+    {
+     "i": "3",
+     "x": "numbers only"
+    },
+    {
+     "i": "4",
+     "x": "strings or numbers"
+    }
+   ],
+   "a": "1",
+   "e": "Objects can be keys too."
+  },
+  {
+   "id": "web7_ai_0003",
+   "q": "A `Map` remembers the keys in their __________ order.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "alphabetical key"
+    },
+    {
+     "i": "2",
+     "x": "original insertion"
+    },
+    {
+     "i": "3",
+     "x": "random"
+    },
+    {
+     "i": "4",
+     "x": "reverse"
+    }
+   ],
+   "a": "2",
+   "e": "Insertion order is preserved."
+  },
+  {
+   "id": "web7_ai_0004",
+   "q": "Which method adds an element to a `Map`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`add()`"
+    },
+    {
+     "i": "2",
+     "x": "`push()`"
+    },
+    {
+     "i": "3",
+     "x": "`put()`"
+    },
+    {
+     "i": "4",
+     "x": "`set()`"
+    }
+   ],
+   "a": "4",
+   "e": "`fruits.set(\"apples\", 500)`."
+  },
+  {
+   "id": "web7_ai_0005",
+   "q": "Which method returns the value of a key in a `Map`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`get()`"
+    },
+    {
+     "i": "2",
+     "x": "`has()`"
+    },
+    {
+     "i": "3",
+     "x": "`value()`"
+    },
+    {
+     "i": "4",
+     "x": "`find()`"
+    }
+   ],
+   "a": "1",
+   "e": "`fruits.get(\"apples\")`."
+  },
+  {
+   "id": "web7_ai_0006",
+   "q": "Which property gives the number of elements in a `Map`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`length`"
+    },
+    {
+     "i": "2",
+     "x": "`count`"
+    },
+    {
+     "i": "3",
+     "x": "`total`"
+    },
+    {
+     "i": "4",
+     "x": "`size`"
+    }
+   ],
+   "a": "4",
+   "e": "Arrays use `length`, maps use `size`."
+  },
+  {
+   "id": "web7_ai_0007",
+   "q": "Which method removes <b>all</b> elements from a `Map`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`delete()`"
+    },
+    {
+     "i": "2",
+     "x": "`remove()`"
+    },
+    {
+     "i": "3",
+     "x": "`clear()`"
+    },
+    {
+     "i": "4",
+     "x": "`empty()`"
+    }
+   ],
+   "a": "3",
+   "e": "`delete()` removes one element."
+  },
+  {
+   "id": "web7_ai_0008",
+   "q": "What does `fruits.has(\"apples\")` return if the key exists?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`500`"
+    },
+    {
+     "i": "2",
+     "x": "`true`"
+    },
+    {
+     "i": "3",
+     "x": "`\"apples\"`"
+    },
+    {
+     "i": "4",
+     "x": "`1`"
+    }
+   ],
+   "a": "2",
+   "e": "`has()` returns a Boolean."
+  },
+  {
+   "id": "web7_ai_0009",
+   "q": "What is `m.size` after this code?\n```js\nconst m = new Map();\nm.set(\"a\", 1);\nm.set(\"b\", 2);\nm.set(\"a\", 3);\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "1"
+    },
+    {
+     "i": "3",
+     "x": "2"
+    },
+    {
+     "i": "4",
+     "x": "6"
+    }
+   ],
+   "a": "3",
+   "e": "Setting an existing key changes its value."
+  },
+  {
+   "id": "web7_ai_0010",
+   "q": "Which method returns an iterator of the `[key, value]` pairs?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`keys()`"
+    },
+    {
+     "i": "2",
+     "x": "`values()`"
+    },
+    {
+     "i": "3",
+     "x": "`pairs()`"
+    },
+    {
+     "i": "4",
+     "x": "`entries()`"
+    }
+   ],
+   "a": "4",
+   "e": "`fruits.entries()`."
+  },
+  {
+   "id": "web7_ai_0011",
+   "q": "What is `total`?\n```js\nconst f = new Map([[\"a\",5],[\"b\",3]]);\nlet total = 0;\nfor (const x of f.values()) total += x;\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`8`"
+    },
+    {
+     "i": "2",
+     "x": "`53`"
+    },
+    {
+     "i": "3",
+     "x": "`2`"
+    },
+    {
+     "i": "4",
+     "x": "`a5b3`"
+    }
+   ],
+   "a": "1",
+   "e": "The values 5 and 3 are added."
+  },
+  {
+   "id": "web7_ai_0012",
+   "q": "In the `forEach()` callback of a `Map`, the parameters are in the order __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`(key, value)`"
+    },
+    {
+     "i": "2",
+     "x": "`(value, key)`"
+    },
+    {
+     "i": "3",
+     "x": "`(index, key)`"
+    },
+    {
+     "i": "4",
+     "x": "`(key, index)`"
+    }
+   ],
+   "a": "2",
+   "e": "`function(value, key)`."
+  },
+  {
+   "id": "web7_ai_0013",
+   "q": "What does `get(\"apples\")` return here?\n```js\nconst apples = {name: \"Apples\"};\nconst m = new Map();\nm.set(apples, 500);\nm.get(\"apples\");\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`500`"
+    },
+    {
+     "i": "2",
+     "x": "`undefined`"
+    },
+    {
+     "i": "3",
+     "x": "`\"Apples\"`"
+    },
+    {
+     "i": "4",
+     "x": "`false`"
+    }
+   ],
+   "a": "2",
+   "e": "The key is the object, not the string."
+  },
+  {
+   "id": "web7_ai_0014",
+   "q": "`Map.groupBy()` groups elements according to values returned from a __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "callback function"
+    },
+    {
+     "i": "2",
+     "x": "sorting method"
+    },
+    {
+     "i": "3",
+     "x": "CSS selector"
+    },
+    {
+     "i": "4",
+     "x": "constructor"
+    }
+   ],
+   "a": "1",
+   "e": "The callback decides the group."
+  },
+  {
+   "id": "web7_ai_0015",
+   "q": "In the result of `Map.groupBy()`, each key is assigned to a(n) __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "single element"
+    },
+    {
+     "i": "2",
+     "x": "count number"
+    },
+    {
+     "i": "3",
+     "x": "array of elements"
+    },
+    {
+     "i": "4",
+     "x": "Boolean value"
+    }
+   ],
+   "a": "3",
+   "e": "Each group is an array."
+  },
+  {
+   "id": "web7_ai_0016",
+   "q": "Does `Map.groupBy()` change the original object?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Yes, it sorts it in place"
+    },
+    {
+     "i": "2",
+     "x": "Yes, it deletes its items"
+    },
+    {
+     "i": "3",
+     "x": "No, it returns a string"
+    },
+    {
+     "i": "4",
+     "x": "No, it returns a new Map"
+    }
+   ],
+   "a": "4",
+   "e": "The original is unchanged."
+  },
+  {
+   "id": "web7_ai_0017",
+   "q": "JavaScript animations are done by gradual changes in an element's __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "tag name"
+    },
+    {
+     "i": "2",
+     "x": "id"
+    },
+    {
+     "i": "3",
+     "x": "file type"
+    },
+    {
+     "i": "4",
+     "x": "style"
+    }
+   ],
+   "a": "4",
+   "e": "A timer applies the changes."
+  },
+  {
+   "id": "web7_ai_0018",
+   "q": "The animation container should have which `position` style?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`absolute`"
+    },
+    {
+     "i": "2",
+     "x": "`relative`"
+    },
+    {
+     "i": "3",
+     "x": "`fixed`"
+    },
+    {
+     "i": "4",
+     "x": "`static`"
+    }
+   ],
+   "a": "2",
+   "e": "Animations are relative to the container."
+  },
+  {
+   "id": "web7_ai_0019",
+   "q": "The animated element should have which `position` style?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`absolute`"
+    },
+    {
+     "i": "2",
+     "x": "`relative`"
+    },
+    {
+     "i": "3",
+     "x": "`static`"
+    },
+    {
+     "i": "4",
+     "x": "`inherit`"
+    }
+   ],
+   "a": "1",
+   "e": "It moves inside the container."
+  },
+  {
+   "id": "web7_ai_0020",
+   "q": "Which function calls a function <b>every</b> given duration?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`setTimeout()`"
+    },
+    {
+     "i": "2",
+     "x": "`clearInterval()`"
+    },
+    {
+     "i": "3",
+     "x": "`setInterval()`"
+    },
+    {
+     "i": "4",
+     "x": "`setEvery()`"
+    }
+   ],
+   "a": "3",
+   "e": "It repeats until cleared."
+  },
+  {
+   "id": "web7_ai_0021",
+   "q": "In the lecture's code, what stops the animation when `pos == 350`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`setInterval(id)`"
+    },
+    {
+     "i": "2",
+     "x": "`clearInterval(id)`"
+    },
+    {
+     "i": "3",
+     "x": "`stopTimeout(id)`"
+    },
+    {
+     "i": "4",
+     "x": "`break id`"
+    }
+   ],
+   "a": "2",
+   "e": "The interval is cleared."
+  },
+  {
+   "id": "web7_ai_0022",
+   "q": "The animation looks continuous when the timer interval is __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "small"
+    },
+    {
+     "i": "2",
+     "x": "large"
+    },
+    {
+     "i": "3",
+     "x": "zero or negative"
+    },
+    {
+     "i": "4",
+     "x": "random"
+    }
+   ],
+   "a": "1",
+   "e": "Small intervals give smooth motion."
+  },
+  {
+   "id": "web7_ai_0023",
+   "q": "A missing closing parenthesis causes a __________ error.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "runtime"
+    },
+    {
+     "i": "2",
+     "x": "logical"
+    },
+    {
+     "i": "3",
+     "x": "network"
+    },
+    {
+     "i": "4",
+     "x": "syntax"
+    }
+   ],
+   "a": "4",
+   "e": "Also called a parsing error."
+  },
+  {
+   "id": "web7_ai_0024",
+   "q": "Calling a method that does not exist causes a __________ error.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "syntax"
+    },
+    {
+     "i": "2",
+     "x": "logical"
+    },
+    {
+     "i": "3",
+     "x": "runtime"
+    },
+    {
+     "i": "4",
+     "x": "style"
+    }
+   ],
+   "a": "3",
+   "e": "Runtime errors are also called exceptions."
+  },
+  {
+   "id": "web7_ai_0025",
+   "q": "A script runs without errors but gives the wrong result. This is a __________ error.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "logical"
+    },
+    {
+     "i": "2",
+     "x": "syntax"
+    },
+    {
+     "i": "3",
+     "x": "runtime"
+    },
+    {
+     "i": "4",
+     "x": "parsing"
+    }
+   ],
+   "a": "1",
+   "e": "The logic is wrong."
+  },
+  {
+   "id": "web7_ai_0026",
+   "q": "Which error type can <b>not</b> be caught by `try...catch`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Runtime errors"
+    },
+    {
+     "i": "2",
+     "x": "Thrown errors"
+    },
+    {
+     "i": "3",
+     "x": "Syntax errors"
+    },
+    {
+     "i": "4",
+     "x": "Exceptions"
+    }
+   ],
+   "a": "3",
+   "e": "Syntax errors cannot be caught."
+  },
+  {
+   "id": "web7_ai_0027",
+   "q": "Which block runs regardless of the `try` result?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`catch`"
+    },
+    {
+     "i": "2",
+     "x": "`throw`"
+    },
+    {
+     "i": "3",
+     "x": "`default`"
+    },
+    {
+     "i": "4",
+     "x": "`finally`"
+    }
+   ],
+   "a": "4",
+   "e": "`finally` always executes."
+  },
+  {
+   "id": "web7_ai_0028",
+   "q": "Which statement creates a custom error?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`catch`"
+    },
+    {
+     "i": "2",
+     "x": "`throw`"
+    },
+    {
+     "i": "3",
+     "x": "`raise`"
+    },
+    {
+     "i": "4",
+     "x": "`error`"
+    }
+   ],
+   "a": "2",
+   "e": "`throw \"is empty\";`."
+  },
+  {
+   "id": "web7_ai_0029",
+   "q": "What does `err` hold if the input is `3`?\n```js\ntry {\n  if (x > 10) throw \"is too high\";\n  if (x < 5) throw \"is too low\";\n} catch (err) {}\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`is too high`"
+    },
+    {
+     "i": "2",
+     "x": "`is too low`"
+    },
+    {
+     "i": "3",
+     "x": "`3`"
+    },
+    {
+     "i": "4",
+     "x": "Nothing, no error"
+    }
+   ],
+   "a": "2",
+   "e": "3 is less than 5."
+  },
+  {
+   "id": "web7_ai_0030",
+   "q": "ES6 introduced `let` and `const` to provide __________ scope.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "global"
+    },
+    {
+     "i": "2",
+     "x": "function"
+    },
+    {
+     "i": "3",
+     "x": "block"
+    },
+    {
+     "i": "4",
+     "x": "file"
+    }
+   ],
+   "a": "3",
+   "e": "Variables stay inside `{ }`."
+  },
+  {
+   "id": "web7_ai_0031",
+   "q": "What can be used outside the block?\n```js\n{ let x = 2; var y = 2; }\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`y` only"
+    },
+    {
+     "i": "2",
+     "x": "`x` only"
+    },
+    {
+     "i": "3",
+     "x": "`x` and `y`"
+    },
+    {
+     "i": "4",
+     "x": "No variable"
+    }
+   ],
+   "a": "1",
+   "e": "`var` has no block scope."
+  },
+  {
+   "id": "web7_ai_0032",
+   "q": "Assigning a value to an undeclared variable inside a function makes it __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "local"
+    },
+    {
+     "i": "2",
+     "x": "constant"
+    },
+    {
+     "i": "3",
+     "x": "block-scoped"
+    },
+    {
+     "i": "4",
+     "x": "global"
+    }
+   ],
+   "a": "4",
+   "e": "It becomes a global variable."
+  },
+  {
+   "id": "web7_ai_0033",
+   "q": "Which is a correct arrow function?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`const f = (a, b) -> a * b;`"
+    },
+    {
+     "i": "2",
+     "x": "`const f => (a, b) a * b;`"
+    },
+    {
+     "i": "3",
+     "x": "`const f = a, b => (a * b);`"
+    },
+    {
+     "i": "4",
+     "x": "`const f = (a, b) => a * b;`"
+    }
+   ],
+   "a": "4",
+   "e": "Syntax: `(params) => expression`."
+  },
+  {
+   "id": "web7_ai_0034",
+   "q": "In an arrow function, the parentheses can be skipped when there is __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "only one parameter"
+    },
+    {
+     "i": "2",
+     "x": "no parameter"
+    },
+    {
+     "i": "3",
+     "x": "more than one statement"
+    },
+    {
+     "i": "4",
+     "x": "a return keyword"
+    }
+   ],
+   "a": "1",
+   "e": "`val => \"Hello \" + val`."
+  },
+  {
+   "id": "web7_ai_0035",
+   "q": "What does `f(3)` return?\n```js\nconst f = x => { x * 2 };\n```",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`6`"
+    },
+    {
+     "i": "2",
+     "x": "`3`"
+    },
+    {
+     "i": "3",
+     "x": "`undefined`"
+    },
+    {
+     "i": "4",
+     "x": "`x * 2`"
+    }
+   ],
+   "a": "3",
+   "e": "With braces, `return` is needed."
+  },
+  {
+   "id": "web7_ai_0036",
+   "q": "jQuery was created in __________.",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "2009"
+    },
+    {
+     "i": "2",
+     "x": "2006"
+    },
+    {
+     "i": "3",
+     "x": "2015"
+    },
+    {
+     "i": "4",
+     "x": "1995"
+    }
+   ],
+   "a": "2",
+   "e": "Created by John Resig in 2006."
+  },
+  {
+   "id": "web7_ai_0037",
+   "q": "Which jQuery code gets the text of the element with id `t`?",
+   "t": [
+    "1",
+    "Lecture 7"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`$(\"#t\").text()`"
+    },
+    {
+     "i": "2",
+     "x": "`$(\".t\").value()`"
+    },
+    {
+     "i": "3",
+     "x": "`$(\"t\").innerText`"
+    },
+    {
+     "i": "4",
+     "x": "`$.text(\"#t\")`"
+    }
+   ],
+   "a": "1",
+   "e": "It equals `textContent` in JavaScript."
+  }
+ ]
+}

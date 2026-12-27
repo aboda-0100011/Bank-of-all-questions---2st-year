@@ -1,0 +1,900 @@
+{
+ "qs": [
+  {
+   "id": "web2_ai_0001",
+   "q": "The `<img>` tag is a(n) __________ element.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "empty"
+    },
+    {
+     "i": "2",
+     "x": "container"
+    },
+    {
+     "i": "3",
+     "x": "paired"
+    },
+    {
+     "i": "4",
+     "x": "list"
+    }
+   ],
+   "a": "1",
+   "e": "`<img>` is standalone and has no closing tag."
+  },
+  {
+   "id": "web2_ai_0002",
+   "q": "Which is <b>not</b> a value of the image `align` attribute in the lecture?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "TOP"
+    },
+    {
+     "i": "2",
+     "x": "MIDDLE"
+    },
+    {
+     "i": "3",
+     "x": "BOTTOM"
+    },
+    {
+     "i": "4",
+     "x": "CENTER"
+    }
+   ],
+   "a": "4",
+   "e": "The values are RIGHT, LEFT, TOP, MIDDLE, BOTTOM."
+  },
+  {
+   "id": "web2_ai_0003",
+   "q": "Which attributes set the dimensions of an image?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`size` and `border`"
+    },
+    {
+     "i": "2",
+     "x": "`rows` and `cols`"
+    },
+    {
+     "i": "3",
+     "x": "`width` and `height`"
+    },
+    {
+     "i": "4",
+     "x": "`length` and `depth`"
+    }
+   ],
+   "a": "3",
+   "e": "`width` and `height` size the image."
+  },
+  {
+   "id": "web2_ai_0004",
+   "q": "Which attribute draws a frame line around an image?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`frame`"
+    },
+    {
+     "i": "2",
+     "x": "`border`"
+    },
+    {
+     "i": "3",
+     "x": "`outline`"
+    },
+    {
+     "i": "4",
+     "x": "`margin`"
+    }
+   ],
+   "a": "2",
+   "e": "`border=\"1\"`."
+  },
+  {
+   "id": "web2_ai_0005",
+   "q": "Which element is used to specify a link?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<link>`"
+    },
+    {
+     "i": "2",
+     "x": "`<href>`"
+    },
+    {
+     "i": "3",
+     "x": "`<a>`"
+    },
+    {
+     "i": "4",
+     "x": "`<url>`"
+    }
+   ],
+   "a": "3",
+   "e": "Links use the anchor element."
+  },
+  {
+   "id": "web2_ai_0006",
+   "q": "In a link, the clickable part is __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the content between `<a>` and `</a>`"
+    },
+    {
+     "i": "2",
+     "x": "the value written in the `href` attribute"
+    },
+    {
+     "i": "3",
+     "x": "the value written in the `name` attribute"
+    },
+    {
+     "i": "4",
+     "x": "the whole paragraph around the `<a>` tag"
+    }
+   ],
+   "a": "1",
+   "e": "The content of `<a>` is hot."
+  },
+  {
+   "id": "web2_ai_0007",
+   "q": "Can an image be used as a clickable link?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Yes, by placing `<a>` inside `<img>`"
+    },
+    {
+     "i": "2",
+     "x": "Yes, by placing `<img>` inside `<a>`"
+    },
+    {
+     "i": "3",
+     "x": "No, only text can be a link"
+    },
+    {
+     "i": "4",
+     "x": "No, only buttons can be images"
+    }
+   ],
+   "a": "2",
+   "e": "The content of `<a>` can be text, an image or both."
+  },
+  {
+   "id": "web2_ai_0008",
+   "q": "`<a href=\"index.html\">` links to a file that is __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "on a different remote web server"
+    },
+    {
+     "i": "2",
+     "x": "in the root of drive C"
+    },
+    {
+     "i": "3",
+     "x": "inside the same HTML page"
+    },
+    {
+     "i": "4",
+     "x": "in the same folder as the page"
+    }
+   ],
+   "a": "4",
+   "e": "A relative path refers to the same folder."
+  },
+  {
+   "id": "web2_ai_0009",
+   "q": "Which attribute of `<a>` creates a target inside the same page?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`href`"
+    },
+    {
+     "i": "2",
+     "x": "`alt`"
+    },
+    {
+     "i": "3",
+     "x": "`name`"
+    },
+    {
+     "i": "4",
+     "x": "`src`"
+    }
+   ],
+   "a": "3",
+   "e": "`<a name=\"top\">`."
+  },
+  {
+   "id": "web2_ai_0010",
+   "q": "Which link jumps to `<a name=\"T1\">` in the same page?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<a href=\"T1\">`"
+    },
+    {
+     "i": "2",
+     "x": "`<a name=\"#T1\">`"
+    },
+    {
+     "i": "3",
+     "x": "`<a href=\".T1\">`"
+    },
+    {
+     "i": "4",
+     "x": "`<a href=\"#T1\">`"
+    }
+   ],
+   "a": "4",
+   "e": "Use `#` followed by the anchor name."
+  },
+  {
+   "id": "web2_ai_0011",
+   "q": "Which is <b>not</b> one of the list types in the lecture?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Table list"
+    },
+    {
+     "i": "2",
+     "x": "Ordered list"
+    },
+    {
+     "i": "3",
+     "x": "Unordered list"
+    },
+    {
+     "i": "4",
+     "x": "Definition list"
+    }
+   ],
+   "a": "1",
+   "e": "The three types are unordered, ordered and definition."
+  },
+  {
+   "id": "web2_ai_0012",
+   "q": "Which is <b>not</b> a value of the `type` attribute of `<ul>`?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "square"
+    },
+    {
+     "i": "2",
+     "x": "triangle"
+    },
+    {
+     "i": "3",
+     "x": "circle"
+    },
+    {
+     "i": "4",
+     "x": "disc"
+    }
+   ],
+   "a": "2",
+   "e": "Values: disc, circle, square."
+  },
+  {
+   "id": "web2_ai_0013",
+   "q": "What is the output marker of `<ol type=\"a\">`?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a, b, c"
+    },
+    {
+     "i": "2",
+     "x": "A, B, C"
+    },
+    {
+     "i": "3",
+     "x": "i, ii, iii"
+    },
+    {
+     "i": "4",
+     "x": "1, 2, 3"
+    }
+   ],
+   "a": "1",
+   "e": "Lowercase letters."
+  },
+  {
+   "id": "web2_ai_0014",
+   "q": "Which `type` value gives capital Roman numerals?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`i`"
+    },
+    {
+     "i": "2",
+     "x": "`A`"
+    },
+    {
+     "i": "3",
+     "x": "`I`"
+    },
+    {
+     "i": "4",
+     "x": "`R`"
+    }
+   ],
+   "a": "3",
+   "e": "`type=\"I\"` gives I, II, III."
+  },
+  {
+   "id": "web2_ai_0015",
+   "q": "What are the first markers of `<ol type=\"A\" start=\"3\">`?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "A, B, C"
+    },
+    {
+     "i": "2",
+     "x": "3, 4, 5"
+    },
+    {
+     "i": "3",
+     "x": "c, d, e"
+    },
+    {
+     "i": "4",
+     "x": "C, D, E"
+    }
+   ],
+   "a": "4",
+   "e": "Start at the third letter."
+  },
+  {
+   "id": "web2_ai_0016",
+   "q": "In a definition list, the term being defined is written in __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<dd>`"
+    },
+    {
+     "i": "2",
+     "x": "`<dt>`"
+    },
+    {
+     "i": "3",
+     "x": "`<li>`"
+    },
+    {
+     "i": "4",
+     "x": "`<th>`"
+    }
+   ],
+   "a": "2",
+   "e": "`<dt>` = definition term."
+  },
+  {
+   "id": "web2_ai_0017",
+   "q": "A nested list should be placed inside which element?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<ol>` only"
+    },
+    {
+     "i": "2",
+     "x": "`<dd>` only"
+    },
+    {
+     "i": "3",
+     "x": "`<tr>`"
+    },
+    {
+     "i": "4",
+     "x": "`<li>`"
+    }
+   ],
+   "a": "4",
+   "e": "Each new list goes inside an `<li>`."
+  },
+  {
+   "id": "web2_ai_0018",
+   "q": "Which tag displays text exactly as typed, with spaces and line breaks?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<tt>`"
+    },
+    {
+     "i": "2",
+     "x": "`<p>`"
+    },
+    {
+     "i": "3",
+     "x": "`<pre>`"
+    },
+    {
+     "i": "4",
+     "x": "`<br>`"
+    }
+   ],
+   "a": "3",
+   "e": "`<pre>` = preformatted text."
+  },
+  {
+   "id": "web2_ai_0019",
+   "q": "A table is written out __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "column by column"
+    },
+    {
+     "i": "2",
+     "x": "row by row"
+    },
+    {
+     "i": "3",
+     "x": "cell by column"
+    },
+    {
+     "i": "4",
+     "x": "diagonally"
+    }
+   ],
+   "a": "2",
+   "e": "Rows are `<tr>`."
+  },
+  {
+   "id": "web2_ai_0020",
+   "q": "Which element represents a table row?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<tr>`"
+    },
+    {
+     "i": "2",
+     "x": "`<td>`"
+    },
+    {
+     "i": "3",
+     "x": "`<th>`"
+    },
+    {
+     "i": "4",
+     "x": "`<row>`"
+    }
+   ],
+   "a": "1",
+   "e": "`<tr>` = table row."
+  },
+  {
+   "id": "web2_ai_0021",
+   "q": "The `<th>` element can be used for __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "column headings only"
+    },
+    {
+     "i": "2",
+     "x": "row headings only"
+    },
+    {
+     "i": "3",
+     "x": "column or row headings"
+    },
+    {
+     "i": "4",
+     "x": "table captions only"
+    }
+   ],
+   "a": "3",
+   "e": "`<th>` works for both."
+  },
+  {
+   "id": "web2_ai_0022",
+   "q": "Which attribute sets the space between cells?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`cellpadding`"
+    },
+    {
+     "i": "2",
+     "x": "`border`"
+    },
+    {
+     "i": "3",
+     "x": "`colspan`"
+    },
+    {
+     "i": "4",
+     "x": "`cellspacing`"
+    }
+   ],
+   "a": "4",
+   "e": "`cellpadding` is inside the cell."
+  },
+  {
+   "id": "web2_ai_0023",
+   "q": "Which attribute makes a cell span two rows?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`colspan=\"2\"`"
+    },
+    {
+     "i": "2",
+     "x": "`rowspan=\"2\"`"
+    },
+    {
+     "i": "3",
+     "x": "`rows=\"2\"`"
+    },
+    {
+     "i": "4",
+     "x": "`span=\"row2\"`"
+    }
+   ],
+   "a": "2",
+   "e": "`rowspan` merges vertically."
+  },
+  {
+   "id": "web2_ai_0024",
+   "q": "Which attribute aligns cell content vertically?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`valign`"
+    },
+    {
+     "i": "2",
+     "x": "`align`"
+    },
+    {
+     "i": "3",
+     "x": "`dir`"
+    },
+    {
+     "i": "4",
+     "x": "`halign`"
+    }
+   ],
+   "a": "1",
+   "e": "`valign` = vertical align."
+  },
+  {
+   "id": "web2_ai_0025",
+   "q": "Which attribute sets the text direction of a table?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`align`"
+    },
+    {
+     "i": "2",
+     "x": "`valign`"
+    },
+    {
+     "i": "3",
+     "x": "`dir`"
+    },
+    {
+     "i": "4",
+     "x": "`order`"
+    }
+   ],
+   "a": "3",
+   "e": "`dir` controls direction, e.g. rtl."
+  },
+  {
+   "id": "web2_ai_0026",
+   "q": "How many cells does this table have?\n```html\n<table>\n<tr><td colspan=\"3\">A</td></tr>\n<tr><td>B</td><td>C</td><td>D</td></tr>\n</table>\n```",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "3"
+    },
+    {
+     "i": "4",
+     "x": "2"
+    }
+   ],
+   "a": "1",
+   "e": "One merged cell plus three cells."
+  },
+  {
+   "id": "web2_ai_0027",
+   "q": "A row contains `<td colspan=\"2\">`, `<td>` and `<td>`. How many columns does it cover?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "2"
+    },
+    {
+     "i": "3",
+     "x": "5"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "4",
+   "e": "2 + 1 + 1 = 4."
+  },
+  {
+   "id": "web2_ai_0028",
+   "q": "A table without the `border` attribute is shown __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "with a thick border"
+    },
+    {
+     "i": "2",
+     "x": "without visible borders"
+    },
+    {
+     "i": "3",
+     "x": "with a dotted border"
+    },
+    {
+     "i": "4",
+     "x": "as a numbered list"
+    }
+   ],
+   "a": "2",
+   "e": "No border is drawn by default."
+  },
+  {
+   "id": "web2_ai_0029",
+   "q": "A form is used when we want to __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "change the text style of a web page"
+    },
+    {
+     "i": "2",
+     "x": "divide the window into panes"
+    },
+    {
+     "i": "3",
+     "x": "collect information from a visitor"
+    },
+    {
+     "i": "4",
+     "x": "link two pages of a site"
+    }
+   ],
+   "a": "3",
+   "e": "Forms collect user input."
+  },
+  {
+   "id": "web2_ai_0030",
+   "q": "Which form control is used when <b>only one</b> choice is needed?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Checkbox"
+    },
+    {
+     "i": "2",
+     "x": "Radio button"
+    },
+    {
+     "i": "3",
+     "x": "Text box"
+    },
+    {
+     "i": "4",
+     "x": "Reset button"
+    }
+   ],
+   "a": "2",
+   "e": "Radio buttons allow one selection."
+  },
+  {
+   "id": "web2_ai_0031",
+   "q": "Which form control allows multiple selections at a time?",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Radio button"
+    },
+    {
+     "i": "2",
+     "x": "Submit button"
+    },
+    {
+     "i": "3",
+     "x": "Password box"
+    },
+    {
+     "i": "4",
+     "x": "Checkbox"
+    }
+   ],
+   "a": "4",
+   "e": "Checkboxes allow several."
+  },
+  {
+   "id": "web2_ai_0032",
+   "q": "A `<form>` element must <b>not</b> contain __________.",
+   "t": [
+    "1",
+    "Lecture 2"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "another `<form>` element"
+    },
+    {
+     "i": "2",
+     "x": "paragraphs or headings"
+    },
+    {
+     "i": "3",
+     "x": "a table element"
+    },
+    {
+     "i": "4",
+     "x": "more than one input"
+    }
+   ],
+   "a": "1",
+   "e": "Forms cannot be nested."
+  }
+ ]
+}

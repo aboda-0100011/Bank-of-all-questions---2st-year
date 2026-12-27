@@ -1,0 +1,1087 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch9_0001",
+   "q": "Virtual memory is the separation of user logical memory from _____ memory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "virtual"
+    },
+    {
+     "i": "2",
+     "x": "cache"
+    },
+    {
+     "i": "3",
+     "x": "physical"
+    },
+    {
+     "i": "4",
+     "x": "secondary"
+    }
+   ],
+   "a": "3",
+   "e": "It separates logical from physical memory."
+  },
+  {
+   "id": "ai_os_ch9_0002",
+   "q": "With virtual memory, only part of the program needs to be in memory for execution.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "The rest stays on disk."
+  },
+  {
+   "id": "ai_os_ch9_0003",
+   "q": "Virtual memory requires more I/O to load or swap each process than loading it entirely.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "Less I/O is needed because only needed parts are loaded."
+  },
+  {
+   "id": "ai_os_ch9_0004",
+   "q": "Bringing a page into memory only when it is needed is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "prepaging"
+    },
+    {
+     "i": "2",
+     "x": "demand paging"
+    },
+    {
+     "i": "3",
+     "x": "swapping out"
+    },
+    {
+     "i": "4",
+     "x": "page buffering"
+    }
+   ],
+   "a": "2",
+   "e": "This is <b>demand paging</b>."
+  },
+  {
+   "id": "ai_os_ch9_0005",
+   "q": "A swapper that deals with individual pages is called a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "loader"
+    },
+    {
+     "i": "2",
+     "x": "pager"
+    },
+    {
+     "i": "3",
+     "x": "dispatcher"
+    },
+    {
+     "i": "4",
+     "x": "scheduler"
+    }
+   ],
+   "a": "2",
+   "e": "The <b>pager</b>."
+  },
+  {
+   "id": "ai_os_ch9_0006",
+   "q": "A _____ swapper never swaps a page into memory unless it will be needed.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "lazy"
+    },
+    {
+     "i": "2",
+     "x": "greedy"
+    },
+    {
+     "i": "3",
+     "x": "global"
+    },
+    {
+     "i": "4",
+     "x": "local"
+    }
+   ],
+   "a": "1",
+   "e": "The <b>lazy swapper</b>."
+  },
+  {
+   "id": "ai_os_ch9_0007",
+   "q": "A reference to an invalid address causes the process to be _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "suspended"
+    },
+    {
+     "i": "2",
+     "x": "restarted"
+    },
+    {
+     "i": "3",
+     "x": "swapped in"
+    },
+    {
+     "i": "4",
+     "x": "aborted"
+    }
+   ],
+   "a": "4",
+   "e": "Invalid reference ⇒ abort."
+  },
+  {
+   "id": "ai_os_ch9_0008",
+   "q": "In the valid-invalid bit scheme, <b>v</b> means that the page is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "marked as modified"
+    },
+    {
+     "i": "2",
+     "x": "stored only on disk"
+    },
+    {
+     "i": "3",
+     "x": "memory resident"
+    },
+    {
+     "i": "4",
+     "x": "selected as victim"
+    }
+   ],
+   "a": "3",
+   "e": "v = in memory."
+  },
+  {
+   "id": "ai_os_ch9_0009",
+   "q": "Initially, the valid-invalid bit of all page table entries is set to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "i"
+    },
+    {
+     "i": "2",
+     "x": "d"
+    },
+    {
+     "i": "3",
+     "x": "v"
+    },
+    {
+     "i": "4",
+     "x": "m"
+    }
+   ],
+   "a": "1",
+   "e": "All entries start invalid."
+  },
+  {
+   "id": "ai_os_ch9_0010",
+   "q": "If the valid-invalid bit is <b>i</b> during address translation, a _____ occurs.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "context switch"
+    },
+    {
+     "i": "2",
+     "x": "segmentation"
+    },
+    {
+     "i": "3",
+     "x": "page fault"
+    },
+    {
+     "i": "4",
+     "x": "deadlock"
+    }
+   ],
+   "a": "3",
+   "e": "The MMU traps with a page fault."
+  },
+  {
+   "id": "ai_os_ch9_0011",
+   "q": "The first step in handling a valid page fault, after trapping to the OS, is to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "restart the instruction"
+    },
+    {
+     "i": "2",
+     "x": "find a free frame"
+    },
+    {
+     "i": "3",
+     "x": "set the validation bit"
+    },
+    {
+     "i": "4",
+     "x": "swap the page into a frame"
+    }
+   ],
+   "a": "2",
+   "e": "Then swap in, reset tables, and restart."
+  },
+  {
+   "id": "ai_os_ch9_0012",
+   "q": "The last step in handling a page fault is to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "restart the instruction"
+    },
+    {
+     "i": "2",
+     "x": "update the page table"
+    },
+    {
+     "i": "3",
+     "x": "read the page from disk"
+    },
+    {
+     "i": "4",
+     "x": "find a free frame"
+    }
+   ],
+   "a": "1",
+   "e": "The faulting instruction is restarted."
+  },
+  {
+   "id": "ai_os_ch9_0013",
+   "q": "The modify bit is also known as the _____ bit.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "valid"
+    },
+    {
+     "i": "2",
+     "x": "reference"
+    },
+    {
+     "i": "3",
+     "x": "dirty"
+    },
+    {
+     "i": "4",
+     "x": "lock"
+    }
+   ],
+   "a": "3",
+   "e": "Modify = <b>dirty</b> bit."
+  },
+  {
+   "id": "ai_os_ch9_0014",
+   "q": "The dirty bit reduces overhead because only _____ pages are written back to disk.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "referenced"
+    },
+    {
+     "i": "2",
+     "x": "recently loaded"
+    },
+    {
+     "i": "3",
+     "x": "modified"
+    },
+    {
+     "i": "4",
+     "x": "valid"
+    }
+   ],
+   "a": "3",
+   "e": "Unmodified pages need no write."
+  },
+  {
+   "id": "ai_os_ch9_0015",
+   "q": "The page selected to be removed by a replacement algorithm is called the _____ frame.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "free"
+    },
+    {
+     "i": "2",
+     "x": "dirty"
+    },
+    {
+     "i": "3",
+     "x": "target"
+    },
+    {
+     "i": "4",
+     "x": "victim"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>victim frame</b>."
+  },
+  {
+   "id": "ai_os_ch9_0016",
+   "q": "If there is a free frame, the operating system must still run a page replacement algorithm.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "A free frame is used directly."
+  },
+  {
+   "id": "ai_os_ch9_0017",
+   "q": "The _____ algorithm determines how many frames to give each process.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "frame-allocation"
+    },
+    {
+     "i": "2",
+     "x": "page-buffering"
+    },
+    {
+     "i": "3",
+     "x": "page-replacement"
+    },
+    {
+     "i": "4",
+     "x": "CPU-scheduling"
+    }
+   ],
+   "a": "1",
+   "e": "The <b>frame-allocation algorithm</b>."
+  },
+  {
+   "id": "ai_os_ch9_0018",
+   "q": "The sequence of page numbers used to evaluate a replacement algorithm is called a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "reference string"
+    },
+    {
+     "i": "2",
+     "x": "allocation string"
+    },
+    {
+     "i": "3",
+     "x": "page table"
+    },
+    {
+     "i": "4",
+     "x": "frame list"
+    }
+   ],
+   "a": "1",
+   "e": "The <b>reference string</b>."
+  },
+  {
+   "id": "ai_os_ch9_0019",
+   "q": "The FIFO page replacement algorithm replaces the page that _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "entered memory first"
+    },
+    {
+     "i": "2",
+     "x": "was used least recently"
+    },
+    {
+     "i": "3",
+     "x": "will be used farthest"
+    },
+    {
+     "i": "4",
+     "x": "was used most recently"
+    }
+   ],
+   "a": "1",
+   "e": "FIFO evicts the oldest arrival."
+  },
+  {
+   "id": "ai_os_ch9_0020",
+   "q": "Belady's anomaly means that increasing the number of frames may _____ page faults.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fix"
+    },
+    {
+     "i": "2",
+     "x": "increase"
+    },
+    {
+     "i": "3",
+     "x": "halve"
+    },
+    {
+     "i": "4",
+     "x": "eliminate"
+    }
+   ],
+   "a": "2",
+   "e": "More frames can cause more faults."
+  },
+  {
+   "id": "ai_os_ch9_0021",
+   "q": "Which algorithm can suffer from Belady's anomaly?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "None of them"
+    },
+    {
+     "i": "2",
+     "x": "LRU"
+    },
+    {
+     "i": "3",
+     "x": "FIFO"
+    },
+    {
+     "i": "4",
+     "x": "Optimal"
+    }
+   ],
+   "a": "3",
+   "e": "FIFO shows it."
+  },
+  {
+   "id": "ai_os_ch9_0022",
+   "q": "Using FIFO on 1,2,3,4,1,2,5,1,2,3,4,5, changing from 3 to 4 frames changes the faults from _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "10 to 9"
+    },
+    {
+     "i": "2",
+     "x": "9 to 10"
+    },
+    {
+     "i": "3",
+     "x": "8 to 10"
+    },
+    {
+     "i": "4",
+     "x": "9 to 8"
+    }
+   ],
+   "a": "2",
+   "e": "The lecture's Belady example: 9 then 10."
+  },
+  {
+   "id": "ai_os_ch9_0023",
+   "q": "LRU replaces the page that _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "will not be used longest"
+    },
+    {
+     "i": "2",
+     "x": "was not used for longest"
+    },
+    {
+     "i": "3",
+     "x": "entered memory earliest"
+    },
+    {
+     "i": "4",
+     "x": "was used most recently"
+    }
+   ],
+   "a": "2",
+   "e": "LRU looks at the past."
+  },
+  {
+   "id": "ai_os_ch9_0024",
+   "q": "The _____ algorithm replaces the page that will not be used for the longest time in the future.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "MRU"
+    },
+    {
+     "i": "2",
+     "x": "Optimal"
+    },
+    {
+     "i": "3",
+     "x": "LRU"
+    },
+    {
+     "i": "4",
+     "x": "FIFO"
+    }
+   ],
+   "a": "2",
+   "e": "This is <b>Optimal</b> replacement."
+  },
+  {
+   "id": "ai_os_ch9_0025",
+   "q": "The _____ algorithm replaces the page that has been used most recently.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "LRU"
+    },
+    {
+     "i": "2",
+     "x": "MRU"
+    },
+    {
+     "i": "3",
+     "x": "FIFO"
+    },
+    {
+     "i": "4",
+     "x": "Optimal"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Most Recently Used</b>."
+  },
+  {
+   "id": "ai_os_ch9_0026",
+   "q": "In the counter implementation of LRU, the victim is the page with the _____ time value.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "newest"
+    },
+    {
+     "i": "2",
+     "x": "average"
+    },
+    {
+     "i": "3",
+     "x": "largest"
+    },
+    {
+     "i": "4",
+     "x": "smallest"
+    }
+   ],
+   "a": "4",
+   "e": "The smallest value is the oldest use."
+  },
+  {
+   "id": "ai_os_ch9_0027",
+   "q": "In the stack implementation of LRU, a referenced page is moved to the _____ of the stack.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "top"
+    },
+    {
+     "i": "2",
+     "x": "bottom"
+    },
+    {
+     "i": "3",
+     "x": "second place"
+    },
+    {
+     "i": "4",
+     "x": "middle"
+    }
+   ],
+   "a": "1",
+   "e": "The most recently used is on top."
+  },
+  {
+   "id": "ai_os_ch9_0028",
+   "q": "Which LRU implementation needs <u>no search</u> for replacement?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Clock copy"
+    },
+    {
+     "i": "2",
+     "x": "Counter"
+    },
+    {
+     "i": "3",
+     "x": "Timestamp"
+    },
+    {
+     "i": "4",
+     "x": "Stack"
+    }
+   ],
+   "a": "4",
+   "e": "The stack keeps the LRU page at the bottom."
+  },
+  {
+   "id": "ai_os_ch9_0029",
+   "q": "Reference string `2, 3, 2, 1, 5, 2, 4, 5, 3, 2, 5, 2` with 3 frames: how many page faults occur using FIFO?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "9"
+    },
+    {
+     "i": "2",
+     "x": "8"
+    },
+    {
+     "i": "3",
+     "x": "6"
+    },
+    {
+     "i": "4",
+     "x": "7"
+    }
+   ],
+   "a": "1",
+   "e": "FIFO evicts the oldest loaded page: 9 faults."
+  },
+  {
+   "id": "ai_os_ch9_0030",
+   "q": "Reference string `2, 3, 2, 1, 5, 2, 4, 5, 3, 2, 5, 2` with 3 frames: how many page faults occur using LRU?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8"
+    },
+    {
+     "i": "2",
+     "x": "9"
+    },
+    {
+     "i": "3",
+     "x": "7"
+    },
+    {
+     "i": "4",
+     "x": "6"
+    }
+   ],
+   "a": "3",
+   "e": "LRU evicts the least recently used page: 7 faults."
+  },
+  {
+   "id": "ai_os_ch9_0031",
+   "q": "Reference string `2, 3, 2, 1, 5, 2, 4, 5, 3, 2, 5, 2` with 3 frames: how many page faults occur using Optimal?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "7"
+    },
+    {
+     "i": "4",
+     "x": "9"
+    }
+   ],
+   "a": "2",
+   "e": "Optimal looks ahead: 6 faults."
+  },
+  {
+   "id": "ai_os_ch9_0032",
+   "q": "Reference string `1, 2, 3, 2, 4, 1, 5, 2` with 3 frames: how many page faults occur using Optimal?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "4"
+    },
+    {
+     "i": "4",
+     "x": "7"
+    }
+   ],
+   "a": "1",
+   "e": "Faults at 1, 2, 3, 4, 5: <b>5</b>."
+  },
+  {
+   "id": "ai_os_ch9_0033",
+   "q": "Reference string `1, 2, 3, 2, 4, 1, 5, 2` with 3 frames: using FIFO, which pages are in memory at the end?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1, 2, 5"
+    },
+    {
+     "i": "2",
+     "x": "2, 3, 5"
+    },
+    {
+     "i": "3",
+     "x": "1, 4, 5"
+    },
+    {
+     "i": "4",
+     "x": "2, 4, 5"
+    }
+   ],
+   "a": "1",
+   "e": "FIFO ends with pages 1, 2 and 5 (7 faults)."
+  },
+  {
+   "id": "ai_os_ch9_0034",
+   "q": "The main goal of a page replacement algorithm is the lowest _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "size of page table"
+    },
+    {
+     "i": "2",
+     "x": "number of frames"
+    },
+    {
+     "i": "3",
+     "x": "degree of sharing"
+    },
+    {
+     "i": "4",
+     "x": "page-fault rate"
+    }
+   ],
+   "a": "4",
+   "e": "We want the minimum page faults."
+  },
+  {
+   "id": "ai_os_ch9_0035",
+   "q": "In _____ replacement, a process can take a frame from another process.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "static"
+    },
+    {
+     "i": "2",
+     "x": "global"
+    },
+    {
+     "i": "3",
+     "x": "local"
+    },
+    {
+     "i": "4",
+     "x": "private"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Global replacement</b>."
+  },
+  {
+   "id": "ai_os_ch9_0036",
+   "q": "In _____ replacement, each process selects only from its own allocated frames.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "local"
+    },
+    {
+     "i": "2",
+     "x": "global"
+    },
+    {
+     "i": "3",
+     "x": "optimal"
+    },
+    {
+     "i": "4",
+     "x": "shared"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Local replacement</b>."
+  },
+  {
+   "id": "ai_os_ch9_0037",
+   "q": "Which is more common because it gives greater throughput?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Static allocation"
+    },
+    {
+     "i": "2",
+     "x": "Local replacement"
+    },
+    {
+     "i": "3",
+     "x": "Global replacement"
+    },
+    {
+     "i": "4",
+     "x": "Equal allocation"
+    }
+   ],
+   "a": "3",
+   "e": "Global gives greater throughput."
+  },
+  {
+   "id": "ai_os_ch9_0038",
+   "q": "A process that is busy swapping pages in and out is said to be _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "buffering"
+    },
+    {
+     "i": "2",
+     "x": "thrashing"
+    },
+    {
+     "i": "3",
+     "x": "deadlocked"
+    },
+    {
+     "i": "4",
+     "x": "starving"
+    }
+   ],
+   "a": "2",
+   "e": "This is <b>thrashing</b>."
+  },
+  {
+   "id": "ai_os_ch9_0039",
+   "q": "Thrashing leads to _____ CPU utilization.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "high"
+    },
+    {
+     "i": "2",
+     "x": "maximum"
+    },
+    {
+     "i": "3",
+     "x": "low"
+    },
+    {
+     "i": "4",
+     "x": "stable"
+    }
+   ],
+   "a": "3",
+   "e": "Processes wait on paging, so the CPU is idle."
+  },
+  {
+   "id": "ai_os_ch9_0040",
+   "q": "When thrashing lowers CPU utilization, the OS may wrongly _____ the degree of multiprogramming.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "reset"
+    },
+    {
+     "i": "2",
+     "x": "freeze"
+    },
+    {
+     "i": "3",
+     "x": "decrease"
+    },
+    {
+     "i": "4",
+     "x": "increase"
+    }
+   ],
+   "a": "4",
+   "e": "It adds another process, making things worse."
+  },
+  {
+   "id": "ai_os_ch9_0041",
+   "q": "The main goal of page buffering is to reduce the latency of _____ access.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "disk"
+    },
+    {
+     "i": "2",
+     "x": "register"
+    },
+    {
+     "i": "3",
+     "x": "cache"
+    },
+    {
+     "i": "4",
+     "x": "CPU"
+    }
+   ],
+   "a": "1",
+   "e": "It minimizes disk I/O."
+  }
+ ]
+}

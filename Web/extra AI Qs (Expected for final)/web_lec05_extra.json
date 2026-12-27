@@ -1,0 +1,1124 @@
+{
+ "qs": [
+  {
+   "id": "web5_ai_0001",
+   "q": "A series of instructions that a computer follows to achieve a goal is a __________.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "statement"
+    },
+    {
+     "i": "2",
+     "x": "keyword"
+    },
+    {
+     "i": "3",
+     "x": "script"
+    },
+    {
+     "i": "4",
+     "x": "variable"
+    }
+   ],
+   "a": "3",
+   "e": "Each individual step is a statement."
+  },
+  {
+   "id": "web5_ai_0002",
+   "q": "Which layer do `.js` files represent?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Content"
+    },
+    {
+     "i": "2",
+     "x": "Presentation"
+    },
+    {
+     "i": "3",
+     "x": "Database"
+    },
+    {
+     "i": "4",
+     "x": "Behavior"
+    }
+   ],
+   "a": "4",
+   "e": "HTML = content, CSS = presentation, JS = behavior."
+  },
+  {
+   "id": "web5_ai_0003",
+   "q": "Where can a `<script>` be placed in an HTML page?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "In the `<head>` section only"
+    },
+    {
+     "i": "2",
+     "x": "In `<head>`, `<body>`, or both"
+    },
+    {
+     "i": "3",
+     "x": "In the `<body>` section only"
+    },
+    {
+     "i": "4",
+     "x": "Only after the `</html>` tag"
+    }
+   ],
+   "a": "2",
+   "e": "Any number of scripts can be placed in either section."
+  },
+  {
+   "id": "web5_ai_0004",
+   "q": "JavaScript statements are separated by __________.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "semicolons"
+    },
+    {
+     "i": "2",
+     "x": "commas"
+    },
+    {
+     "i": "3",
+     "x": "colons"
+    },
+    {
+     "i": "4",
+     "x": "periods"
+    }
+   ],
+   "a": "1",
+   "e": "Semicolons separate statements."
+  },
+  {
+   "id": "web5_ai_0005",
+   "q": "Which keyword declares a block constant?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`const`"
+    },
+    {
+     "i": "2",
+     "x": "`let`"
+    },
+    {
+     "i": "3",
+     "x": "`var`"
+    },
+    {
+     "i": "4",
+     "x": "`static`"
+    }
+   ],
+   "a": "1",
+   "e": "`const` declares a block constant."
+  },
+  {
+   "id": "web5_ai_0006",
+   "q": "Which is an <b>invalid</b> JavaScript variable name?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`_price`"
+    },
+    {
+     "i": "2",
+     "x": "`2price`"
+    },
+    {
+     "i": "3",
+     "x": "`$price`"
+    },
+    {
+     "i": "4",
+     "x": "`price2`"
+    }
+   ],
+   "a": "2",
+   "e": "A name cannot begin with a digit."
+  },
+  {
+   "id": "web5_ai_0007",
+   "q": "Which operator is used for exponentiation?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`^`"
+    },
+    {
+     "i": "2",
+     "x": "`%`"
+    },
+    {
+     "i": "3",
+     "x": "`//`"
+    },
+    {
+     "i": "4",
+     "x": "`**`"
+    }
+   ],
+   "a": "4",
+   "e": "`2 ** 3` is 8."
+  },
+  {
+   "id": "web5_ai_0008",
+   "q": "What is the value of `x`?\n```js\nlet x = 17 % 5;\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "3.4"
+    },
+    {
+     "i": "3",
+     "x": "2"
+    },
+    {
+     "i": "4",
+     "x": "12"
+    }
+   ],
+   "a": "3",
+   "e": "17 = 3×5 + 2."
+  },
+  {
+   "id": "web5_ai_0009",
+   "q": "What is the value of `x`?\n```js\nlet x = 10;\nx %= 4;\nx **= 3;\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "12"
+    },
+    {
+     "i": "4",
+     "x": "64"
+    }
+   ],
+   "a": "1",
+   "e": "10 % 4 = 2, then 2 ** 3 = 8."
+  },
+  {
+   "id": "web5_ai_0010",
+   "q": "What is the result of `5 == \"5\" && 5 !== \"5\"`?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`false`"
+    },
+    {
+     "i": "2",
+     "x": "`undefined`"
+    },
+    {
+     "i": "3",
+     "x": "`\"5\"`"
+    },
+    {
+     "i": "4",
+     "x": "`true`"
+    }
+   ],
+   "a": "4",
+   "e": "Values are equal, but the types differ."
+  },
+  {
+   "id": "web5_ai_0011",
+   "q": "What is printed?\n```js\nlet age = 16;\nconsole.log(age >= 18 ? \"adult\" : \"child\");\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`adult`"
+    },
+    {
+     "i": "2",
+     "x": "`true`"
+    },
+    {
+     "i": "3",
+     "x": "`child`"
+    },
+    {
+     "i": "4",
+     "x": "`false`"
+    }
+   ],
+   "a": "3",
+   "e": "The ternary picks the second value when false."
+  },
+  {
+   "id": "web5_ai_0012",
+   "q": "A JavaScript function is executed when something __________ it.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "declares"
+    },
+    {
+     "i": "2",
+     "x": "invokes"
+    },
+    {
+     "i": "3",
+     "x": "returns"
+    },
+    {
+     "i": "4",
+     "x": "defines"
+    }
+   ],
+   "a": "2",
+   "e": "Calling (invoking) runs the function."
+  },
+  {
+   "id": "web5_ai_0013",
+   "q": "What does the `return` keyword do?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Declares a function"
+    },
+    {
+     "i": "2",
+     "x": "Calls a function again"
+    },
+    {
+     "i": "3",
+     "x": "Exits a function"
+    },
+    {
+     "i": "4",
+     "x": "Repeats a block"
+    }
+   ],
+   "a": "3",
+   "e": "`return` exits the function with a value."
+  },
+  {
+   "id": "web5_ai_0014",
+   "q": "What is the output?\n```js\nfunction f(a, b) { return a * b; }\nlet t = \"Total: \" + f(4, 3);\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Total: 43`"
+    },
+    {
+     "i": "2",
+     "x": "`Total: 12`"
+    },
+    {
+     "i": "3",
+     "x": "`Total: 7`"
+    },
+    {
+     "i": "4",
+     "x": "`Total: f(4,3)`"
+    }
+   ],
+   "a": "2",
+   "e": "The function result is joined to the string."
+  },
+  {
+   "id": "web5_ai_0015",
+   "q": "A variable declared with `let` inside a function is __________ to it.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "local"
+    },
+    {
+     "i": "2",
+     "x": "global"
+    },
+    {
+     "i": "3",
+     "x": "static"
+    },
+    {
+     "i": "4",
+     "x": "public"
+    }
+   ],
+   "a": "1",
+   "e": "It cannot be used outside."
+  },
+  {
+   "id": "web5_ai_0016",
+   "q": "The name:value pairs of an object are called __________.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "methods"
+    },
+    {
+     "i": "2",
+     "x": "events"
+    },
+    {
+     "i": "3",
+     "x": "elements"
+    },
+    {
+     "i": "4",
+     "x": "properties"
+    }
+   ],
+   "a": "4",
+   "e": "They are object properties."
+  },
+  {
+   "id": "web5_ai_0017",
+   "q": "Which is a correct way to access `lastName` of `person`?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`person(\"lastName\")`"
+    },
+    {
+     "i": "2",
+     "x": "`person->lastName`"
+    },
+    {
+     "i": "3",
+     "x": "`person::lastName`"
+    },
+    {
+     "i": "4",
+     "x": "`person[\"lastName\"]`"
+    }
+   ],
+   "a": "4",
+   "e": "Use dot or bracket notation."
+  },
+  {
+   "id": "web5_ai_0018",
+   "q": "In an object method, `this` refers to __________.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the function that was called last"
+    },
+    {
+     "i": "2",
+     "x": "the whole HTML document itself"
+    },
+    {
+     "i": "3",
+     "x": "the object that owns the function"
+    },
+    {
+     "i": "4",
+     "x": "the global variable of the script"
+    }
+   ],
+   "a": "3",
+   "e": "`this.firstName` is the property of this object."
+  },
+  {
+   "id": "web5_ai_0019",
+   "q": "Which event occurs when the browser has finished loading the page?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`onload`"
+    },
+    {
+     "i": "2",
+     "x": "`onready`"
+    },
+    {
+     "i": "3",
+     "x": "`onstart`"
+    },
+    {
+     "i": "4",
+     "x": "`onfinish`"
+    }
+   ],
+   "a": "1",
+   "e": "`onload`."
+  },
+  {
+   "id": "web5_ai_0020",
+   "q": "Which event occurs when the mouse moves <b>away</b> from an element?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`onmouseover`"
+    },
+    {
+     "i": "2",
+     "x": "`onmouseout`"
+    },
+    {
+     "i": "3",
+     "x": "`onmouseaway`"
+    },
+    {
+     "i": "4",
+     "x": "`onmouseleft`"
+    }
+   ],
+   "a": "2",
+   "e": "`onmouseover` is the opposite."
+  },
+  {
+   "id": "web5_ai_0021",
+   "q": "Which event occurs when the user pushes a keyboard key?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`onclick`"
+    },
+    {
+     "i": "2",
+     "x": "`onkeydown`"
+    },
+    {
+     "i": "3",
+     "x": "`onchange`"
+    },
+    {
+     "i": "4",
+     "x": "`onpress`"
+    }
+   ],
+   "a": "2",
+   "e": "`onkeydown`."
+  },
+  {
+   "id": "web5_ai_0022",
+   "q": "What is the output?\n```js\nlet s = \"Apple, Banana, Kiwi\";\ns.slice(7, 13);\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Banana`"
+    },
+    {
+     "i": "2",
+     "x": "`Banan`"
+    },
+    {
+     "i": "3",
+     "x": "`, Bana`"
+    },
+    {
+     "i": "4",
+     "x": "`Kiwi`"
+    }
+   ],
+   "a": "1",
+   "e": "Characters 7 to 12."
+  },
+  {
+   "id": "web5_ai_0023",
+   "q": "In `substr(7, 6)`, what does 6 represent?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The end position"
+    },
+    {
+     "i": "2",
+     "x": "The start position"
+    },
+    {
+     "i": "3",
+     "x": "The length of the part"
+    },
+    {
+     "i": "4",
+     "x": "The number of matches"
+    }
+   ],
+   "a": "3",
+   "e": "`substr(start, length)`."
+  },
+  {
+   "id": "web5_ai_0024",
+   "q": "What does `replace()` do if the text appears more than once (no flags)?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Replaces only the last match"
+    },
+    {
+     "i": "2",
+     "x": "Replaces all of the matches"
+    },
+    {
+     "i": "3",
+     "x": "Returns an error message"
+    },
+    {
+     "i": "4",
+     "x": "Replaces only the first match"
+    }
+   ],
+   "a": "4",
+   "e": "Use `/g` to replace all."
+  },
+  {
+   "id": "web5_ai_0025",
+   "q": "Which method removes whitespace from both sides of a string?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`strip()`"
+    },
+    {
+     "i": "2",
+     "x": "`clean()`"
+    },
+    {
+     "i": "3",
+     "x": "`slice()`"
+    },
+    {
+     "i": "4",
+     "x": "`trim()`"
+    }
+   ],
+   "a": "4",
+   "e": "`trim()`."
+  },
+  {
+   "id": "web5_ai_0026",
+   "q": "What does `indexOf()` return if the text is not found?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`0`"
+    },
+    {
+     "i": "2",
+     "x": "`-1`"
+    },
+    {
+     "i": "3",
+     "x": "`false`"
+    },
+    {
+     "i": "4",
+     "x": "`null`"
+    }
+   ],
+   "a": "2",
+   "e": "Both `indexOf` and `lastIndexOf` return -1."
+  },
+  {
+   "id": "web5_ai_0027",
+   "q": "Which method returns matches as an array?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`match()`"
+    },
+    {
+     "i": "2",
+     "x": "`search()`"
+    },
+    {
+     "i": "3",
+     "x": "`includes()`"
+    },
+    {
+     "i": "4",
+     "x": "`indexOf()`"
+    }
+   ],
+   "a": "1",
+   "e": "`match()` returns an array."
+  },
+  {
+   "id": "web5_ai_0028",
+   "q": "Which method <b>cannot</b> take a start-position argument?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`indexOf()`"
+    },
+    {
+     "i": "2",
+     "x": "`lastIndexOf()`"
+    },
+    {
+     "i": "3",
+     "x": "`search()`"
+    },
+    {
+     "i": "4",
+     "x": "`slice()`"
+    }
+   ],
+   "a": "3",
+   "e": "`search()` has no second argument."
+  },
+  {
+   "id": "web5_ai_0029",
+   "q": "How do you access the last element of `fruits`?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`fruits[fruits.length]`"
+    },
+    {
+     "i": "2",
+     "x": "`fruits[fruits.size - 1]`"
+    },
+    {
+     "i": "3",
+     "x": "`fruits[-1]`"
+    },
+    {
+     "i": "4",
+     "x": "`fruits[fruits.length - 1]`"
+    }
+   ],
+   "a": "4",
+   "e": "Indexes start at 0."
+  },
+  {
+   "id": "web5_ai_0030",
+   "q": "What is the output of `[\"a\",\"b\",\"c\"].join(\"-\")`?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`a-b-c`"
+    },
+    {
+     "i": "2",
+     "x": "`a,b,c`"
+    },
+    {
+     "i": "3",
+     "x": "`abc-`"
+    },
+    {
+     "i": "4",
+     "x": "`-a-b-c`"
+    }
+   ],
+   "a": "1",
+   "e": "`join` uses the given separator."
+  },
+  {
+   "id": "web5_ai_0031",
+   "q": "What does `push()` return?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The added element"
+    },
+    {
+     "i": "2",
+     "x": "The removed element"
+    },
+    {
+     "i": "3",
+     "x": "The new array length"
+    },
+    {
+     "i": "4",
+     "x": "The first element"
+    }
+   ],
+   "a": "3",
+   "e": "`push` returns the new length."
+  },
+  {
+   "id": "web5_ai_0032",
+   "q": "Which method removes the <b>first</b> element of an array?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`unshift()`"
+    },
+    {
+     "i": "2",
+     "x": "`shift()`"
+    },
+    {
+     "i": "3",
+     "x": "`pop()`"
+    },
+    {
+     "i": "4",
+     "x": "`splice_first()`"
+    }
+   ],
+   "a": "2",
+   "e": "`shift` works on the beginning."
+  },
+  {
+   "id": "web5_ai_0033",
+   "q": "What is `a` after this code?\n```js\nlet a = [2, 3];\na.unshift(1);\na.pop();\n```",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`[2, 3]`"
+    },
+    {
+     "i": "2",
+     "x": "`[1, 2]`"
+    },
+    {
+     "i": "3",
+     "x": "`[2, 1]`"
+    },
+    {
+     "i": "4",
+     "x": "`[1, 3]`"
+    }
+   ],
+   "a": "2",
+   "e": "`[1,2,3]`, then 3 is removed."
+  },
+  {
+   "id": "web5_ai_0034",
+   "q": "Which method formats a number with a given number of decimal digits?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`toPrecision()`"
+    },
+    {
+     "i": "2",
+     "x": "`toString()`"
+    },
+    {
+     "i": "3",
+     "x": "`toFixed()`"
+    },
+    {
+     "i": "4",
+     "x": "`valueOf()`"
+    }
+   ],
+   "a": "3",
+   "e": "`toPrecision` counts all digits."
+  },
+  {
+   "id": "web5_ai_0035",
+   "q": "`getTime()` returns the number of __________ since January 1, 1970.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "seconds"
+    },
+    {
+     "i": "2",
+     "x": "minutes"
+    },
+    {
+     "i": "3",
+     "x": "microseconds"
+    },
+    {
+     "i": "4",
+     "x": "milliseconds"
+    }
+   ],
+   "a": "4",
+   "e": "UTC milliseconds."
+  },
+  {
+   "id": "web5_ai_0036",
+   "q": "Which method returns the day of the <b>week</b>?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`getDay()`"
+    },
+    {
+     "i": "2",
+     "x": "`getDate()`"
+    },
+    {
+     "i": "3",
+     "x": "`getWeek()`"
+    },
+    {
+     "i": "4",
+     "x": "`getMonth()`"
+    }
+   ],
+   "a": "1",
+   "e": "`getDate()` is the day of the month."
+  },
+  {
+   "id": "web5_ai_0037",
+   "q": "Which method returns a number raised to a power?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Math.sqrt()`"
+    },
+    {
+     "i": "2",
+     "x": "`Math.pow()`"
+    },
+    {
+     "i": "3",
+     "x": "`Math.exp2()`"
+    },
+    {
+     "i": "4",
+     "x": "`Math.log()`"
+    }
+   ],
+   "a": "2",
+   "e": "`Math.pow(base, exponent)`."
+  },
+  {
+   "id": "web5_ai_0038",
+   "q": "Which regex modifier performs a global match?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`g`"
+    },
+    {
+     "i": "2",
+     "x": "`i`"
+    },
+    {
+     "i": "3",
+     "x": "`m`"
+    },
+    {
+     "i": "4",
+     "x": "`a`"
+    }
+   ],
+   "a": "1",
+   "e": "`g` finds all matches."
+  },
+  {
+   "id": "web5_ai_0039",
+   "q": "Which metacharacter finds a digit?",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`\\s`"
+    },
+    {
+     "i": "2",
+     "x": "`\\b`"
+    },
+    {
+     "i": "3",
+     "x": "`\\d`"
+    },
+    {
+     "i": "4",
+     "x": "`\\w`"
+    }
+   ],
+   "a": "3",
+   "e": "`\\d` = digit."
+  },
+  {
+   "id": "web5_ai_0040",
+   "q": "The quantifier `n+` matches strings containing __________.",
+   "t": [
+    "1",
+    "Lecture 5"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "zero or more n"
+    },
+    {
+     "i": "2",
+     "x": "zero or one n"
+    },
+    {
+     "i": "3",
+     "x": "exactly one n"
+    },
+    {
+     "i": "4",
+     "x": "at least one n"
+    }
+   ],
+   "a": "4",
+   "e": "`n*` is zero or more, `n?` zero or one."
+  }
+ ]
+}

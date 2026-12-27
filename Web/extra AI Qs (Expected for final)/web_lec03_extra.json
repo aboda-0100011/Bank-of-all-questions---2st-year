@@ -1,0 +1,1040 @@
+{
+ "qs": [
+  {
+   "id": "web3_ai_0001",
+   "q": "The `action` attribute of `<form>` specifies the __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "HTTP method used to send the form data"
+    },
+    {
+     "i": "2",
+     "x": "URL of the page that handles the request"
+    },
+    {
+     "i": "3",
+     "x": "unique name that identifies the form"
+    },
+    {
+     "i": "4",
+     "x": "script that runs before data is sent"
+    }
+   ],
+   "a": "2",
+   "e": "`action` is the server page that processes the data."
+  },
+  {
+   "id": "web3_ai_0002",
+   "q": "Which form attribute runs a script before the data is sent?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`action`"
+    },
+    {
+     "i": "2",
+     "x": "`onclick`"
+    },
+    {
+     "i": "3",
+     "x": "`onsubmit`"
+    },
+    {
+     "i": "4",
+     "x": "`method`"
+    }
+   ],
+   "a": "3",
+   "e": "Used to check data quality before sending."
+  },
+  {
+   "id": "web3_ai_0003",
+   "q": "With `method=\"get\"`, the form data __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "appears in the URL"
+    },
+    {
+     "i": "2",
+     "x": "is hidden from the URL"
+    },
+    {
+     "i": "3",
+     "x": "is saved in a cookie"
+    },
+    {
+     "i": "4",
+     "x": "is written to a file"
+    }
+   ],
+   "a": "1",
+   "e": "GET appends data to the URL."
+  },
+  {
+   "id": "web3_ai_0004",
+   "q": "A login form should use `method=` __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`get`"
+    },
+    {
+     "i": "2",
+     "x": "`submit`"
+    },
+    {
+     "i": "3",
+     "x": "`send`"
+    },
+    {
+     "i": "4",
+     "x": "`post`"
+    }
+   ],
+   "a": "4",
+   "e": "POST does not show the password in the URL."
+  },
+  {
+   "id": "web3_ai_0005",
+   "q": "Which input type hides the characters typed by the user?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`hidden`"
+    },
+    {
+     "i": "2",
+     "x": "`text`"
+    },
+    {
+     "i": "3",
+     "x": "`password`"
+    },
+    {
+     "i": "4",
+     "x": "`secret`"
+    }
+   ],
+   "a": "3",
+   "e": "Characters appear as dots."
+  },
+  {
+   "id": "web3_ai_0006",
+   "q": "Which input type clears the form to its initial values?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`clear`"
+    },
+    {
+     "i": "2",
+     "x": "`button`"
+    },
+    {
+     "i": "3",
+     "x": "`submit`"
+    },
+    {
+     "i": "4",
+     "x": "`reset`"
+    }
+   ],
+   "a": "4",
+   "e": "`<input type=\"reset\">`."
+  },
+  {
+   "id": "web3_ai_0007",
+   "q": "In `<input type=\"submit\" value=\"Search\">`, what is `value`?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The name sent to the server"
+    },
+    {
+     "i": "2",
+     "x": "The text shown on the button"
+    },
+    {
+     "i": "3",
+     "x": "The URL the form goes to"
+    },
+    {
+     "i": "4",
+     "x": "The type of the input control"
+    }
+   ],
+   "a": "2",
+   "e": "`value` is the button label."
+  },
+  {
+   "id": "web3_ai_0008",
+   "q": "Which attribute limits the number of characters typed in a text box?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`maxlength`"
+    },
+    {
+     "i": "2",
+     "x": "`size`"
+    },
+    {
+     "i": "3",
+     "x": "`width`"
+    },
+    {
+     "i": "4",
+     "x": "`limit`"
+    }
+   ],
+   "a": "1",
+   "e": "`size` is only the visible width."
+  },
+  {
+   "id": "web3_ai_0009",
+   "q": "Which attributes set the dimensions of a `<textarea>`?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`rows` and `cols`"
+    },
+    {
+     "i": "2",
+     "x": "`width` and `size`"
+    },
+    {
+     "i": "3",
+     "x": "`lines` and `chars`"
+    },
+    {
+     "i": "4",
+     "x": "`rows` and `span`"
+    }
+   ],
+   "a": "1",
+   "e": "`<textarea rows=\"5\" cols=\"40\">`."
+  },
+  {
+   "id": "web3_ai_0010",
+   "q": "Which element creates a drop-down list?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<list>`"
+    },
+    {
+     "i": "2",
+     "x": "`<input>`"
+    },
+    {
+     "i": "3",
+     "x": "`<select>`"
+    },
+    {
+     "i": "4",
+     "x": "`<dropdown>`"
+    }
+   ],
+   "a": "3",
+   "e": "`<select>` with `<option>` items."
+  },
+  {
+   "id": "web3_ai_0011",
+   "q": "Each item in a `<select>` list is written with __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<li>`"
+    },
+    {
+     "i": "2",
+     "x": "`<item>`"
+    },
+    {
+     "i": "3",
+     "x": "`<value>`"
+    },
+    {
+     "i": "4",
+     "x": "`<option>`"
+    }
+   ],
+   "a": "4",
+   "e": "`<option value=\"Mon\">`."
+  },
+  {
+   "id": "web3_ai_0012",
+   "q": "Which attribute of `<select>` shows several options at once?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`rows`"
+    },
+    {
+     "i": "2",
+     "x": "`size`"
+    },
+    {
+     "i": "3",
+     "x": "`length`"
+    },
+    {
+     "i": "4",
+     "x": "`cols`"
+    }
+   ],
+   "a": "2",
+   "e": "`size=\"6\"` shows six options."
+  },
+  {
+   "id": "web3_ai_0013",
+   "q": "Radio buttons belong to one group when they have the same __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`value`"
+    },
+    {
+     "i": "2",
+     "x": "`type` only"
+    },
+    {
+     "i": "3",
+     "x": "`id`"
+    },
+    {
+     "i": "4",
+     "x": "`name`"
+    }
+   ],
+   "a": "4",
+   "e": "Only one in the group can be selected."
+  },
+  {
+   "id": "web3_ai_0014",
+   "q": "Which attribute controls the order in which elements gain focus?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`order`"
+    },
+    {
+     "i": "2",
+     "x": "`tabindex`"
+    },
+    {
+     "i": "3",
+     "x": "`focus`"
+    },
+    {
+     "i": "4",
+     "x": "`z-index`"
+    }
+   ],
+   "a": "2",
+   "e": "Pressing Tab follows `tabindex`."
+  },
+  {
+   "id": "web3_ai_0015",
+   "q": "The `tabindex` value can be between 0 and __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "32767"
+    },
+    {
+     "i": "2",
+     "x": "65535"
+    },
+    {
+     "i": "3",
+     "x": "255"
+    },
+    {
+     "i": "4",
+     "x": "10000"
+    }
+   ],
+   "a": "1",
+   "e": "As stated in the lecture."
+  },
+  {
+   "id": "web3_ai_0016",
+   "q": "Which keys move the focus in reverse order?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Ctrl + Tab"
+    },
+    {
+     "i": "2",
+     "x": "Alt + Tab"
+    },
+    {
+     "i": "3",
+     "x": "Shift + Tab"
+    },
+    {
+     "i": "4",
+     "x": "Shift + Enter"
+    }
+   ],
+   "a": "3",
+   "e": "Shift+Tab goes backwards."
+  },
+  {
+   "id": "web3_ai_0017",
+   "q": "A collection of frames in the browser window is called a __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "framework"
+    },
+    {
+     "i": "2",
+     "x": "frameset"
+    },
+    {
+     "i": "3",
+     "x": "frame group"
+    },
+    {
+     "i": "4",
+     "x": "panel"
+    }
+   ],
+   "a": "2",
+   "e": "A frameset holds frames."
+  },
+  {
+   "id": "web3_ai_0018",
+   "q": "The `<frameset>` element is used instead of which element?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<head>`"
+    },
+    {
+     "i": "2",
+     "x": "`<html>`"
+    },
+    {
+     "i": "3",
+     "x": "`<body>`"
+    },
+    {
+     "i": "4",
+     "x": "`<table>`"
+    }
+   ],
+   "a": "3",
+   "e": "It replaces `<body>`."
+  },
+  {
+   "id": "web3_ai_0019",
+   "q": "Which attribute of `<frame>` specifies the page shown in it?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`href`"
+    },
+    {
+     "i": "2",
+     "x": "`name`"
+    },
+    {
+     "i": "3",
+     "x": "`action`"
+    },
+    {
+     "i": "4",
+     "x": "`src`"
+    }
+   ],
+   "a": "4",
+   "e": "`<frame src=\"page.html\">`."
+  },
+  {
+   "id": "web3_ai_0020",
+   "q": "Which `<frame>` attribute prevents the user from resizing it?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`noresize`"
+    },
+    {
+     "i": "2",
+     "x": "`scrolling`"
+    },
+    {
+     "i": "3",
+     "x": "`frameborder`"
+    },
+    {
+     "i": "4",
+     "x": "`fixed`"
+    }
+   ],
+   "a": "1",
+   "e": "`noresize` locks the size."
+  },
+  {
+   "id": "web3_ai_0021",
+   "q": "What does `<frameset rows=\"150, *, 200\">` create?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Three vertical frames"
+    },
+    {
+     "i": "2",
+     "x": "Two frames of 150 by 200"
+    },
+    {
+     "i": "3",
+     "x": "One frame with three rows of text"
+    },
+    {
+     "i": "4",
+     "x": "Three horizontal frames"
+    }
+   ],
+   "a": "4",
+   "e": "`rows` splits the window into horizontal panes."
+  },
+  {
+   "id": "web3_ai_0022",
+   "q": "To use both `rows` and `cols` in one layout, we must __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "write both in one frameset tag"
+    },
+    {
+     "i": "2",
+     "x": "nest one frameset inside another"
+    },
+    {
+     "i": "3",
+     "x": "use two body elements"
+    },
+    {
+     "i": "4",
+     "x": "add a table inside a frame"
+    }
+   ],
+   "a": "2",
+   "e": "Nested framesets combine them."
+  },
+  {
+   "id": "web3_ai_0023",
+   "q": "In a CSS rule, the __________ tells the rule <b>what</b> to modify.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "selector"
+    },
+    {
+     "i": "2",
+     "x": "declaration"
+    },
+    {
+     "i": "3",
+     "x": "property"
+    },
+    {
+     "i": "4",
+     "x": "value"
+    }
+   ],
+   "a": "1",
+   "e": "The declaration tells how."
+  },
+  {
+   "id": "web3_ai_0024",
+   "q": "In `h2 { font-style : italic }`, what is `font-style`?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The selector"
+    },
+    {
+     "i": "2",
+     "x": "The value"
+    },
+    {
+     "i": "3",
+     "x": "The property"
+    },
+    {
+     "i": "4",
+     "x": "The declaration"
+    }
+   ],
+   "a": "3",
+   "e": "`italic` is the value."
+  },
+  {
+   "id": "web3_ai_0025",
+   "q": "Multiple declarations in one CSS rule are separated by a __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "comma"
+    },
+    {
+     "i": "2",
+     "x": "semicolon"
+    },
+    {
+     "i": "3",
+     "x": "colon"
+    },
+    {
+     "i": "4",
+     "x": "period"
+    }
+   ],
+   "a": "2",
+   "e": "Properties are separated by `;`."
+  },
+  {
+   "id": "web3_ai_0026",
+   "q": "A style written in the `style` attribute of a tag is called __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "embedded"
+    },
+    {
+     "i": "2",
+     "x": "external"
+    },
+    {
+     "i": "3",
+     "x": "inline"
+    },
+    {
+     "i": "4",
+     "x": "linked"
+    }
+   ],
+   "a": "3",
+   "e": "Inline affects only that element."
+  },
+  {
+   "id": "web3_ai_0027",
+   "q": "An embedded style sheet affects __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "only the document it appears in"
+    },
+    {
+     "i": "2",
+     "x": "all documents on the web server"
+    },
+    {
+     "i": "3",
+     "x": "only the single tag it is written in"
+    },
+    {
+     "i": "4",
+     "x": "every page linked from the document"
+    }
+   ],
+   "a": "1",
+   "e": "It is placed in the head."
+  },
+  {
+   "id": "web3_ai_0028",
+   "q": "Which style type can affect many documents at once?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Inline"
+    },
+    {
+     "i": "2",
+     "x": "Embedded"
+    },
+    {
+     "i": "3",
+     "x": "Contextual"
+    },
+    {
+     "i": "4",
+     "x": "External"
+    }
+   ],
+   "a": "4",
+   "e": "One `.css` file can be linked to many pages."
+  },
+  {
+   "id": "web3_ai_0029",
+   "q": "Which symbol identifies a class selector?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`#`"
+    },
+    {
+     "i": "2",
+     "x": "`*`"
+    },
+    {
+     "i": "3",
+     "x": "`&`"
+    },
+    {
+     "i": "4",
+     "x": "`.`"
+    }
+   ],
+   "a": "4",
+   "e": "`.note { }`."
+  },
+  {
+   "id": "web3_ai_0030",
+   "q": "Which rule applies to `<h1 id=\"syntax\">`?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`.syntax {color: red}`"
+    },
+    {
+     "i": "2",
+     "x": "`syntax {color: red}`"
+    },
+    {
+     "i": "3",
+     "x": "`#syntax {color: red}`"
+    },
+    {
+     "i": "4",
+     "x": "`h1.syntax {color: red}`"
+    }
+   ],
+   "a": "3",
+   "e": "`#` selects by id."
+  },
+  {
+   "id": "web3_ai_0031",
+   "q": "A selector made of simple selectors separated by spaces is called __________.",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "contextual"
+    },
+    {
+     "i": "2",
+     "x": "grouping"
+    },
+    {
+     "i": "3",
+     "x": "class"
+    },
+    {
+     "i": "4",
+     "x": "inline"
+    }
+   ],
+   "a": "1",
+   "e": "Example: `ul li`."
+  },
+  {
+   "id": "web3_ai_0032",
+   "q": "Given `body {color: magenta}` and `ul {color: white}`, what color is the text of an `<ol>` in the body?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "white"
+    },
+    {
+     "i": "2",
+     "x": "magenta"
+    },
+    {
+     "i": "3",
+     "x": "black"
+    },
+    {
+     "i": "4",
+     "x": "blue"
+    }
+   ],
+   "a": "2",
+   "e": "`<ol>` inherits from `body`."
+  },
+  {
+   "id": "web3_ai_0033",
+   "q": "What color is the `<h3>` text with this rule?\n```css\nh1, h2 {color: limegreen}\n```",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The browser default"
+    },
+    {
+     "i": "2",
+     "x": "limegreen"
+    },
+    {
+     "i": "3",
+     "x": "The same color as `h2`"
+    },
+    {
+     "i": "4",
+     "x": "White"
+    }
+   ],
+   "a": "1",
+   "e": "`h3` is not listed in the selector."
+  },
+  {
+   "id": "web3_ai_0034",
+   "q": "Which property sets the space between letters?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`word-spacing`"
+    },
+    {
+     "i": "2",
+     "x": "`text-indent`"
+    },
+    {
+     "i": "3",
+     "x": "`font-spacing`"
+    },
+    {
+     "i": "4",
+     "x": "`letter-spacing`"
+    }
+   ],
+   "a": "4",
+   "e": "`word-spacing` is between words."
+  },
+  {
+   "id": "web3_ai_0035",
+   "q": "Which property indents the first line of a paragraph?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`text-align`"
+    },
+    {
+     "i": "2",
+     "x": "`margin-style`"
+    },
+    {
+     "i": "3",
+     "x": "`text-indent`"
+    },
+    {
+     "i": "4",
+     "x": "`vertical-align`"
+    }
+   ],
+   "a": "3",
+   "e": "`text-indent`."
+  },
+  {
+   "id": "web3_ai_0036",
+   "q": "Which property makes text bold?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`font-style`"
+    },
+    {
+     "i": "2",
+     "x": "`font-weight`"
+    },
+    {
+     "i": "3",
+     "x": "`font-size`"
+    },
+    {
+     "i": "4",
+     "x": "`text-transform`"
+    }
+   ],
+   "a": "2",
+   "e": "`font-style` is for italic."
+  },
+  {
+   "id": "web3_ai_0037",
+   "q": "Which is <b>not</b> one of the border properties in the lecture?",
+   "t": [
+    "1",
+    "Lecture 3"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`border-style`"
+    },
+    {
+     "i": "2",
+     "x": "`border-width`"
+    },
+    {
+     "i": "3",
+     "x": "`border-space`"
+    },
+    {
+     "i": "4",
+     "x": "`border-color`"
+    }
+   ],
+   "a": "3",
+   "e": "Style, width and color are listed."
+  }
+ ]
+}

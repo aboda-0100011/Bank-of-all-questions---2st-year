@@ -1,0 +1,284 @@
+{
+ "qs": [
+  {
+   "id": "web4_ai_0001",
+   "q": "Bootstrap is a free __________ framework.",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "back-end"
+    },
+    {
+     "i": "2",
+     "x": "front-end"
+    },
+    {
+     "i": "3",
+     "x": "database"
+    },
+    {
+     "i": "4",
+     "x": "server-side"
+    }
+   ],
+   "a": "2",
+   "e": "It is used for front-end web development."
+  },
+  {
+   "id": "web4_ai_0002",
+   "q": "Which languages does the Bootstrap framework cover?",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "HTML, CSS, and JavaScript"
+    },
+    {
+     "i": "2",
+     "x": "HTML, PHP, and JavaScript"
+    },
+    {
+     "i": "3",
+     "x": "CSS, PHP, and Python"
+    },
+    {
+     "i": "4",
+     "x": "HTML, SQL, and Java"
+    }
+   ],
+   "a": "1",
+   "e": "It is an HTML, CSS and JavaScript framework."
+  },
+  {
+   "id": "web4_ai_0003",
+   "q": "Responsive web design means that a site __________.",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "replies quickly to every server request"
+    },
+    {
+     "i": "2",
+     "x": "shows a separate page for each browser"
+    },
+    {
+     "i": "3",
+     "x": "works only on large desktop screens"
+    },
+    {
+     "i": "4",
+     "x": "adjusts itself to look good on all devices"
+    }
+   ],
+   "a": "4",
+   "e": "From small phones to large desktops."
+  },
+  {
+   "id": "web4_ai_0004",
+   "q": "In which approach are mobile styles part of the core framework?",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Desktop-first"
+    },
+    {
+     "i": "2",
+     "x": "Server-first"
+    },
+    {
+     "i": "3",
+     "x": "Content-last"
+    },
+    {
+     "i": "4",
+     "x": "Mobile-first"
+    }
+   ],
+   "a": "4",
+   "e": "Bootstrap 3 made mobile-first styles core."
+  },
+  {
+   "id": "web4_ai_0005",
+   "q": "Bootstrap 5 was released in __________.",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "2018"
+    },
+    {
+     "i": "2",
+     "x": "2021"
+    },
+    {
+     "i": "3",
+     "x": "2019"
+    },
+    {
+     "i": "4",
+     "x": "2023"
+    }
+   ],
+   "a": "2",
+   "e": "Bootstrap 5: 2021."
+  },
+  {
+   "id": "web4_ai_0006",
+   "q": "Bootstrap 5 uses JavaScript instead of __________.",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "CSS"
+    },
+    {
+     "i": "2",
+     "x": "HTML"
+    },
+    {
+     "i": "3",
+     "x": "Popper.js"
+    },
+    {
+     "i": "4",
+     "x": "jQuery"
+    }
+   ],
+   "a": "4",
+   "e": "This is the main difference from 3 and 4."
+  },
+  {
+   "id": "web4_ai_0007",
+   "q": "CDN stands for __________.",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Code Download Network"
+    },
+    {
+     "i": "2",
+     "x": "Content Data Node"
+    },
+    {
+     "i": "3",
+     "x": "Content Delivery Network"
+    },
+    {
+     "i": "4",
+     "x": "Central Design Network"
+    }
+   ],
+   "a": "3",
+   "e": "CDN = Content Delivery Network."
+  },
+  {
+   "id": "web4_ai_0008",
+   "q": "Where is the Bootstrap CSS link placed?",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Before `</body>`"
+    },
+    {
+     "i": "2",
+     "x": "After `</html>`"
+    },
+    {
+     "i": "3",
+     "x": "Inside a `<table>`"
+    },
+    {
+     "i": "4",
+     "x": "Inside the `<head>`"
+    }
+   ],
+   "a": "4",
+   "e": "CSS goes in the head."
+  },
+  {
+   "id": "web4_ai_0009",
+   "q": "Where is the Bootstrap JavaScript bundle script placed?",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Inside the `<title>` element"
+    },
+    {
+     "i": "2",
+     "x": "Before the closing `</body>`"
+    },
+    {
+     "i": "3",
+     "x": "Before the opening `<html>`"
+    },
+    {
+     "i": "4",
+     "x": "After the closing `</html>`"
+    }
+   ],
+   "a": "2",
+   "e": "Script goes at the end of the body."
+  },
+  {
+   "id": "web4_ai_0010",
+   "q": "Which library is included in the Bootstrap JavaScript bundle?",
+   "t": [
+    "1",
+    "Lecture 4"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "React.js"
+    },
+    {
+     "i": "2",
+     "x": "Node.js"
+    },
+    {
+     "i": "3",
+     "x": "Popper.js"
+    },
+    {
+     "i": "4",
+     "x": "Vue.js"
+    }
+   ],
+   "a": "3",
+   "e": "The bundle includes Popper.js."
+  }
+ ]
+}

@@ -1,0 +1,1040 @@
+{
+ "qs": [
+  {
+   "id": "web6_ai_0001",
+   "q": "The HTML DOM of a page is constructed as a __________ of objects.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "tree"
+    },
+    {
+     "i": "2",
+     "x": "stack"
+    },
+    {
+     "i": "3",
+     "x": "queue"
+    },
+    {
+     "i": "4",
+     "x": "table"
+    }
+   ],
+   "a": "1",
+   "e": "The DOM is a tree of objects."
+  },
+  {
+   "id": "web6_ai_0002",
+   "q": "The DOM of a page is created by the browser when the page is __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "closed"
+    },
+    {
+     "i": "2",
+     "x": "loaded"
+    },
+    {
+     "i": "3",
+     "x": "saved"
+    },
+    {
+     "i": "4",
+     "x": "printed"
+    }
+   ],
+   "a": "2",
+   "e": "The model is built on load."
+  },
+  {
+   "id": "web6_ai_0003",
+   "q": "HTML DOM methods are __________ you can perform on elements.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "values"
+    },
+    {
+     "i": "2",
+     "x": "styles"
+    },
+    {
+     "i": "3",
+     "x": "actions"
+    },
+    {
+     "i": "4",
+     "x": "files"
+    }
+   ],
+   "a": "3",
+   "e": "Methods are actions; properties are values."
+  },
+  {
+   "id": "web6_ai_0004",
+   "q": "In `document.getElementById(\"demo\").innerHTML`, `innerHTML` is a __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "method"
+    },
+    {
+     "i": "2",
+     "x": "event"
+    },
+    {
+     "i": "3",
+     "x": "class"
+    },
+    {
+     "i": "4",
+     "x": "property"
+    }
+   ],
+   "a": "4",
+   "e": "`getElementById` is the method."
+  },
+  {
+   "id": "web6_ai_0005",
+   "q": "Which method finds elements by their tag name?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`getElementsByTagName()`"
+    },
+    {
+     "i": "2",
+     "x": "`getElementByTag()`"
+    },
+    {
+     "i": "3",
+     "x": "`getTagsByName()`"
+    },
+    {
+     "i": "4",
+     "x": "`findElementsByTag()`"
+    }
+   ],
+   "a": "1",
+   "e": "Note the plural `Elements`."
+  },
+  {
+   "id": "web6_ai_0006",
+   "q": "Which method finds elements by class name?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`getElementByClass()`"
+    },
+    {
+     "i": "2",
+     "x": "`getAllElementsByClass()`"
+    },
+    {
+     "i": "3",
+     "x": "`findByClassName()`"
+    },
+    {
+     "i": "4",
+     "x": "`getElementsByClassName()`"
+    }
+   ],
+   "a": "4",
+   "e": "`document.getElementsByClassName(name)`."
+  },
+  {
+   "id": "web6_ai_0007",
+   "q": "Which statement changes the color of element `p2` to blue?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`document.getElementById(\"p2\").color.style = \"blue\";`"
+    },
+    {
+     "i": "2",
+     "x": "`document.getElementById(\"p2\").css.color = \"blue\";`"
+    },
+    {
+     "i": "3",
+     "x": "`document.getElementById(\"p2\").style.color = \"blue\";`"
+    },
+    {
+     "i": "4",
+     "x": "`document.getElementById(\"p2\").setColor = \"blue\";`"
+    }
+   ],
+   "a": "3",
+   "e": "Use `element.style.property`."
+  },
+  {
+   "id": "web6_ai_0008",
+   "q": "Which method changes the value of an attribute?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`changeAttribute()`"
+    },
+    {
+     "i": "2",
+     "x": "`setAttribute()`"
+    },
+    {
+     "i": "3",
+     "x": "`putAttribute()`"
+    },
+    {
+     "i": "4",
+     "x": "`newAttribute()`"
+    }
+   ],
+   "a": "2",
+   "e": "`element.setAttribute(attribute, value)`."
+  },
+  {
+   "id": "web6_ai_0009",
+   "q": "Which method creates a new HTML element?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`newElement()`"
+    },
+    {
+     "i": "2",
+     "x": "`appendChild()`"
+    },
+    {
+     "i": "3",
+     "x": "`addElement()`"
+    },
+    {
+     "i": "4",
+     "x": "`createElement()`"
+    }
+   ],
+   "a": "4",
+   "e": "`appendChild` adds it to the page."
+  },
+  {
+   "id": "web6_ai_0010",
+   "q": "Which method adds an element to the document tree?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`createElement()`"
+    },
+    {
+     "i": "2",
+     "x": "`insertElement()`"
+    },
+    {
+     "i": "3",
+     "x": "`appendChild()`"
+    },
+    {
+     "i": "4",
+     "x": "`addChildNode()`"
+    }
+   ],
+   "a": "3",
+   "e": "`appendChild(element)`."
+  },
+  {
+   "id": "web6_ai_0011",
+   "q": "Which method writes directly into the HTML output stream?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`document.print()`"
+    },
+    {
+     "i": "2",
+     "x": "`document.write()`"
+    },
+    {
+     "i": "3",
+     "x": "`document.output()`"
+    },
+    {
+     "i": "4",
+     "x": "`document.show()`"
+    }
+   ],
+   "a": "2",
+   "e": "`document.write(text)`."
+  },
+  {
+   "id": "web6_ai_0012",
+   "q": "Which statement is more efficient than repeated `if...else if`?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`switch`"
+    },
+    {
+     "i": "2",
+     "x": "`for...in`"
+    },
+    {
+     "i": "3",
+     "x": "`do...while`"
+    },
+    {
+     "i": "4",
+     "x": "`continue`"
+    }
+   ],
+   "a": "1",
+   "e": "As stated in the lecture."
+  },
+  {
+   "id": "web6_ai_0013",
+   "q": "What is written?\n```js\nvar g = \"B\";\nswitch (g) {\n  case \"A\": document.write(\"1\");\n  case \"B\": document.write(\"2\");\n  case \"C\": document.write(\"3\"); break;\n  default: document.write(\"4\");\n}\n```",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`2`"
+    },
+    {
+     "i": "2",
+     "x": "`234`"
+    },
+    {
+     "i": "3",
+     "x": "`23`"
+    },
+    {
+     "i": "4",
+     "x": "`123`"
+    }
+   ],
+   "a": "3",
+   "e": "Without `break`, execution falls through to the next case."
+  },
+  {
+   "id": "web6_ai_0014",
+   "q": "In a `while` loop, the loop terminates when the expression becomes __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "false"
+    },
+    {
+     "i": "2",
+     "x": "true"
+    },
+    {
+     "i": "3",
+     "x": "zero or more"
+    },
+    {
+     "i": "4",
+     "x": "a string"
+    }
+   ],
+   "a": "1",
+   "e": "It repeats as long as the expression is true."
+  },
+  {
+   "id": "web6_ai_0015",
+   "q": "Which loop is always executed at least once?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`while`"
+    },
+    {
+     "i": "2",
+     "x": "`do...while`"
+    },
+    {
+     "i": "3",
+     "x": "`for`"
+    },
+    {
+     "i": "4",
+     "x": "`for...in`"
+    }
+   ],
+   "a": "2",
+   "e": "The condition is checked at the end."
+  },
+  {
+   "id": "web6_ai_0016",
+   "q": "Which is <b>not</b> one of the three parts of a `for` loop?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The initialization"
+    },
+    {
+     "i": "2",
+     "x": "The test statement"
+    },
+    {
+     "i": "3",
+     "x": "The iteration statement"
+    },
+    {
+     "i": "4",
+     "x": "The loop body label"
+    }
+   ],
+   "a": "4",
+   "e": "Initialization, test, iteration."
+  },
+  {
+   "id": "web6_ai_0017",
+   "q": "The three parts of a `for` loop header are separated by __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "commas"
+    },
+    {
+     "i": "2",
+     "x": "colons"
+    },
+    {
+     "i": "3",
+     "x": "spaces"
+    },
+    {
+     "i": "4",
+     "x": "semicolons"
+    }
+   ],
+   "a": "4",
+   "e": "`for (i = 0; i < 5; i++)`."
+  },
+  {
+   "id": "web6_ai_0018",
+   "q": "Which loop is used to go through the properties of an object?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`for...in`"
+    },
+    {
+     "i": "2",
+     "x": "`do...while`"
+    },
+    {
+     "i": "3",
+     "x": "`while`"
+    },
+    {
+     "i": "4",
+     "x": "`switch`"
+    }
+   ],
+   "a": "1",
+   "e": "`for (p in obj)`."
+  },
+  {
+   "id": "web6_ai_0019",
+   "q": "Which statement exits a loop early?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`continue`"
+    },
+    {
+     "i": "2",
+     "x": "`break`"
+    },
+    {
+     "i": "3",
+     "x": "`exit`"
+    },
+    {
+     "i": "4",
+     "x": "`stop`"
+    }
+   ],
+   "a": "2",
+   "e": "`break` leaves the loop."
+  },
+  {
+   "id": "web6_ai_0020",
+   "q": "What does `continue` do?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Exits the loop completely"
+    },
+    {
+     "i": "2",
+     "x": "Restarts the whole script"
+    },
+    {
+     "i": "3",
+     "x": "Skips to the next iteration"
+    },
+    {
+     "i": "4",
+     "x": "Pauses the loop for a while"
+    }
+   ],
+   "a": "3",
+   "e": "The remaining body is skipped."
+  },
+  {
+   "id": "web6_ai_0021",
+   "q": "What is printed?\n```js\nfor (var i = 1; i <= 5; i++) {\n  if (i == 3) continue;\n  if (i == 5) break;\n  document.write(i);\n}\n```",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`124`"
+    },
+    {
+     "i": "2",
+     "x": "`12`"
+    },
+    {
+     "i": "3",
+     "x": "`1245`"
+    },
+    {
+     "i": "4",
+     "x": "`1234`"
+    }
+   ],
+   "a": "1",
+   "e": "3 is skipped and the loop stops at 5."
+  },
+  {
+   "id": "web6_ai_0022",
+   "q": "A label is an identifier followed by a __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "semicolon"
+    },
+    {
+     "i": "2",
+     "x": "comma"
+    },
+    {
+     "i": "3",
+     "x": "period"
+    },
+    {
+     "i": "4",
+     "x": "colon"
+    }
+   ],
+   "a": "4",
+   "e": "Example: `outerloop:`."
+  },
+  {
+   "id": "web6_ai_0023",
+   "q": "Which statement quits a loop labelled `outer` from inside an inner loop?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`continue outer;`"
+    },
+    {
+     "i": "2",
+     "x": "`break outer;`"
+    },
+    {
+     "i": "3",
+     "x": "`exit outer;`"
+    },
+    {
+     "i": "4",
+     "x": "`break: outer;`"
+    }
+   ],
+   "a": "2",
+   "e": "`break label;`."
+  },
+  {
+   "id": "web6_ai_0024",
+   "q": "Page redirection in JavaScript is done by setting __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`window.redirect`"
+    },
+    {
+     "i": "2",
+     "x": "`document.page`"
+    },
+    {
+     "i": "3",
+     "x": "`window.location`"
+    },
+    {
+     "i": "4",
+     "x": "`navigator.goto`"
+    }
+   ],
+   "a": "3",
+   "e": "`window.location = url;`."
+  },
+  {
+   "id": "web6_ai_0025",
+   "q": "What does `setTimeout('Redirect()', 10000)` do?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Calls `Redirect()` after 10 seconds"
+    },
+    {
+     "i": "2",
+     "x": "Calls `Redirect()` every 10 seconds"
+    },
+    {
+     "i": "3",
+     "x": "Calls `Redirect()` after 10 minutes"
+    },
+    {
+     "i": "4",
+     "x": "Stops `Redirect()` after 10 seconds"
+    }
+   ],
+   "a": "1",
+   "e": "10000 ms = 10 s."
+  },
+  {
+   "id": "web6_ai_0026",
+   "q": "Which dialog box only shows a warning message?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`confirm()`"
+    },
+    {
+     "i": "2",
+     "x": "`alert()`"
+    },
+    {
+     "i": "3",
+     "x": "`prompt()`"
+    },
+    {
+     "i": "4",
+     "x": "`message()`"
+    }
+   ],
+   "a": "2",
+   "e": "`alert` has only an OK button."
+  },
+  {
+   "id": "web6_ai_0027",
+   "q": "Which dialog box returns `true` or `false`?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`alert()`"
+    },
+    {
+     "i": "2",
+     "x": "`prompt()`"
+    },
+    {
+     "i": "3",
+     "x": "`confirm()`"
+    },
+    {
+     "i": "4",
+     "x": "`warn()`"
+    }
+   ],
+   "a": "3",
+   "e": "OK returns true, Cancel false."
+  },
+  {
+   "id": "web6_ai_0028",
+   "q": "Which dialog box is used to get input from the user?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`confirm()`"
+    },
+    {
+     "i": "2",
+     "x": "`alert()`"
+    },
+    {
+     "i": "3",
+     "x": "`input()`"
+    },
+    {
+     "i": "4",
+     "x": "`prompt()`"
+    }
+   ],
+   "a": "4",
+   "e": "`prompt` returns the typed text."
+  },
+  {
+   "id": "web6_ai_0029",
+   "q": "The second argument of `prompt(\"Name:\", \"here\")` is the __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "default value of the input"
+    },
+    {
+     "i": "2",
+     "x": "title of the dialog box"
+    },
+    {
+     "i": "3",
+     "x": "name of the returned variable"
+    },
+    {
+     "i": "4",
+     "x": "text written on the OK button"
+    }
+   ],
+   "a": "1",
+   "e": "It appears in the input field."
+  },
+  {
+   "id": "web6_ai_0030",
+   "q": "Where is `\"use strict\";` written to apply it to the whole script?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "At the end of the script"
+    },
+    {
+     "i": "2",
+     "x": "At the beginning of the script"
+    },
+    {
+     "i": "3",
+     "x": "Inside every loop of the script"
+    },
+    {
+     "i": "4",
+     "x": "In the HTML `<title>` element"
+    }
+   ],
+   "a": "2",
+   "e": "At the top, it has global scope."
+  },
+  {
+   "id": "web6_ai_0031",
+   "q": "In strict mode, `x = 3.14;` (x not declared) will __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "create a global variable"
+    },
+    {
+     "i": "2",
+     "x": "be ignored silently"
+    },
+    {
+     "i": "3",
+     "x": "cause an error"
+    },
+    {
+     "i": "4",
+     "x": "declare `x` as a constant"
+    }
+   ],
+   "a": "3",
+   "e": "Undeclared variables are not allowed."
+  },
+  {
+   "id": "web6_ai_0032",
+   "q": "Which is <b>not allowed</b> in strict mode?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Declaring a variable with `let`"
+    },
+    {
+     "i": "2",
+     "x": "Creating a class with a method"
+    },
+    {
+     "i": "3",
+     "x": "Using a `for` loop with a label"
+    },
+    {
+     "i": "4",
+     "x": "Duplicating a parameter name"
+    }
+   ],
+   "a": "4",
+   "e": "Duplicate parameter names are forbidden."
+  },
+  {
+   "id": "web6_ai_0033",
+   "q": "A JavaScript class is a __________ for objects.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "copy"
+    },
+    {
+     "i": "2",
+     "x": "function call"
+    },
+    {
+     "i": "3",
+     "x": "template"
+    },
+    {
+     "i": "4",
+     "x": "property"
+    }
+   ],
+   "a": "3",
+   "e": "A class is not an object."
+  },
+  {
+   "id": "web6_ai_0034",
+   "q": "Which method name should always be added to a class?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`initialize()`"
+    },
+    {
+     "i": "2",
+     "x": "`constructor()`"
+    },
+    {
+     "i": "3",
+     "x": "`create()`"
+    },
+    {
+     "i": "4",
+     "x": "`main()`"
+    }
+   ],
+   "a": "2",
+   "e": "It initializes the properties."
+  },
+  {
+   "id": "web6_ai_0035",
+   "q": "Which keyword creates an object from a class?",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`new`"
+    },
+    {
+     "i": "2",
+     "x": "`this`"
+    },
+    {
+     "i": "3",
+     "x": "`class`"
+    },
+    {
+     "i": "4",
+     "x": "`super`"
+    }
+   ],
+   "a": "1",
+   "e": "`new Car(\"Ford\", 2014)`."
+  },
+  {
+   "id": "web6_ai_0036",
+   "q": "In a child class constructor, `super()` calls the __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "child's own method"
+    },
+    {
+     "i": "2",
+     "x": "global function"
+    },
+    {
+     "i": "3",
+     "x": "next object created"
+    },
+    {
+     "i": "4",
+     "x": "parent's constructor"
+    }
+   ],
+   "a": "4",
+   "e": "`super` refers to the parent class."
+  },
+  {
+   "id": "web6_ai_0037",
+   "q": "Using a class before declaring it __________.",
+   "t": [
+    "1",
+    "Lecture 6"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "returns `null`"
+    },
+    {
+     "i": "2",
+     "x": "raises an error"
+    },
+    {
+     "i": "3",
+     "x": "creates an empty object"
+    },
+    {
+     "i": "4",
+     "x": "works because of hoisting"
+    }
+   ],
+   "a": "2",
+   "e": "Class declarations are not hoisted."
+  }
+ ]
+}

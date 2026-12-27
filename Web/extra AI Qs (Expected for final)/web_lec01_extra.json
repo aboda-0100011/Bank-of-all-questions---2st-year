@@ -1,0 +1,984 @@
+{
+ "qs": [
+  {
+   "id": "web1_ai_0001",
+   "q": "A __________ is a World Wide Web document written in HTML form.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "web site"
+    },
+    {
+     "i": "2",
+     "x": "web page"
+    },
+    {
+     "i": "3",
+     "x": "web server"
+    },
+    {
+     "i": "4",
+     "x": "web browser"
+    }
+   ],
+   "a": "2",
+   "e": "A web page is an HTML document used to build a website."
+  },
+  {
+   "id": "web1_ai_0002",
+   "q": "A collection of inter-linked web pages is called a __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "web server"
+    },
+    {
+     "i": "2",
+     "x": "web browser"
+    },
+    {
+     "i": "3",
+     "x": "web site"
+    },
+    {
+     "i": "4",
+     "x": "web protocol"
+    }
+   ],
+   "a": "3",
+   "e": "A web site is a set of inter-linked pages."
+  },
+  {
+   "id": "web1_ai_0003",
+   "q": "The main page of a web site is known as the __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "home page"
+    },
+    {
+     "i": "2",
+     "x": "host page"
+    },
+    {
+     "i": "3",
+     "x": "link page"
+    },
+    {
+     "i": "4",
+     "x": "root server"
+    }
+   ],
+   "a": "1",
+   "e": "The home page links to the other documents."
+  },
+  {
+   "id": "web1_ai_0004",
+   "q": "A computer that hosts a web site is called a __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "web client"
+    },
+    {
+     "i": "2",
+     "x": "web browser"
+    },
+    {
+     "i": "3",
+     "x": "web technology"
+    },
+    {
+     "i": "4",
+     "x": "web server"
+    }
+   ],
+   "a": "4",
+   "e": "Pages are stored on a web server."
+  },
+  {
+   "id": "web1_ai_0005",
+   "q": "A text which contains links to other texts is called __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "plain text"
+    },
+    {
+     "i": "2",
+     "x": "protocol"
+    },
+    {
+     "i": "3",
+     "x": "hypertext"
+    },
+    {
+     "i": "4",
+     "x": "multimedia"
+    }
+   ],
+   "a": "3",
+   "e": "Hypertext is usually non-linear."
+  },
+  {
+   "id": "web1_ai_0006",
+   "q": "Hypertext is usually __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "non-linear"
+    },
+    {
+     "i": "2",
+     "x": "linear"
+    },
+    {
+     "i": "3",
+     "x": "sequential"
+    },
+    {
+     "i": "4",
+     "x": "encrypted"
+    }
+   ],
+   "a": "1",
+   "e": "The reader jumps between related parts."
+  },
+  {
+   "id": "web1_ai_0007",
+   "q": "A web application consists of web pages generated in response to __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "server errors"
+    },
+    {
+     "i": "2",
+     "x": "user requests"
+    },
+    {
+     "i": "3",
+     "x": "browser updates"
+    },
+    {
+     "i": "4",
+     "x": "file uploads"
+    }
+   ],
+   "a": "2",
+   "e": "Pages are generated in response to user requests."
+  },
+  {
+   "id": "web1_ai_0008",
+   "q": "A set of rules used by applications to communicate is called a __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "program"
+    },
+    {
+     "i": "2",
+     "x": "hyperlink"
+    },
+    {
+     "i": "3",
+     "x": "browser"
+    },
+    {
+     "i": "4",
+     "x": "protocol"
+    }
+   ],
+   "a": "4",
+   "e": "Examples: HTTP, TCP/IP, FTP."
+  },
+  {
+   "id": "web1_ai_0009",
+   "q": "FTP stands for __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Fast Transfer Protocol"
+    },
+    {
+     "i": "2",
+     "x": "File Text Protocol"
+    },
+    {
+     "i": "3",
+     "x": "Form Transfer Process"
+    },
+    {
+     "i": "4",
+     "x": "File Transfer Protocol"
+    }
+   ],
+   "a": "4",
+   "e": "FTP = File Transfer Protocol."
+  },
+  {
+   "id": "web1_ai_0010",
+   "q": "HTTP stands for __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Hyper Text Transmission Process"
+    },
+    {
+     "i": "2",
+     "x": "Hyper Text Transfer Protocol"
+    },
+    {
+     "i": "3",
+     "x": "High Text Transfer Protocol"
+    },
+    {
+     "i": "4",
+     "x": "Hyper Tool Transfer Protocol"
+    }
+   ],
+   "a": "2",
+   "e": "HTTP = Hyper Text Transfer Protocol."
+  },
+  {
+   "id": "web1_ai_0011",
+   "q": "According to the lecture, an IP address is a __________ number.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "16 bit"
+    },
+    {
+     "i": "2",
+     "x": "64 bit"
+    },
+    {
+     "i": "3",
+     "x": "32 bit"
+    },
+    {
+     "i": "4",
+     "x": "8 bit"
+    }
+   ],
+   "a": "3",
+   "e": "The IP identifies your computer on the Internet."
+  },
+  {
+   "id": "web1_ai_0012",
+   "q": "A URL is automatically translated into __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "an IP address"
+    },
+    {
+     "i": "2",
+     "x": "an HTML file"
+    },
+    {
+     "i": "3",
+     "x": "a port number"
+    },
+    {
+     "i": "4",
+     "x": "a home page"
+    }
+   ],
+   "a": "1",
+   "e": "Every website has an IP address."
+  },
+  {
+   "id": "web1_ai_0013",
+   "q": "In `http://www.wrox.com/index.html`, what is `http`?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The host address"
+    },
+    {
+     "i": "2",
+     "x": "The scheme"
+    },
+    {
+     "i": "3",
+     "x": "The file path"
+    },
+    {
+     "i": "4",
+     "x": "The page title"
+    }
+   ],
+   "a": "2",
+   "e": "URL = scheme + host address + file path."
+  },
+  {
+   "id": "web1_ai_0014",
+   "q": "In `http://www.wrox.com/index.html`, what is `www.wrox.com`?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "The host address"
+    },
+    {
+     "i": "2",
+     "x": "The file path"
+    },
+    {
+     "i": "3",
+     "x": "The scheme"
+    },
+    {
+     "i": "4",
+     "x": "The protocol"
+    }
+   ],
+   "a": "1",
+   "e": "It is the host address."
+  },
+  {
+   "id": "web1_ai_0015",
+   "q": "Which of these is <b>required</b> for a user to use the web?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "A database system"
+    },
+    {
+     "i": "2",
+     "x": "A web server program"
+    },
+    {
+     "i": "3",
+     "x": "A code editor"
+    },
+    {
+     "i": "4",
+     "x": "Web browser software"
+    }
+   ],
+   "a": "4",
+   "e": "A device, communications hardware, an ISP and a browser are needed."
+  },
+  {
+   "id": "web1_ai_0016",
+   "q": "Visual Studio Code is a code editor developed by __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Google"
+    },
+    {
+     "i": "2",
+     "x": "Oracle"
+    },
+    {
+     "i": "3",
+     "x": "Microsoft"
+    },
+    {
+     "i": "4",
+     "x": "Mozilla"
+    }
+   ],
+   "a": "3",
+   "e": "VS Code is free, open-source and cross-platform."
+  },
+  {
+   "id": "web1_ai_0017",
+   "q": "A web page that looks the same each time it is viewed is __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "static"
+    },
+    {
+     "i": "2",
+     "x": "dynamic"
+    },
+    {
+     "i": "3",
+     "x": "responsive"
+    },
+    {
+     "i": "4",
+     "x": "interactive"
+    }
+   ],
+   "a": "1",
+   "e": "A static page doesn't change with user input."
+  },
+  {
+   "id": "web1_ai_0018",
+   "q": "A page whose content is regenerated each time it is requested is __________.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "static"
+    },
+    {
+     "i": "2",
+     "x": "dynamic"
+    },
+    {
+     "i": "3",
+     "x": "linear"
+    },
+    {
+     "i": "4",
+     "x": "embedded"
+    }
+   ],
+   "a": "2",
+   "e": "This is a dynamic web page."
+  },
+  {
+   "id": "web1_ai_0019",
+   "q": "HTML is a __________ markup language.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "object-based"
+    },
+    {
+     "i": "2",
+     "x": "query-based"
+    },
+    {
+     "i": "3",
+     "x": "tag-based"
+    },
+    {
+     "i": "4",
+     "x": "event-based"
+    }
+   ],
+   "a": "3",
+   "e": "HTML uses tags to present information."
+  },
+  {
+   "id": "web1_ai_0020",
+   "q": "Tags that have no content and no closing tag are called __________ tags.",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "container"
+    },
+    {
+     "i": "2",
+     "x": "paired"
+    },
+    {
+     "i": "3",
+     "x": "nested"
+    },
+    {
+     "i": "4",
+     "x": "empty"
+    }
+   ],
+   "a": "4",
+   "e": "Example: `<br>`."
+  },
+  {
+   "id": "web1_ai_0021",
+   "q": "Which attribute of `<body>` sets the page color?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`bgcolor`"
+    },
+    {
+     "i": "2",
+     "x": "`color`"
+    },
+    {
+     "i": "3",
+     "x": "`background`"
+    },
+    {
+     "i": "4",
+     "x": "`pagecolor`"
+    }
+   ],
+   "a": "1",
+   "e": "`<body bgcolor=\"yellow\">`."
+  },
+  {
+   "id": "web1_ai_0022",
+   "q": "Which attribute of `<body>` sets a background image?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`bgcolor`"
+    },
+    {
+     "i": "2",
+     "x": "`src`"
+    },
+    {
+     "i": "3",
+     "x": "`background`"
+    },
+    {
+     "i": "4",
+     "x": "`bgimage`"
+    }
+   ],
+   "a": "3",
+   "e": "`<body background=\"logo.gif\">`."
+  },
+  {
+   "id": "web1_ai_0023",
+   "q": "How many heading levels does HTML provide?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5"
+    },
+    {
+     "i": "2",
+     "x": "6"
+    },
+    {
+     "i": "3",
+     "x": "7"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "2",
+   "e": "From `<h1>` to `<h6>`."
+  },
+  {
+   "id": "web1_ai_0024",
+   "q": "Which of the following is a possible value of the `align` attribute of `<p>`?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`middle`"
+    },
+    {
+     "i": "2",
+     "x": "`justified-center`"
+    },
+    {
+     "i": "3",
+     "x": "`top`"
+    },
+    {
+     "i": "4",
+     "x": "`center`"
+    }
+   ],
+   "a": "4",
+   "e": "The values are center, left and right."
+  },
+  {
+   "id": "web1_ai_0025",
+   "q": "Which attribute of `<font>` sets the type of the font?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`type`"
+    },
+    {
+     "i": "2",
+     "x": "`family`"
+    },
+    {
+     "i": "3",
+     "x": "`face`"
+    },
+    {
+     "i": "4",
+     "x": "`style`"
+    }
+   ],
+   "a": "3",
+   "e": "`<font face=\"Arial\">`."
+  },
+  {
+   "id": "web1_ai_0026",
+   "q": "Which `<font>` attributes are listed in the lecture?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`face`, `width`, `color`"
+    },
+    {
+     "i": "2",
+     "x": "`font`, `size`, `bgcolor`"
+    },
+    {
+     "i": "3",
+     "x": "`type`, `size`, `color`"
+    },
+    {
+     "i": "4",
+     "x": "`face`, `size`, `color`"
+    }
+   ],
+   "a": "4",
+   "e": "FACE, SIZE and COLOR."
+  },
+  {
+   "id": "web1_ai_0027",
+   "q": "What is the hexadecimal value of the color red?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`#FF0000`"
+    },
+    {
+     "i": "2",
+     "x": "`#00FF00`"
+    },
+    {
+     "i": "3",
+     "x": "`#0000FF`"
+    },
+    {
+     "i": "4",
+     "x": "`#FFFF00`"
+    }
+   ],
+   "a": "1",
+   "e": "Red = FF in the first pair."
+  },
+  {
+   "id": "web1_ai_0028",
+   "q": "Which color does `#000000` represent?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "White"
+    },
+    {
+     "i": "2",
+     "x": "Black"
+    },
+    {
+     "i": "3",
+     "x": "Gray"
+    },
+    {
+     "i": "4",
+     "x": "Cyan"
+    }
+   ],
+   "a": "2",
+   "e": "`#FFFFFF` is white."
+  },
+  {
+   "id": "web1_ai_0029",
+   "q": "Which color does `#FFFF00` represent?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Yellow"
+    },
+    {
+     "i": "2",
+     "x": "Magenta"
+    },
+    {
+     "i": "3",
+     "x": "Cyan"
+    },
+    {
+     "i": "4",
+     "x": "Green"
+    }
+   ],
+   "a": "1",
+   "e": "Red + green = yellow."
+  },
+  {
+   "id": "web1_ai_0030",
+   "q": "Which tag is used to write the 2 in H<sub>2</sub>O?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<sup>`"
+    },
+    {
+     "i": "2",
+     "x": "`<sub>`"
+    },
+    {
+     "i": "3",
+     "x": "`<small>`"
+    },
+    {
+     "i": "4",
+     "x": "`<tt>`"
+    }
+   ],
+   "a": "2",
+   "e": "`<sub>` is subscript."
+  },
+  {
+   "id": "web1_ai_0031",
+   "q": "Which tag displays text in a monospaced font?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<ms>`"
+    },
+    {
+     "i": "2",
+     "x": "`<mono>`"
+    },
+    {
+     "i": "3",
+     "x": "`<pt>`"
+    },
+    {
+     "i": "4",
+     "x": "`<tt>`"
+    }
+   ],
+   "a": "4",
+   "e": "`<tt>` = teletype text."
+  },
+  {
+   "id": "web1_ai_0032",
+   "q": "Which element draws a line through text?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<u>`"
+    },
+    {
+     "i": "2",
+     "x": "`<i>`"
+    },
+    {
+     "i": "3",
+     "x": "`<s>`"
+    },
+    {
+     "i": "4",
+     "x": "`<sub>`"
+    }
+   ],
+   "a": "3",
+   "e": "`<s>` or `<strike>`."
+  },
+  {
+   "id": "web1_ai_0033",
+   "q": "Which tag underlines text?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<u>`"
+    },
+    {
+     "i": "2",
+     "x": "`<ul>`"
+    },
+    {
+     "i": "3",
+     "x": "`<s>`"
+    },
+    {
+     "i": "4",
+     "x": "`<em>`"
+    }
+   ],
+   "a": "1",
+   "e": "`<u>` underlines; `<ul>` is a list."
+  },
+  {
+   "id": "web1_ai_0034",
+   "q": "What is the output of this code in a browser?\n```html\n<p>Web      Programming</p>\n```",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Web      Programming` with all spaces"
+    },
+    {
+     "i": "2",
+     "x": "`WebProgramming` with no spaces"
+    },
+    {
+     "i": "3",
+     "x": "Two words on two separate lines"
+    },
+    {
+     "i": "4",
+     "x": "`Web Programming` with one space"
+    }
+   ],
+   "a": "4",
+   "e": "Extra white space in HTML source does not matter."
+  },
+  {
+   "id": "web1_ai_0035",
+   "q": "Which code displays <b><i>Hello</i></b> with correct nesting?",
+   "t": [
+    "1",
+    "Lecture 1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<b><i>Hello</b></i>`"
+    },
+    {
+     "i": "2",
+     "x": "`<bi>Hello</bi><br>`"
+    },
+    {
+     "i": "3",
+     "x": "`<b><i>Hello</i></b>`"
+    },
+    {
+     "i": "4",
+     "x": "`<b><i>Hello<i><b>`"
+    }
+   ],
+   "a": "3",
+   "e": "Tags are closed in reverse order of opening."
+  }
+ ]
+}

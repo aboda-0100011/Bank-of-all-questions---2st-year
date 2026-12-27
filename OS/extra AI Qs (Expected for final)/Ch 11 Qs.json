@@ -1,0 +1,1211 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch11_0001",
+   "q": "DOS stands for _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Device Ordering System"
+    },
+    {
+     "i": "2",
+     "x": "Data Operating Server"
+    },
+    {
+     "i": "3",
+     "x": "Disk Operating System"
+    },
+    {
+     "i": "4",
+     "x": "Direct Output System"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Disk Operating System</b>."
+  },
+  {
+   "id": "ai_os_ch11_0002",
+   "q": "The Windows CLI controls the computer by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "voice control"
+    },
+    {
+     "i": "2",
+     "x": "touch gestures"
+    },
+    {
+     "i": "3",
+     "x": "typing commands"
+    },
+    {
+     "i": "4",
+     "x": "clicking icons"
+    }
+   ],
+   "a": "3",
+   "e": "You type English-like commands."
+  },
+  {
+   "id": "ai_os_ch11_0003",
+   "q": "DOS commands may be entered only in uppercase letters.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "Uppercase, lowercase or mixed case all work."
+  },
+  {
+   "id": "ai_os_ch11_0004",
+   "q": "To get detailed help about the `dir` command, you type _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`dir > help`"
+    },
+    {
+     "i": "2",
+     "x": "`dir help`"
+    },
+    {
+     "i": "3",
+     "x": "`help | dir`"
+    },
+    {
+     "i": "4",
+     "x": "`help dir`"
+    }
+   ],
+   "a": "4",
+   "e": "`help <command>`."
+  },
+  {
+   "id": "ai_os_ch11_0005",
+   "q": "The `_____` command clears the screen.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "CLR"
+    },
+    {
+     "i": "2",
+     "x": "DEL"
+    },
+    {
+     "i": "3",
+     "x": "CLS"
+    },
+    {
+     "i": "4",
+     "x": "ERASE"
+    }
+   ],
+   "a": "3",
+   "e": "<b>CLS</b>."
+  },
+  {
+   "id": "ai_os_ch11_0006",
+   "q": "To display the output of a command one screen at a time, add _____ after it.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`/ more`"
+    },
+    {
+     "i": "2",
+     "x": "`> more`"
+    },
+    {
+     "i": "3",
+     "x": "`>> more`"
+    },
+    {
+     "i": "4",
+     "x": "`| more`"
+    }
+   ],
+   "a": "4",
+   "e": "The pipe sends output to <b>more</b>."
+  },
+  {
+   "id": "ai_os_ch11_0007",
+   "q": "While viewing output with `more`, pressing the spacebar shows the next _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "file"
+    },
+    {
+     "i": "2",
+     "x": "line"
+    },
+    {
+     "i": "3",
+     "x": "screenful"
+    },
+    {
+     "i": "4",
+     "x": "directory"
+    }
+   ],
+   "a": "3",
+   "e": "Space = next screen, Enter = next line."
+  },
+  {
+   "id": "ai_os_ch11_0008",
+   "q": "Which key combination terminates a DOS command that is hanging?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`Ctrl+S`"
+    },
+    {
+     "i": "2",
+     "x": "`Ctrl+C`"
+    },
+    {
+     "i": "3",
+     "x": "`Ctrl+V`"
+    },
+    {
+     "i": "4",
+     "x": "`Ctrl+Z`"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Ctrl+C</b> cancels."
+  },
+  {
+   "id": "ai_os_ch11_0009",
+   "q": "In DOS, a folder is called a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "directory"
+    },
+    {
+     "i": "2",
+     "x": "volume"
+    },
+    {
+     "i": "3",
+     "x": "drive"
+    },
+    {
+     "i": "4",
+     "x": "partition"
+    }
+   ],
+   "a": "1",
+   "e": "Folder and directory are the same."
+  },
+  {
+   "id": "ai_os_ch11_0010",
+   "q": "In DOS, the two dots `..` represent the _____ directory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "root"
+    },
+    {
+     "i": "2",
+     "x": "current"
+    },
+    {
+     "i": "3",
+     "x": "parent"
+    },
+    {
+     "i": "4",
+     "x": "child"
+    }
+   ],
+   "a": "3",
+   "e": "`.` is current and `..` is parent."
+  },
+  {
+   "id": "ai_os_ch11_0011",
+   "q": "Which command shows the hierarchy of directories?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`DIR`"
+    },
+    {
+     "i": "2",
+     "x": "`TYPE`"
+    },
+    {
+     "i": "3",
+     "x": "`TREE`"
+    },
+    {
+     "i": "4",
+     "x": "`PATH`"
+    }
+   ],
+   "a": "3",
+   "e": "<b>TREE</b>."
+  },
+  {
+   "id": "ai_os_ch11_0012",
+   "q": "In the output of `DIR`, a line containing `<DIR>` indicates a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hidden file"
+    },
+    {
+     "i": "2",
+     "x": "directory name"
+    },
+    {
+     "i": "3",
+     "x": "empty file"
+    },
+    {
+     "i": "4",
+     "x": "system file"
+    }
+   ],
+   "a": "2",
+   "e": "Lines without it are files."
+  },
+  {
+   "id": "ai_os_ch11_0013",
+   "q": "In the output of `DIR`, a file with size 0 is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a directory"
+    },
+    {
+     "i": "2",
+     "x": "a hidden file"
+    },
+    {
+     "i": "3",
+     "x": "an empty file"
+    },
+    {
+     "i": "4",
+     "x": "a system file"
+    }
+   ],
+   "a": "3",
+   "e": "Zero bytes means nothing inside."
+  },
+  {
+   "id": "ai_os_ch11_0014",
+   "q": "Which `DIR` switch shows the contents of all subdirectories?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`/A`"
+    },
+    {
+     "i": "2",
+     "x": "`/W`"
+    },
+    {
+     "i": "3",
+     "x": "`/P`"
+    },
+    {
+     "i": "4",
+     "x": "`/S`"
+    }
+   ],
+   "a": "4",
+   "e": "<b>/S</b>."
+  },
+  {
+   "id": "ai_os_ch11_0015",
+   "q": "Which `DIR` switch displays the contents in wide format?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`/W`"
+    },
+    {
+     "i": "2",
+     "x": "`/A`"
+    },
+    {
+     "i": "3",
+     "x": "`/P`"
+    },
+    {
+     "i": "4",
+     "x": "`/S`"
+    }
+   ],
+   "a": "1",
+   "e": "<b>/W</b>."
+  },
+  {
+   "id": "ai_os_ch11_0016",
+   "q": "Which `DIR` switch pauses after each screen?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`/P`"
+    },
+    {
+     "i": "2",
+     "x": "`/A`"
+    },
+    {
+     "i": "3",
+     "x": "`/W`"
+    },
+    {
+     "i": "4",
+     "x": "`/S`"
+    }
+   ],
+   "a": "1",
+   "e": "<b>/P</b>."
+  },
+  {
+   "id": "ai_os_ch11_0017",
+   "q": "To switch from drive C: to drive D:, you type _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`CD D`"
+    },
+    {
+     "i": "2",
+     "x": "`D:`"
+    },
+    {
+     "i": "3",
+     "x": "`MD D:`"
+    },
+    {
+     "i": "4",
+     "x": "`DIR D`"
+    }
+   ],
+   "a": "2",
+   "e": "Type the letter followed by a colon."
+  },
+  {
+   "id": "ai_os_ch11_0018",
+   "q": "An absolute pathname always begins with `\\` or _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "two dots"
+    },
+    {
+     "i": "2",
+     "x": "a single dot"
+    },
+    {
+     "i": "3",
+     "x": "a file extension"
+    },
+    {
+     "i": "4",
+     "x": "a drive letter"
+    }
+   ],
+   "a": "4",
+   "e": "For example `C:\\`."
+  },
+  {
+   "id": "ai_os_ch11_0019",
+   "q": "The DOS file naming convention allows up to _____ characters for the name and 3 for the extension.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "11"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "255"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>8.3</b> format."
+  },
+  {
+   "id": "ai_os_ch11_0020",
+   "q": "Which of the following is an <u>illegal</u> file name in DOS?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`LAB1`"
+    },
+    {
+     "i": "2",
+     "x": "`DATA`"
+    },
+    {
+     "i": "3",
+     "x": "`CON`"
+    },
+    {
+     "i": "4",
+     "x": "`NOTES`"
+    }
+   ],
+   "a": "3",
+   "e": "CON is a reserved device name."
+  },
+  {
+   "id": "ai_os_ch11_0021",
+   "q": "Which symbol <u>cannot</u> be used in a DOS file name?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`1`"
+    },
+    {
+     "i": "2",
+     "x": "`_`"
+    },
+    {
+     "i": "3",
+     "x": "`*`"
+    },
+    {
+     "i": "4",
+     "x": "`-`"
+    }
+   ],
+   "a": "3",
+   "e": "`*` is an illegal symbol."
+  },
+  {
+   "id": "ai_os_ch11_0022",
+   "q": "The extension `.BAT` is used for _____ files.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "binary data"
+    },
+    {
+     "i": "2",
+     "x": "backup"
+    },
+    {
+     "i": "3",
+     "x": "system"
+    },
+    {
+     "i": "4",
+     "x": "batch"
+    }
+   ],
+   "a": "4",
+   "e": "Batch files."
+  },
+  {
+   "id": "ai_os_ch11_0023",
+   "q": "The extension `.BAK` is used for _____ files.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "text"
+    },
+    {
+     "i": "2",
+     "x": "batch"
+    },
+    {
+     "i": "3",
+     "x": "backup"
+    },
+    {
+     "i": "4",
+     "x": "executable"
+    }
+   ],
+   "a": "3",
+   "e": "Backup file."
+  },
+  {
+   "id": "ai_os_ch11_0024",
+   "q": "Which command creates a new directory?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`RD`"
+    },
+    {
+     "i": "2",
+     "x": "`DIR`"
+    },
+    {
+     "i": "3",
+     "x": "`MD`"
+    },
+    {
+     "i": "4",
+     "x": "`CD`"
+    }
+   ],
+   "a": "3",
+   "e": "<b>MD</b> = make directory."
+  },
+  {
+   "id": "ai_os_ch11_0025",
+   "q": "The `RD` command removes a directory only if it is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "read-only"
+    },
+    {
+     "i": "2",
+     "x": "hidden"
+    },
+    {
+     "i": "3",
+     "x": "in the root"
+    },
+    {
+     "i": "4",
+     "x": "empty"
+    }
+   ],
+   "a": "4",
+   "e": "Use DELTREE for non-empty ones."
+  },
+  {
+   "id": "ai_os_ch11_0026",
+   "q": "Which command deletes a non-empty directory with its contents?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`RD`"
+    },
+    {
+     "i": "2",
+     "x": "`CLS`"
+    },
+    {
+     "i": "3",
+     "x": "`DELTREE`"
+    },
+    {
+     "i": "4",
+     "x": "`TREE`"
+    }
+   ],
+   "a": "3",
+   "e": "<b>DELTREE</b>."
+  },
+  {
+   "id": "ai_os_ch11_0027",
+   "q": "Which command moves to the root directory?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`MD\\`"
+    },
+    {
+     "i": "2",
+     "x": "`CD..`"
+    },
+    {
+     "i": "3",
+     "x": "`CD\\`"
+    },
+    {
+     "i": "4",
+     "x": "`CD`"
+    }
+   ],
+   "a": "3",
+   "e": "`CD\\` goes to the root."
+  },
+  {
+   "id": "ai_os_ch11_0028",
+   "q": "The command `DIR CIS199?.DOC` uses `?` to match _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "any file extension"
+    },
+    {
+     "i": "2",
+     "x": "a group of characters"
+    },
+    {
+     "i": "3",
+     "x": "a whole directory"
+    },
+    {
+     "i": "4",
+     "x": "one single character"
+    }
+   ],
+   "a": "4",
+   "e": "`?` = one character, `*` = a group."
+  },
+  {
+   "id": "ai_os_ch11_0029",
+   "q": "Which command lists all files with the `exe` extension?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`DIR EXE.*`"
+    },
+    {
+     "i": "2",
+     "x": "`DIR /EXE`"
+    },
+    {
+     "i": "3",
+     "x": "`DIR ?.EXE`"
+    },
+    {
+     "i": "4",
+     "x": "`DIR *.EXE`"
+    }
+   ],
+   "a": "4",
+   "e": "`*` matches any name."
+  },
+  {
+   "id": "ai_os_ch11_0030",
+   "q": "Which file attribute prevents a file from being modified or erased?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Archive"
+    },
+    {
+     "i": "2",
+     "x": "System"
+    },
+    {
+     "i": "3",
+     "x": "Hidden"
+    },
+    {
+     "i": "4",
+     "x": "Read-only"
+    }
+   ],
+   "a": "4",
+   "e": "<b>+R</b>."
+  },
+  {
+   "id": "ai_os_ch11_0031",
+   "q": "The _____ attribute marks files that are to be backed up.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "archive"
+    },
+    {
+     "i": "2",
+     "x": "read-only"
+    },
+    {
+     "i": "3",
+     "x": "system"
+    },
+    {
+     "i": "4",
+     "x": "hidden"
+    }
+   ],
+   "a": "1",
+   "e": "<b>+A</b>."
+  },
+  {
+   "id": "ai_os_ch11_0032",
+   "q": "The command used to view or change file attributes is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`SET`"
+    },
+    {
+     "i": "2",
+     "x": "`CHOICE`"
+    },
+    {
+     "i": "3",
+     "x": "`FORMAT`"
+    },
+    {
+     "i": "4",
+     "x": "`ATTRIB`"
+    }
+   ],
+   "a": "4",
+   "e": "<b>ATTRIB</b>."
+  },
+  {
+   "id": "ai_os_ch11_0033",
+   "q": "Which command creates a bootable disk in drive A:?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`DIR A:/s`"
+    },
+    {
+     "i": "2",
+     "x": "`MD A:/s`"
+    },
+    {
+     "i": "3",
+     "x": "`FORMAT A:/s`"
+    },
+    {
+     "i": "4",
+     "x": "`FORMAT A:`"
+    }
+   ],
+   "a": "3",
+   "e": "`/s` transfers system files."
+  },
+  {
+   "id": "ai_os_ch11_0034",
+   "q": "The redirection operator that <u>appends</u> output to a file is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<`"
+    },
+    {
+     "i": "2",
+     "x": "`>>`"
+    },
+    {
+     "i": "3",
+     "x": "`>`"
+    },
+    {
+     "i": "4",
+     "x": "`|`"
+    }
+   ],
+   "a": "2",
+   "e": "`>>` appends and `>` overwrites."
+  },
+  {
+   "id": "ai_os_ch11_0035",
+   "q": "In `dir > list.txt`, if `list.txt` already exists, its content is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "left unchanged"
+    },
+    {
+     "i": "2",
+     "x": "overwritten"
+    },
+    {
+     "i": "3",
+     "x": "appended to"
+    },
+    {
+     "i": "4",
+     "x": "displayed"
+    }
+   ],
+   "a": "2",
+   "e": "`>` overwrites."
+  },
+  {
+   "id": "ai_os_ch11_0036",
+   "q": "The standard output device in DOS is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "screen"
+    },
+    {
+     "i": "2",
+     "x": "hard disk"
+    },
+    {
+     "i": "3",
+     "x": "printer"
+    },
+    {
+     "i": "4",
+     "x": "keyboard"
+    }
+   ],
+   "a": "1",
+   "e": "Keyboard is standard input."
+  },
+  {
+   "id": "ai_os_ch11_0037",
+   "q": "A batch file must be a(n) _____ text file.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "compressed"
+    },
+    {
+     "i": "2",
+     "x": "ASCII"
+    },
+    {
+     "i": "3",
+     "x": "executable"
+    },
+    {
+     "i": "4",
+     "x": "binary"
+    }
+   ],
+   "a": "2",
+   "e": "ASCII text with one command per line."
+  },
+  {
+   "id": "ai_os_ch11_0038",
+   "q": "The command used to place comments in a batch file is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`REM`"
+    },
+    {
+     "i": "2",
+     "x": "`ECHO`"
+    },
+    {
+     "i": "3",
+     "x": "`CALL`"
+    },
+    {
+     "i": "4",
+     "x": "`SET`"
+    }
+   ],
+   "a": "1",
+   "e": "<b>REM</b> = remark."
+  },
+  {
+   "id": "ai_os_ch11_0039",
+   "q": "The command that stops the display of commands, showing only their output, is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`ECHO OFF`"
+    },
+    {
+     "i": "2",
+     "x": "`CLS`"
+    },
+    {
+     "i": "3",
+     "x": "`ECHO ON`"
+    },
+    {
+     "i": "4",
+     "x": "`PAUSE`"
+    }
+   ],
+   "a": "1",
+   "e": "<b>ECHO OFF</b>."
+  },
+  {
+   "id": "ai_os_ch11_0040",
+   "q": "Which command displays \"Press any key to continue\" and suspends the batch file?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`PAUSE`"
+    },
+    {
+     "i": "2",
+     "x": "`GOTO`"
+    },
+    {
+     "i": "3",
+     "x": "`CHOICE`"
+    },
+    {
+     "i": "4",
+     "x": "`REM`"
+    }
+   ],
+   "a": "1",
+   "e": "<b>PAUSE</b>."
+  },
+  {
+   "id": "ai_os_ch11_0041",
+   "q": "A label in a batch file starts with _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a slash (`/`)"
+    },
+    {
+     "i": "2",
+     "x": "a pipe (`|`)"
+    },
+    {
+     "i": "3",
+     "x": "a percent (`%`)"
+    },
+    {
+     "i": "4",
+     "x": "a colon (`:`)"
+    }
+   ],
+   "a": "4",
+   "e": "For example `:begin`."
+  },
+  {
+   "id": "ai_os_ch11_0042",
+   "q": "The _____ command runs another batch file and then returns to the original one.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`START`"
+    },
+    {
+     "i": "2",
+     "x": "`CALL`"
+    },
+    {
+     "i": "3",
+     "x": "`CHOICE`"
+    },
+    {
+     "i": "4",
+     "x": "`GOTO`"
+    }
+   ],
+   "a": "2",
+   "e": "<b>CALL</b> returns after finishing."
+  },
+  {
+   "id": "ai_os_ch11_0043",
+   "q": "What is the result of running this batch file?\n```bat\n@ECHO OFF\n:begin\nECHO Hello\nGOTO :begin\n```",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Prints Hello only once"
+    },
+    {
+     "i": "2",
+     "x": "Prints the word begin"
+    },
+    {
+     "i": "3",
+     "x": "Prints nothing at all"
+    },
+    {
+     "i": "4",
+     "x": "Prints Hello repeatedly"
+    }
+   ],
+   "a": "4",
+   "e": "`GOTO` creates an infinite loop."
+  },
+  {
+   "id": "ai_os_ch11_0044",
+   "q": "Replaceable parameters in batch files range from _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`#1` to `#9`"
+    },
+    {
+     "i": "2",
+     "x": "`%1` to `%9`"
+    },
+    {
+     "i": "3",
+     "x": "`%0` to `%5`"
+    },
+    {
+     "i": "4",
+     "x": "`$1` to `$9`"
+    }
+   ],
+   "a": "2",
+   "e": "<b>%1</b> to <b>%9</b>."
+  },
+  {
+   "id": "ai_os_ch11_0045",
+   "q": "Which command provides a list of options for the user to select from?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`ECHO`"
+    },
+    {
+     "i": "2",
+     "x": "`CALL`"
+    },
+    {
+     "i": "3",
+     "x": "`CHOICE`"
+    },
+    {
+     "i": "4",
+     "x": "`PAUSE`"
+    }
+   ],
+   "a": "3",
+   "e": "<b>CHOICE</b>."
+  }
+ ]
+}

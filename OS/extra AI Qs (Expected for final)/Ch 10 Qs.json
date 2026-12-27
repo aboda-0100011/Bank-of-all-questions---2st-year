@@ -1,0 +1,1246 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch10_0001",
+   "q": "A file is a contiguous _____ address space.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "logical"
+    },
+    {
+     "i": "2",
+     "x": "virtual disk"
+    },
+    {
+     "i": "3",
+     "x": "physical"
+    },
+    {
+     "i": "4",
+     "x": "kernel"
+    }
+   ],
+   "a": "1",
+   "e": "A file is a contiguous <b>logical</b> address space."
+  },
+  {
+   "id": "ai_os_ch10_0002",
+   "q": "The contents of a file are defined by the file's _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "extension table"
+    },
+    {
+     "i": "2",
+     "x": "directory"
+    },
+    {
+     "i": "3",
+     "x": "creator"
+    },
+    {
+     "i": "4",
+     "x": "device driver"
+    }
+   ],
+   "a": "3",
+   "e": "The creator defines the contents."
+  },
+  {
+   "id": "ai_os_ch10_0003",
+   "q": "Which file attribute is the only information kept in human-readable form?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Name"
+    },
+    {
+     "i": "2",
+     "x": "Size"
+    },
+    {
+     "i": "3",
+     "x": "Location"
+    },
+    {
+     "i": "4",
+     "x": "Identifier"
+    }
+   ],
+   "a": "1",
+   "e": "Only the <b>name</b>."
+  },
+  {
+   "id": "ai_os_ch10_0004",
+   "q": "The unique number that identifies a file within the file system is its _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "type"
+    },
+    {
+     "i": "2",
+     "x": "identifier"
+    },
+    {
+     "i": "3",
+     "x": "name"
+    },
+    {
+     "i": "4",
+     "x": "location"
+    }
+   ],
+   "a": "2",
+   "e": "The <b>identifier</b> is a unique tag."
+  },
+  {
+   "id": "ai_os_ch10_0005",
+   "q": "The _____ attribute is a pointer to the file on the device.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "size"
+    },
+    {
+     "i": "2",
+     "x": "location"
+    },
+    {
+     "i": "3",
+     "x": "protection"
+    },
+    {
+     "i": "4",
+     "x": "identifier"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Location</b>."
+  },
+  {
+   "id": "ai_os_ch10_0006",
+   "q": "The attribute that controls who can read, write, or execute a file is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "location"
+    },
+    {
+     "i": "2",
+     "x": "type"
+    },
+    {
+     "i": "3",
+     "x": "protection"
+    },
+    {
+     "i": "4",
+     "x": "identifier"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Protection</b>."
+  },
+  {
+   "id": "ai_os_ch10_0007",
+   "q": "Information about files is kept in the _____ structure, which is maintained on the disk.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "page table"
+    },
+    {
+     "i": "2",
+     "x": "interrupt"
+    },
+    {
+     "i": "3",
+     "x": "directory"
+    },
+    {
+     "i": "4",
+     "x": "process"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>directory structure</b>."
+  },
+  {
+   "id": "ai_os_ch10_0008",
+   "q": "The operation that deletes the existing content of a file so it becomes empty is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "truncate"
+    },
+    {
+     "i": "2",
+     "x": "reposition"
+    },
+    {
+     "i": "3",
+     "x": "delete"
+    },
+    {
+     "i": "4",
+     "x": "close"
+    }
+   ],
+   "a": "1",
+   "e": "Truncate keeps the file but empties it."
+  },
+  {
+   "id": "ai_os_ch10_0009",
+   "q": "Moving the read/write pointer within a file is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "open"
+    },
+    {
+     "i": "2",
+     "x": "reposition"
+    },
+    {
+     "i": "3",
+     "x": "truncate"
+    },
+    {
+     "i": "4",
+     "x": "rewrite"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Seek</b>."
+  },
+  {
+   "id": "ai_os_ch10_0010",
+   "q": "The `Open(Fi)` operation searches the directory and moves the entry content to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "disk"
+    },
+    {
+     "i": "2",
+     "x": "a partition"
+    },
+    {
+     "i": "3",
+     "x": "cache file"
+    },
+    {
+     "i": "4",
+     "x": "memory"
+    }
+   ],
+   "a": "4",
+   "e": "The entry is brought into memory."
+  },
+  {
+   "id": "ai_os_ch10_0011",
+   "q": "The counter used to know when an entry can be removed from the open-file table is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "file-open count"
+    },
+    {
+     "i": "2",
+     "x": "lock counter"
+    },
+    {
+     "i": "3",
+     "x": "program counter"
+    },
+    {
+     "i": "4",
+     "x": "file pointer"
+    }
+   ],
+   "a": "1",
+   "e": "Removed when the last process closes."
+  },
+  {
+   "id": "ai_os_ch10_0012",
+   "q": "The last read/write location, kept per process that has a file open, is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "file-open count"
+    },
+    {
+     "i": "2",
+     "x": "access right"
+    },
+    {
+     "i": "3",
+     "x": "disk location"
+    },
+    {
+     "i": "4",
+     "x": "file pointer"
+    }
+   ],
+   "a": "4",
+   "e": "The <b>file pointer</b>."
+  },
+  {
+   "id": "ai_os_ch10_0013",
+   "q": "A _____ lock can be acquired by several processes concurrently.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "advisory"
+    },
+    {
+     "i": "2",
+     "x": "mandatory"
+    },
+    {
+     "i": "3",
+     "x": "exclusive"
+    },
+    {
+     "i": "4",
+     "x": "shared"
+    }
+   ],
+   "a": "4",
+   "e": "Similar to a reader lock."
+  },
+  {
+   "id": "ai_os_ch10_0014",
+   "q": "An exclusive file lock is similar to a _____ lock.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "advisory"
+    },
+    {
+     "i": "2",
+     "x": "shared"
+    },
+    {
+     "i": "3",
+     "x": "reader"
+    },
+    {
+     "i": "4",
+     "x": "writer"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Writer</b> lock."
+  },
+  {
+   "id": "ai_os_ch10_0015",
+   "q": "With _____ locking, access is denied depending on the locks held and requested.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "shared"
+    },
+    {
+     "i": "2",
+     "x": "advisory"
+    },
+    {
+     "i": "3",
+     "x": "mandatory"
+    },
+    {
+     "i": "4",
+     "x": "optional"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Mandatory</b> locking."
+  },
+  {
+   "id": "ai_os_ch10_0016",
+   "q": "With _____ locking, processes can find the status of locks and decide what to do.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "exclusive"
+    },
+    {
+     "i": "2",
+     "x": "enforced"
+    },
+    {
+     "i": "3",
+     "x": "advisory"
+    },
+    {
+     "i": "4",
+     "x": "mandatory"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Advisory</b> locking."
+  },
+  {
+   "id": "ai_os_ch10_0017",
+   "q": "A file with extension `obj` or `o` is a(n) _____ file.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "library"
+    },
+    {
+     "i": "2",
+     "x": "executable"
+    },
+    {
+     "i": "3",
+     "x": "source code"
+    },
+    {
+     "i": "4",
+     "x": "object"
+    }
+   ],
+   "a": "4",
+   "e": "Compiled, not yet linked."
+  },
+  {
+   "id": "ai_os_ch10_0018",
+   "q": "Files with extensions `lib`, `so`, or `dll` are _____ files.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "batch"
+    },
+    {
+     "i": "2",
+     "x": "archive"
+    },
+    {
+     "i": "3",
+     "x": "library"
+    },
+    {
+     "i": "4",
+     "x": "object"
+    }
+   ],
+   "a": "3",
+   "e": "Libraries of routines."
+  },
+  {
+   "id": "ai_os_ch10_0019",
+   "q": "In the _____ access method, data is read in order, one record after another.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "random"
+    },
+    {
+     "i": "2",
+     "x": "sequential"
+    },
+    {
+     "i": "3",
+     "x": "direct"
+    },
+    {
+     "i": "4",
+     "x": "indexed"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Sequential access</b>."
+  },
+  {
+   "id": "ai_os_ch10_0020",
+   "q": "The _____ access method allows reading any block using its block number.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "stream"
+    },
+    {
+     "i": "2",
+     "x": "serial"
+    },
+    {
+     "i": "3",
+     "x": "direct"
+    },
+    {
+     "i": "4",
+     "x": "sequential"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Direct (random)</b> access."
+  },
+  {
+   "id": "ai_os_ch10_0021",
+   "q": "Direct access assumes that the file is made of _____ logical records.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fixed-length"
+    },
+    {
+     "i": "2",
+     "x": "variable-length"
+    },
+    {
+     "i": "3",
+     "x": "compressed"
+    },
+    {
+     "i": "4",
+     "x": "unnumbered"
+    }
+   ],
+   "a": "1",
+   "e": "Fixed-length logical records."
+  },
+  {
+   "id": "ai_os_ch10_0022",
+   "q": "The index sequential method is built on top of _____ access.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "associative"
+    },
+    {
+     "i": "2",
+     "x": "sequential"
+    },
+    {
+     "i": "3",
+     "x": "random"
+    },
+    {
+     "i": "4",
+     "x": "direct"
+    }
+   ],
+   "a": "2",
+   "e": "It adds an index over sequential access."
+  },
+  {
+   "id": "ai_os_ch10_0023",
+   "q": "Which is a disadvantage of the direct access method?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Only reads and never writes"
+    },
+    {
+     "i": "2",
+     "x": "No random access to blocks"
+    },
+    {
+     "i": "3",
+     "x": "Higher storage overhead"
+    },
+    {
+     "i": "4",
+     "x": "Must read all earlier blocks"
+    }
+   ],
+   "a": "3",
+   "e": "Pointers or address tables need space."
+  },
+  {
+   "id": "ai_os_ch10_0024",
+   "q": "_____ is a file format in which values are commonly separated by commas.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ZIP"
+    },
+    {
+     "i": "2",
+     "x": "EXE"
+    },
+    {
+     "i": "3",
+     "x": "OBJ"
+    },
+    {
+     "i": "4",
+     "x": "CSV"
+    }
+   ],
+   "a": "4",
+   "e": "Comma-Separated Values."
+  },
+  {
+   "id": "ai_os_ch10_0025",
+   "q": "In the file system architecture, the _____ file system manages metadata, directories, and permissions.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "logical"
+    },
+    {
+     "i": "2",
+     "x": "journaling"
+    },
+    {
+     "i": "3",
+     "x": "physical"
+    },
+    {
+     "i": "4",
+     "x": "virtual"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Logical file system</b>."
+  },
+  {
+   "id": "ai_os_ch10_0026",
+   "q": "The layer that allows different file systems to work under a single interface is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "MBR"
+    },
+    {
+     "i": "2",
+     "x": "ACL"
+    },
+    {
+     "i": "3",
+     "x": "MFT"
+    },
+    {
+     "i": "4",
+     "x": "VFS"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Virtual File System</b>."
+  },
+  {
+   "id": "ai_os_ch10_0027",
+   "q": "In Unix-like systems, file metadata is stored in a data structure called an _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "inbox"
+    },
+    {
+     "i": "2",
+     "x": "extent"
+    },
+    {
+     "i": "3",
+     "x": "inode"
+    },
+    {
+     "i": "4",
+     "x": "index file"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>inode</b>."
+  },
+  {
+   "id": "ai_os_ch10_0028",
+   "q": "The contents of a file are divided into fixed-size units called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segments"
+    },
+    {
+     "i": "2",
+     "x": "blocks"
+    },
+    {
+     "i": "3",
+     "x": "frames"
+    },
+    {
+     "i": "4",
+     "x": "records"
+    }
+   ],
+   "a": "2",
+   "e": "File data is split into <b>blocks</b>."
+  },
+  {
+   "id": "ai_os_ch10_0029",
+   "q": "A _____ file system logs metadata updates before the actual writes.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "compressed"
+    },
+    {
+     "i": "2",
+     "x": "journaling"
+    },
+    {
+     "i": "3",
+     "x": "layered"
+    },
+    {
+     "i": "4",
+     "x": "virtual"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Journaling</b> prevents corruption."
+  },
+  {
+   "id": "ai_os_ch10_0030",
+   "q": "Which file system is <u>not</u> journaling?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ext4"
+    },
+    {
+     "i": "2",
+     "x": "FAT32"
+    },
+    {
+     "i": "3",
+     "x": "ext3"
+    },
+    {
+     "i": "4",
+     "x": "NTFS"
+    }
+   ],
+   "a": "2",
+   "e": "FAT32 has no journaling."
+  },
+  {
+   "id": "ai_os_ch10_0031",
+   "q": "_____ writes changes to a new location before updating the metadata.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Caching"
+    },
+    {
+     "i": "2",
+     "x": "Copy-on-Write"
+    },
+    {
+     "i": "3",
+     "x": "Truncation"
+    },
+    {
+     "i": "4",
+     "x": "Journaling"
+    }
+   ],
+   "a": "2",
+   "e": "Used in ZFS, Btrfs, APFS."
+  },
+  {
+   "id": "ai_os_ch10_0032",
+   "q": "The maximum size of a single file in FAT32 is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "16 TB"
+    },
+    {
+     "i": "2",
+     "x": "2 GB"
+    },
+    {
+     "i": "3",
+     "x": "4 GB"
+    },
+    {
+     "i": "4",
+     "x": "32 GB"
+    }
+   ],
+   "a": "3",
+   "e": "Individual files cannot exceed <b>4 GB</b>."
+  },
+  {
+   "id": "ai_os_ch10_0033",
+   "q": "Which FAT variant was designed specifically for flash drives and SD cards?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "FAT16"
+    },
+    {
+     "i": "2",
+     "x": "FAT32"
+    },
+    {
+     "i": "3",
+     "x": "exFAT"
+    },
+    {
+     "i": "4",
+     "x": "FAT12"
+    }
+   ],
+   "a": "3",
+   "e": "<b>exFAT</b>."
+  },
+  {
+   "id": "ai_os_ch10_0034",
+   "q": "In NTFS, the core database holding information about every file and directory is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "FAT"
+    },
+    {
+     "i": "2",
+     "x": "MFT"
+    },
+    {
+     "i": "3",
+     "x": "MBR"
+    },
+    {
+     "i": "4",
+     "x": "VFS"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Master File Table</b>."
+  },
+  {
+   "id": "ai_os_ch10_0035",
+   "q": "NTFS uses _____ to control detailed file and folder permissions.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "inodes"
+    },
+    {
+     "i": "2",
+     "x": "EFS"
+    },
+    {
+     "i": "3",
+     "x": "MBR"
+    },
+    {
+     "i": "4",
+     "x": "ACLs"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Access Control Lists</b>."
+  },
+  {
+   "id": "ai_os_ch10_0036",
+   "q": "The default file system for most Linux distributions is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ext4"
+    },
+    {
+     "i": "2",
+     "x": "APFS"
+    },
+    {
+     "i": "3",
+     "x": "NTFS"
+    },
+    {
+     "i": "4",
+     "x": "exFAT"
+    }
+   ],
+   "a": "1",
+   "e": "<b>ext4</b>."
+  },
+  {
+   "id": "ai_os_ch10_0037",
+   "q": "Which ext file system has <u>no</u> journaling?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "None of them"
+    },
+    {
+     "i": "2",
+     "x": "ext4"
+    },
+    {
+     "i": "3",
+     "x": "ext3"
+    },
+    {
+     "i": "4",
+     "x": "ext2"
+    }
+   ],
+   "a": "4",
+   "e": "ext2 lacks journaling."
+  },
+  {
+   "id": "ai_os_ch10_0038",
+   "q": "A disk or partition used without a file system is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "formatted"
+    },
+    {
+     "i": "2",
+     "x": "logical"
+    },
+    {
+     "i": "3",
+     "x": "raw"
+    },
+    {
+     "i": "4",
+     "x": "mounted"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Raw</b> disk."
+  },
+  {
+   "id": "ai_os_ch10_0039",
+   "q": "An entity containing a file system is known as a _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "record"
+    },
+    {
+     "i": "2",
+     "x": "volume"
+    },
+    {
+     "i": "3",
+     "x": "cluster"
+    },
+    {
+     "i": "4",
+     "x": "sector"
+    }
+   ],
+   "a": "2",
+   "e": "A <b>volume</b>."
+  },
+  {
+   "id": "ai_os_ch10_0040",
+   "q": "Which directory structure has both naming and grouping problems?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Tree-structured"
+    },
+    {
+     "i": "2",
+     "x": "Two-level"
+    },
+    {
+     "i": "3",
+     "x": "Acyclic-graph"
+    },
+    {
+     "i": "4",
+     "x": "Single-level"
+    }
+   ],
+   "a": "4",
+   "e": "One directory for all users."
+  },
+  {
+   "id": "ai_os_ch10_0041",
+   "q": "Which directory structure gives each user a separate directory but no grouping capability?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Two-level"
+    },
+    {
+     "i": "2",
+     "x": "Flat shared"
+    },
+    {
+     "i": "3",
+     "x": "Single-level"
+    },
+    {
+     "i": "4",
+     "x": "Tree-structured"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Two-level directory</b>."
+  },
+  {
+   "id": "ai_os_ch10_0042",
+   "q": "Which directory structure supports grouping and a current working directory?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Tree-structured"
+    },
+    {
+     "i": "2",
+     "x": "Flat shared"
+    },
+    {
+     "i": "3",
+     "x": "Two-level"
+    },
+    {
+     "i": "4",
+     "x": "Single-level"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Tree-structured</b> directories."
+  },
+  {
+   "id": "ai_os_ch10_0043",
+   "q": "A path that starts from the root directory is called an _____ path.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "relative"
+    },
+    {
+     "i": "2",
+     "x": "absolute"
+    },
+    {
+     "i": "3",
+     "x": "implicit"
+    },
+    {
+     "i": "4",
+     "x": "indirect"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Absolute path</b>."
+  },
+  {
+   "id": "ai_os_ch10_0044",
+   "q": "If the current directory is `D:\\Data\\Shapefiles\\Landuse`, what does `..\\Soils` refer to?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`D:\\Soils`"
+    },
+    {
+     "i": "2",
+     "x": "`D:\\Data\\Soils`"
+    },
+    {
+     "i": "3",
+     "x": "`D:\\Data\\Shapefiles\\Soils`"
+    },
+    {
+     "i": "4",
+     "x": "`D:\\Data\\Shapefiles\\Landuse\\Soils`"
+    }
+   ],
+   "a": "3",
+   "e": "`..` goes up one level, then into Soils."
+  },
+  {
+   "id": "ai_os_ch10_0045",
+   "q": "If the current directory is `D:\\Data\\Shapefiles\\Landuse`, what does `..\\..` refer to?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`D:\\`"
+    },
+    {
+     "i": "2",
+     "x": "`D:\\Data`"
+    },
+    {
+     "i": "3",
+     "x": "`D:\\Data\\Shapefiles`"
+    },
+    {
+     "i": "4",
+     "x": "`D:\\Data\\Shapefiles\\Landuse`"
+    }
+   ],
+   "a": "2",
+   "e": "Two levels up."
+  },
+  {
+   "id": "ai_os_ch10_0046",
+   "q": "The first sector of a hard drive, containing partition and boot information, is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "MFT"
+    },
+    {
+     "i": "2",
+     "x": "VFS"
+    },
+    {
+     "i": "3",
+     "x": "inode"
+    },
+    {
+     "i": "4",
+     "x": "MBR"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Master Boot Record</b>."
+  }
+ ]
+}

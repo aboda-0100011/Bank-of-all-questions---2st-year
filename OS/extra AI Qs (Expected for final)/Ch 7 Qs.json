@@ -1,0 +1,1338 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch7_0001",
+   "q": "One goal of memory management is to provide a convenient _____ for programming.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "compilation"
+    },
+    {
+     "i": "2",
+     "x": "encryption"
+    },
+    {
+     "i": "3",
+     "x": "interruption"
+    },
+    {
+     "i": "4",
+     "x": "abstraction"
+    }
+   ],
+   "a": "4",
+   "e": "It provides an abstraction and allocates memory among processes."
+  },
+  {
+   "id": "ai_os_ch7_0002",
+   "q": "The abstraction that the OS provides for managing memory is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "virtual memory"
+    },
+    {
+     "i": "2",
+     "x": "physical memory"
+    },
+    {
+     "i": "3",
+     "x": "secondary memory"
+    },
+    {
+     "i": "4",
+     "x": "cache memory"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Virtual memory (VM)</b>."
+  },
+  {
+   "id": "ai_os_ch7_0003",
+   "q": "Virtual memory allows a program to run on a machine with less memory than it needs.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "The program need not be completely in physical memory."
+  },
+  {
+   "id": "ai_os_ch7_0004",
+   "q": "In old systems (before the 1970s), programs used _____ addresses directly.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "physical"
+    },
+    {
+     "i": "2",
+     "x": "logical"
+    },
+    {
+     "i": "3",
+     "x": "virtual"
+    },
+    {
+     "i": "4",
+     "x": "relative"
+    }
+   ],
+   "a": "1",
+   "e": "Programs used physical addresses directly."
+  },
+  {
+   "id": "ai_os_ch7_0005",
+   "q": "Virtual addresses are also known as _____ addresses.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "physical"
+    },
+    {
+     "i": "2",
+     "x": "hardware"
+    },
+    {
+     "i": "3",
+     "x": "logical"
+    },
+    {
+     "i": "4",
+     "x": "absolute"
+    }
+   ],
+   "a": "3",
+   "e": "Virtual = <b>logical</b> addresses."
+  },
+  {
+   "id": "ai_os_ch7_0006",
+   "q": "Virtual addresses are translated into physical addresses by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a text editor"
+    },
+    {
+     "i": "2",
+     "x": "hardware"
+    },
+    {
+     "i": "3",
+     "x": "the compiler"
+    },
+    {
+     "i": "4",
+     "x": "the programmer"
+    }
+   ],
+   "a": "2",
+   "e": "Translation is done by hardware with help from the OS."
+  },
+  {
+   "id": "ai_os_ch7_0007",
+   "q": "The set of virtual addresses that a process can use is its virtual _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segment table"
+    },
+    {
+     "i": "2",
+     "x": "address space"
+    },
+    {
+     "i": "3",
+     "x": "memory map"
+    },
+    {
+     "i": "4",
+     "x": "page frame"
+    }
+   ],
+   "a": "2",
+   "e": "The <b>virtual address space</b>."
+  },
+  {
+   "id": "ai_os_ch7_0008",
+   "q": "Which is a requirement of memory management with multiprogramming?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Slow address translation"
+    },
+    {
+     "i": "2",
+     "x": "One job in memory at a time"
+    },
+    {
+     "i": "3",
+     "x": "Direct use of physical addresses"
+    },
+    {
+     "i": "4",
+     "x": "Protection between jobs"
+    }
+   ],
+   "a": "4",
+   "e": "Needs protection, fast translation and fast change."
+  },
+  {
+   "id": "ai_os_ch7_0009",
+   "q": "_____ fragmentation is the difference between the allocated memory and the required memory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Internal"
+    },
+    {
+     "i": "2",
+     "x": "Segment"
+    },
+    {
+     "i": "3",
+     "x": "External"
+    },
+    {
+     "i": "4",
+     "x": "Logical"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Internal fragmentation</b>."
+  },
+  {
+   "id": "ai_os_ch7_0010",
+   "q": "_____ fragmentation occurs when enough total memory is free but it is not contiguous.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "External"
+    },
+    {
+     "i": "2",
+     "x": "Internal"
+    },
+    {
+     "i": "3",
+     "x": "Fixed"
+    },
+    {
+     "i": "4",
+     "x": "Page"
+    }
+   ],
+   "a": "1",
+   "e": "<b>External fragmentation</b>."
+  },
+  {
+   "id": "ai_os_ch7_0011",
+   "q": "Free holes of 40 KB, 10 KB and 5 KB exist, and a process needs 50 KB contiguous. This problem is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "thrashing"
+    },
+    {
+     "i": "2",
+     "x": "external fragmentation"
+    },
+    {
+     "i": "3",
+     "x": "a page fault"
+    },
+    {
+     "i": "4",
+     "x": "internal fragmentation"
+    }
+   ],
+   "a": "2",
+   "e": "55 KB is free but not contiguous."
+  },
+  {
+   "id": "ai_os_ch7_0012",
+   "q": "A process needing 70 KB is placed in a fixed partition of 100 KB. The internal fragmentation is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "30 KB"
+    },
+    {
+     "i": "2",
+     "x": "70 KB"
+    },
+    {
+     "i": "3",
+     "x": "100 KB"
+    },
+    {
+     "i": "4",
+     "x": "170 KB"
+    }
+   ],
+   "a": "1",
+   "e": "100 − 70 = <b>30 KB</b>."
+  },
+  {
+   "id": "ai_os_ch7_0013",
+   "q": "Internal fragmentation can be reduced in paging by making the page size relatively _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "variable"
+    },
+    {
+     "i": "2",
+     "x": "small"
+    },
+    {
+     "i": "3",
+     "x": "odd"
+    },
+    {
+     "i": "4",
+     "x": "large"
+    }
+   ],
+   "a": "2",
+   "e": "Smaller pages waste less."
+  },
+  {
+   "id": "ai_os_ch7_0014",
+   "q": "In fixed partitioning, the required hardware is a _____ register.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "status"
+    },
+    {
+     "i": "2",
+     "x": "segment"
+    },
+    {
+     "i": "3",
+     "x": "limit"
+    },
+    {
+     "i": "4",
+     "x": "base"
+    }
+   ],
+   "a": "4",
+   "e": "Only a <b>base register</b>."
+  },
+  {
+   "id": "ai_os_ch7_0015",
+   "q": "In partitioning, the physical address equals the virtual address _____ the base register.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "divided by"
+    },
+    {
+     "i": "2",
+     "x": "plus"
+    },
+    {
+     "i": "3",
+     "x": "times"
+    },
+    {
+     "i": "4",
+     "x": "minus"
+    }
+   ],
+   "a": "2",
+   "e": "PA = VA + base."
+  },
+  {
+   "id": "ai_os_ch7_0016",
+   "q": "With base register = 3000 and virtual address = 200, the physical address is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "200"
+    },
+    {
+     "i": "2",
+     "x": "2800"
+    },
+    {
+     "i": "3",
+     "x": "3000"
+    },
+    {
+     "i": "4",
+     "x": "3200"
+    }
+   ],
+   "a": "4",
+   "e": "3000 + 200 = <b>3200</b>."
+  },
+  {
+   "id": "ai_os_ch7_0017",
+   "q": "Which is an advantage of fixed partitions?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Fast context switch"
+    },
+    {
+     "i": "2",
+     "x": "No internal fragmentation"
+    },
+    {
+     "i": "3",
+     "x": "Any process size fits"
+    },
+    {
+     "i": "4",
+     "x": "No hardware is needed"
+    }
+   ],
+   "a": "1",
+   "e": "Easy to implement and fast to switch."
+  },
+  {
+   "id": "ai_os_ch7_0018",
+   "q": "Fixed partitioning suffers mainly from _____ fragmentation.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "disk"
+    },
+    {
+     "i": "2",
+     "x": "external"
+    },
+    {
+     "i": "3",
+     "x": "internal"
+    },
+    {
+     "i": "4",
+     "x": "segment"
+    }
+   ],
+   "a": "3",
+   "e": "Unused space inside a partition is wasted."
+  },
+  {
+   "id": "ai_os_ch7_0019",
+   "q": "Variable partitions require a base register and a _____ register.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "counter"
+    },
+    {
+     "i": "2",
+     "x": "limit"
+    },
+    {
+     "i": "3",
+     "x": "stack"
+    },
+    {
+     "i": "4",
+     "x": "modify"
+    }
+   ],
+   "a": "2",
+   "e": "Base and <b>limit</b>."
+  },
+  {
+   "id": "ai_os_ch7_0020",
+   "q": "The limit register is needed in variable partitioning for _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "protection"
+    },
+    {
+     "i": "2",
+     "x": "swapping"
+    },
+    {
+     "i": "3",
+     "x": "compaction"
+    },
+    {
+     "i": "4",
+     "x": "translation speed"
+    }
+   ],
+   "a": "1",
+   "e": "It stops access beyond the partition."
+  },
+  {
+   "id": "ai_os_ch7_0021",
+   "q": "Variable partitions have no internal fragmentation but suffer from _____ fragmentation.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "offset"
+    },
+    {
+     "i": "2",
+     "x": "internal"
+    },
+    {
+     "i": "3",
+     "x": "page table"
+    },
+    {
+     "i": "4",
+     "x": "external"
+    }
+   ],
+   "a": "4",
+   "e": "Holes are scattered through memory."
+  },
+  {
+   "id": "ai_os_ch7_0022",
+   "q": "Moving processes in memory so that free space becomes one block is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "compaction"
+    },
+    {
+     "i": "2",
+     "x": "partitioning"
+    },
+    {
+     "i": "3",
+     "x": "translation"
+    },
+    {
+     "i": "4",
+     "x": "segmentation"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Compaction</b>."
+  },
+  {
+   "id": "ai_os_ch7_0023",
+   "q": "Processes can keep running normally while they are being moved during compaction.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "Processes must be suspended during compaction."
+  },
+  {
+   "id": "ai_os_ch7_0024",
+   "q": "Paging solves external fragmentation by using _____ units in virtual and physical memory.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "logical"
+    },
+    {
+     "i": "2",
+     "x": "fixed-sized"
+    },
+    {
+     "i": "3",
+     "x": "contiguous"
+    },
+    {
+     "i": "4",
+     "x": "variable-sized"
+    }
+   ],
+   "a": "2",
+   "e": "Fixed size pages and frames."
+  },
+  {
+   "id": "ai_os_ch7_0025",
+   "q": "Page size is always a power of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8"
+    },
+    {
+     "i": "2",
+     "x": "10"
+    },
+    {
+     "i": "3",
+     "x": "4"
+    },
+    {
+     "i": "4",
+     "x": "2"
+    }
+   ],
+   "a": "4",
+   "e": "Always a power of <b>2</b>."
+  },
+  {
+   "id": "ai_os_ch7_0026",
+   "q": "Page sizes are powers of 2 because multiplication and division can be replaced by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "table scans"
+    },
+    {
+     "i": "2",
+     "x": "recursion"
+    },
+    {
+     "i": "3",
+     "x": "subtraction"
+    },
+    {
+     "i": "4",
+     "x": "bit shifts"
+    }
+   ],
+   "a": "4",
+   "e": "Bitwise shifts are very fast."
+  },
+  {
+   "id": "ai_os_ch7_0027",
+   "q": "A virtual address in paging consists of a page number and _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a limit value"
+    },
+    {
+     "i": "2",
+     "x": "a frame size"
+    },
+    {
+     "i": "3",
+     "x": "a base value"
+    },
+    {
+     "i": "4",
+     "x": "an offset"
+    }
+   ],
+   "a": "4",
+   "e": "Page number + <b>offset</b>."
+  },
+  {
+   "id": "ai_os_ch7_0028",
+   "q": "The virtual page number (VPN) is used as an index into the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ready queue"
+    },
+    {
+     "i": "2",
+     "x": "segment map"
+    },
+    {
+     "i": "3",
+     "x": "frame offset"
+    },
+    {
+     "i": "4",
+     "x": "page table"
+    }
+   ],
+   "a": "4",
+   "e": "It selects the page table entry."
+  },
+  {
+   "id": "ai_os_ch7_0029",
+   "q": "A page table maps virtual page numbers to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "page frame numbers"
+    },
+    {
+     "i": "2",
+     "x": "segment numbers"
+    },
+    {
+     "i": "3",
+     "x": "process numbers"
+    },
+    {
+     "i": "4",
+     "x": "disk sector numbers"
+    }
+   ],
+   "a": "1",
+   "e": "VPN → PFN."
+  },
+  {
+   "id": "ai_os_ch7_0030",
+   "q": "Page size is 1 KB and page 2 is in frame 7. The physical address of virtual address 2148 is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "7168"
+    },
+    {
+     "i": "2",
+     "x": "2155"
+    },
+    {
+     "i": "3",
+     "x": "9316"
+    },
+    {
+     "i": "4",
+     "x": "7268"
+    }
+   ],
+   "a": "4",
+   "e": "2148 = 2×1024 + 100, so 7×1024 + 100 = <b>7268</b>."
+  },
+  {
+   "id": "ai_os_ch7_0031",
+   "q": "With a page size of 4 KB, the number of offset bits is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "12"
+    },
+    {
+     "i": "2",
+     "x": "4"
+    },
+    {
+     "i": "3",
+     "x": "14"
+    },
+    {
+     "i": "4",
+     "x": "10"
+    }
+   ],
+   "a": "1",
+   "e": "4 KB = 2^12."
+  },
+  {
+   "id": "ai_os_ch7_0032",
+   "q": "A process of size 10 KB uses 4 KB pages. How many pages does it need?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "4"
+    },
+    {
+     "i": "3",
+     "x": "10"
+    },
+    {
+     "i": "4",
+     "x": "2"
+    }
+   ],
+   "a": "1",
+   "e": "10 / 4 rounded up = <b>3</b>."
+  },
+  {
+   "id": "ai_os_ch7_0033",
+   "q": "A process of size 10 KB uses 4 KB pages. The internal fragmentation is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "6 KB"
+    },
+    {
+     "i": "2",
+     "x": "2 KB"
+    },
+    {
+     "i": "3",
+     "x": "0 KB"
+    },
+    {
+     "i": "4",
+     "x": "4 KB"
+    }
+   ],
+   "a": "2",
+   "e": "3×4 − 10 = <b>2 KB</b>."
+  },
+  {
+   "id": "ai_os_ch7_0034",
+   "q": "The _____ bit of a page table entry is set when a write to the page occurs.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Reference"
+    },
+    {
+     "i": "2",
+     "x": "Valid"
+    },
+    {
+     "i": "3",
+     "x": "Protection"
+    },
+    {
+     "i": "4",
+     "x": "Modify"
+    }
+   ],
+   "a": "4",
+   "e": "<b>M</b> bit."
+  },
+  {
+   "id": "ai_os_ch7_0035",
+   "q": "The _____ bit of a page table entry is set on a read or a write to the page.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Modify"
+    },
+    {
+     "i": "2",
+     "x": "Valid"
+    },
+    {
+     "i": "3",
+     "x": "Reference"
+    },
+    {
+     "i": "4",
+     "x": "Protection"
+    }
+   ],
+   "a": "3",
+   "e": "<b>R</b> bit."
+  },
+  {
+   "id": "ai_os_ch7_0036",
+   "q": "The bits that specify which operations are allowed on a page are the _____ bits.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "protection"
+    },
+    {
+     "i": "2",
+     "x": "valid"
+    },
+    {
+     "i": "3",
+     "x": "reference"
+    },
+    {
+     "i": "4",
+     "x": "modify"
+    }
+   ],
+   "a": "1",
+   "e": "Read, write, execute."
+  },
+  {
+   "id": "ai_os_ch7_0037",
+   "q": "With a 32-bit virtual address and 4 KB pages, a single-level page table has about _____ entries.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1M"
+    },
+    {
+     "i": "2",
+     "x": "4K"
+    },
+    {
+     "i": "3",
+     "x": "1K"
+    },
+    {
+     "i": "4",
+     "x": "4G"
+    }
+   ],
+   "a": "1",
+   "e": "2^32 / 2^12 = 2^20 = <b>1M</b>."
+  },
+  {
+   "id": "ai_os_ch7_0038",
+   "q": "On a 32-bit machine with 1 KB pages, the page number consists of _____ bits.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "22"
+    },
+    {
+     "i": "2",
+     "x": "10"
+    },
+    {
+     "i": "3",
+     "x": "12"
+    },
+    {
+     "i": "4",
+     "x": "20"
+    }
+   ],
+   "a": "1",
+   "e": "32 − 10 = <b>22</b>."
+  },
+  {
+   "id": "ai_os_ch7_0039",
+   "q": "In the 32-bit two-level example with 1 KB pages, the address is divided into p1, p2, d as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "10, 12, 10"
+    },
+    {
+     "i": "2",
+     "x": "20, 2, 10"
+    },
+    {
+     "i": "3",
+     "x": "12, 10, 10"
+    },
+    {
+     "i": "4",
+     "x": "10, 10, 12"
+    }
+   ],
+   "a": "3",
+   "e": "Outer 12, inner 10, offset 10."
+  },
+  {
+   "id": "ai_os_ch7_0040",
+   "q": "In two-level paging, p1 is an index into the _____ page table.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segment"
+    },
+    {
+     "i": "2",
+     "x": "outer"
+    },
+    {
+     "i": "3",
+     "x": "inverted"
+    },
+    {
+     "i": "4",
+     "x": "inner"
+    }
+   ],
+   "a": "2",
+   "e": "p1 indexes the outer table."
+  },
+  {
+   "id": "ai_os_ch7_0041",
+   "q": "The two-level page table scheme is known as a _____ page table.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "inverted"
+    },
+    {
+     "i": "2",
+     "x": "hashed"
+    },
+    {
+     "i": "3",
+     "x": "forward-mapped"
+    },
+    {
+     "i": "4",
+     "x": "backward-mapped"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Forward-mapped</b> page table."
+  },
+  {
+   "id": "ai_os_ch7_0042",
+   "q": "With a 64-bit address space and 4 KB pages, the page table would have _____ entries.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "2^52"
+    },
+    {
+     "i": "2",
+     "x": "2^12"
+    },
+    {
+     "i": "3",
+     "x": "2^42"
+    },
+    {
+     "i": "4",
+     "x": "2^64"
+    }
+   ],
+   "a": "1",
+   "e": "64 − 12 = 52 bits."
+  },
+  {
+   "id": "ai_os_ch7_0043",
+   "q": "Paging still suffers from _____ fragmentation.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "internal"
+    },
+    {
+     "i": "2",
+     "x": "no kind of"
+    },
+    {
+     "i": "3",
+     "x": "external"
+    },
+    {
+     "i": "4",
+     "x": "both kinds of"
+    }
+   ],
+   "a": "1",
+   "e": "A process may not fill its last page."
+  },
+  {
+   "id": "ai_os_ch7_0044",
+   "q": "In single-level paging, how many memory references are needed for each address lookup?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4"
+    },
+    {
+     "i": "2",
+     "x": "3"
+    },
+    {
+     "i": "3",
+     "x": "1"
+    },
+    {
+     "i": "4",
+     "x": "2"
+    }
+   ],
+   "a": "4",
+   "e": "Page table, then memory."
+  },
+  {
+   "id": "ai_os_ch7_0045",
+   "q": "The solution to the memory reference overhead of paging is a hardware _____ of lookups.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "stack"
+    },
+    {
+     "i": "2",
+     "x": "timer"
+    },
+    {
+     "i": "3",
+     "x": "cache"
+    },
+    {
+     "i": "4",
+     "x": "queue"
+    }
+   ],
+   "a": "3",
+   "e": "Cache the translations."
+  },
+  {
+   "id": "ai_os_ch7_0046",
+   "q": "Moving pages of a process to disk to free physical memory is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "paging out tables"
+    },
+    {
+     "i": "2",
+     "x": "compaction"
+    },
+    {
+     "i": "3",
+     "x": "segmentation"
+    },
+    {
+     "i": "4",
+     "x": "swapping"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Swapping</b>."
+  },
+  {
+   "id": "ai_os_ch7_0047",
+   "q": "_____ partitions memory into logically related units such as stack, code, and heap.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Compaction"
+    },
+    {
+     "i": "2",
+     "x": "Swapping"
+    },
+    {
+     "i": "3",
+     "x": "Segmentation"
+    },
+    {
+     "i": "4",
+     "x": "Paging"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Segmentation</b>."
+  },
+  {
+   "id": "ai_os_ch7_0048",
+   "q": "A virtual address in segmentation has the form _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`<page #, offset>`"
+    },
+    {
+     "i": "2",
+     "x": "`<frame #, offset>`"
+    },
+    {
+     "i": "3",
+     "x": "`<segment #, page #>`"
+    },
+    {
+     "i": "4",
+     "x": "`<segment #, offset>`"
+    }
+   ],
+   "a": "4",
+   "e": "Segment number and offset."
+  },
+  {
+   "id": "ai_os_ch7_0049",
+   "q": "Each entry of a segment table holds a _____ pair.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "base/limit"
+    },
+    {
+     "i": "2",
+     "x": "page/frame"
+    },
+    {
+     "i": "3",
+     "x": "read/write"
+    },
+    {
+     "i": "4",
+     "x": "valid/dirty"
+    }
+   ],
+   "a": "1",
+   "e": "One base/limit pair per segment."
+  },
+  {
+   "id": "ai_os_ch7_0050",
+   "q": "In segmentation with paging, there is a page table for each _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "partition"
+    },
+    {
+     "i": "2",
+     "x": "frame"
+    },
+    {
+     "i": "3",
+     "x": "processor"
+    },
+    {
+     "i": "4",
+     "x": "segment"
+    }
+   ],
+   "a": "4",
+   "e": "Each segment has its own page table."
+  }
+ ]
+}
