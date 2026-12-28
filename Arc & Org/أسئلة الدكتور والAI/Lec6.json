@@ -1,0 +1,988 @@
+{
+ "qs": [
+  {
+   "id": "Arc6AI_0001",
+   "q": "For a computer to execute a program, the program must be resident in ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ROM"
+    },
+    {
+     "i": "2",
+     "x": "the hard disk"
+    },
+    {
+     "i": "3",
+     "x": "the registers"
+    },
+    {
+     "i": "4",
+     "x": "RAM"
+    }
+   ],
+   "a": "4",
+   "e": "The lecture states that a computer can execute a program only if it is resident in RAM. A program stored on the hard disk must first be loaded into RAM; ROM mainly keeps the start-up program, and registers are far too few to hold a whole program."
+  },
+  {
+   "id": "Arc6AI_0002",
+   "q": "A computer is built to carry out instructions that are written in ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "assembly language"
+    },
+    {
+     "i": "2",
+     "x": "high-level language"
+    },
+    {
+     "i": "3",
+     "x": "machine language"
+    },
+    {
+     "i": "4",
+     "x": "natural language"
+    }
+   ],
+   "a": "3",
+   "e": "The hardware directly executes only machine language (binary opcodes and addresses). Assembly and high-level languages must first be translated by an assembler or a compiler/interpreter."
+  },
+  {
+   "id": "Arc6AI_0003",
+   "q": "The fetch-execute cycle described in the lecture consists of ........ steps.",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "three"
+    },
+    {
+     "i": "2",
+     "x": "five"
+    },
+    {
+     "i": "3",
+     "x": "four"
+    },
+    {
+     "i": "4",
+     "x": "six"
+    }
+   ],
+   "a": "2",
+   "e": "The five steps are Instruction Fetch (IF), Instruction Decode (ID), Operand/Data Fetch (OF/DF), Execution (EX) and Result Return/Store (RR/ST)."
+  },
+  {
+   "id": "Arc6AI_0004",
+   "q": "Which of the following is the correct order of the instruction cycle steps?",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "IF → OF → ID → EX → ST"
+    },
+    {
+     "i": "2",
+     "x": "IF → ID → OF → EX → ST"
+    },
+    {
+     "i": "3",
+     "x": "ID → IF → OF → EX → ST"
+    },
+    {
+     "i": "4",
+     "x": "IF → ID → EX → OF → ST"
+    }
+   ],
+   "a": "2",
+   "e": "The instruction must be fetched before it can be decoded, decoding determines which operands are needed, the operands are fetched before execution, and the result is stored last."
+  },
+  {
+   "id": "Arc6AI_0005",
+   "q": "During the instruction fetch, which is the correct sequence of register transfers?",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "MAR ← PC, MBR ← memory, IR ← MBR"
+    },
+    {
+     "i": "2",
+     "x": "PC ← MAR, MBR ← memory, IR ← PC"
+    },
+    {
+     "i": "3",
+     "x": "MAR ← PC, IR ← memory, MBR ← IR"
+    },
+    {
+     "i": "4",
+     "x": "MBR ← PC, MAR ← memory, IR ← MAR"
+    }
+   ],
+   "a": "1",
+   "e": "The address in the PC goes to the MAR, a read signal is sent, the word coming from memory is received in the MBR, and then it is copied into the IR. Memory data always passes through the MBR, and addresses always go through the MAR."
+  },
+  {
+   "id": "Arc6AI_0006",
+   "q": "During the decode step, the instruction is analyzed by circuits in the ........ to determine the operation and the needed operands.",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "arithmetic unit"
+    },
+    {
+     "i": "2",
+     "x": "memory unit"
+    },
+    {
+     "i": "3",
+     "x": "I/O unit"
+    },
+    {
+     "i": "4",
+     "x": "control unit"
+    }
+   ],
+   "a": "4",
+   "e": "Decoding is done by the control unit circuits. The arithmetic/logic unit works later, in the execute step, and memory and I/O units only supply or receive data."
+  },
+  {
+   "id": "Arc6AI_0007",
+   "q": "The address of the next instruction is calculated as PC ← PC + ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "size of the next instruction"
+    },
+    {
+     "i": "2",
+     "x": "address held in the MAR"
+    },
+    {
+     "i": "3",
+     "x": "size of the current instruction"
+    },
+    {
+     "i": "4",
+     "x": "value held in the AC"
+    }
+   ],
+   "a": "3",
+   "e": "The PC must skip over the instruction that has just been fetched, so it is incremented by the size of the current instruction. The MAR and AC values play no part in normal sequencing."
+  },
+  {
+   "id": "Arc6AI_0008",
+   "q": "The \"calculate address of operand\" step is needed when the operand requires ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "an ALU operation"
+    },
+    {
+     "i": "2",
+     "x": "a register transfer"
+    },
+    {
+     "i": "3",
+     "x": "memory access or I/O"
+    },
+    {
+     "i": "4",
+     "x": "instruction decoding"
+    }
+   ],
+   "a": "3",
+   "e": "An address has to be determined only if the operand is located in memory or in an I/O device. Operands already in CPU registers need no such address."
+  },
+  {
+   "id": "Arc6AI_0009",
+   "q": "When an operand is to be read from an <b>input device</b>, its address is placed in the ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "I/O BR"
+    },
+    {
+     "i": "2",
+     "x": "I/O AR"
+    },
+    {
+     "i": "3",
+     "x": "MBR"
+    },
+    {
+     "i": "4",
+     "x": "IR"
+    }
+   ],
+   "a": "2",
+   "e": "For I/O the lecture uses the I/O Address Register (I/O AR) for the device address and the I/O Buffer Register (I/O BR) for the data. MBR holds memory data and IR holds the instruction."
+  },
+  {
+   "id": "Arc6AI_0010",
+   "q": "To store a result in memory, the processor finally sends a ........ signal to the memory.",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "write"
+    },
+    {
+     "i": "2",
+     "x": "read"
+    },
+    {
+     "i": "3",
+     "x": "interrupt"
+    },
+    {
+     "i": "4",
+     "x": "acknowledge"
+    }
+   ],
+   "a": "1",
+   "e": "Storing needs: MAR ← address, MBR ← data, then a write signal. A read signal is used when fetching instructions or operands; interrupt and acknowledge signals belong to interrupt handling."
+  },
+  {
+   "id": "Arc6AI_0011",
+   "q": "The MBR receives the data coming from memory before the memory address is placed in the MAR.",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. The address must be placed in the MAR first; only then is the read signal sent and the memory returns the word to the MBR."
+  },
+  {
+   "id": "Arc6AI_0012",
+   "q": "```\n300  1940\n301  5941\n302  2941\n940  0003\n941  0002\n```\nOpcodes: `1` = Load AC from memory, `2` = Store AC to memory, `5` = Add to AC from memory. PC = 300.\nAfter executing the instruction at address 301, the content of AC is ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "0003"
+    },
+    {
+     "i": "2",
+     "x": "0002"
+    },
+    {
+     "i": "3",
+     "x": "0006"
+    },
+    {
+     "i": "4",
+     "x": "0005"
+    }
+   ],
+   "a": "4",
+   "e": "1940 loads the AC from location 940, so AC = 0003. 5941 adds the content of location 941 (0002) to the AC: 0003 + 0002 = 0005."
+  },
+  {
+   "id": "Arc6AI_0013",
+   "q": "```\n300  1940\n301  5941\n302  2941\n940  0003\n941  0002\n```\nOpcodes: `1` = Load AC from memory, `2` = Store AC to memory, `5` = Add to AC from memory. PC = 300.\nAfter the three instructions are executed, the content of memory location 941 is ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "0002"
+    },
+    {
+     "i": "2",
+     "x": "0003"
+    },
+    {
+     "i": "3",
+     "x": "0005"
+    },
+    {
+     "i": "4",
+     "x": "0007"
+    }
+   ],
+   "a": "3",
+   "e": "AC becomes 0003 after the load and 0005 after the add. The instruction 2941 stores the AC into location 941, so its old value 0002 is overwritten by 0005."
+  },
+  {
+   "id": "Arc6AI_0014",
+   "q": "```\n300  1940\n301  5941\n302  2941\n940  0003\n941  0002\n```\nOpcodes: `1` = Load AC from memory, `2` = Store AC to memory, `5` = Add to AC from memory. PC = 300.\nIn <b>Step 5</b> of the lecture's trace diagram (instruction `2941` just loaded into IR), the PC and AC are shown as ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PC = 303, AC = 0003"
+    },
+    {
+     "i": "2",
+     "x": "PC = 302, AC = 0005"
+    },
+    {
+     "i": "3",
+     "x": "PC = 301, AC = 0005"
+    },
+    {
+     "i": "4",
+     "x": "PC = 302, AC = 0003"
+    }
+   ],
+   "a": "2",
+   "e": "In the lecture diagram, Step 5 shows PC = 302, AC = 0005 and IR = 2941; the PC appears as 303 in Step 6. Note: the text of the lecture says the PC is incremented during fetch, but the diagrams draw the increment in the following execute step, and exam trace questions follow the diagrams."
+  },
+  {
+   "id": "Arc6AI_0015",
+   "q": "In the instruction word `1940` of the lecture's hypothetical machine, the remaining three hexadecimal digits `940` represent ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the address of the data"
+    },
+    {
+     "i": "2",
+     "x": "the value of the data"
+    },
+    {
+     "i": "3",
+     "x": "the address of the next instruction"
+    },
+    {
+     "i": "4",
+     "x": "the operation code"
+    }
+   ],
+   "a": "1",
+   "e": "The first hexadecimal digit (1) is the opcode (load AC). The remaining three digits are the memory address from which the data is loaded, not the data itself."
+  },
+  {
+   "id": "Arc6AI_0016",
+   "q": "A processor's PC holds 201 and memory location 201 contains `LOAD 206`. After the fetch is complete (IR loaded), the PC and MAR contain ........",
+   "t": [
+    "1",
+    "Instruction Execution Cycle"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PC = 202, MAR = 201"
+    },
+    {
+     "i": "2",
+     "x": "PC = 201, MAR = 202"
+    },
+    {
+     "i": "3",
+     "x": "PC = 206, MAR = 201"
+    },
+    {
+     "i": "4",
+     "x": "PC = 202, MAR = 206"
+    }
+   ],
+   "a": "1",
+   "e": "The MAR received the instruction's address (201) and the PC was incremented to 202. The MAR becomes 206 only later, when the operand address is sent to fetch the data."
+  },
+  {
+   "id": "Arc6AI_0017",
+   "q": "An interrupt is an event ........ to the currently executing process that changes the normal flow of instruction execution.",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "internal"
+    },
+    {
+     "i": "2",
+     "x": "identical"
+    },
+    {
+     "i": "3",
+     "x": "sequential"
+    },
+    {
+     "i": "4",
+     "x": "external"
+    }
+   ],
+   "a": "4",
+   "e": "The lecture defines an interrupt as an external event to the currently executing process that causes a change in the normal flow of execution. Note this is about the process: traps are still called internal interrupts because of where they are generated."
+  },
+  {
+   "id": "Arc6AI_0018",
+   "q": "The function executed by the processor to deal with an interrupt is called ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "interrupt vector table"
+    },
+    {
+     "i": "2",
+     "x": "interrupt request line"
+    },
+    {
+     "i": "3",
+     "x": "interrupt service routine"
+    },
+    {
+     "i": "4",
+     "x": "device driver routine"
+    }
+   ],
+   "a": "3",
+   "e": "The processor suspends its work, saves its state and runs the interrupt handler, also called the Interrupt Service Routine (ISR). The vector table only holds the addresses of these routines."
+  },
+  {
+   "id": "Arc6AI_0019",
+   "q": "Which of the following is an example of an <b>internal</b> interrupt?",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "A key press on the keyboard"
+    },
+    {
+     "i": "2",
+     "x": "Division by zero"
+    },
+    {
+     "i": "3",
+     "x": "A printer finishing its output"
+    },
+    {
+     "i": "4",
+     "x": "A disk signaling input is ready"
+    }
+   ],
+   "a": "2",
+   "e": "Internal interrupts (traps) are caused by the program itself, such as division by zero or an invalid op-code. The other options come from external I/O devices."
+  },
+  {
+   "id": "Arc6AI_0020",
+   "q": "Switching from user mode to supervisor mode is an example of ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "external interrupts"
+    },
+    {
+     "i": "2",
+     "x": "software interrupts"
+    },
+    {
+     "i": "3",
+     "x": "daisy chain polling"
+    },
+    {
+     "i": "4",
+     "x": "bus arbitration"
+    }
+   ],
+   "a": "2",
+   "e": "Software interrupts occur only during the execution of an instruction, and the lecture's example is switching from user mode to supervisor mode."
+  },
+  {
+   "id": "Arc6AI_0021",
+   "q": "The processor immediately stops in the middle of the current instruction when an I/O device issues an interrupt.",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. In the interrupt cycle the processor first finishes the execution of the current instruction, then checks for interrupts."
+  },
+  {
+   "id": "Arc6AI_0022",
+   "q": "Why does the processor send an acknowledgement signal to the device that issued the interrupt?",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "To allow the device to take control of the processor"
+    },
+    {
+     "i": "2",
+     "x": "To let the device save the program counter value"
+    },
+    {
+     "i": "3",
+     "x": "To let the device run its own service routine"
+    },
+    {
+     "i": "4",
+     "x": "To allow the device to remove its interrupt signal"
+    }
+   ],
+   "a": "4",
+   "e": "The acknowledgement tells the device its request was noticed, so it can remove the interrupt signal. Saving state and running the routine are done by the processor, not the device."
+  },
+  {
+   "id": "Arc6AI_0023",
+   "q": "Before loading the PC with the entry location of the interrupt handler, the processor must ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "restore the registers of the old program"
+    },
+    {
+     "i": "2",
+     "x": "poll every I/O module on the system"
+    },
+    {
+     "i": "3",
+     "x": "store information about the current program"
+    },
+    {
+     "i": "4",
+     "x": "clear the interrupt vector from memory"
+    }
+   ],
+   "a": "3",
+   "e": "State information, including the PC, is saved first so that execution can resume later. Restoring registers happens only after the handler finishes."
+  },
+  {
+   "id": "Arc6AI_0024",
+   "q": "The interrupt vector contains ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the data of all the I/O devices"
+    },
+    {
+     "i": "2",
+     "x": "the priorities of all the processes"
+    },
+    {
+     "i": "3",
+     "x": "the addresses of all service routines"
+    },
+    {
+     "i": "4",
+     "x": "the saved values of all registers"
+    }
+   ],
+   "a": "3",
+   "e": "Typically there is a set of routines, one per interrupt type or device, and the interrupt vector holds their addresses so the processor can jump to the right one."
+  },
+  {
+   "id": "Arc6AI_0025",
+   "q": "After the handler finishes, the last thing restored so the interrupted program can continue is the ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "interrupt vector"
+    },
+    {
+     "i": "2",
+     "x": "PC values"
+    },
+    {
+     "i": "3",
+     "x": "device address"
+    },
+    {
+     "i": "4",
+     "x": "acknowledge signal"
+    }
+   ],
+   "a": "2",
+   "e": "Saved register values are restored, and finally the PC of the interrupted program is restored, so execution continues from where it stopped."
+  },
+  {
+   "id": "Arc6AI_0026",
+   "q": "In the lecture's vector table, vector number 14 refers to ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "page fault"
+    },
+    {
+     "i": "2",
+     "x": "divide error"
+    },
+    {
+     "i": "3",
+     "x": "invalid opcode"
+    },
+    {
+     "i": "4",
+     "x": "double fault"
+    }
+   ],
+   "a": "1",
+   "e": "Vector 14 is page fault. Divide error is 0, invalid opcode is 6 and double fault is 8."
+  },
+  {
+   "id": "Arc6AI_0027",
+   "q": "In the lecture's vector table, vectors 32–255 are assigned to ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "machine check errors"
+    },
+    {
+     "i": "2",
+     "x": "Intel reserved entries"
+    },
+    {
+     "i": "3",
+     "x": "floating-point errors"
+    },
+    {
+     "i": "4",
+     "x": "maskable interrupts"
+    }
+   ],
+   "a": "4",
+   "e": "Vectors 32–255 are maskable interrupts. Machine check is 18, floating-point error is 16, and 19–31 are Intel reserved."
+  },
+  {
+   "id": "Arc6AI_0028",
+   "q": "With <b>multiple interrupt lines</b>, the priorities of the lines are assigned during the ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "program execution phase"
+    },
+    {
+     "i": "2",
+     "x": "assembling phase"
+    },
+    {
+     "i": "3",
+     "x": "polling phase"
+    },
+    {
+     "i": "4",
+     "x": "processor design phase"
+    }
+   ],
+   "a": "4",
+   "e": "The processor picks the line with the highest priority, and these priorities are fixed when the processor is designed."
+  },
+  {
+   "id": "Arc6AI_0029",
+   "q": "In software polling, the priority of an I/O module is determined by ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the position of the module in the chain"
+    },
+    {
+     "i": "2",
+     "x": "the size of the data it wants to send"
+    },
+    {
+     "i": "3",
+     "x": "the order in which modules are polled"
+    },
+    {
+     "i": "4",
+     "x": "the speed of the module's data transfer"
+    }
+   ],
+   "a": "3",
+   "e": "The module polled first gets the highest priority. Position in the chain determines priority in the daisy chain method, not in software polling."
+  },
+  {
+   "id": "Arc6AI_0030",
+   "q": "In software polling, the processor raises ........ and places the address of an I/O module on the address lines.",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "INTACK"
+    },
+    {
+     "i": "2",
+     "x": "TESTI/O"
+    },
+    {
+     "i": "3",
+     "x": "MREQ"
+    },
+    {
+     "i": "4",
+     "x": "READ"
+    }
+   ],
+   "a": "2",
+   "e": "The processor raises TESTI/O with a module's address; the module responds positively if it was the one that set the interrupt."
+  },
+  {
+   "id": "Arc6AI_0031",
+   "q": "In daisy chaining, the signal that propagates serially through the I/O modules is the ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "interrupt acknowledge"
+    },
+    {
+     "i": "2",
+     "x": "interrupt request line"
+    },
+    {
+     "i": "3",
+     "x": "TESTI/O command"
+    },
+    {
+     "i": "4",
+     "x": "data vector"
+    }
+   ],
+   "a": "1",
+   "e": "All modules share the interrupt request line, while the acknowledge signal travels from module to module until it reaches the requesting one. The vector is the word that module sends back."
+  },
+  {
+   "id": "Arc6AI_0032",
+   "q": "In daisy chaining, the word that the requesting module places on the data lines is called a ........",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "vector"
+    },
+    {
+     "i": "2",
+     "x": "handler"
+    },
+    {
+     "i": "3",
+     "x": "poll"
+    },
+    {
+     "i": "4",
+     "x": "flag"
+    }
+   ],
+   "a": "1",
+   "e": "The vector is the module's address or another unique identification; the processor uses it as a pointer to the appropriate service routine."
+  },
+  {
+   "id": "Arc6AI_0033",
+   "q": "In the centralized arbitration scheme, the hardware device responsible for allocating bus time is called the ........",
+   "t": [
+    "1",
+    "Bus Arbitration"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "interrupt handler or vector"
+    },
+    {
+     "i": "2",
+     "x": "access logic of each module"
+    },
+    {
+     "i": "3",
+     "x": "memory buffer register"
+    },
+    {
+     "i": "4",
+     "x": "bus controller or arbiter"
+    }
+   ],
+   "a": "4",
+   "e": "A single device, the bus controller or arbiter, allocates time on the bus; it may be a separate module or part of the processor."
+  },
+  {
+   "id": "Arc6AI_0034",
+   "q": "In the distributed arbitration scheme, the access control logic is found in ........",
+   "t": [
+    "1",
+    "Bus Arbitration"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a central arbiter"
+    },
+    {
+     "i": "2",
+     "x": "the main memory"
+    },
+    {
+     "i": "3",
+     "x": "each module"
+    },
+    {
+     "i": "4",
+     "x": "the control unit only"
+    }
+   ],
+   "a": "3",
+   "e": "Distributed arbitration has no central controller: every module contains access control logic and the modules cooperate to share the bus."
+  },
+  {
+   "id": "Arc6AI_0035",
+   "q": "Bus arbitration is needed because ........",
+   "t": [
+    "1",
+    "Bus Arbitration"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one module may need more than one data line"
+    },
+    {
+     "i": "2",
+     "x": "more than one module may need control of the bus"
+    },
+    {
+     "i": "3",
+     "x": "the processor may execute more than one program"
+    },
+    {
+     "i": "4",
+     "x": "memory may hold more than one interrupt vector"
+    }
+   ],
+   "a": "2",
+   "e": "Only one module can drive the bus at a time, so when several modules want it, an arbitration method decides which one gets it."
+  },
+  {
+   "id": "Arc6AI_0036",
+   "q": "Software interrupts occur only during the execution of an instruction.",
+   "t": [
+    "1",
+    "Interrupts"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. The lecture states that software interrupts occur only during the execution of an instruction, for example switching from user mode to supervisor mode."
+  }
+ ]
+}

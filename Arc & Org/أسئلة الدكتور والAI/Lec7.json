@@ -1,0 +1,1288 @@
+{
+ "qs": [
+  {
+   "id": "Arc7AI_0001",
+   "q": "Assembly language is converted into executable machine code by a utility program called the ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Compiler"
+    },
+    {
+     "i": "2",
+     "x": "Loader"
+    },
+    {
+     "i": "3",
+     "x": "Editor"
+    },
+    {
+     "i": "4",
+     "x": "Assembler"
+    }
+   ],
+   "a": "4",
+   "e": "The assembler is the utility that translates assembly source code into machine code. A compiler is used for high-level languages, the loader places the program in memory, and the editor only creates the source file."
+  },
+  {
+   "id": "Arc7AI_0002",
+   "q": "Most high-level programming languages are portable across multiple architectures, unlike assembly language.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. Assembly language is tied to a particular computer architecture, while high-level languages are generally portable but need compiling or interpreting."
+  },
+  {
+   "id": "Arc7AI_0003",
+   "q": "The output of the assembler is called the ........ program.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "source"
+    },
+    {
+     "i": "2",
+     "x": "object"
+    },
+    {
+     "i": "3",
+     "x": "executable"
+    },
+    {
+     "i": "4",
+     "x": "loaded"
+    }
+   ],
+   "a": "2",
+   "e": "Source program = the .asm code, object program = output of the assembler (.OBJ), executable program = output of the linker (.EXE)."
+  },
+  {
+   "id": "Arc7AI_0004",
+   "q": "The executable program is the output of the ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "assembler"
+    },
+    {
+     "i": "2",
+     "x": "linker"
+    },
+    {
+     "i": "3",
+     "x": "editor"
+    },
+    {
+     "i": "4",
+     "x": "loader"
+    }
+   ],
+   "a": "2",
+   "e": "The linker converts and combines .OBJ modules into an .EXE module. The assembler produces only the object program."
+  },
+  {
+   "id": "Arc7AI_0005",
+   "q": "Which of the following is the correct order to build and run an assembly program?",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Edit → Assemble → Link → Execute"
+    },
+    {
+     "i": "2",
+     "x": "Edit → Link → Assemble → Execute"
+    },
+    {
+     "i": "3",
+     "x": "Assemble → Edit → Link → Execute"
+    },
+    {
+     "i": "4",
+     "x": "Edit → Assemble → Execute → Link"
+    }
+   ],
+   "a": "1",
+   "e": "The .asm file is created in an editor, assembled into .OBJ, linked into .EXE, then executed."
+  },
+  {
+   "id": "Arc7AI_0006",
+   "q": "During assembling, the assembler calculates the ........ for every data item and every instruction.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segment number"
+    },
+    {
+     "i": "2",
+     "x": "execution time"
+    },
+    {
+     "i": "3",
+     "x": "priority"
+    },
+    {
+     "i": "4",
+     "x": "offset"
+    }
+   ],
+   "a": "4",
+   "e": "The assembler computes the offset of each data item within the data segment and of each instruction within the code segment."
+  },
+  {
+   "id": "Arc7AI_0007",
+   "q": "The header created immediately ahead of the .OBJ module contains, in part, information about ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the source comments"
+    },
+    {
+     "i": "2",
+     "x": "the register values"
+    },
+    {
+     "i": "3",
+     "x": "incomplete addresses"
+    },
+    {
+     "i": "4",
+     "x": "the interrupt vectors"
+    }
+   ],
+   "a": "3",
+   "e": "Part of the header records addresses that could not be completed at assembly time; they are completed when the program is loaded."
+  },
+  {
+   "id": "Arc7AI_0008",
+   "q": "Combining separately assembled programs into one executable module is done during ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "loading"
+    },
+    {
+     "i": "2",
+     "x": "assembling"
+    },
+    {
+     "i": "3",
+     "x": "linking"
+    },
+    {
+     "i": "4",
+     "x": "editing"
+    }
+   ],
+   "a": "3",
+   "e": "Linking converts the .OBJ module to .EXE machine code and can combine several separately assembled modules."
+  },
+  {
+   "id": "Arc7AI_0009",
+   "q": "Which of the following is done during <b>loading</b>?",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Translating source code into object code"
+    },
+    {
+     "i": "2",
+     "x": "Dropping the header and creating the PSP"
+    },
+    {
+     "i": "3",
+     "x": "Combining separately assembled programs"
+    },
+    {
+     "i": "4",
+     "x": "Calculating the offset of every data item"
+    }
+   ],
+   "a": "2",
+   "e": "The loader loads the program, completes the incomplete addresses, drops the header and creates the PSP. The other actions belong to assembling and linking."
+  },
+  {
+   "id": "Arc7AI_0010",
+   "q": "The PSP is a data structure used in DOS to store the ........ of a program.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "state"
+    },
+    {
+     "i": "2",
+     "x": "source code"
+    },
+    {
+     "i": "3",
+     "x": "comments"
+    },
+    {
+     "i": "4",
+     "x": "file name"
+    }
+   ],
+   "a": "1",
+   "e": "PSP (Program Segment Prefix) is a DOS data structure that stores the state of a program; it is created immediately before the loaded program."
+  },
+  {
+   "id": "Arc7AI_0011",
+   "q": "A .COM program is restricted to a size of ........ or less.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "16K"
+    },
+    {
+     "i": "2",
+     "x": "128K"
+    },
+    {
+     "i": "3",
+     "x": "1M"
+    },
+    {
+     "i": "4",
+     "x": "64K"
+    }
+   ],
+   "a": "4",
+   "e": "A .COM program uses a single segment, and a segment can be at most 64K bytes."
+  },
+  {
+   "id": "Arc7AI_0012",
+   "q": "A .COM program is always ........ than the same program assembled as an .EXE file.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "larger"
+    },
+    {
+     "i": "2",
+     "x": "slower to load"
+    },
+    {
+     "i": "3",
+     "x": "more segmented"
+    },
+    {
+     "i": "4",
+     "x": "smaller"
+    }
+   ],
+   "a": "4",
+   "e": "The lecture states that a .COM program is always smaller than the equivalent .EXE program."
+  },
+  {
+   "id": "Arc7AI_0013",
+   "q": "For a .COM program, the loader initializes all segment registers to the start of the ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "stack"
+    },
+    {
+     "i": "2",
+     "x": "header"
+    },
+    {
+     "i": "3",
+     "x": "PSP"
+    },
+    {
+     "i": "4",
+     "x": "data area"
+    }
+   ],
+   "a": "3",
+   "e": "The loader points all segment registers to the start of the PSP, which is why ORG 100H is needed to skip over it."
+  },
+  {
+   "id": "Arc7AI_0014",
+   "q": "Which directive must the programmer include in a .COM program to get the registers to point to the right place?",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "END 100H"
+    },
+    {
+     "i": "2",
+     "x": "ORG 100H"
+    },
+    {
+     "i": "3",
+     "x": "PROC 100H"
+    },
+    {
+     "i": "4",
+     "x": "INT 100H"
+    }
+   ],
+   "a": "2",
+   "e": "ORG 100H starts the code at offset 100H (256 bytes), right after the PSP."
+  },
+  {
+   "id": "Arc7AI_0015",
+   "q": "A segment is a special area in memory that begins on a ........ boundary.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "paragraph"
+    },
+    {
+     "i": "2",
+     "x": "byte"
+    },
+    {
+     "i": "3",
+     "x": "word"
+    },
+    {
+     "i": "4",
+     "x": "doubleword"
+    }
+   ],
+   "a": "1",
+   "e": "Segments begin on paragraph boundaries and can be up to 64K bytes."
+  },
+  {
+   "id": "Arc7AI_0016",
+   "q": "The segment that contains data or addresses needed by a called subroutine is the ........ segment.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "stack"
+    },
+    {
+     "i": "2",
+     "x": "code"
+    },
+    {
+     "i": "3",
+     "x": "data"
+    },
+    {
+     "i": "4",
+     "x": "extra"
+    }
+   ],
+   "a": "1",
+   "e": "The stack segment (SS) holds data and addresses needed by called subroutines; code holds instructions and data holds variables and constants."
+  },
+  {
+   "id": "Arc7AI_0017",
+   "q": "In the lecture, the actual address is computed as ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segment address − offset"
+    },
+    {
+     "i": "2",
+     "x": "offset address + size"
+    },
+    {
+     "i": "3",
+     "x": "segment size + offset"
+    },
+    {
+     "i": "4",
+     "x": "segment address + offset"
+    }
+   ],
+   "a": "4",
+   "e": "Segment registers hold the starting address of a segment, and the offset is the distance inside it; adding them gives the actual address."
+  },
+  {
+   "id": "Arc7AI_0018",
+   "q": "The address of the next instruction is obtained from the address in CS plus the offset in ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SP"
+    },
+    {
+     "i": "2",
+     "x": "BP"
+    },
+    {
+     "i": "3",
+     "x": "IP"
+    },
+    {
+     "i": "4",
+     "x": "DI"
+    }
+   ],
+   "a": "3",
+   "e": "CS + IP (the program counter) locates the next instruction. SP is used with SS for the stack."
+  },
+  {
+   "id": "Arc7AI_0019",
+   "q": "The address of the current word in the stack is obtained from the address in SS plus the offset in ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "IP"
+    },
+    {
+     "i": "2",
+     "x": "SP"
+    },
+    {
+     "i": "3",
+     "x": "SI"
+    },
+    {
+     "i": "4",
+     "x": "DX"
+    }
+   ],
+   "a": "2",
+   "e": "SS + SP gives the current word on the stack."
+  },
+  {
+   "id": "Arc7AI_0020",
+   "q": "Which general purpose register is the accumulator, used for I/O and arithmetic?",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "BX"
+    },
+    {
+     "i": "2",
+     "x": "AX"
+    },
+    {
+     "i": "3",
+     "x": "CX"
+    },
+    {
+     "i": "4",
+     "x": "DX"
+    }
+   ],
+   "a": "2",
+   "e": "AX is the accumulator. BX is the base register, CX the counter and DX the data register."
+  },
+  {
+   "id": "Arc7AI_0021",
+   "q": "The ........ register is used as an index to extended addresses.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "BX"
+    },
+    {
+     "i": "2",
+     "x": "AX"
+    },
+    {
+     "i": "3",
+     "x": "CX"
+    },
+    {
+     "i": "4",
+     "x": "DS"
+    }
+   ],
+   "a": "1",
+   "e": "BX is the base register, used as an index to extended addresses. DS is a segment register, not a general purpose one."
+  },
+  {
+   "id": "Arc7AI_0022",
+   "q": "SI and DI are classified as ........ registers.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segment"
+    },
+    {
+     "i": "2",
+     "x": "pointer"
+    },
+    {
+     "i": "3",
+     "x": "flag"
+    },
+    {
+     "i": "4",
+     "x": "index"
+    }
+   ],
+   "a": "4",
+   "e": "SI (Source Index) and DI (Destination Index) are index registers."
+  },
+  {
+   "id": "Arc7AI_0023",
+   "q": "The flag that lets you step through execution one instruction at a time is ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "IF"
+    },
+    {
+     "i": "2",
+     "x": "DF"
+    },
+    {
+     "i": "3",
+     "x": "TF"
+    },
+    {
+     "i": "4",
+     "x": "AF"
+    }
+   ],
+   "a": "3",
+   "e": "TF (Trap Flag) allows single stepping to examine the effect on registers and memory."
+  },
+  {
+   "id": "Arc7AI_0024",
+   "q": "The DF flag determines the direction for moving or comparing ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "segments"
+    },
+    {
+     "i": "2",
+     "x": "interrupts"
+    },
+    {
+     "i": "3",
+     "x": "strings"
+    },
+    {
+     "i": "4",
+     "x": "procedures"
+    }
+   ],
+   "a": "3",
+   "e": "DF (Direction Flag) controls the direction of string move and compare operations."
+  },
+  {
+   "id": "Arc7AI_0025",
+   "q": "After an arithmetic operation gives a zero result, the value of ZF is ........",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "0"
+    },
+    {
+     "i": "2",
+     "x": "1"
+    },
+    {
+     "i": "3",
+     "x": "unchanged"
+    },
+    {
+     "i": "4",
+     "x": "equal to SF"
+    }
+   ],
+   "a": "2",
+   "e": "ZF = 1 means the result is zero and ZF = 0 means it is nonzero, which is easy to confuse."
+  },
+  {
+   "id": "Arc7AI_0026",
+   "q": "SF = 1 indicates that the result is negative.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. In the sign flag, 0 means positive and 1 means negative."
+  },
+  {
+   "id": "Arc7AI_0027",
+   "q": "AF (auxiliary carry) contains a carry out of bit ........ on 8-bit data.",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4"
+    },
+    {
+     "i": "2",
+     "x": "7"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "3"
+    }
+   ],
+   "a": "4",
+   "e": "According to the lecture, AF holds the carry out of the 3rd bit on 8-bit data (from the low nibble to the high nibble)."
+  },
+  {
+   "id": "Arc7AI_0028",
+   "q": "A comment in assembly language begins with ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a colon (:)"
+    },
+    {
+     "i": "2",
+     "x": "a double slash (//)"
+    },
+    {
+     "i": "3",
+     "x": "a number sign (#)"
+    },
+    {
+     "i": "4",
+     "x": "a semicolon (;)"
+    }
+   ],
+   "a": "4",
+   "e": "Everything after a semicolon on the line is a comment."
+  },
+  {
+   "id": "Arc7AI_0029",
+   "q": "Identifiers in assembly language are case sensitive.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. Identifiers are not case sensitive, so FLDD and fldd refer to the same item."
+  },
+  {
+   "id": "Arc7AI_0030",
+   "q": "In the statement `FLDD DW 215`, the identifier FLDD is a ........ that refers to the address of a data item.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "label"
+    },
+    {
+     "i": "2",
+     "x": "name"
+    },
+    {
+     "i": "3",
+     "x": "operand"
+    },
+    {
+     "i": "4",
+     "x": "directive"
+    }
+   ],
+   "a": "2",
+   "e": "A name refers to the address of a data item, while a label refers to the address of an instruction (for example MAIN PROC FAR)."
+  },
+  {
+   "id": "Arc7AI_0031",
+   "q": "In `[name] Dn expression`, which directive defines a <b>doubleword</b>?",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "DD"
+    },
+    {
+     "i": "2",
+     "x": "DQ"
+    },
+    {
+     "i": "3",
+     "x": "DW"
+    },
+    {
+     "i": "4",
+     "x": "DT"
+    }
+   ],
+   "a": "1",
+   "e": "DB = byte, DW = word, DD = doubleword, DF = farword, DQ = quadword, DT = ten bytes."
+  },
+  {
+   "id": "Arc7AI_0032",
+   "q": "The directive used to define ten bytes is ........",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "DT"
+    },
+    {
+     "i": "2",
+     "x": "DQ"
+    },
+    {
+     "i": "3",
+     "x": "DF"
+    },
+    {
+     "i": "4",
+     "x": "DB"
+    }
+   ],
+   "a": "1",
+   "e": "DT defines ten bytes; DQ is a quadword (8 bytes), DF a farword and DB a single byte."
+  },
+  {
+   "id": "Arc7AI_0033",
+   "q": "The statement `FLDD DW 10 DUP(?)` defines ........",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "10 words with the value 10"
+    },
+    {
+     "i": "2",
+     "x": "one word with the value 10"
+    },
+    {
+     "i": "3",
+     "x": "10 uninitialized bytes"
+    },
+    {
+     "i": "4",
+     "x": "10 uninitialized words"
+    }
+   ],
+   "a": "4",
+   "e": "DUP repeats the expression 10 times. DW makes each item a word and `?` leaves it uninitialized."
+  },
+  {
+   "id": "Arc7AI_0034",
+   "q": "Which of the following is the general format of an assembly statement?",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "[operation] identifier [operand(s)] [;comment]"
+    },
+    {
+     "i": "2",
+     "x": "[identifier] [operand(s)] operation [;comment]"
+    },
+    {
+     "i": "3",
+     "x": "[identifier] operation [operand(s)] [;comment]"
+    },
+    {
+     "i": "4",
+     "x": "[comment;] identifier operation [operand(s)]"
+    }
+   ],
+   "a": "3",
+   "e": "The order is identifier, operation, operands and finally the comment; the identifier, operands and comment are optional depending on the statement."
+  },
+  {
+   "id": "Arc7AI_0035",
+   "q": "In the `PAGE 60,132` directive, the numbers 60 and 132 represent ........ respectively.",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "width and length"
+    },
+    {
+     "i": "2",
+     "x": "length and width"
+    },
+    {
+     "i": "3",
+     "x": "start and end lines"
+    },
+    {
+     "i": "4",
+     "x": "rows and segments"
+    }
+   ],
+   "a": "2",
+   "e": "The format is PAGE [length (10–255)], [width (60–132)], so 60 is the length and 132 is the width of the listing page."
+  },
+  {
+   "id": "Arc7AI_0036",
+   "q": "The default alignment type used in the SEGMENT directive is ........",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PUBLIC"
+    },
+    {
+     "i": "2",
+     "x": "PARA"
+    },
+    {
+     "i": "3",
+     "x": "COMMON"
+    },
+    {
+     "i": "4",
+     "x": "NONE"
+    }
+   ],
+   "a": "2",
+   "e": "PARA is typically used and is the default alignment type. PUBLIC and COMMON are combine types."
+  },
+  {
+   "id": "Arc7AI_0037",
+   "q": "In the SEGMENT directive, the class entry is enclosed in ........ and groups related segments when linking.",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "apostrophes"
+    },
+    {
+     "i": "2",
+     "x": "brackets"
+    },
+    {
+     "i": "3",
+     "x": "parentheses"
+    },
+    {
+     "i": "4",
+     "x": "semicolons"
+    }
+   ],
+   "a": "1",
+   "e": "The class is written like 'Code', 'Data' or 'Stack' and groups related segments during linking."
+  },
+  {
+   "id": "Arc7AI_0038",
+   "q": "Which directive tells the assembler the purpose of each segment in the program?",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SEGMENT"
+    },
+    {
+     "i": "2",
+     "x": "PROC"
+    },
+    {
+     "i": "3",
+     "x": "TITLE"
+    },
+    {
+     "i": "4",
+     "x": "ASSUME"
+    }
+   ],
+   "a": "4",
+   "e": "ASSUME links each segment register to a segment, e.g. ASSUME SS:STACK,DS:DATASEG,CS:CODESEG. SEGMENT only defines a segment."
+  },
+  {
+   "id": "Arc7AI_0039",
+   "q": "Which directive ends the entire program?",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "ENDS"
+    },
+    {
+     "i": "2",
+     "x": "ENDP"
+    },
+    {
+     "i": "3",
+     "x": "END"
+    },
+    {
+     "i": "4",
+     "x": "RET"
+    }
+   ],
+   "a": "3",
+   "e": "ENDS ends a segment, ENDP ends a procedure and END ends the whole program."
+  },
+  {
+   "id": "Arc7AI_0040",
+   "q": "Which two instructions are used to initialize the data segment register in the lecture program?",
+   "t": [
+    "1",
+    "Instructions and Operands"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`MOV DS,AX` then `MOV AX,DATASEG`"
+    },
+    {
+     "i": "2",
+     "x": "`MOV AX,FLDD` then `MOV DS,AX`"
+    },
+    {
+     "i": "3",
+     "x": "`MOV AX,DATASEG` then `MOV DS,AX`"
+    },
+    {
+     "i": "4",
+     "x": "`MOV DS,FLDD` then `MOV AX,DS`"
+    }
+   ],
+   "a": "3",
+   "e": "The data segment address is first placed in AX and then copied from AX into DS, in that order."
+  },
+  {
+   "id": "Arc7AI_0041",
+   "q": "What is the value in `AX` after executing this code?\n```asm\nMOV AX,25\nINC AX\nSUB AX,6\nDEC AX\n```",
+   "t": [
+    "1",
+    "Instructions and Operands"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "20"
+    },
+    {
+     "i": "2",
+     "x": "19"
+    },
+    {
+     "i": "3",
+     "x": "18"
+    },
+    {
+     "i": "4",
+     "x": "31"
+    }
+   ],
+   "a": "2",
+   "e": "AX = 25, INC makes it 26, SUB 6 gives 20, and DEC gives 19."
+  },
+  {
+   "id": "Arc7AI_0042",
+   "q": "To calculate F = X − Y + Z where X = 5, Y = 8 and Z = 3, which code leaves the correct result in `AX`?",
+   "t": [
+    "1",
+    "Instructions and Operands"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "`MOV AX,X`\n`SUB AX,Y`\n`ADD AX,Z`"
+    },
+    {
+     "i": "2",
+     "x": "`MOV AX,Y`\n`SUB AX,X`\n`ADD AX,Z`"
+    },
+    {
+     "i": "3",
+     "x": "`MOV AX,X`\n`ADD AX,Y`\n`SUB AX,Z`"
+    },
+    {
+     "i": "4",
+     "x": "`MOV AX,Z`\n`SUB AX,X`\n`ADD AX,Y`"
+    }
+   ],
+   "a": "1",
+   "e": "The correct code computes 5 − 8 = −3, then −3 + 3 = 0. `SUB destination, source` subtracts the source from the destination; the other sequences give 6, 10 and 6."
+  },
+  {
+   "id": "Arc7AI_0043",
+   "q": "In `MAIN PROC FAR`, the operand `FAR` of the PROC directive is related to ........",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data definition"
+    },
+    {
+     "i": "2",
+     "x": "segment alignment"
+    },
+    {
+     "i": "3",
+     "x": "listing format"
+    },
+    {
+     "i": "4",
+     "x": "program execution"
+    }
+   ],
+   "a": "4",
+   "e": "The lecture states that the PROC operand (FAR) relates to program execution. Data definition uses DB/DW, alignment belongs to SEGMENT and listing format to PAGE/TITLE."
+  },
+  {
+   "id": "Arc7AI_0044",
+   "q": "In data definition, a <b>string</b> is written between ........",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "double quotes"
+    },
+    {
+     "i": "2",
+     "x": "single quotes"
+    },
+    {
+     "i": "3",
+     "x": "square brackets"
+    },
+    {
+     "i": "4",
+     "x": "angle brackets"
+    }
+   ],
+   "a": "1",
+   "e": "According to the lecture, strings use double quotes, while a single character uses single quotes."
+  },
+  {
+   "id": "Arc7AI_0045",
+   "q": "Which of the following is a <u>segment</u> register?",
+   "t": [
+    "1",
+    "Segments and Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SI"
+    },
+    {
+     "i": "2",
+     "x": "ES"
+    },
+    {
+     "i": "3",
+     "x": "SP"
+    },
+    {
+     "i": "4",
+     "x": "DX"
+    }
+   ],
+   "a": "2",
+   "e": "The segment registers are CS, DS, SS, ES, FS and GS. SI is an index register, SP a pointer register and DX a general purpose register."
+  },
+  {
+   "id": "Arc7AI_0046",
+   "q": "To define a data item with an uninitialized value, the expression is written as ........",
+   "t": [
+    "1",
+    "Directives"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "0"
+    },
+    {
+     "i": "2",
+     "x": "$"
+    },
+    {
+     "i": "3",
+     "x": "?"
+    },
+    {
+     "i": "4",
+     "x": "@"
+    }
+   ],
+   "a": "3",
+   "e": "`?` leaves the item uninitialized, for example FLDF DW ?. Writing 0 would initialize it with the value zero."
+  },
+  {
+   "id": "Arc7AI_0047",
+   "q": "A digit may be used as the first character of an identifier.",
+   "t": [
+    "1",
+    "Assembly Language Basics"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. Digits 0–9 may appear in an identifier but not as its first character."
+  }
+ ]
+}

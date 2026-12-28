@@ -1,0 +1,1156 @@
+{
+ "qs": [
+  {
+   "id": "Arc9AI_0001",
+   "q": "CPU registers are built from fast ........ memory cells.",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "single-ported"
+    },
+    {
+     "i": "2",
+     "x": "magnetic"
+    },
+    {
+     "i": "3",
+     "x": "read-only"
+    },
+    {
+     "i": "4",
+     "x": "multi-ported"
+    }
+   ],
+   "a": "4",
+   "e": "The lecture states registers are built from fast multi-ported memory cells and are a small storage area inside the processor."
+  },
+  {
+   "id": "Arc9AI_0002",
+   "q": "A register can drive its data onto an internal bus in ........",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "two clock cycles"
+    },
+    {
+     "i": "2",
+     "x": "one memory cycle"
+    },
+    {
+     "i": "3",
+     "x": "a single clock cycle"
+    },
+    {
+     "i": "4",
+     "x": "a full instruction cycle"
+    }
+   ],
+   "a": "3",
+   "e": "Being inside the processor, a register drives its data onto the internal bus in a single clock cycle."
+  },
+  {
+   "id": "Arc9AI_0003",
+   "q": "Registers are measured by the number of ........ they can hold.",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "instructions"
+    },
+    {
+     "i": "2",
+     "x": "bits"
+    },
+    {
+     "i": "3",
+     "x": "addresses"
+    },
+    {
+     "i": "4",
+     "x": "programs"
+    }
+   ],
+   "a": "2",
+   "e": "Register size is expressed in bits, e.g. a 16-bit or 32-bit register."
+  },
+  {
+   "id": "Arc9AI_0004",
+   "q": "AX, BX, CX and DX are examples of ........ registers.",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "special purpose"
+    },
+    {
+     "i": "2",
+     "x": "general purpose"
+    },
+    {
+     "i": "3",
+     "x": "segment"
+    },
+    {
+     "i": "4",
+     "x": "kernel mode"
+    }
+   ],
+   "a": "2",
+   "e": "General purpose registers store data and intermediate results and are accessible through assembly programming."
+  },
+  {
+   "id": "Arc9AI_0005",
+   "q": "Which of the following are <b>special purpose</b> registers?",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "MAR, MBR, IR and PC"
+    },
+    {
+     "i": "2",
+     "x": "AX, BX, CX and DX"
+    },
+    {
+     "i": "3",
+     "x": "CS, DS, SS and ES"
+    },
+    {
+     "i": "4",
+     "x": "AH, AL, BH and BL"
+    }
+   ],
+   "a": "1",
+   "e": "MAR, MBR, IR and PC are used by the system during program execution. AX–DX (and their halves AH, AL…) are general purpose, and CS, DS, SS, ES are segment registers."
+  },
+  {
+   "id": "Arc9AI_0006",
+   "q": "Users do not access special purpose registers directly; the computer system uses them during program execution.",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. This is how the lecture distinguishes them from general purpose registers, which assembly programs can access."
+  },
+  {
+   "id": "Arc9AI_0007",
+   "q": "Registers intended for writing operating systems and debuggers are the ........ registers.",
+   "t": [
+    "1",
+    "CPU Registers"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "general purpose"
+    },
+    {
+     "i": "2",
+     "x": "segment"
+    },
+    {
+     "i": "3",
+     "x": "kernel mode"
+    },
+    {
+     "i": "4",
+     "x": "index"
+    }
+   ],
+   "a": "3",
+   "e": "Special kernel mode registers are intended for operating systems, debuggers and other system level tools."
+  },
+  {
+   "id": "Arc9AI_0008",
+   "q": "Cache is placed between two levels of the memory hierarchy to bridge the gap in ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "storage capacity"
+    },
+    {
+     "i": "2",
+     "x": "word size"
+    },
+    {
+     "i": "3",
+     "x": "access times"
+    },
+    {
+     "i": "4",
+     "x": "address length"
+    }
+   ],
+   "a": "3",
+   "e": "Cache is a small fast memory that bridges the access time gap between processor and main memory, and between main memory and disk."
+  },
+  {
+   "id": "Arc9AI_0009",
+   "q": "The transfer unit between main memory and cache is a ........, while between cache and CPU it is a ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "word, block"
+    },
+    {
+     "i": "2",
+     "x": "block, word"
+    },
+    {
+     "i": "3",
+     "x": "block, bit"
+    },
+    {
+     "i": "4",
+     "x": "byte, block"
+    }
+   ],
+   "a": "2",
+   "e": "Main memory sends a whole block to the cache, while the CPU exchanges words with the cache."
+  },
+  {
+   "id": "Arc9AI_0010",
+   "q": "When the requested element is currently residing in the cache, this is called a cache ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hit"
+    },
+    {
+     "i": "2",
+     "x": "miss"
+    },
+    {
+     "i": "3",
+     "x": "penalty"
+    },
+    {
+     "i": "4",
+     "x": "tag"
+    }
+   ],
+   "a": "1",
+   "e": "A request found in the cache is a hit; a request not found is a miss."
+  },
+  {
+   "id": "Arc9AI_0011",
+   "q": "If the cache hit ratio is $h$, then the probability of <u>not</u> finding the element in the cache is ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$1 / h$"
+    },
+    {
+     "i": "2",
+     "x": "$h - 1$"
+    },
+    {
+     "i": "3",
+     "x": "$1 + h$"
+    },
+    {
+     "i": "4",
+     "x": "$1 - h$"
+    }
+   ],
+   "a": "4",
+   "e": "Hit and miss are complementary, so the miss ratio is 1 − h."
+  },
+  {
+   "id": "Arc9AI_0012",
+   "q": "The time needed to copy data from main memory to the cache is called the ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hit time"
+    },
+    {
+     "i": "2",
+     "x": "miss ratio"
+    },
+    {
+     "i": "3",
+     "x": "cycle time"
+    },
+    {
+     "i": "4",
+     "x": "miss penalty"
+    }
+   ],
+   "a": "4",
+   "e": "Miss penalty is the copy time after a miss. Hit time is the time to send data from the cache to the processor."
+  },
+  {
+   "id": "Arc9AI_0013",
+   "q": "Hit time is the time it takes to send data from ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "main memory to the cache"
+    },
+    {
+     "i": "2",
+     "x": "the disk to main memory"
+    },
+    {
+     "i": "3",
+     "x": "the cache to the processor"
+    },
+    {
+     "i": "4",
+     "x": "main memory to the disk"
+    }
+   ],
+   "a": "3",
+   "e": "Hit time describes a successful access: data goes from the cache to the processor."
+  },
+  {
+   "id": "Arc9AI_0014",
+   "q": "Which formula correctly computes the Average Memory Access Time?",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Miss Penalty + (Miss Ratio × Hit Time)"
+    },
+    {
+     "i": "2",
+     "x": "Hit Time + (Miss Ratio × Miss Penalty)"
+    },
+    {
+     "i": "3",
+     "x": "Hit Time × (Miss Ratio + Miss Penalty)"
+    },
+    {
+     "i": "4",
+     "x": "Hit Time + (Hit Ratio × Miss Penalty)"
+    }
+   ],
+   "a": "2",
+   "e": "AMAT = Hit Time + Miss Ratio × Miss Penalty: every access pays the hit time, and only misses pay the penalty."
+  },
+  {
+   "id": "Arc9AI_0015",
+   "q": "Given hit time = 4 ns, hit rate = 95% and miss penalty = 80 ns, the AMAT is ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8 ns"
+    },
+    {
+     "i": "2",
+     "x": "80 ns"
+    },
+    {
+     "i": "3",
+     "x": "76 ns"
+    },
+    {
+     "i": "4",
+     "x": "84 ns"
+    }
+   ],
+   "a": "1",
+   "e": "Miss ratio = 1 − 0.95 = 0.05. AMAT = 4 + 0.05 × 80 = 4 + 4 = 8 ns. Using the hit rate by mistake would give 80 ns."
+  },
+  {
+   "id": "Arc9AI_0016",
+   "q": "A cache has hit time = 2 ns and miss penalty = 60 ns. If AMAT = 8 ns, the miss rate is ........",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "10%"
+    },
+    {
+     "i": "2",
+     "x": "6%"
+    },
+    {
+     "i": "3",
+     "x": "8%"
+    },
+    {
+     "i": "4",
+     "x": "13%"
+    }
+   ],
+   "a": "1",
+   "e": "8 = 2 + m × 60, so m = 6 / 60 = 0.10 = 10%."
+  },
+  {
+   "id": "Arc9AI_0017",
+   "q": "To benefit from the cache, we keep in it the information expected to be ........ by the CPU.",
+   "t": [
+    "1",
+    "Cache Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "used only once"
+    },
+    {
+     "i": "2",
+     "x": "written to the disk"
+    },
+    {
+     "i": "3",
+     "x": "deleted very soon"
+    },
+    {
+     "i": "4",
+     "x": "used more frequently"
+    }
+   ],
+   "a": "4",
+   "e": "The cache is small, so it should hold the information the CPU is likely to use most often."
+  },
+  {
+   "id": "Arc9AI_0018",
+   "q": "The three types of cache, classified by the method of addressing to locate data, are ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "direct, indirect and set associative"
+    },
+    {
+     "i": "2",
+     "x": "LRU, FIFO and random replacement"
+    },
+    {
+     "i": "3",
+     "x": "direct, fully and set associative"
+    },
+    {
+     "i": "4",
+     "x": "register, cache and main memory"
+    }
+   ],
+   "a": "3",
+   "e": "The mapping types are direct mapped, fully associative and set associative. LRU, FIFO and random are replacement policies."
+  },
+  {
+   "id": "Arc9AI_0019",
+   "q": "In a <b>direct mapped</b> cache, each memory block is assigned to ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "any free line"
+    },
+    {
+     "i": "2",
+     "x": "one specific line"
+    },
+    {
+     "i": "3",
+     "x": "any line in one set"
+    },
+    {
+     "i": "4",
+     "x": "two fixed lines"
+    }
+   ],
+   "a": "2",
+   "e": "Direct mapping gives every block exactly one line. 'Any line in one set' describes set associative mapping."
+  },
+  {
+   "id": "Arc9AI_0020",
+   "q": "Many memory blocks can be assigned to the same cache line because the cache is much ........ than memory.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "faster"
+    },
+    {
+     "i": "2",
+     "x": "smaller"
+    },
+    {
+     "i": "3",
+     "x": "larger"
+    },
+    {
+     "i": "4",
+     "x": "cheaper"
+    }
+   ],
+   "a": "2",
+   "e": "Since there are far fewer cache lines than memory blocks, several blocks must share a line."
+  },
+  {
+   "id": "Arc9AI_0021",
+   "q": "If the cache contains $2^k$ bytes, the ........ of the address are used as the index.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "k least significant bits"
+    },
+    {
+     "i": "2",
+     "x": "k most significant bits"
+    },
+    {
+     "i": "3",
+     "x": "2k least significant bits"
+    },
+    {
+     "i": "4",
+     "x": "k middle bits"
+    }
+   ],
+   "a": "1",
+   "e": "Data at memory address i goes to block i mod $2^k$, which is given by the k lowest bits."
+  },
+  {
+   "id": "Arc9AI_0022",
+   "q": "In a direct mapped cache of <b>8</b> blocks, memory block 29 is placed in cache block ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "7"
+    },
+    {
+     "i": "3",
+     "x": "1"
+    },
+    {
+     "i": "4",
+     "x": "5"
+    }
+   ],
+   "a": "4",
+   "e": "29 mod 8 = 5 (the lowest three bits of 11101 are 101)."
+  },
+  {
+   "id": "Arc9AI_0023",
+   "q": "In a direct mapped cache of 4 blocks, which of these memory addresses maps to the same block as address 6?",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "12"
+    },
+    {
+     "i": "2",
+     "x": "9"
+    },
+    {
+     "i": "3",
+     "x": "14"
+    },
+    {
+     "i": "4",
+     "x": "16"
+    }
+   ],
+   "a": "3",
+   "e": "6 mod 4 = 2 and 14 mod 4 = 2. The others give 0, 1 and 0."
+  },
+  {
+   "id": "Arc9AI_0024",
+   "q": "Tags are added to the cache to ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "distinguish full blocks from empty blocks"
+    },
+    {
+     "i": "2",
+     "x": "choose which block should be replaced"
+    },
+    {
+     "i": "3",
+     "x": "distinguish locations mapping to one block"
+    },
+    {
+     "i": "4",
+     "x": "increase the number of cache blocks"
+    }
+   ],
+   "a": "3",
+   "e": "Several memory addresses share one block; the tag tells which of them is stored there. The valid bit is what marks full or empty."
+  },
+  {
+   "id": "Arc9AI_0025",
+   "q": "The bit added to each cache block to distinguish full and empty blocks is the ........ bit.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "dirty"
+    },
+    {
+     "i": "2",
+     "x": "valid"
+    },
+    {
+     "i": "3",
+     "x": "sign"
+    },
+    {
+     "i": "4",
+     "x": "parity"
+    }
+   ],
+   "a": "2",
+   "e": "A single valid bit per block shows whether the block holds real data."
+  },
+  {
+   "id": "Arc9AI_0026",
+   "q": "In a 4-block direct mapped cache with 4-bit addresses, a block at index `10` has tag `01`. Its main memory address is ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "0110"
+    },
+    {
+     "i": "2",
+     "x": "1001"
+    },
+    {
+     "i": "3",
+     "x": "1010"
+    },
+    {
+     "i": "4",
+     "x": "0101"
+    }
+   ],
+   "a": "1",
+   "e": "The address is the tag followed by the index: 01 then 10 = 0110."
+  },
+  {
+   "id": "Arc9AI_0027",
+   "q": "In a fully associative cache, each memory block is forced into one particular cache block.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. That describes direct mapping. A fully associative cache lets data be stored in any unused block, so two addresses never conflict over one fixed block."
+  },
+  {
+   "id": "Arc9AI_0028",
+   "q": "Which mapping technique is the <b>most expensive</b> because of the cost of the associative memory?",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Direct mapped"
+    },
+    {
+     "i": "2",
+     "x": "Two-way set associative"
+    },
+    {
+     "i": "3",
+     "x": "Four-way set associative"
+    },
+    {
+     "i": "4",
+     "x": "Fully associative"
+    }
+   ],
+   "a": "4",
+   "e": "Fully associative caches must compare the tag with all blocks, so they are the most expensive and are only economical at moderate size."
+  },
+  {
+   "id": "Arc9AI_0029",
+   "q": "Set associative cache is considered a compromise between ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fully associative and main memory"
+    },
+    {
+     "i": "2",
+     "x": "direct mapped and register memory"
+    },
+    {
+     "i": "3",
+     "x": "fully associative and direct mapped"
+    },
+    {
+     "i": "4",
+     "x": "LRU and FIFO replacement methods"
+    }
+   ],
+   "a": "3",
+   "e": "It limits each address to one set (like direct mapping) but allows any block inside the set (like fully associative)."
+  },
+  {
+   "id": "Arc9AI_0030",
+   "q": "The number of blocks in a set is known as the ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "index size"
+    },
+    {
+     "i": "2",
+     "x": "associativity"
+    },
+    {
+     "i": "3",
+     "x": "hit ratio"
+    },
+    {
+     "i": "4",
+     "x": "tag size"
+    }
+   ],
+   "a": "2",
+   "e": "The number of blocks per set is called the associativity or set size."
+  },
+  {
+   "id": "Arc9AI_0031",
+   "q": "A cache of 8 blocks organized as <b>4-way</b> set associative has ........ sets.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "2"
+    },
+    {
+     "i": "2",
+     "x": "4"
+    },
+    {
+     "i": "3",
+     "x": "8"
+    },
+    {
+     "i": "4",
+     "x": "1"
+    }
+   ],
+   "a": "1",
+   "e": "Number of sets = 8 / 4 = 2."
+  },
+  {
+   "id": "Arc9AI_0032",
+   "q": "A cache of 8 blocks that is <b>8-way</b> set associative is equivalent to a ........ cache.",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fully associative"
+    },
+    {
+     "i": "2",
+     "x": "two-way set associative"
+    },
+    {
+     "i": "3",
+     "x": "two-level"
+    },
+    {
+     "i": "4",
+     "x": "read-only"
+    }
+   ],
+   "a": "1",
+   "e": "8-way with 8 blocks means a single set, so a block can go anywhere. A 1-way cache is direct mapped."
+  },
+  {
+   "id": "Arc9AI_0033",
+   "q": "In a set associative cache, the first step when the processor sends an address is to ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "compare the tag with every block"
+    },
+    {
+     "i": "2",
+     "x": "replace the least recently used block"
+    },
+    {
+     "i": "3",
+     "x": "check the block offset in memory"
+    },
+    {
+     "i": "4",
+     "x": "use the index to access the set"
+    }
+   ],
+   "a": "4",
+   "e": "The index selects the set first; then comparators compare all tags of that set with the incoming tag."
+  },
+  {
+   "id": "Arc9AI_0034",
+   "q": "According to the comparison table, which mapping technique needs <u>no</u> replacement technique?",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Associative"
+    },
+    {
+     "i": "2",
+     "x": "Set-associative"
+    },
+    {
+     "i": "3",
+     "x": "Direct"
+    },
+    {
+     "i": "4",
+     "x": "Fully associative"
+    }
+   ],
+   "a": "3",
+   "e": "In direct mapping each block has only one possible line, so there is nothing to choose."
+  },
+  {
+   "id": "Arc9AI_0035",
+   "q": "According to the comparison table, the expected cache utilization of direct mapping is ........",
+   "t": [
+    "1",
+    "Cache Mapping"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "High"
+    },
+    {
+     "i": "2",
+     "x": "Low"
+    },
+    {
+     "i": "3",
+     "x": "Moderate"
+    },
+    {
+     "i": "4",
+     "x": "Variable"
+    }
+   ],
+   "a": "2",
+   "e": "Utilization is low for direct, moderate for set-associative and high for associative mapping."
+  },
+  {
+   "id": "Arc9AI_0036",
+   "q": "A replacement policy is needed when ........",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "the requested block is found in the cache"
+    },
+    {
+     "i": "2",
+     "x": "there is no place to load the memory block"
+    },
+    {
+     "i": "3",
+     "x": "the valid bit of the target block is zero"
+    },
+    {
+     "i": "4",
+     "x": "the processor writes into a register"
+    }
+   ],
+   "a": "2",
+   "e": "When no place is available, an existing block must be chosen and removed."
+  },
+  {
+   "id": "Arc9AI_0037",
+   "q": "Which policy removes the block that has been in the cache for the longest time?",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "FIFO"
+    },
+    {
+     "i": "2",
+     "x": "LRU"
+    },
+    {
+     "i": "3",
+     "x": "Random"
+    },
+    {
+     "i": "4",
+     "x": "LIFO"
+    }
+   ],
+   "a": "1",
+   "e": "FIFO looks at arrival time. LRU looks at the last time of use, which is different."
+  },
+  {
+   "id": "Arc9AI_0038",
+   "q": "Random replacement selects a block with no regard to memory references or previous selections.",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. It chooses the victim block in a totally random order."
+  },
+  {
+   "id": "Arc9AI_0039",
+   "q": "A fully associative cache has 3 blocks and uses <b>LRU</b>. For requests `1 → 2 → 3 → 1 → 4`, which block is replaced by 4?",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1"
+    },
+    {
+     "i": "2",
+     "x": "3"
+    },
+    {
+     "i": "3",
+     "x": "2"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "3",
+   "e": "After 1, 2, 3 the cache is full; the hit on 1 makes it recently used. The least recently used block is now 2."
+  },
+  {
+   "id": "Arc9AI_0040",
+   "q": "A fully associative cache has 3 blocks and uses <b>FIFO</b>. For requests `1 → 2 → 3 → 1 → 4`, which block is replaced by 4?",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "2"
+    },
+    {
+     "i": "2",
+     "x": "3"
+    },
+    {
+     "i": "3",
+     "x": "1"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "3",
+   "e": "FIFO removes the oldest block in the cache. Block 1 entered first; the later hit on it does not change its arrival order."
+  },
+  {
+   "id": "Arc9AI_0041",
+   "q": "An empty fully associative cache of 3 blocks uses LRU. The number of misses for `1 → 2 → 3 → 1 → 4 → 2` is ........",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "3"
+    },
+    {
+     "i": "2",
+     "x": "5"
+    },
+    {
+     "i": "3",
+     "x": "4"
+    },
+    {
+     "i": "4",
+     "x": "6"
+    }
+   ],
+   "a": "2",
+   "e": "1, 2, 3 miss; 1 hits; 4 misses and replaces 2; 2 misses and replaces 3. Total = 5 misses."
+  },
+  {
+   "id": "Arc9AI_0042",
+   "q": "The LRU policy always discards the data that was ........",
+   "t": [
+    "1",
+    "Replacement Policies"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "most recently used"
+    },
+    {
+     "i": "2",
+     "x": "first loaded in cache"
+    },
+    {
+     "i": "3",
+     "x": "least recently used"
+    },
+    {
+     "i": "4",
+     "x": "chosen at random"
+    }
+   ],
+   "a": "3",
+   "e": "LRU removes the block that has not been used for the longest time. 'First loaded' describes FIFO and 'chosen at random' describes random replacement."
+  }
+ ]
+}

@@ -1,0 +1,1008 @@
+{
+ "qs": [
+  {
+   "id": "Arc8AI_0001",
+   "q": "Which of the following orders the memory hierarchy from the <b>fastest</b> to the slowest level?",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Cache, Register, Main memory, Disk, Tape"
+    },
+    {
+     "i": "2",
+     "x": "Register, Main memory, Cache, Disk, Tape"
+    },
+    {
+     "i": "3",
+     "x": "Register, Cache, Main memory, Tape, Disk"
+    },
+    {
+     "i": "4",
+     "x": "Register, Cache, Main memory, Disk, Tape"
+    }
+   ],
+   "a": "4",
+   "e": "Registers are the fastest, followed by cache, main memory, magnetic disk and finally magnetic tape."
+  },
+  {
+   "id": "Arc8AI_0002",
+   "q": "........ is the action that physically takes place during a read or write operation.",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Cycle time"
+    },
+    {
+     "i": "2",
+     "x": "Latency"
+    },
+    {
+     "i": "3",
+     "x": "Access type"
+    },
+    {
+     "i": "4",
+     "x": "Bandwidth"
+    }
+   ],
+   "a": "3",
+   "e": "Access type describes the physical action. Cycle time and latency are time intervals, and bandwidth is a data rate."
+  },
+  {
+   "id": "Arc8AI_0003",
+   "q": "The capacity of a memory level is usually measured in ........",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "bits per second"
+    },
+    {
+     "i": "2",
+     "x": "bytes"
+    },
+    {
+     "i": "3",
+     "x": "nanoseconds"
+    },
+    {
+     "i": "4",
+     "x": "dollars"
+    }
+   ],
+   "a": "2",
+   "e": "Capacity is measured in bytes. Bits per second measure bandwidth, nanoseconds measure time and dollars measure cost."
+  },
+  {
+   "id": "Arc8AI_0004",
+   "q": "........ is a measure of the number of bits per second that can be accessed.",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Latency"
+    },
+    {
+     "i": "2",
+     "x": "Bandwidth"
+    },
+    {
+     "i": "3",
+     "x": "Capacity"
+    },
+    {
+     "i": "4",
+     "x": "Cycle time"
+    }
+   ],
+   "a": "2",
+   "e": "Bandwidth is a rate (bits per second). Latency and cycle time are times, and capacity is an amount of storage."
+  },
+  {
+   "id": "Arc8AI_0005",
+   "q": "The cost of a memory level is specified as dollars per ........",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "megabyte"
+    },
+    {
+     "i": "2",
+     "x": "second"
+    },
+    {
+     "i": "3",
+     "x": "memory chip"
+    },
+    {
+     "i": "4",
+     "x": "address line"
+    }
+   ],
+   "a": "1",
+   "e": "Cost is given in dollars per megabyte, and it rises as we move up the hierarchy toward faster memory."
+  },
+  {
+   "id": "Arc8AI_0006",
+   "q": "As we move <b>up</b> the memory hierarchy, both performance and cost increase.",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. Upper levels give greater performance at a greater cost per megabyte, which is why they are kept small."
+  },
+  {
+   "id": "Arc8AI_0007",
+   "q": "In the memory hierarchy, main memory acts as a staging area for data stored on ........",
+   "t": [
+    "1",
+    "Memory Hierarchy"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "small, fast caches"
+    },
+    {
+     "i": "2",
+     "x": "processor registers"
+    },
+    {
+     "i": "3",
+     "x": "large, slow disks"
+    },
+    {
+     "i": "4",
+     "x": "the control unit"
+    }
+   ],
+   "a": "3",
+   "e": "Cache is the staging area for main memory data, and main memory is the staging area for data on the large, slow disks."
+  },
+  {
+   "id": "Arc8AI_0008",
+   "q": "In a memory matrix, each word is uniquely identified by its combined row and column values, known as the ........",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "content"
+    },
+    {
+     "i": "2",
+     "x": "capacity"
+    },
+    {
+     "i": "3",
+     "x": "address"
+    },
+    {
+     "i": "4",
+     "x": "bandwidth"
+    }
+   ],
+   "a": "3",
+   "e": "The combined row and column values form the address of the word."
+  },
+  {
+   "id": "Arc8AI_0009",
+   "q": "The address lines of a memory are used as inputs to the ........ to generate the word select lines.",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "data multiplexer"
+    },
+    {
+     "i": "2",
+     "x": "address decoder"
+    },
+    {
+     "i": "3",
+     "x": "address encoder"
+    },
+    {
+     "i": "4",
+     "x": "memory buffer"
+    }
+   ],
+   "a": "2",
+   "e": "The address decoder takes A0…An-1 and produces the word select lines W0…W(2^n − 1)."
+  },
+  {
+   "id": "Arc8AI_0010",
+   "q": "A memory with <b>10</b> address lines has ........ word select lines.",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "1024"
+    },
+    {
+     "i": "2",
+     "x": "10"
+    },
+    {
+     "i": "3",
+     "x": "20"
+    },
+    {
+     "i": "4",
+     "x": "512"
+    }
+   ],
+   "a": "1",
+   "e": "n address lines give $2^n$ word select lines: $2^{10}$ = 1024."
+  },
+  {
+   "id": "Arc8AI_0011",
+   "q": "At any moment, the address decoder activates ........ word select line(s).",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "exactly two"
+    },
+    {
+     "i": "2",
+     "x": "all of the"
+    },
+    {
+     "i": "3",
+     "x": "half of the"
+    },
+    {
+     "i": "4",
+     "x": "only one"
+    }
+   ],
+   "a": "4",
+   "e": "Only one word select line is activated while all the others are deactivated, so only one row is read or written."
+  },
+  {
+   "id": "Arc8AI_0012",
+   "q": "A given <b>word select line</b> is common to all memory cells in the same ........",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "column"
+    },
+    {
+     "i": "2",
+     "x": "chip"
+    },
+    {
+     "i": "3",
+     "x": "module"
+    },
+    {
+     "i": "4",
+     "x": "row"
+    }
+   ],
+   "a": "4",
+   "e": "A word select line enables all cells of one row. It is the data line that is common to a column."
+  },
+  {
+   "id": "Arc8AI_0013",
+   "q": "A given data line is common to all cells in a given row.",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. A data line is common to all cells in a given <b>column</b>; the word select line is common to a row."
+  },
+  {
+   "id": "Arc8AI_0014",
+   "q": "Each memory cell is connected to ........ data lines.",
+   "t": [
+    "1",
+    "Main Memory"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one"
+    },
+    {
+     "i": "2",
+     "x": "two"
+    },
+    {
+     "i": "3",
+     "x": "four"
+    },
+    {
+     "i": "4",
+     "x": "eight"
+    }
+   ],
+   "a": "2",
+   "e": "The lecture states that each memory cell is connected to two data lines."
+  },
+  {
+   "id": "Arc8AI_0015",
+   "q": "According to the memory types classification, shift registers and queues belong to ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Serial Access Memory"
+    },
+    {
+     "i": "2",
+     "x": "Random Access Memory"
+    },
+    {
+     "i": "3",
+     "x": "Content Addressable Memory"
+    },
+    {
+     "i": "4",
+     "x": "Read Only Memory"
+    }
+   ],
+   "a": "1",
+   "e": "Memory arrays are divided into RAM, Serial Access Memory and CAM. Serial access memory includes shift registers and queues."
+  },
+  {
+   "id": "Arc8AI_0016",
+   "q": "Which of the following are the two types of <b>queues</b> in serial access memory?",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "FIFO and LIFO"
+    },
+    {
+     "i": "2",
+     "x": "SIPO and PISO"
+    },
+    {
+     "i": "3",
+     "x": "SRAM and DRAM"
+    },
+    {
+     "i": "4",
+     "x": "PROM and EPROM"
+    }
+   ],
+   "a": "1",
+   "e": "Queues are First In First Out or Last In First Out. SIPO and PISO are types of shift registers."
+  },
+  {
+   "id": "Arc8AI_0017",
+   "q": "SIPO and PISO are types of ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "queues"
+    },
+    {
+     "i": "2",
+     "x": "read-only memory"
+    },
+    {
+     "i": "3",
+     "x": "mask ROM"
+    },
+    {
+     "i": "4",
+     "x": "shift registers"
+    }
+   ],
+   "a": "4",
+   "e": "Serial In Parallel Out and Parallel In Serial Out are shift register types."
+  },
+  {
+   "id": "Arc8AI_0018",
+   "q": "CAM stands for ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Cache Addressable Memory"
+    },
+    {
+     "i": "2",
+     "x": "Central Access Memory"
+    },
+    {
+     "i": "3",
+     "x": "Content Addressable Memory"
+    },
+    {
+     "i": "4",
+     "x": "Content Accessed Module"
+    }
+   ],
+   "a": "3",
+   "e": "CAM is Content Addressable Memory, one of the three main memory array categories."
+  },
+  {
+   "id": "Arc8AI_0019",
+   "q": "In random-access memory, the access time is ........ for all locations.",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "variable"
+    },
+    {
+     "i": "2",
+     "x": "constant"
+    },
+    {
+     "i": "3",
+     "x": "increasing"
+    },
+    {
+     "i": "4",
+     "x": "unpredictable"
+    }
+   ],
+   "a": "2",
+   "e": "Any RAM location can be reached in the same time, regardless of its address."
+  },
+  {
+   "id": "Arc8AI_0020",
+   "q": "Unlike register memory, RAM is used to hold ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "instructions but not data"
+    },
+    {
+     "i": "2",
+     "x": "both instructions and data"
+    },
+    {
+     "i": "3",
+     "x": "data but not instructions"
+    },
+    {
+     "i": "4",
+     "x": "the start-up program only"
+    }
+   ],
+   "a": "2",
+   "e": "RAM holds both program code and data; the start-up program is kept in ROM."
+  },
+  {
+   "id": "Arc8AI_0021",
+   "q": "Before being executed by the CPU, programs are loaded into ........ from a disk.",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "RAM"
+    },
+    {
+     "i": "2",
+     "x": "ROM"
+    },
+    {
+     "i": "3",
+     "x": "EPROM"
+    },
+    {
+     "i": "4",
+     "x": "registers"
+    }
+   ],
+   "a": "1",
+   "e": "Programs are loaded from disk into RAM prior to execution."
+  },
+  {
+   "id": "Arc8AI_0022",
+   "q": "Which of the following is <b>True</b> about SRAM compared with DRAM?",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "It needs periodic refreshing"
+    },
+    {
+     "i": "2",
+     "x": "It is cheaper to manufacture"
+    },
+    {
+     "i": "3",
+     "x": "It holds a larger amount of data"
+    },
+    {
+     "i": "4",
+     "x": "It has a shorter access time"
+    }
+   ],
+   "a": "4",
+   "e": "SRAM is faster and needs no refresh, but it is more expensive and holds less data. The other statements describe DRAM."
+  },
+  {
+   "id": "Arc8AI_0023",
+   "q": "SDRAM and DDR SDRAM are types of ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "SRAM"
+    },
+    {
+     "i": "2",
+     "x": "ROM"
+    },
+    {
+     "i": "3",
+     "x": "DRAM"
+    },
+    {
+     "i": "4",
+     "x": "CAM"
+    }
+   ],
+   "a": "3",
+   "e": "The lecture lists SDRAM and DDR SDRAM under DRAM."
+  },
+  {
+   "id": "Arc8AI_0024",
+   "q": "A PROM can be programmed ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "many times"
+    },
+    {
+     "i": "2",
+     "x": "only by UV light"
+    },
+    {
+     "i": "3",
+     "x": "only once"
+    },
+    {
+     "i": "4",
+     "x": "while being erased"
+    }
+   ],
+   "a": "3",
+   "e": "PROM (Programmable ROM) can be programmed only once."
+  },
+  {
+   "id": "Arc8AI_0025",
+   "q": "Erasing an EPROM requires ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "an electrical signal inside the circuit"
+    },
+    {
+     "i": "2",
+     "x": "a tool that emits ultraviolet light"
+    },
+    {
+     "i": "3",
+     "x": "switching off the power supply"
+    },
+    {
+     "i": "4",
+     "x": "a periodic refresh circuit"
+    }
+   ],
+   "a": "2",
+   "e": "An EPROM is removed and exposed to a certain frequency of UV light. Electrical erasing is a feature of EEPROM, and ROM keeps its data without power."
+  },
+  {
+   "id": "Arc8AI_0026",
+   "q": "An EPROM eraser can selectively erase a specific portion of the chip.",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "False. The EPROM eraser is not selective; it erases the entire EPROM. EEPROM allows changing a specific portion."
+  },
+  {
+   "id": "Arc8AI_0027",
+   "q": "A 64-bit memory can be organized in any of the following ways <u>except</u> ........",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "8 × 8"
+    },
+    {
+     "i": "2",
+     "x": "16 × 4"
+    },
+    {
+     "i": "3",
+     "x": "4 × 16"
+    },
+    {
+     "i": "4",
+     "x": "8 × 4"
+    }
+   ],
+   "a": "4",
+   "e": "Rows × bits per row must equal 64. 8 × 4 = 32 bits, while the other three give 64."
+  },
+  {
+   "id": "Arc8AI_0028",
+   "q": "In the memory matrix, the number of bits in a row represents the ........ of the architecture.",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "address size"
+    },
+    {
+     "i": "2",
+     "x": "cache size"
+    },
+    {
+     "i": "3",
+     "x": "bus speed"
+    },
+    {
+     "i": "4",
+     "x": "word size"
+    }
+   ],
+   "a": "4",
+   "e": "Each row is a memory location and the number of bits in it is the word size, which can also be a word multiple."
+  },
+  {
+   "id": "Arc8AI_0029",
+   "q": "A 1K × 4 memory chip has ........ address pins and ........ data pins.",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4, 10"
+    },
+    {
+     "i": "2",
+     "x": "12, 4"
+    },
+    {
+     "i": "3",
+     "x": "10, 4"
+    },
+    {
+     "i": "4",
+     "x": "10, 8"
+    }
+   ],
+   "a": "3",
+   "e": "1K = $2^{10}$ locations need 10 address pins, and each location holds 4 bits, so there are 4 data pins."
+  },
+  {
+   "id": "Arc8AI_0030",
+   "q": "A memory unit has $k$ address lines and $n$ data lines. Its capacity is ........",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "$2^n$ words of $k$ bits"
+    },
+    {
+     "i": "2",
+     "x": "$2^k$ words of $n$ bits"
+    },
+    {
+     "i": "3",
+     "x": "$k$ words of $2^n$ bits"
+    },
+    {
+     "i": "4",
+     "x": "$n$ words of $2^k$ bits"
+    }
+   ],
+   "a": "2",
+   "e": "k address lines select one of $2^k$ words, and the n data lines carry the n bits of that word."
+  },
+  {
+   "id": "Arc8AI_0031",
+   "q": "How many 1M × 1 chips are needed to design a 4M × 8 memory?",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "32"
+    },
+    {
+     "i": "2",
+     "x": "8"
+    },
+    {
+     "i": "3",
+     "x": "16"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "1",
+   "e": "Number of chips = size of memory / size of chip = (4M × 8) / (1M × 1) = 32."
+  },
+  {
+   "id": "Arc8AI_0032",
+   "q": "How many 512K × 8 chips are needed to build a 4M × 16 memory?",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "16"
+    },
+    {
+     "i": "2",
+     "x": "8"
+    },
+    {
+     "i": "3",
+     "x": "32"
+    },
+    {
+     "i": "4",
+     "x": "4"
+    }
+   ],
+   "a": "1",
+   "e": "(4M × 16) / (512K × 8) = 8 × 2 = 16 chips."
+  },
+  {
+   "id": "Arc8AI_0033",
+   "q": "For a 4M byte memory, the number of address lines and data input lines is ........",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "20 and 8"
+    },
+    {
+     "i": "2",
+     "x": "22 and 4"
+    },
+    {
+     "i": "3",
+     "x": "32 and 8"
+    },
+    {
+     "i": "4",
+     "x": "22 and 8"
+    }
+   ],
+   "a": "4",
+   "e": "4M = $2^{22}$ locations need 22 address lines (A0–A21), and each location is one byte, so 8 data lines. Note: one slide figure labels the 4M byte memory with 20 address lines; 20 lines (A0–A19) address only one 1M chip group, and A20 and A21 are also needed, giving 22."
+  },
+  {
+   "id": "Arc8AI_0034",
+   "q": "In a 4M × 8 memory built from 1M chips, address lines A20 and A21 are connected to a ........",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "4-to-1 multiplexer"
+    },
+    {
+     "i": "2",
+     "x": "4-to-2 encoder"
+    },
+    {
+     "i": "3",
+     "x": "2-to-4 decoder"
+    },
+    {
+     "i": "4",
+     "x": "1-bit comparator"
+    }
+   ],
+   "a": "3",
+   "e": "A0–A19 address the cells inside each 1M chip, while A20 and A21 feed a 2-to-4 decoder that selects one of the four chip groups."
+  },
+  {
+   "id": "Arc8AI_0035",
+   "q": "In the memory control table, when CE = 1 and R/W = 0, the operation is ........",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Read"
+    },
+    {
+     "i": "2",
+     "x": "Write"
+    },
+    {
+     "i": "3",
+     "x": "None"
+    },
+    {
+     "i": "4",
+     "x": "Refresh"
+    }
+   ],
+   "a": "2",
+   "e": "CE = 0: no operation. CE = 1 with R/W = 1 is Read, and CE = 1 with R/W = 0 is Write."
+  },
+  {
+   "id": "Arc8AI_0036",
+   "q": "When CE = 0, no read or write operation takes place, whatever the value of R/W.",
+   "t": [
+    "1",
+    "Memory Organization"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "1",
+   "e": "True. With the chip disabled (CE = 0), R/W is a don't care and nothing happens."
+  },
+  {
+   "id": "Arc8AI_0037",
+   "q": "According to the lecture, ROM is a form of semiconductor memory that can be written to ........",
+   "t": [
+    "1",
+    "RAM and ROM"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "twice"
+    },
+    {
+     "i": "2",
+     "x": "once"
+    },
+    {
+     "i": "3",
+     "x": "at any time"
+    },
+    {
+     "i": "4",
+     "x": "after each read"
+    }
+   ],
+   "a": "2",
+   "e": "The lecture describes ROM as a semiconductor memory that can be written to once, is nonvolatile and stores the start-up program."
+  }
+ ]
+}
