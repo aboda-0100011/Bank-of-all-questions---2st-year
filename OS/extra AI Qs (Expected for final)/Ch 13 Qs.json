@@ -1,0 +1,1346 @@
+{
+ "qs": [
+  {
+   "id": "ai_os_ch13_0001",
+   "q": "A system that stores passwords securely and allows quick access to them is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "password cracking"
+    },
+    {
+     "i": "2",
+     "x": "password management"
+    },
+    {
+     "i": "3",
+     "x": "traffic analysis"
+    },
+    {
+     "i": "4",
+     "x": "bot detection"
+    }
+   ],
+   "a": "2",
+   "e": "This is <b>password management</b>."
+  },
+  {
+   "id": "ai_os_ch13_0002",
+   "q": "Besides remembering passwords, a password manager helps users to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "remove all login pages"
+    },
+    {
+     "i": "2",
+     "x": "share passwords with others"
+    },
+    {
+     "i": "3",
+     "x": "reuse one password safely"
+    },
+    {
+     "i": "4",
+     "x": "choose strong passwords"
+    }
+   ],
+   "a": "4",
+   "e": "It helps choose strong passwords and change them in time."
+  },
+  {
+   "id": "ai_os_ch13_0003",
+   "q": "The main problem with using the same password for multiple sites is that it is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "slow"
+    },
+    {
+     "i": "2",
+     "x": "impossible"
+    },
+    {
+     "i": "3",
+     "x": "expensive"
+    },
+    {
+     "i": "4",
+     "x": "unsafe"
+    }
+   ],
+   "a": "4",
+   "e": "One breach exposes all the accounts."
+  },
+  {
+   "id": "ai_os_ch13_0004",
+   "q": "According to the lecture statistics, more than _____ of people reuse passwords across accounts.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "41%"
+    },
+    {
+     "i": "2",
+     "x": "65%"
+    },
+    {
+     "i": "3",
+     "x": "90%"
+    },
+    {
+     "i": "4",
+     "x": "25%"
+    }
+   ],
+   "a": "2",
+   "e": "More than <b>65%</b>."
+  },
+  {
+   "id": "ai_os_ch13_0005",
+   "q": "In password security, the goal is to balance convenience and _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "portability"
+    },
+    {
+     "i": "2",
+     "x": "security"
+    },
+    {
+     "i": "3",
+     "x": "performance"
+    },
+    {
+     "i": "4",
+     "x": "scalability"
+    }
+   ],
+   "a": "2",
+   "e": "Easy access for the owner, hard access for others."
+  },
+  {
+   "id": "ai_os_ch13_0006",
+   "q": "An attack that automatically tries common words in password fields is a _____ attack.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "phishing"
+    },
+    {
+     "i": "2",
+     "x": "vishing"
+    },
+    {
+     "i": "3",
+     "x": "denial-of-service"
+    },
+    {
+     "i": "4",
+     "x": "dictionary"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Dictionary attacks</b> use common words."
+  },
+  {
+   "id": "ai_os_ch13_0007",
+   "q": "Using a list of compromised passwords to access other accounts is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "fingerprinting"
+    },
+    {
+     "i": "2",
+     "x": "credential stuffing"
+    },
+    {
+     "i": "3",
+     "x": "social engineering"
+    },
+    {
+     "i": "4",
+     "x": "web scraping"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Credential stuffing</b> exploits password reuse."
+  },
+  {
+   "id": "ai_os_ch13_0008",
+   "q": "Manipulating people into revealing confidential information is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "credential stuffing"
+    },
+    {
+     "i": "2",
+     "x": "dictionary attack"
+    },
+    {
+     "i": "3",
+     "x": "social engineering"
+    },
+    {
+     "i": "4",
+     "x": "rate limiting"
+    }
+   ],
+   "a": "3",
+   "e": "Phishing and vishing are examples."
+  },
+  {
+   "id": "ai_os_ch13_0009",
+   "q": "Which of the following is an example of social engineering?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Salting"
+    },
+    {
+     "i": "2",
+     "x": "Hashing"
+    },
+    {
+     "i": "3",
+     "x": "Phishing"
+    },
+    {
+     "i": "4",
+     "x": "Scraping"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Phishing</b> tricks the user."
+  },
+  {
+   "id": "ai_os_ch13_0010",
+   "q": "An attacker who searches a victim's social media for a pet's name is trying to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "crack security questions"
+    },
+    {
+     "i": "2",
+     "x": "perform traffic analysis"
+    },
+    {
+     "i": "3",
+     "x": "rotate user agents"
+    },
+    {
+     "i": "4",
+     "x": "bypass an account lockout"
+    }
+   ],
+   "a": "1",
+   "e": "Such answers can often be found online."
+  },
+  {
+   "id": "ai_os_ch13_0011",
+   "q": "According to the lecture, the most popular password is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "abc123"
+    },
+    {
+     "i": "2",
+     "x": "qwerty"
+    },
+    {
+     "i": "3",
+     "x": "123456"
+    },
+    {
+     "i": "4",
+     "x": "111111"
+    }
+   ],
+   "a": "3",
+   "e": "<b>123456</b>."
+  },
+  {
+   "id": "ai_os_ch13_0012",
+   "q": "The recommended minimum password length is _____ characters.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5 to 7"
+    },
+    {
+     "i": "2",
+     "x": "8 to 12"
+    },
+    {
+     "i": "3",
+     "x": "20 to 30"
+    },
+    {
+     "i": "4",
+     "x": "4 to 6"
+    }
+   ],
+   "a": "2",
+   "e": "Longer passphrases are even better."
+  },
+  {
+   "id": "ai_os_ch13_0013",
+   "q": "A complex password should contain at least _____ different character sets.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "one"
+    },
+    {
+     "i": "2",
+     "x": "two"
+    },
+    {
+     "i": "3",
+     "x": "five"
+    },
+    {
+     "i": "4",
+     "x": "three"
+    }
+   ],
+   "a": "4",
+   "e": "For example uppercase, lowercase, numbers or symbols."
+  },
+  {
+   "id": "ai_os_ch13_0014",
+   "q": "Forcing users to change passwords every 90 days or less is called password _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "salting"
+    },
+    {
+     "i": "2",
+     "x": "vaulting"
+    },
+    {
+     "i": "3",
+     "x": "lockout"
+    },
+    {
+     "i": "4",
+     "x": "rotation"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Password rotation</b>."
+  },
+  {
+   "id": "ai_os_ch13_0015",
+   "q": "Account lockout should be triggered after a limit of _____ bad attempts or fewer.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "5"
+    },
+    {
+     "i": "2",
+     "x": "20"
+    },
+    {
+     "i": "3",
+     "x": "10"
+    },
+    {
+     "i": "4",
+     "x": "50"
+    }
+   ],
+   "a": "1",
+   "e": "5 or fewer."
+  },
+  {
+   "id": "ai_os_ch13_0016",
+   "q": "NIST recommends creating long _____ that are easy to remember and hard to crack.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "PIN codes"
+    },
+    {
+     "i": "2",
+     "x": "usernames"
+    },
+    {
+     "i": "3",
+     "x": "cookies"
+    },
+    {
+     "i": "4",
+     "x": "passphrases"
+    }
+   ],
+   "a": "4",
+   "e": "Long <b>passphrases</b>."
+  },
+  {
+   "id": "ai_os_ch13_0017",
+   "q": "Requiring a password plus a one-time code sent to a mobile device is an example of _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "role-based access control"
+    },
+    {
+     "i": "2",
+     "x": "single sign-on"
+    },
+    {
+     "i": "3",
+     "x": "two-factor authentication"
+    },
+    {
+     "i": "4",
+     "x": "password rotation"
+    }
+   ],
+   "a": "3",
+   "e": "<b>2FA</b> combines two factors."
+  },
+  {
+   "id": "ai_os_ch13_0018",
+   "q": "Fingerprint and face recognition are examples of _____ authentication.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "biometric"
+    },
+    {
+     "i": "2",
+     "x": "token-based"
+    },
+    {
+     "i": "3",
+     "x": "knowledge-based"
+    },
+    {
+     "i": "4",
+     "x": "symmetric"
+    }
+   ],
+   "a": "1",
+   "e": "They use \"something you are\"."
+  },
+  {
+   "id": "ai_os_ch13_0019",
+   "q": "Biometric passwords rely on the authentication factor known as _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "something you know"
+    },
+    {
+     "i": "2",
+     "x": "something you have"
+    },
+    {
+     "i": "3",
+     "x": "something you are"
+    },
+    {
+     "i": "4",
+     "x": "somewhere you are"
+    }
+   ],
+   "a": "3",
+   "e": "This is <b>inherence</b>."
+  },
+  {
+   "id": "ai_os_ch13_0020",
+   "q": "In _____ encryption, the same key is used to encrypt and decrypt the data.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "symmetric key"
+    },
+    {
+     "i": "2",
+     "x": "asymmetric key"
+    },
+    {
+     "i": "3",
+     "x": "hashed"
+    },
+    {
+     "i": "4",
+     "x": "salted"
+    }
+   ],
+   "a": "1",
+   "e": "One key for both operations."
+  },
+  {
+   "id": "ai_os_ch13_0021",
+   "q": "In _____ encryption, one key encrypts the data and a different key decrypts it.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "salted"
+    },
+    {
+     "i": "2",
+     "x": "hashed"
+    },
+    {
+     "i": "3",
+     "x": "asymmetric key"
+    },
+    {
+     "i": "4",
+     "x": "symmetric key"
+    }
+   ],
+   "a": "3",
+   "e": "Two different keys."
+  },
+  {
+   "id": "ai_os_ch13_0022",
+   "q": "An algorithm that transforms a password into a string of letters and numbers is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hashing"
+    },
+    {
+     "i": "2",
+     "x": "scraping"
+    },
+    {
+     "i": "3",
+     "x": "vaulting"
+    },
+    {
+     "i": "4",
+     "x": "salting"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Hashing</b>."
+  },
+  {
+   "id": "ai_os_ch13_0023",
+   "q": "Adding characters to a password before it is hashed is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "salting"
+    },
+    {
+     "i": "2",
+     "x": "hashing"
+    },
+    {
+     "i": "3",
+     "x": "stuffing"
+    },
+    {
+     "i": "4",
+     "x": "rotation"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Salting</b> adds an extra layer of security."
+  },
+  {
+   "id": "ai_os_ch13_0024",
+   "q": "Stored passwords on a server should be kept in plain text so they can be verified.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "True"
+    },
+    {
+     "i": "2",
+     "x": "False"
+    }
+   ],
+   "a": "2",
+   "e": "They must be encrypted or hashed."
+  },
+  {
+   "id": "ai_os_ch13_0025",
+   "q": "Granting access based on need and revoking it afterwards is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "RBAC"
+    },
+    {
+     "i": "2",
+     "x": "MFA"
+    },
+    {
+     "i": "3",
+     "x": "2FA"
+    },
+    {
+     "i": "4",
+     "x": "SSO"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Role-Based Access Control</b>."
+  },
+  {
+   "id": "ai_os_ch13_0026",
+   "q": "A password vault is opened using a _____ password.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "default"
+    },
+    {
+     "i": "2",
+     "x": "biometric"
+    },
+    {
+     "i": "3",
+     "x": "master"
+    },
+    {
+     "i": "4",
+     "x": "temporary"
+    }
+   ],
+   "a": "3",
+   "e": "The <b>master password</b>."
+  },
+  {
+   "id": "ai_os_ch13_0027",
+   "q": "A password vault stored on a physical device such as a flash drive is _____-based.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "hybrid"
+    },
+    {
+     "i": "2",
+     "x": "cloud"
+    },
+    {
+     "i": "3",
+     "x": "software"
+    },
+    {
+     "i": "4",
+     "x": "hardware"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Hardware-based</b> vault."
+  },
+  {
+   "id": "ai_os_ch13_0028",
+   "q": "Which vault type stores passwords locally and also backs them up online?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Hardware"
+    },
+    {
+     "i": "2",
+     "x": "Cloud"
+    },
+    {
+     "i": "3",
+     "x": "Software"
+    },
+    {
+     "i": "4",
+     "x": "Hybrid"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Hybrid</b> combines software and cloud."
+  },
+  {
+   "id": "ai_os_ch13_0029",
+   "q": "The process of distinguishing automated traffic from real human traffic is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "web scraping"
+    },
+    {
+     "i": "2",
+     "x": "traffic shaping"
+    },
+    {
+     "i": "3",
+     "x": "bot detection"
+    },
+    {
+     "i": "4",
+     "x": "fingerprinting"
+    }
+   ],
+   "a": "3",
+   "e": "This is <b>bot detection</b>."
+  },
+  {
+   "id": "ai_os_ch13_0030",
+   "q": "Analyzing mouse movements, typing patterns, and scrolling speed is _____ analysis.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "statistical"
+    },
+    {
+     "i": "2",
+     "x": "traffic"
+    },
+    {
+     "i": "3",
+     "x": "behavioral"
+    },
+    {
+     "i": "4",
+     "x": "IP address"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Behavioral analysis</b>."
+  },
+  {
+   "id": "ai_os_ch13_0031",
+   "q": "Collecting the browser type, screen resolution, and installed fonts is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "credential stuffing"
+    },
+    {
+     "i": "2",
+     "x": "web scraping"
+    },
+    {
+     "i": "3",
+     "x": "fingerprinting"
+    },
+    {
+     "i": "4",
+     "x": "IP blacklisting"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Browser and device fingerprinting</b>."
+  },
+  {
+   "id": "ai_os_ch13_0032",
+   "q": "A visitor's location is very different from the website's usual audience. This is detected by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "a math CAPTCHA"
+    },
+    {
+     "i": "2",
+     "x": "a password vault"
+    },
+    {
+     "i": "3",
+     "x": "behavioral analysis"
+    },
+    {
+     "i": "4",
+     "x": "IP address analysis"
+    }
+   ],
+   "a": "4",
+   "e": "Geolocation anomalies are part of IP analysis."
+  },
+  {
+   "id": "ai_os_ch13_0033",
+   "q": "A sudden spike in page views is detected mainly by _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "device fingerprinting"
+    },
+    {
+     "i": "2",
+     "x": "social sign-in"
+    },
+    {
+     "i": "3",
+     "x": "traffic analysis"
+    },
+    {
+     "i": "4",
+     "x": "password rotation"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Traffic analysis</b>."
+  },
+  {
+   "id": "ai_os_ch13_0034",
+   "q": "The abbreviation DDoS stands for _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Dynamic Domain of Security"
+    },
+    {
+     "i": "2",
+     "x": "Direct Disk Operating System"
+    },
+    {
+     "i": "3",
+     "x": "Distributed Denial of Service"
+    },
+    {
+     "i": "4",
+     "x": "Distributed Data on Servers"
+    }
+   ],
+   "a": "3",
+   "e": "Many machines attack one server."
+  },
+  {
+   "id": "ai_os_ch13_0035",
+   "q": "An automatic method of extracting large amounts of data from websites is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "rate limiting"
+    },
+    {
+     "i": "2",
+     "x": "bot detection"
+    },
+    {
+     "i": "3",
+     "x": "traffic analysis"
+    },
+    {
+     "i": "4",
+     "x": "web scraping"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Web scraping</b>."
+  },
+  {
+   "id": "ai_os_ch13_0036",
+   "q": "Restricting how many requests a client can make in a given time is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "IP rotation"
+    },
+    {
+     "i": "2",
+     "x": "cookie saving"
+    },
+    {
+     "i": "3",
+     "x": "rate limiting"
+    },
+    {
+     "i": "4",
+     "x": "fingerprinting"
+    }
+   ],
+   "a": "3",
+   "e": "<b>Rate limiting</b>."
+  },
+  {
+   "id": "ai_os_ch13_0037",
+   "q": "The \"T\" in CAPTCHA refers to the _____ test.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Traffic"
+    },
+    {
+     "i": "2",
+     "x": "Token"
+    },
+    {
+     "i": "3",
+     "x": "Tracking"
+    },
+    {
+     "i": "4",
+     "x": "Turing"
+    }
+   ],
+   "a": "4",
+   "e": "Completely Automated Public <b>Turing</b> test."
+  },
+  {
+   "id": "ai_os_ch13_0038",
+   "q": "Which is a disadvantage of CAPTCHA?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "It allows any bot to register"
+    },
+    {
+     "i": "2",
+     "x": "It increases spam messages"
+    },
+    {
+     "i": "3",
+     "x": "It may reduce website traffic"
+    },
+    {
+     "i": "4",
+     "x": "It removes the need for servers"
+    }
+   ],
+   "a": "3",
+   "e": "Some users leave the site rather than solve it."
+  },
+  {
+   "id": "ai_os_ch13_0039",
+   "q": "Which text CAPTCHA selects words from a list of 850 words and shows them in an unusual font?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Simard's HIP"
+    },
+    {
+     "i": "2",
+     "x": "EZ-Gimpy"
+    },
+    {
+     "i": "3",
+     "x": "Gimpy-r"
+    },
+    {
+     "i": "4",
+     "x": "Gimpy"
+    }
+   ],
+   "a": "4",
+   "e": "<b>Gimpy</b>."
+  },
+  {
+   "id": "ai_os_ch13_0040",
+   "q": "Which text CAPTCHA uses only a single word?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Simard's HIP"
+    },
+    {
+     "i": "2",
+     "x": "EZ-Gimpy"
+    },
+    {
+     "i": "3",
+     "x": "Gimpy"
+    },
+    {
+     "i": "4",
+     "x": "Gimpy-r"
+    }
+   ],
+   "a": "2",
+   "e": "<b>EZ-Gimpy</b>."
+  },
+  {
+   "id": "ai_os_ch13_0041",
+   "q": "Which text CAPTCHA picks a group of letters, bends them, and adds noise?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Gimpy-r"
+    },
+    {
+     "i": "2",
+     "x": "EZ-Gimpy"
+    },
+    {
+     "i": "3",
+     "x": "Gimpy"
+    },
+    {
+     "i": "4",
+     "x": "Simard's HIP"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Gimpy-r</b>."
+  },
+  {
+   "id": "ai_os_ch13_0042",
+   "q": "Which text CAPTCHA picks random letters and numerals and alters them with curves and shadings?",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Simard's HIP"
+    },
+    {
+     "i": "2",
+     "x": "Street View"
+    },
+    {
+     "i": "3",
+     "x": "EZ-Gimpy"
+    },
+    {
+     "i": "4",
+     "x": "Gimpy-r"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Simard's HIP</b>."
+  },
+  {
+   "id": "ai_os_ch13_0043",
+   "q": "_____ CAPTCHAs were developed to give access to visually impaired users.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Audio"
+    },
+    {
+     "i": "2",
+     "x": "Image"
+    },
+    {
+     "i": "3",
+     "x": "Math"
+    },
+    {
+     "i": "4",
+     "x": "Text"
+    }
+   ],
+   "a": "1",
+   "e": "<b>Audio CAPTCHAs</b>."
+  },
+  {
+   "id": "ai_os_ch13_0044",
+   "q": "Signing in to a website with a Google or Facebook account uses _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "role-based access"
+    },
+    {
+     "i": "2",
+     "x": "single sign-on"
+    },
+    {
+     "i": "3",
+     "x": "two-factor authentication"
+    },
+    {
+     "i": "4",
+     "x": "password vaulting"
+    }
+   ],
+   "a": "2",
+   "e": "<b>SSO</b>."
+  },
+  {
+   "id": "ai_os_ch13_0045",
+   "q": "The CAPTCHA that only asks the user to tick \"I am not a robot\" is _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "Simard's HIP CAPTCHA"
+    },
+    {
+     "i": "2",
+     "x": "No CAPTCHA reCAPTCHA"
+    },
+    {
+     "i": "3",
+     "x": "Audio-based CAPTCHA"
+    },
+    {
+     "i": "4",
+     "x": "Word-problem CAPTCHA"
+    }
+   ],
+   "a": "2",
+   "e": "It tracks user activity to decide."
+  },
+  {
+   "id": "ai_os_ch13_0046",
+   "q": "Attackers mostly use _____ algorithms to predict CAPTCHA patterns and bypass them.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "machine learning"
+    },
+    {
+     "i": "2",
+     "x": "CPU scheduling"
+    },
+    {
+     "i": "3",
+     "x": "disk scheduling"
+    },
+    {
+     "i": "4",
+     "x": "page replacement"
+    }
+   ],
+   "a": "1",
+   "e": "<b>ML</b> and deep learning."
+  },
+  {
+   "id": "ai_os_ch13_0047",
+   "q": "Using a pool of proxies to change the address of each request is called _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "saving cookies"
+    },
+    {
+     "i": "2",
+     "x": "rate limiting"
+    },
+    {
+     "i": "3",
+     "x": "rotating user agents"
+    },
+    {
+     "i": "4",
+     "x": "rotating IPs"
+    }
+   ],
+   "a": "4",
+   "e": "<b>IP rotation</b>."
+  },
+  {
+   "id": "ai_os_ch13_0048",
+   "q": "The string that identifies the browser and operating system of a request is the _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "session cookie"
+    },
+    {
+     "i": "2",
+     "x": "IP address"
+    },
+    {
+     "i": "3",
+     "x": "User Agent"
+    },
+    {
+     "i": "4",
+     "x": "master key"
+    }
+   ],
+   "a": "3",
+   "e": "<b>User-Agent</b> header."
+  },
+  {
+   "id": "ai_os_ch13_0049",
+   "q": "A scraper adds random delays between requests mainly to _____.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "mimic human behavior"
+    },
+    {
+     "i": "2",
+     "x": "increase its request rate"
+    },
+    {
+     "i": "3",
+     "x": "encrypt the sent data"
+    },
+    {
+     "i": "4",
+     "x": "change its IP address"
+    }
+   ],
+   "a": "1",
+   "e": "Random delays break the fixed timing of bots."
+  },
+  {
+   "id": "ai_os_ch13_0050",
+   "q": "Saving _____ lets a scraper resume a session without logging in again.",
+   "t": [
+    "1"
+   ],
+   "c": [
+    {
+     "i": "1",
+     "x": "plugins"
+    },
+    {
+     "i": "2",
+     "x": "cookies"
+    },
+    {
+     "i": "3",
+     "x": "fonts"
+    },
+    {
+     "i": "4",
+     "x": "salts"
+    }
+   ],
+   "a": "2",
+   "e": "<b>Cookies</b> store login status."
+  }
+ ]
+}
