@@ -1,0 +1,1310 @@
+{
+  "qs": [
+    {
+      "id": "dsa8_0001",
+      "q": "Which of the following algorithms requires its input data to be <b>sorted</b> first, which makes sorting a useful preprocessing step?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Linear Search"
+        },
+        {
+          "i": "2",
+          "x": "Breadth-First Search"
+        },
+        {
+          "i": "3",
+          "x": "Binary Search"
+        },
+        {
+          "i": "4",
+          "x": "Bubble Sort"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Binary search repeatedly discards half of the search interval by comparing the key with the middle element, and this only works when the data is already in order.",
+        "That is why sorting is used as a preprocessing step before it.",
+        "Linear search checks elements one by one and works on unsorted data, BFS works on graphs, and bubble sort is itself a sorting algorithm."
+      ]
+    },
+    {
+      "id": "dsa8_0002",
+      "q": "<b>True or False:</b> Sorting means arranging the elements of a collection in ascending numerical order only.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Sorting arranges a collection in a specified order, which can be ascending (1, 2, 3, ...), descending (5, 4, 3, ...) or alphabetical (Apple, Banana, Orange).",
+        "Saying 'ascending numerical order only' is too restrictive, so the statement is False."
+      ]
+    },
+    {
+      "id": "dsa8_0003",
+      "q": "Sorting the list <b>15, 42, 8, 27, 3</b> in <b>descending</b> order gives:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "3, 8, 15, 27, 42"
+        },
+        {
+          "i": "2",
+          "x": "42, 27, 8, 15, 3"
+        },
+        {
+          "i": "3",
+          "x": "15, 42, 8, 27, 3"
+        },
+        {
+          "i": "4",
+          "x": "42, 27, 15, 8, 3"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "Descending order goes from the largest to the smallest: 42 > 27 > 15 > 8 > 3.",
+        "'3, 8, 15, 27, 42' is the ascending order, '42, 27, 8, 15, 3' has 8 and 15 in the wrong order, and '15, 42, 8, 27, 3' is the original unsorted list."
+      ]
+    },
+    {
+      "id": "dsa8_0004",
+      "q": "A sorting algorithm is called <b>stable</b> if:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "elements having equal keys keep their original relative order"
+        },
+        {
+          "i": "2",
+          "x": "it needs only a constant amount of extra memory while sorting"
+        },
+        {
+          "i": "3",
+          "x": "it takes the same amount of time for every possible input order"
+        },
+        {
+          "i": "4",
+          "x": "it sorts the elements without comparing them with each other"
+        }
+      ],
+      "a": "1",
+      "e": "Stability is only about equal keys: if two records have the same key, a stable algorithm leaves them in the same relative order they had in the input (for example (70, Ahmed) stays before (70, Ali)). It has nothing to do with memory usage, running time, or whether comparisons are used."
+    },
+    {
+      "id": "dsa8_0005",
+      "q": "A <b>stable</b> sorting algorithm sorts the following records by the <b>first</b> value in ascending order: (90, Omar), (75, Mona), (90, Hala), (75, Kareem). Which output does it produce?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "(75, Kareem), (75, Mona), (90, Omar), (90, Hala)"
+        },
+        {
+          "i": "2",
+          "x": "(75, Mona), (75, Kareem), (90, Omar), (90, Hala)"
+        },
+        {
+          "i": "3",
+          "x": "(75, Mona), (75, Kareem), (90, Hala), (90, Omar)"
+        },
+        {
+          "i": "4",
+          "x": "(90, Omar), (90, Hala), (75, Mona), (75, Kareem)"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Sort by the first value: the two 75 records come first, then the two 90 records.",
+        "A stable algorithm keeps equal keys in their original relative order: Mona appeared before Kareem, and Omar appeared before Hala.",
+        "So the output is (75, Mona), (75, Kareem), (90, Omar), (90, Hala).",
+        "The other options either swap a pair of equal keys (unstable) or sort in descending order."
+      ]
+    },
+    {
+      "id": "dsa8_0006",
+      "q": "According to the comparison table, which of the following algorithms is <b>not</b> stable?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Merge Sort"
+        },
+        {
+          "i": "2",
+          "x": "Radix Sort"
+        },
+        {
+          "i": "3",
+          "x": "Bubble Sort"
+        },
+        {
+          "i": "4",
+          "x": "Heap Sort"
+        }
+      ],
+      "a": "4",
+      "e": "In the table, Bubble, Insertion, Merge and Radix are stable ('Yes'), Counting can be stable, while Selection, Quick and Heap are not ('No'). Heap Sort is the only unstable algorithm among the options."
+    },
+    {
+      "id": "dsa8_0007",
+      "q": "Which statement best describes an <b>in-place</b> sorting algorithm?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "It requires only a small amount of additional memory"
+        },
+        {
+          "i": "2",
+          "x": "It keeps elements with equal keys in their original relative order"
+        },
+        {
+          "i": "3",
+          "x": "It splits the input into halves and sorts each half recursively"
+        },
+        {
+          "i": "4",
+          "x": "It needs extra memory that grows in proportion to the input size"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "An in-place algorithm needs only a small (constant) amount of extra memory, i.e. $O(1)$ space. Examples: Bubble, Selection and Insertion Sort.",
+        "Keeping equal keys in order is stability, splitting into halves is divide-and-conquer, and extra memory proportional to $n$ is what Merge Sort needs, so it is not in-place."
+      ]
+    },
+    {
+      "id": "dsa8_0008",
+      "q": "Which of the following algorithms has a best-case running time of $O(n)$ according to the comparison table?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Insertion Sort"
+        },
+        {
+          "i": "2",
+          "x": "Selection Sort"
+        },
+        {
+          "i": "3",
+          "x": "Merge Sort"
+        },
+        {
+          "i": "4",
+          "x": "Heap Sort"
+        }
+      ],
+      "a": "1",
+      "e": "Insertion Sort is $O(n)$ in the best case (already sorted input). Selection Sort is $O(n^2)$ in every case, while Merge Sort and Heap Sort are $O(n \\log n)$ in every case."
+    },
+    {
+      "id": "dsa8_0009",
+      "q": "<b>True or False:</b> Selection Sort still performs $O(n^2)$ operations even when the input array is already sorted.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "In the table, Selection Sort is $O(n^2)$ in the best, average and worst cases.",
+        "It always scans all the remaining elements to find the minimum, whether or not the array is already sorted, so the statement is True."
+      ]
+    },
+    {
+      "id": "dsa8_0010",
+      "q": "According to the comparison table, which algorithm has a worst-case running time that is <b>worse</b> than its average-case running time?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Merge Sort"
+        },
+        {
+          "i": "2",
+          "x": "Heap Sort"
+        },
+        {
+          "i": "3",
+          "x": "Quick Sort"
+        },
+        {
+          "i": "4",
+          "x": "Selection Sort"
+        }
+      ],
+      "a": "3",
+      "e": "Quick Sort is $O(n \\log n)$ on average but $O(n^2)$ in the worst case. Merge, Heap and Selection Sort have the same complexity in the average and worst cases."
+    },
+    {
+      "id": "dsa8_0011",
+      "q": "Which of the following algorithm / extra-space pairs matches the comparison table?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Quick Sort - $O(n)$"
+        },
+        {
+          "i": "2",
+          "x": "Merge Sort - $O(n)$"
+        },
+        {
+          "i": "3",
+          "x": "Heap Sort - $O(\\log n)$"
+        },
+        {
+          "i": "4",
+          "x": "Bubble Sort - $O(n)$"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The extra-space column of the table: Bubble, Selection, Insertion and Heap are $O(1)$, Quick is $O(\\log n)$, Merge is $O(n)$, Counting is $O(n + k)$.",
+        "So only 'Merge Sort - $O(n)$' is correct. Quick Sort needs $O(\\log n)$, Heap Sort needs $O(1)$, and Bubble Sort needs $O(1)$."
+      ]
+    },
+    {
+      "id": "dsa8_0012",
+      "q": "Which statement about <b>Heap Sort</b> is correct according to the comparison table?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Its best-case running time is $O(n)$"
+        },
+        {
+          "i": "2",
+          "x": "It needs $O(n)$ extra space like Merge Sort"
+        },
+        {
+          "i": "3",
+          "x": "Its worst-case running time is $O(n \\log n)$"
+        },
+        {
+          "i": "4",
+          "x": "It is a stable algorithm, like Bubble Sort"
+        }
+      ],
+      "a": "3",
+      "e": "Heap Sort is $O(n \\log n)$ in the best, average and worst cases, uses $O(1)$ extra space, and is not stable. So an $O(n)$ best case, $O(n)$ extra space and stability are all wrong."
+    },
+    {
+      "id": "dsa8_0013",
+      "q": "In the comparison table, what is the time complexity of <b>Counting Sort</b> in the best, average and worst cases?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$O(n + k)$"
+        },
+        {
+          "i": "2",
+          "x": "$O(n \\log n)$"
+        },
+        {
+          "i": "3",
+          "x": "$O(n^2)$"
+        },
+        {
+          "i": "4",
+          "x": "$O(d(n + k))$"
+        }
+      ],
+      "a": "1",
+      "e": "Counting Sort is $O(n + k)$ in all three cases. $O(d(n + k))$ is the entry of Radix Sort, $O(n \\log n)$ is Merge/Heap Sort, and $O(n^2)$ is the worst case of the elementary sorts."
+    },
+    {
+      "id": "dsa8_0014",
+      "q": "Which sorting algorithm in the table has time complexity $O(d(n + k))$ and is <b>stable</b>?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Counting Sort"
+        },
+        {
+          "i": "2",
+          "x": "Heap Sort"
+        },
+        {
+          "i": "3",
+          "x": "Quick Sort"
+        },
+        {
+          "i": "4",
+          "x": "Radix Sort"
+        }
+      ],
+      "a": "4",
+      "e": "Radix Sort is $O(d(n + k))$ in all cases and is stable ('Yes'). Counting Sort is $O(n + k)$, Heap Sort and Quick Sort are not stable."
+    },
+    {
+      "id": "dsa8_0015",
+      "q": "<b>True or False:</b> Merge Sort has the same time complexity, $O(n \\log n)$, in its best, average and worst cases.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Merge Sort always splits the array into two halves and merges them, whatever the order of the input.",
+        "The table gives $O(n \\log n)$ in the best, average and worst cases, so the statement is True."
+      ]
+    },
+    {
+      "id": "dsa8_0016",
+      "q": "<b>True or False:</b> A stable sorting algorithm is always faster than an unstable one.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Stability only says that equal keys keep their original relative order; it says nothing about speed.",
+        "Bubble Sort is stable but $O(n^2)$ on average, while Heap Sort is not stable but $O(n \\log n)$ in all cases. So the statement is False."
+      ]
+    },
+    {
+      "id": "dsa8_0017",
+      "q": "Bubble Sort is applied to the array <b>6 2 8 4 1</b>. What does the array look like after the <b>first pass</b>?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2 6 8 4 1"
+        },
+        {
+          "i": "2",
+          "x": "2 6 4 1 8"
+        },
+        {
+          "i": "3",
+          "x": "1 2 4 6 8"
+        },
+        {
+          "i": "4",
+          "x": "2 4 6 1 8"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Compare 6 and 2: swap, giving 2 6 8 4 1.",
+        "Compare 6 and 8: no swap.",
+        "Compare 8 and 4: swap, giving 2 6 4 8 1.",
+        "Compare 8 and 1: swap, giving 2 6 4 1 8. The largest element (8) has bubbled to the end."
+      ]
+    },
+    {
+      "id": "dsa8_0018",
+      "q": "Bubble Sort is applied to the array <b>6 2 8 4 1</b>. What does the array look like after the <b>second pass</b>?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2 6 4 1 8"
+        },
+        {
+          "i": "2",
+          "x": "2 4 6 1 8"
+        },
+        {
+          "i": "3",
+          "x": "2 4 1 6 8"
+        },
+        {
+          "i": "4",
+          "x": "1 2 4 6 8"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "After the first pass the array is 2 6 4 1 8.",
+        "Second pass: compare 2 and 6, no swap.",
+        "Compare 6 and 4: swap, giving 2 4 6 1 8.",
+        "Compare 6 and 1: swap, giving 2 4 1 6 8. The last comparison is between positions 2 and 3, because 8 is already in its final place.",
+        "So the array after the second pass is 2 4 1 6 8."
+      ]
+    },
+    {
+      "id": "dsa8_0019",
+      "q": "How many <b>swaps</b> does Bubble Sort perform in total to sort the array <b>5 3 8 4 2</b> into ascending order?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "7"
+        },
+        {
+          "i": "3",
+          "x": "5"
+        },
+        {
+          "i": "4",
+          "x": "10"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Pass 1 (5 3 8 4 2): swaps (5,3), (8,4), (8,2), giving 3 5 4 2 8: 3 swaps.",
+        "Pass 2: swaps (5,4), (5,2), giving 3 4 2 5 8: 2 swaps.",
+        "Pass 3: swap (4,2), giving 3 2 4 5 8: 1 swap.",
+        "Pass 4: swap (3,2), giving 2 3 4 5 8: 1 swap.",
+        "Total = 3 + 2 + 1 + 1 = 7 swaps (equal to the number of pairs that are out of order)."
+      ]
+    },
+    {
+      "id": "dsa8_0020",
+      "q": "How many passes (iterations of the outer loop) does the Bubble Sort pseudocode execute on the array <b>2 1 3 4 5</b> before it stops?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "1"
+        },
+        {
+          "i": "3",
+          "x": "3"
+        },
+        {
+          "i": "4",
+          "x": "4"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Pass 1: 2 and 1 are swapped, giving 1 2 3 4 5, so swapped = true and the algorithm continues.",
+        "Pass 2: no swap happens, so swapped = false and the algorithm breaks.",
+        "So 2 passes are executed: the array became sorted in pass 1, but the algorithm only discovers it in pass 2."
+      ]
+    },
+    {
+      "id": "dsa8_0021",
+      "q": "What is the purpose of the `swapped` variable in the Bubble Sort pseudocode?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "To count the total number of swaps made in all passes"
+        },
+        {
+          "i": "2",
+          "x": "To stop early when a complete pass makes no swaps"
+        },
+        {
+          "i": "3",
+          "x": "To remember the index of the largest element found so far"
+        },
+        {
+          "i": "4",
+          "x": "To choose between ascending and descending order in a pass"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "If a full pass finishes with swapped still false, no adjacent pair was out of order, so the array is already sorted and the loop breaks.",
+        "This early exit is what gives Bubble Sort its $O(n)$ best case."
+      ]
+    },
+    {
+      "id": "dsa8_0022",
+      "q": "Consider the pseudocode:\n```\nBubbleSort(A, n)\n for i = 0 to n-2\n  {\n  swapped = false\n  for j = 0 to n-i-2\n     if A[j] > A[j+1]\n      { swap A[j] and A[j+1]\n       swapped = true }\n  if swapped == false\n     break\n   }\n```\nFor <b>n = 6</b>, during the pass <b>i = 2</b>, the <b>last</b> comparison is between:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "`A[3]` and `A[4]`"
+        },
+        {
+          "i": "2",
+          "x": "`A[2]` and `A[3]`"
+        },
+        {
+          "i": "3",
+          "x": "`A[4]` and `A[5]`"
+        },
+        {
+          "i": "4",
+          "x": "`A[1]` and `A[2]`"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The inner loop runs j = 0 to n-i-2 = 6-2-2 = 2, so the last comparison is A[2] with A[3].",
+        "After the passes i = 0 and i = 1, the two largest elements are already in A[4] and A[5], so they are not compared again."
+      ]
+    },
+    {
+      "id": "dsa8_0023",
+      "q": "<b>True or False:</b> Bubble Sort is not an in-place algorithm because it needs a temporary array to swap the elements.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Swapping two elements only needs one temporary variable, not an array.",
+        "Bubble Sort needs $O(1)$ extra space, so it is in-place and the statement is False."
+      ]
+    },
+    {
+      "id": "dsa8_0024",
+      "q": "Bubble Sort (ascending) reaches its <b>worst-case</b> running time when the input array is:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "already sorted in ascending order"
+        },
+        {
+          "i": "2",
+          "x": "sorted in reverse (descending) order"
+        },
+        {
+          "i": "3",
+          "x": "made up of identical elements only"
+        },
+        {
+          "i": "4",
+          "x": "made up of exactly two elements"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "In a reverse-sorted array every pair is out of order, so Bubble Sort makes $(n-1) + (n-2) + \\dots + 1 = n(n-1)/2$ comparisons and swaps, which is $O(n^2)$.",
+        "An already sorted array or an array of identical elements produces no swaps, so the algorithm stops after one pass with $O(n)$."
+      ]
+    },
+    {
+      "id": "dsa8_0025",
+      "q": "After the <b>first pass</b> of Bubble Sort on any array of $n$ distinct elements, which statement is guaranteed?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The largest element is at index $n-1$"
+        },
+        {
+          "i": "2",
+          "x": "The array is completely sorted"
+        },
+        {
+          "i": "3",
+          "x": "The smallest element is at index 0"
+        },
+        {
+          "i": "4",
+          "x": "The median element is in its final place"
+        }
+      ],
+      "a": "1",
+      "e": "During the first pass the largest element is compared and swapped with every neighbour on its way, so it 'bubbles' to the last position. The rest of the array is not guaranteed to be sorted (for example 6 2 8 4 1 becomes 2 6 4 1 8)."
+    },
+    {
+      "id": "dsa8_0026",
+      "q": "<b>True or False:</b> Bubble Sort has a best-case running time of $O(n^2)$ because it must always perform $n-1$ passes.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Because of the swapped flag, the algorithm stops after the first pass if no swap happens.",
+        "On an already sorted array this takes only $n-1$ comparisons, so the best case is $O(n)$ and the statement is False."
+      ]
+    },
+    {
+      "id": "dsa8_0027",
+      "q": "Merge Sort is applied to the array <b>38, 27, 43, 9, 3, 82, 10</b> (indices 0 to 6, integer division). What are the elements of the <b>left half</b> after the first split?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "38, 27, 43"
+        },
+        {
+          "i": "2",
+          "x": "38, 27, 43, 9"
+        },
+        {
+          "i": "3",
+          "x": "38, 27"
+        },
+        {
+          "i": "4",
+          "x": "38, 27, 43, 9, 3"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The pseudocode computes mid = (left + right) / 2 = (0 + 6) / 2 = 3.",
+        "The left half is A[0..mid] = A[0..3] = 38, 27, 43, 9 (4 elements).",
+        "The right half is A[mid+1..right] = A[4..6] = 3, 82, 10 (3 elements)."
+      ]
+    },
+    {
+      "id": "dsa8_0028",
+      "q": "In `MergeSort(A, left, right)`, with `mid = (left + right) / 2` using integer division, what is <b>mid</b> for the call `MergeSort(A, 2, 9)`?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "5"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "7"
+        }
+      ],
+      "a": "2",
+      "e": "mid = (2 + 9) / 2 = 11 / 2 = 5 with integer division (the fractional part is dropped). The two recursive calls are then MergeSort(A, 2, 5) and MergeSort(A, 6, 9)."
+    },
+    {
+      "id": "dsa8_0029",
+      "q": "While merging the two sorted halves <b>9 27 38 43</b> and <b>3 10 82</b>, which element is placed <b>third</b> in the merged array?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "9"
+        },
+        {
+          "i": "2",
+          "x": "27"
+        },
+        {
+          "i": "3",
+          "x": "10"
+        },
+        {
+          "i": "4",
+          "x": "82"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Compare 9 and 3: take 3 (first).",
+        "Compare 9 and 10: take 9 (second).",
+        "Compare 27 and 10: take 10 (third).",
+        "The merged result continues 27, 38, 43, 82."
+      ]
+    },
+    {
+      "id": "dsa8_0030",
+      "q": "Two sorted lists <b>2 4 6 8</b> and <b>1 3 5 7</b> are merged. How many element comparisons are made? (Each comparison is between the current first elements of the two lists; when one list becomes empty, the rest of the other is copied without comparisons.)",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4"
+        },
+        {
+          "i": "2",
+          "x": "8"
+        },
+        {
+          "i": "3",
+          "x": "7"
+        },
+        {
+          "i": "4",
+          "x": "16"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Comparisons: 2 vs 1, 2 vs 3, 4 vs 3, 4 vs 5, 6 vs 5, 6 vs 7, 8 vs 7.",
+        "After the last comparison the second list is empty, and 8 is copied without a comparison.",
+        "So 7 comparisons are made (in general, at most $n_1 + n_2 - 1$)."
+      ]
+    },
+    {
+      "id": "dsa8_0031",
+      "q": "Merge Sort is applied to <b>5 1 4 2</b>. Just <b>before the final merge</b>, how do the two halves look?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "5 1 | 4 2"
+        },
+        {
+          "i": "2",
+          "x": "1 2 | 4 5"
+        },
+        {
+          "i": "3",
+          "x": "1 5 | 2 4"
+        },
+        {
+          "i": "4",
+          "x": "1 4 | 2 5"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "The array is split into 5 1 and 4 2.",
+        "Each half is sorted recursively: 5 1 becomes 1 5, and 4 2 becomes 2 4.",
+        "The final merge then combines 1 5 and 2 4 into 1 2 4 5."
+      ]
+    },
+    {
+      "id": "dsa8_0032",
+      "q": "Consider the pseudocode:\n```\nMergeSort(A, left, right)\nif left < right\n   mid = (left + right) / 2\n   MergeSort(A, left, mid)\n   MergeSort(A, mid+1, right)\n   Merge(A, left, mid, right)\n```\nThe recursion <b>stops</b> (base case) when:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "the sublist contains exactly two elements"
+        },
+        {
+          "i": "2",
+          "x": "`mid` becomes equal to `left`"
+        },
+        {
+          "i": "3",
+          "x": "the `Merge` function returns"
+        },
+        {
+          "i": "4",
+          "x": "the sublist contains only one element"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The recursive calls happen only if `left < right`.",
+        "When a sublist has a single element, left equals right, so nothing is done: a single element is already sorted.",
+        "A two-element sublist still has `left < right`, so it is split again."
+      ]
+    },
+    {
+      "id": "dsa8_0033",
+      "q": "In the merge-sort recurrence $T(n) = 2T(n/2) + bn$, the term $bn$ represents:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "the time needed to solve the base case of the recursion"
+        },
+        {
+          "i": "2",
+          "x": "the time needed to merge the two sorted halves"
+        },
+        {
+          "i": "3",
+          "x": "the total number of sub-problems created per call"
+        },
+        {
+          "i": "4",
+          "x": "the size of each of the two sub-problems"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "The term $2T(n/2)$ is the cost of sorting the two halves recursively.",
+        "The combine step merges two sorted sequences of $n/2$ elements each and takes at most $bn$ steps for some constant $b$.",
+        "The base case ($n < 2$) costs a constant $b$."
+      ]
+    },
+    {
+      "id": "dsa8_0034",
+      "q": "Applying <b>iterative substitution</b> to $T(n) = 2T(n/2) + bn$, the pattern after $i$ substitutions is:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$2^i T(n/2^i) + ibn$"
+        },
+        {
+          "i": "2",
+          "x": "$2^i T(n/2^i) + bn$"
+        },
+        {
+          "i": "3",
+          "x": "$2T(n/2^i) + ibn$"
+        },
+        {
+          "i": "4",
+          "x": "$i\\,T(n/2^i) + 2^i bn$"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "First substitution: $T(n) = 2T(n/2) + bn$.",
+        "Second: $T(n) = 2^2 T(n/2^2) + 2bn$.",
+        "Third: $T(n) = 2^3 T(n/2^3) + 3bn$.",
+        "The pattern is $T(n) = 2^i T(n/2^i) + ibn$: the number of sub-problems doubles and the merge cost adds $bn$ at each level."
+      ]
+    },
+    {
+      "id": "dsa8_0035",
+      "q": "In the iterative substitution of merge sort, the base case is reached when $2^i = n$, i.e. $i = \\log n$. Substituting this value gives $T(n) =$",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$bn + b \\log n$"
+        },
+        {
+          "i": "2",
+          "x": "$bn^2 + bn$"
+        },
+        {
+          "i": "3",
+          "x": "$2bn \\log n$"
+        },
+        {
+          "i": "4",
+          "x": "$bn + bn \\log n$"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "With $i = \\log n$: $2^i T(n/2^i) = n \\cdot T(1) = bn$.",
+        "The second term is $ibn = bn \\log n$.",
+        "So $T(n) = bn + bn \\log n$, which is $O(n \\log n)$."
+      ]
+    },
+    {
+      "id": "dsa8_0036",
+      "q": "In the recursion tree of merge sort, at depth $i$ there are ____ sub-problems, each of size ____",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$i$ and $n/i$"
+        },
+        {
+          "i": "2",
+          "x": "$2i$ and $n/2i$"
+        },
+        {
+          "i": "3",
+          "x": "$2^i$ and $n/2^i$"
+        },
+        {
+          "i": "4",
+          "x": "$2^i$ and $n/2$"
+        }
+      ],
+      "a": "3",
+      "e": "Each level doubles the number of sub-problems and halves their size: depth 0 has 1 problem of size $n$, depth 1 has 2 of size $n/2$, and depth $i$ has $2^i$ problems of size $n/2^i$."
+    },
+    {
+      "id": "dsa8_0037",
+      "q": "In the recursion tree of merge sort, the total time spent at <b>each level</b> is:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "$bn$"
+        },
+        {
+          "i": "2",
+          "x": "$b \\log n$"
+        },
+        {
+          "i": "3",
+          "x": "$bn^2$"
+        },
+        {
+          "i": "4",
+          "x": "$b\\,n/2^i$"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "At depth $i$ there are $2^i$ sub-problems, each merging $n/2^i$ elements for $b \\cdot n/2^i$ time.",
+        "Multiplying gives $2^i \\cdot b \\cdot n/2^i = bn$ for every level.",
+        "With about $\\log n$ levels plus the last one, the total is $bn + bn \\log n$."
+      ]
+    },
+    {
+      "id": "dsa8_0038",
+      "q": "The recurrence $T(n) = T(2n/3) + T(n/3) + Cn$ describes a divide-and-conquer algorithm that:",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "splits the problem into unequal parts (2/3 and 1/3) and needs linear time to divide and combine"
+        },
+        {
+          "i": "2",
+          "x": "splits the problem into two equal halves and needs only constant time to divide and combine"
+        },
+        {
+          "i": "3",
+          "x": "splits the problem into three equal parts and needs linear time to divide and combine"
+        },
+        {
+          "i": "4",
+          "x": "makes a single recursive call on a sub-problem of size $n/3$ and then does linear work"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "There are two recursive calls, on sub-problems of sizes $2n/3$ and $n/3$, so the split is unequal.",
+        "The term $Cn$ is the linear cost of the divide and combine steps."
+      ]
+    },
+    {
+      "id": "dsa8_0039",
+      "q": "<b>True or False:</b> In the divide-and-conquer paradigm, the base case of the recursion is a sub-problem of constant size.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Divide-and-conquer splits the input, solves the sub-problems recursively, and combines their solutions.",
+        "The recursion stops at sub-problems of constant size (for merge sort, a sublist of fewer than 2 elements), so the statement is True."
+      ]
+    },
+    {
+      "id": "dsa8_0040",
+      "q": "In the general divide-and-conquer paradigm, what does the <b>combine</b> step do?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Splits the input data into two or more disjoint subsets"
+        },
+        {
+          "i": "2",
+          "x": "Solves each sub-problem recursively until a constant size is reached"
+        },
+        {
+          "i": "3",
+          "x": "Chooses which of the sub-problems will be discarded next"
+        },
+        {
+          "i": "4",
+          "x": "Builds the solution of the whole problem from the sub-solutions"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "The three steps are: Divide (split S into disjoint subsets S1, S2, ...), Conquer (solve the sub-problems recursively), Combine (build the solution for S from the solutions of S1, S2, ...).",
+        "In merge sort, the combine step is the merge of two sorted sublists."
+      ]
+    },
+    {
+      "id": "dsa8_0041",
+      "q": "Merge Sort is applied to the array <b>38, 27, 43, 9, 3, 82, 10</b>. How many times is the `Merge` function called in total?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "3"
+        },
+        {
+          "i": "2",
+          "x": "7"
+        },
+        {
+          "i": "3",
+          "x": "6"
+        },
+        {
+          "i": "4",
+          "x": "12"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "Split: [38 27 43 9 | 3 82 10], then [38 27 | 43 9] and [3 82 | 10], then [38 | 27] and [43 | 9] and [3 | 82].",
+        "Merges: [38, 27], [43, 9], [38 27 | 43 9], [3, 82], [3 82 | 10], and the final merge of the two halves.",
+        "That is 6 merges, i.e. $n - 1$ for $n = 7$ elements."
+      ]
+    },
+    {
+      "id": "dsa8_0042",
+      "q": "How many times can Merge Sort split an array of <b>16</b> elements in half (level by level) until every sublist contains only one element?",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2"
+        },
+        {
+          "i": "2",
+          "x": "8"
+        },
+        {
+          "i": "3",
+          "x": "15"
+        },
+        {
+          "i": "4",
+          "x": "4"
+        }
+      ],
+      "a": "4",
+      "e": "16 splits into 8, then 4, then 2, then 1, so there are $\\log_2 16 = 4$ levels of splitting."
+    },
+    {
+      "id": "dsa8_0043",
+      "q": "<b>True or False:</b> Merge Sort is an in-place algorithm because it needs only $O(1)$ extra space.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "Merging two sorted sublists needs an auxiliary array, so Merge Sort needs $O(n)$ extra space.",
+        "The table lists $O(n)$ extra space for Merge Sort, so it is not in-place and the statement is False."
+      ]
+    },
+    {
+      "id": "dsa8_0044",
+      "q": "<b>True or False:</b> Merge Sort is a stable sorting algorithm.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "The comparison table marks Merge Sort as stable ('Yes'), like Bubble and Insertion Sort.",
+        "When two equal elements are compared during the merge, the one from the left sublist is taken first, so equal keys keep their original order."
+      ]
+    },
+    {
+      "id": "dsa8_0045",
+      "q": "<b>True or False:</b> The recurrence of a divide-and-conquer algorithm may split the problem into sub-problems of unequal sizes, such as a 2/3 to 1/3 split.",
+      "t": [
+        "1",
+        "Lecture 8"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "True"
+        },
+        {
+          "i": "2",
+          "x": "False"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "Recurrences can take many forms; the lecture gives $T(n) = T(2n/3) + T(n/3) + Cn$ as an example of an unequal split with linear divide and combine time.",
+        "So the statement is True."
+      ]
+    }
+  ]
+}

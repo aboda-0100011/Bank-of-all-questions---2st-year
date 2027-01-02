@@ -1,0 +1,946 @@
+{
+  "qs": [
+    {
+      "id": "dsa14_0001",
+      "q": "A graph G = (V, E) consists of:",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A set of keys and a set of values stored in buckets"
+        },
+        {
+          "i": "2",
+          "x": "A set of vertices and a set of edges, each edge joining two vertices"
+        },
+        {
+          "i": "3",
+          "x": "A root vertex and its subtrees, with no cycles allowed"
+        },
+        {
+          "i": "4",
+          "x": "A fixed-size grid of numbers and nothing else"
+        }
+      ],
+      "a": "2",
+      "e": "ده تعريف الـ Graph: مجموعة <b>Vertices</b> (الرؤوس) ومجموعة <b>Edges</b> (الحواف)، وكل Edge بتوصل بين رأسين. وصف المفاتيح والقيم يخص الـ Hash Table، ووصف الجذر والأشجار الفرعية يخص الـ Tree (وهي حالة خاصة من الـ Graph)، أما الشبكة الثابتة من الأرقام فمجرد مصفوفة."
+    },
+    {
+      "id": "dsa14_0002",
+      "q": "Which relationship is most naturally modelled by a directed graph?",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Two people who shook hands"
+        },
+        {
+          "i": "2",
+          "x": "Two cities joined by a two-way road"
+        },
+        {
+          "i": "3",
+          "x": "One user following another user on a social platform"
+        },
+        {
+          "i": "4",
+          "x": "Two computers joined by a network cable"
+        }
+      ],
+      "a": "3",
+      "e": "المتابعة علاقة <b>في اتجاه واحد</b>: ممكن A يتابع B من غير ما B يتابع A، فنمثلها بسهم A → B. المصافحة والطريق ذو الاتجاهين وكابل الشبكة علاقات متبادلة، فيناسبها Undirected graph."
+    },
+    {
+      "id": "dsa14_0003",
+      "q": "In an undirected graph, the degree of a vertex is:",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The number of edges that touch it"
+        },
+        {
+          "i": "2",
+          "x": "Its distance from the start vertex"
+        },
+        {
+          "i": "3",
+          "x": "The total number of vertices in the graph"
+        },
+        {
+          "i": "4",
+          "x": "The number of cycles that pass through it"
+        }
+      ],
+      "a": "1",
+      "e": "الـ <b>Degree</b> هو عدد الحواف المتصلة بالرأس. المسافة من رأس البداية هي ما يقيسه BFS، وليست الدرجة."
+    },
+    {
+      "id": "dsa14_0004",
+      "q": "A navigation app models a city to find the route with the fewest road segments between two junctions. In this graph:",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Roads are the vertices and junctions are the edges"
+        },
+        {
+          "i": "2",
+          "x": "Both junctions and roads are vertices, with no edges"
+        },
+        {
+          "i": "3",
+          "x": "The whole city is one vertex and every road is a loop on it"
+        },
+        {
+          "i": "4",
+          "x": "Junctions are the vertices and road segments are the edges"
+        }
+      ],
+      "a": "4",
+      "e": "الأشياء التي نتنقل بينها هي التقاطعات (Vertices)، والذي يوصل بينها هو أجزاء الطرق (Edges). وبذلك يصبح أقل عدد من أجزاء الطرق هو أقل عدد من الـ Edges، ويمكن إيجاده بـ BFS."
+    },
+    {
+      "id": "dsa14_0005",
+      "q": "An undirected graph has six vertices whose degrees are 3, 2, 2, 3, 1 and 1. How many edges does it have?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6"
+        },
+        {
+          "i": "2",
+          "x": "12"
+        },
+        {
+          "i": "3",
+          "x": "3"
+        },
+        {
+          "i": "4",
+          "x": "24"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "قاعدة المصافحة (Handshake rule): مجموع الدرجات = $2E$.",
+        "مجموع الدرجات: $3+2+2+3+1+1 = 12$.",
+        "إذن $E = 12 / 2 = 6$.",
+        "القسمة على 2 لأن كل Edge اتحسبت مرتين، مرة عند كل طرف."
+      ]
+    },
+    {
+      "id": "dsa14_0006",
+      "q": "What is the largest number of edges that a simple undirected graph with 6 vertices can have (no edge from a vertex to itself, no two edges joining the same pair)?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "6"
+        },
+        {
+          "i": "2",
+          "x": "30"
+        },
+        {
+          "i": "3",
+          "x": "15"
+        },
+        {
+          "i": "4",
+          "x": "36"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "أكبر عدد يتحقق عندما يتصل كل زوج من الرؤوس (Complete graph).",
+        "القانون: $V(V-1)/2$.",
+        "بالتعويض: $6 \\times 5 / 2 = 15$.",
+        "الرقم 30 يحسب كل زوج مرتين (كأنه Directed)، والرقم 36 يحسب أيضًا الـ self-loops."
+      ]
+    },
+    {
+      "id": "dsa14_0007",
+      "q": "In Graph K, what are the in-degree and the out-degree of vertex 4?\n<svg viewBox='0 0 240 220' width='240' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='86' y2='66'/><line x1='44' y1='108' x2='86' y2='134'/><line x1='114' y1='65' x2='166' y2='93'/><line x1='114' y1='135' x2='166' y2='107'/><line x1='115' y1='148' x2='165' y2='170'/><line x1='180' y1='84' x2='180' y2='42'/><line x1='165' y1='32' x2='115' y2='52'/><circle cx='30' cy='100' r='16'/><circle cx='100' cy='58' r='16'/><circle cx='100' cy='142' r='16'/><circle cx='180' cy='100' r='16'/><circle cx='180' cy='26' r='16'/><circle cx='180' cy='176' r='16'/><g fill='#000' stroke='none'><path d='M86 66L80 76L75 67Z'/><path d='M86 134L75 133L80 124Z'/><path d='M166 93L155 92L159 83Z'/><path d='M166 107L159 117L155 108Z'/><path d='M165 170L154 170L158 161Z'/><path d='M180 42L185 52L175 52Z'/><path d='M115 52L122 44L126 53Z'/><text x='30' y='105'>1</text><text x='100' y='63'>2</text><text x='100' y='147'>3</text><text x='180' y='105'>4</text><text x='180' y='31'>5</text><text x='180' y='181'>6</text><text x='120' y='212'>Graph K</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "In-degree 1, out-degree 2"
+        },
+        {
+          "i": "2",
+          "x": "In-degree 2, out-degree 2"
+        },
+        {
+          "i": "3",
+          "x": "In-degree 1, out-degree 1"
+        },
+        {
+          "i": "4",
+          "x": "In-degree 2, out-degree 1"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "الـ in-degree هو عدد الأسهم <b>الداخلة</b> للرأس: يدخل إلى 4 سهمان، من 2 ومن 3.",
+        "الـ out-degree هو عدد الأسهم <b>الخارجة</b>: يخرج من 4 سهم واحد، 4 → 5.",
+        "إذن in-degree = 2 و out-degree = 1."
+      ]
+    },
+    {
+      "id": "dsa14_0008",
+      "q": "A graph has 10,000 vertices and 25,000 edges. It is best described as:",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Dense, because it has more edges than vertices"
+        },
+        {
+          "i": "2",
+          "x": "Sparse, because it has far fewer edges than the roughly 50 million possible"
+        },
+        {
+          "i": "3",
+          "x": "Complete, because every vertex has at least one edge"
+        },
+        {
+          "i": "4",
+          "x": "A tree, because E is close to V"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "أكبر عدد ممكن من الحواف: $10000 \\times 9999 / 2$ أي حوالي 50 مليون.",
+        "الموجود 25,000 فقط، وهي نسبة ضئيلة جدًا (متوسط الدرجة 5)، فالـ Graph يعتبر <b>Sparse</b>.",
+        "ليس Tree لأن الـ Tree ذات 10,000 رأس لها 9,999 حافة بالضبط.",
+        "ليس Complete لأن الـ Complete يتطلب اتصال كل زوج من الرؤوس."
+      ]
+    },
+    {
+      "id": "dsa14_0009",
+      "q": "Which statement about Graph K is true?\n<svg viewBox='0 0 240 220' width='240' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='86' y2='66'/><line x1='44' y1='108' x2='86' y2='134'/><line x1='114' y1='65' x2='166' y2='93'/><line x1='114' y1='135' x2='166' y2='107'/><line x1='115' y1='148' x2='165' y2='170'/><line x1='180' y1='84' x2='180' y2='42'/><line x1='165' y1='32' x2='115' y2='52'/><circle cx='30' cy='100' r='16'/><circle cx='100' cy='58' r='16'/><circle cx='100' cy='142' r='16'/><circle cx='180' cy='100' r='16'/><circle cx='180' cy='26' r='16'/><circle cx='180' cy='176' r='16'/><g fill='#000' stroke='none'><path d='M86 66L80 76L75 67Z'/><path d='M86 134L75 133L80 124Z'/><path d='M166 93L155 92L159 83Z'/><path d='M166 107L159 117L155 108Z'/><path d='M165 170L154 170L158 161Z'/><path d='M180 42L185 52L175 52Z'/><path d='M115 52L122 44L126 53Z'/><text x='30' y='105'>1</text><text x='100' y='63'>2</text><text x='100' y='147'>3</text><text x='180' y='105'>4</text><text x='180' y='31'>5</text><text x='180' y='181'>6</text><text x='120' y='212'>Graph K</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Every vertex can be reached from vertex 6"
+        },
+        {
+          "i": "2",
+          "x": "K is a DAG, because no vertex has an edge to itself"
+        },
+        {
+          "i": "3",
+          "x": "K contains the cycle 2 → 4 → 5 → 2, so it is not a DAG"
+        },
+        {
+          "i": "4",
+          "x": "Vertex 1 can be reached from vertex 3"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "المسار 2 → 4 → 5 → 2 يعود إلى نقطة بدايته، فهو <b>Cycle</b>، والـ DAG لا يحتوي أي Cycle.",
+        "عدم وجود self-loop لا يكفي ليكون الـ Graph من نوع DAG.",
+        "الرأس 6 لا يخرج منه أي سهم، فلا نصل منه إلى أي رأس آخر.",
+        "الرأس 1 لا يدخل إليه أي سهم، فلا يمكن الوصول إليه من 3."
+      ]
+    },
+    {
+      "id": "dsa14_0010",
+      "q": "The adjacency matrix of a graph with V vertices has how many cells?",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "V"
+        },
+        {
+          "i": "2",
+          "x": "E"
+        },
+        {
+          "i": "3",
+          "x": "V + E"
+        },
+        {
+          "i": "4",
+          "x": "V²"
+        }
+      ],
+      "a": "4",
+      "e": "المصفوفة شبكة أبعادها $V \\times V$، أي $V^2$ خلية مهما كان عدد الـ Edges."
+    },
+    {
+      "id": "dsa14_0011",
+      "q": "Which representation is usually preferred for a large sparse graph?",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The adjacency list, because its memory grows with V + E"
+        },
+        {
+          "i": "2",
+          "x": "The adjacency matrix, because it saves memory when edges are few"
+        },
+        {
+          "i": "3",
+          "x": "The adjacency matrix, because every one of its cells is used"
+        },
+        {
+          "i": "4",
+          "x": "Neither representation, because a sparse graph cannot be stored"
+        }
+      ],
+      "a": "1",
+      "e": "الـ Adjacency list تخزن الحواف الموجودة فقط، فذاكرتها $O(V+E)$. أما المصفوفة في الـ Sparse graph فتكون أغلبها أصفار وتشغل مع ذلك $V^2$ خلية."
+    },
+    {
+      "id": "dsa14_0012",
+      "q": "In the adjacency matrix of an undirected graph, cell [A][C] is 1. What must also be true?",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Cell [C][A] is 0"
+        },
+        {
+          "i": "2",
+          "x": "Cell [A][A] is 1"
+        },
+        {
+          "i": "3",
+          "x": "Cell [C][A] is also 1"
+        },
+        {
+          "i": "4",
+          "x": "Every other cell in row C is 0"
+        }
+      ],
+      "a": "3",
+      "e": "في الـ Undirected graph الحافة A–C تعمل في الاتجاهين، فتُسجل في [A][C] وفي [C][A]، لذلك المصفوفة <b>Symmetric</b> حول القطر الرئيسي."
+    },
+    {
+      "id": "dsa14_0013",
+      "q": "Matrix X is the adjacency matrix of a graph. How many edges does the graph have?\n<svg viewBox='0 0 172 142' width='172' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><path d='M1 1H171V141H1Z M1 29H171 M1 57H171 M1 85H171 M1 113H171 M35 1V141 M69 1V141 M103 1V141 M137 1V141'/><g fill='#000' stroke='none'><text x='18' y='20' font-weight='bold'></text><text x='52' y='20' font-weight='bold'>A</text><text x='86' y='20' font-weight='bold'>B</text><text x='120' y='20' font-weight='bold'>C</text><text x='154' y='20' font-weight='bold'>D</text><text x='18' y='48' font-weight='bold'>A</text><text x='52' y='48'>0</text><text x='86' y='48'>1</text><text x='120' y='48'>0</text><text x='154' y='48'>1</text><text x='18' y='76' font-weight='bold'>B</text><text x='52' y='76'>1</text><text x='86' y='76'>0</text><text x='120' y='76'>1</text><text x='154' y='76'>1</text><text x='18' y='104' font-weight='bold'>C</text><text x='52' y='104'>0</text><text x='86' y='104'>1</text><text x='120' y='104'>0</text><text x='154' y='104'>0</text><text x='18' y='132' font-weight='bold'>D</text><text x='52' y='132'>1</text><text x='86' y='132'>1</text><text x='120' y='132'>0</text><text x='154' y='132'>0</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "8"
+        },
+        {
+          "i": "2",
+          "x": "4"
+        },
+        {
+          "i": "3",
+          "x": "16"
+        },
+        {
+          "i": "4",
+          "x": "2"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "المصفوفة Symmetric، إذن الـ Graph من نوع Undirected.",
+        "عدد الآحاد فيها 8.",
+        "كل Edge تظهر مرتين، إذن $E = 8 / 2 = 4$.",
+        "الحواف هي: A–B و A–D و B–C و B–D."
+      ]
+    },
+    {
+      "id": "dsa14_0014",
+      "q": "An undirected graph with V vertices and E edges is stored as adjacency lists. How many neighbour entries do the lists hold altogether?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "E"
+        },
+        {
+          "i": "2",
+          "x": "V²"
+        },
+        {
+          "i": "3",
+          "x": "V"
+        },
+        {
+          "i": "4",
+          "x": "2E"
+        }
+      ],
+      "a": "4",
+      "e": "الحافة u–v تُخزن مرتين: v في قائمة u، و u في قائمة v. لذلك عدد العناصر $2E$ (بالإضافة إلى $V$ رؤوس للقوائم)."
+    },
+    {
+      "id": "dsa14_0015",
+      "q": "Which representation answers “Is there an edge between u and v?” fastest, and at what cost?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The adjacency matrix: read one cell, O(1)"
+        },
+        {
+          "i": "2",
+          "x": "The adjacency list: read one cell, O(1)"
+        },
+        {
+          "i": "3",
+          "x": "The adjacency matrix: scan row u, O(V)"
+        },
+        {
+          "i": "4",
+          "x": "The adjacency list: scan every edge of the graph, O(E)"
+        }
+      ],
+      "a": "1",
+      "e": "في المصفوفة نقرأ الخلية [u][v] مباشرة في $O(1)$. أما في القائمة فيجب المرور على جيران u، وتكلفته $O(degree(u))$."
+    },
+    {
+      "id": "dsa14_0016",
+      "q": "In a graph of 1,000 vertices stored as an adjacency matrix, vertex u has only 2 neighbours. How much work does it take to list u’s neighbours?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "2 cell reads, because u has 2 neighbours"
+        },
+        {
+          "i": "2",
+          "x": "1 cell read"
+        },
+        {
+          "i": "3",
+          "x": "About 1,000 cell reads: the whole of row u"
+        },
+        {
+          "i": "4",
+          "x": "About 1,000,000 cell reads: the whole matrix"
+        }
+      ],
+      "a": "3",
+      "e": "المصفوفة لا تحتفظ بقائمة للجيران، فيجب قراءة صف u كاملًا (1,000 خلية، أصفارًا وآحادًا) لمعرفة مكان الواحدين. أما في الـ Adjacency list فتكفي خطوتان."
+    },
+    {
+      "id": "dsa14_0017",
+      "q": "An undirected graph has 1,000 vertices, every vertex has exactly 4 neighbours, and the program will traverse the whole graph many times. Which representation should it use, and why?",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The matrix: its 1,000,000 cells make every traversal faster"
+        },
+        {
+          "i": "2",
+          "x": "The adjacency list: about 1,000 + 4,000 = 5,000 entries, and each traversal costs O(V + E) instead of O(V²)"
+        },
+        {
+          "i": "3",
+          "x": "The matrix: a traversal on a matrix costs O(V + E), and edge checks are O(1)"
+        },
+        {
+          "i": "4",
+          "x": "Either one: their memory and traversal cost are the same"
+        }
+      ],
+      "a": "2",
+      "e": [
+        "عدد الحواف: $E = 1000 \\times 4 / 2 = 2000$.",
+        "الـ Adjacency list: 1,000 رأس قائمة + $2E = 4000$ عنصر، أي حوالي 5,000.",
+        "المصفوفة: $1000^2 = 1,000,000$ خلية، والـ traversal يقرأها كلها.",
+        "إذن القائمة أفضل: $O(V+E)$ بدلًا من $O(V^2)$."
+      ]
+    },
+    {
+      "id": "dsa14_0018",
+      "q": "In the adjacency matrix of a directed graph (row = from, column = to), what do the sum of row i and the sum of column i count?",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Row sum = the out-degree of i; column sum = the in-degree of i"
+        },
+        {
+          "i": "2",
+          "x": "Row sum = the in-degree of i; column sum = the out-degree of i"
+        },
+        {
+          "i": "3",
+          "x": "Both equal the degree of i, because the matrix is symmetric"
+        },
+        {
+          "i": "4",
+          "x": "Row sum = the number of vertices; column sum = the number of edges"
+        }
+      ],
+      "a": "1",
+      "e": "القاعدة: الصف = من، والعمود = إلى. آحاد الصف i هي الحواف الخارجة من i (out-degree)، وآحاد العمود i هي الحواف الداخلة إليه (in-degree). ومصفوفة الـ Directed graph ليست بالضرورة Symmetric."
+    },
+    {
+      "id": "dsa14_0019",
+      "q": "Breadth-first search keeps the discovered vertices that are waiting to be expanded in a:",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Stack"
+        },
+        {
+          "i": "2",
+          "x": "Priority queue"
+        },
+        {
+          "i": "3",
+          "x": "Queue"
+        },
+        {
+          "i": "4",
+          "x": "Sorted array"
+        }
+      ],
+      "a": "3",
+      "e": "الـ BFS يستخدم <b>Queue</b> (FIFO): الأقدم اكتشافًا يُعالج أولًا، وهذا ما يجعل الزيارة طبقة بعد طبقة. الـ Priority queue تخص خوارزمية Dijkstra."
+    },
+    {
+      "id": "dsa14_0020",
+      "q": "Depth-first search is naturally carried out with:",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A queue"
+        },
+        {
+          "i": "2",
+          "x": "A stack: either one you keep yourself or the call stack of recursion"
+        },
+        {
+          "i": "3",
+          "x": "A hash table and nothing else"
+        },
+        {
+          "i": "4",
+          "x": "A sorted list"
+        }
+      ],
+      "a": "2",
+      "e": "الـ DFS يستخدم <b>Stack</b> (LIFO): أحدث رأس يُعالج أولًا فيتعمق البحث. ويمكن أن يكون Stack تنشئه بنفسك أو الـ call stack في الـ recursion."
+    },
+    {
+      "id": "dsa14_0021",
+      "q": "Why does a graph traversal keep a record of visited vertices?",
+      "t": [
+        "0",
+        "Lec14",
+        "Easy"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "To sort the vertices alphabetically"
+        },
+        {
+          "i": "2",
+          "x": "To count the edges of the graph"
+        },
+        {
+          "i": "3",
+          "x": "To store the weights of the edges"
+        },
+        {
+          "i": "4",
+          "x": "To avoid processing a vertex twice, and to stop it going round a cycle for ever"
+        }
+      ],
+      "a": "4",
+      "e": "الـ Graph قد يحتوي Cycles وأكثر من مسار لنفس الرأس. سجل الـ visited يمنع الدوران إلى ما لا نهاية ومعالجة الرأس مرتين."
+    },
+    {
+      "id": "dsa14_0022",
+      "q": "BFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A B D C E G F H"
+        },
+        {
+          "i": "2",
+          "x": "A B C D E F G H"
+        },
+        {
+          "i": "3",
+          "x": "A B C F E D G H"
+        },
+        {
+          "i": "4",
+          "x": "A B D E C G F H"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "نأخذ A ونضيف B و D. الـ Queue: B D",
+        "نأخذ B ونضيف C و E. الـ Queue: D C E",
+        "نأخذ D ونضيف G. الـ Queue: C E G",
+        "نأخذ C ونضيف F. الـ Queue: E G F",
+        "نأخذ E ولا يوجد جديد. الـ Queue: G F",
+        "نأخذ G ونضيف H. الـ Queue: F H",
+        "نأخذ F ثم H. الترتيب النهائي: <b>A B D C E G F H</b>"
+      ]
+    },
+    {
+      "id": "dsa14_0023",
+      "q": "DFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A B D C E G F H"
+        },
+        {
+          "i": "2",
+          "x": "A D G H F E B C"
+        },
+        {
+          "i": "3",
+          "x": "A B C F E D G H"
+        },
+        {
+          "i": "4",
+          "x": "A B C F H G D E"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "من A نذهب لأول جار: B.",
+        "من B أول جار غير مزار: C.",
+        "من C: F.",
+        "من F جيرانه C ثم E ثم H، فأول غير مزار هو E (قبل H).",
+        "من E: D.",
+        "من D: G.",
+        "من G: H. الترتيب: <b>A B C F E D G H</b>"
+      ]
+    },
+    {
+      "id": "dsa14_0024",
+      "q": "In BFS from a start vertex s, the vertices are taken from the queue in order of:",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The alphabetical order of their names"
+        },
+        {
+          "i": "2",
+          "x": "Decreasing degree"
+        },
+        {
+          "i": "3",
+          "x": "The order in which they were added to the graph"
+        },
+        {
+          "i": "4",
+          "x": "Their number of edges from s: all vertices 1 edge away, then all 2 away, and so on"
+        }
+      ],
+      "a": "4",
+      "e": "الـ Queue تُنهي كل طبقة قبل أن تبدأ التالية، فتخرج الرؤوس حسب بعدها عن s بعدد الـ Edges. الترتيب الأبجدي يُستخدم فقط لحسم الاختيار بين الجيران."
+    },
+    {
+      "id": "dsa14_0025",
+      "q": "What is the running time of one BFS or one DFS on a graph stored as adjacency lists?",
+      "t": [
+        "0",
+        "Lec14",
+        "Medium"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "O(V²)"
+        },
+        {
+          "i": "2",
+          "x": "O(V + E)"
+        },
+        {
+          "i": "3",
+          "x": "O(E²)"
+        },
+        {
+          "i": "4",
+          "x": "O(V × E)"
+        }
+      ],
+      "a": "2",
+      "e": "كل رأس يُعالج مرة واحدة ($V$)، وقائمة جيرانه تُفحص مرة واحدة (مجموعها $E$ أو $2E$)، فالمجموع $O(V+E)$. أما على المصفوفة فيكون $O(V^2)$."
+    },
+    {
+      "id": "dsa14_0026",
+      "q": "BFS from A on Graph H records each vertex’s parent, taking neighbours in alphabetical order. Which route does it give from A to H?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "A – B – C – F – H, 4 edges"
+        },
+        {
+          "i": "2",
+          "x": "A – B – E – H, 3 edges"
+        },
+        {
+          "i": "3",
+          "x": "A – D – G – H, 3 edges"
+        },
+        {
+          "i": "4",
+          "x": "A – H, 1 edge"
+        }
+      ],
+      "a": "3",
+      "e": [
+        "الـ Parent هو الرأس الذي كنا نعالجه عند أول اكتشاف للرأس.",
+        "G يُعالج قبل F في الـ Queue، فيكتشف G الرأس H أولًا ويصبح أباه.",
+        "نرجع من H: H ← G ← D ← A.",
+        "بعكس المسار: <b>A – D – G – H</b> بطول 3 حواف.",
+        "المسار عبر C و F حقيقي لكنه أطول، ولا توجد حافة بين E و H."
+      ]
+    },
+    {
+      "id": "dsa14_0027",
+      "q": "A student’s BFS marks a vertex as visited only when it is taken out of the queue, not when it is added. It is run on the undirected “diamond” with edges A–B, A–C, B–D and C–D, starting at A. What happens?",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "The search never stops"
+        },
+        {
+          "i": "2",
+          "x": "B is added to the queue twice"
+        },
+        {
+          "i": "3",
+          "x": "The search never reaches D"
+        },
+        {
+          "i": "4",
+          "x": "D is added to the queue twice, once by B and once by C"
+        }
+      ],
+      "a": "4",
+      "e": [
+        "نأخذ A ونضيف B و C. الـ Queue: B C",
+        "نأخذ B ونضيف D. الـ Queue: C D",
+        "نأخذ C، و D لم يُعلَّم بعد لأنه ما زال في الانتظار، فيُضاف مرة ثانية. الـ Queue: D D",
+        "البحث يتوقف في النهاية، لكن D دخل الـ Queue مرتين.",
+        "الحل: علِّم الرأس <b>لحظة إضافته</b> إلى الـ Queue."
+      ]
+    },
+    {
+      "id": "dsa14_0028",
+      "q": "DFS with an explicit stack must visit the vertices in exactly the same order as the recursive DFS (neighbours in alphabetical order). Which pair of rules achieves this?",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Push the neighbours in reverse alphabetical order, and mark a vertex when it is popped"
+        },
+        {
+          "i": "2",
+          "x": "Push the neighbours in alphabetical order, and mark a vertex when it is pushed"
+        },
+        {
+          "i": "3",
+          "x": "Push the neighbours in reverse alphabetical order, and mark a vertex when it is pushed"
+        },
+        {
+          "i": "4",
+          "x": "Use a queue instead of a stack, and mark a vertex when it is taken out"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "الـ Stack يُخرج آخر ما دخل، فإدخال الجيران <b>بترتيب معكوس</b> يجعل أول جار أبجديًا في القمة.",
+        "التعليم <b>عند الـ pop</b> يسمح لمسار أعمق بالوصول إلى الرأس أولًا، كما يحدث في الـ recursion.",
+        "التعليم عند الـ push قد يغير الترتيب، والـ Queue تعطي BFS وليس DFS."
+      ]
+    },
+    {
+      "id": "dsa14_0029",
+      "q": "Which question can BFS answer correctly but DFS, in general, cannot?",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "Can vertex T be reached from vertex S?"
+        },
+        {
+          "i": "2",
+          "x": "What is the smallest number of edges on a path from S to T in an unweighted graph?"
+        },
+        {
+          "i": "3",
+          "x": "How many connected components does the graph have?"
+        },
+        {
+          "i": "4",
+          "x": "Which vertices can be reached from S?"
+        }
+      ],
+      "a": "2",
+      "e": "أقل عدد حواف يحتاج زيارة الرؤوس حسب المسافة، وهذا يفعله BFS فقط. أما إمكانية الوصول وعدد الـ components فيحلها أي منهما."
+    },
+    {
+      "id": "dsa14_0030",
+      "q": "A program counts the components of Graph M: it goes through the vertices in alphabetical order and starts a new BFS from every vertex not yet visited. How many BFS runs does it start, and from which vertex does the last one start?\n<svg viewBox='0 0 330 160' width='330' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='41' y1='30' x2='64' y2='30'/><line x1='96' y1='30' x2='119' y2='30'/><line x1='41' y1='100' x2='64' y2='100'/><line x1='236' y1='30' x2='284' y2='30'/><line x1='229' y1='43' x2='251' y2='77'/><line x1='291' y1='43' x2='269' y2='77'/><circle cx='25' cy='30' r='16'/><circle cx='80' cy='30' r='16'/><circle cx='135' cy='30' r='16'/><circle cx='220' cy='30' r='16'/><circle cx='300' cy='30' r='16'/><circle cx='260' cy='90' r='16'/><circle cx='25' cy='100' r='16'/><circle cx='80' cy='100' r='16'/><circle cx='150' cy='100' r='16'/><g fill='#000' stroke='none'><text x='25' y='35'>P</text><text x='80' y='35'>Q</text><text x='135' y='35'>R</text><text x='220' y='35'>U</text><text x='300' y='35'>V</text><text x='260' y='95'>W</text><text x='25' y='105'>S</text><text x='80' y='105'>T</text><text x='150' y='105'>X</text><text x='165' y='152'>Graph M</text></g></svg>",
+      "t": [
+        "0",
+        "Lec14",
+        "Hard"
+      ],
+      "c": [
+        {
+          "i": "1",
+          "x": "4 runs; the last one starts at X"
+        },
+        {
+          "i": "2",
+          "x": "3 runs; the last one starts at U"
+        },
+        {
+          "i": "3",
+          "x": "9 runs, one for every vertex"
+        },
+        {
+          "i": "4",
+          "x": "4 runs; the last one starts at W"
+        }
+      ],
+      "a": "1",
+      "e": [
+        "البحث من P يغطي {P, Q, R}.",
+        "البحث من S يغطي {S, T}.",
+        "البحث من U يغطي {U, V, W}.",
+        "البحث من X يغطي {X}، فالرأس المنعزل component مستقل.",
+        "إذن 4 مرات، وآخرها يبدأ من X."
+      ]
+    }
+  ]
+}
