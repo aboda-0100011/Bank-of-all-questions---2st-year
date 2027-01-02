@@ -186,7 +186,7 @@
     },
     {
       "id": "dsa14_0007",
-      "q": "In Graph K, what are the in-degree and the out-degree of vertex 4?\n<svg viewBox='0 0 240 220' width='240' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='86' y2='66'/><line x1='44' y1='108' x2='86' y2='134'/><line x1='114' y1='65' x2='166' y2='93'/><line x1='114' y1='135' x2='166' y2='107'/><line x1='115' y1='148' x2='165' y2='170'/><line x1='180' y1='84' x2='180' y2='42'/><line x1='165' y1='32' x2='115' y2='52'/><circle cx='30' cy='100' r='16'/><circle cx='100' cy='58' r='16'/><circle cx='100' cy='142' r='16'/><circle cx='180' cy='100' r='16'/><circle cx='180' cy='26' r='16'/><circle cx='180' cy='176' r='16'/><g fill='#000' stroke='none'><path d='M86 66L80 76L75 67Z'/><path d='M86 134L75 133L80 124Z'/><path d='M166 93L155 92L159 83Z'/><path d='M166 107L159 117L155 108Z'/><path d='M165 170L154 170L158 161Z'/><path d='M180 42L185 52L175 52Z'/><path d='M115 52L122 44L126 53Z'/><text x='30' y='105'>1</text><text x='100' y='63'>2</text><text x='100' y='147'>3</text><text x='180' y='105'>4</text><text x='180' y='31'>5</text><text x='180' y='181'>6</text><text x='120' y='212'>Graph K</text></g></svg>",
+      "q": "In Graph K, what are the in-degree and the out-degree of vertex 4?\nGraph K (directed), each line lists the arrows leaving a vertex:\n```\n1 → 2, 3\n2 → 4\n3 → 4, 6\n4 → 5\n5 → 2\n6 → (none)\n```",
       "t": [
         "0",
         "Lec14",
@@ -253,7 +253,7 @@
     },
     {
       "id": "dsa14_0009",
-      "q": "Which statement about Graph K is true?\n<svg viewBox='0 0 240 220' width='240' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='86' y2='66'/><line x1='44' y1='108' x2='86' y2='134'/><line x1='114' y1='65' x2='166' y2='93'/><line x1='114' y1='135' x2='166' y2='107'/><line x1='115' y1='148' x2='165' y2='170'/><line x1='180' y1='84' x2='180' y2='42'/><line x1='165' y1='32' x2='115' y2='52'/><circle cx='30' cy='100' r='16'/><circle cx='100' cy='58' r='16'/><circle cx='100' cy='142' r='16'/><circle cx='180' cy='100' r='16'/><circle cx='180' cy='26' r='16'/><circle cx='180' cy='176' r='16'/><g fill='#000' stroke='none'><path d='M86 66L80 76L75 67Z'/><path d='M86 134L75 133L80 124Z'/><path d='M166 93L155 92L159 83Z'/><path d='M166 107L159 117L155 108Z'/><path d='M165 170L154 170L158 161Z'/><path d='M180 42L185 52L175 52Z'/><path d='M115 52L122 44L126 53Z'/><text x='30' y='105'>1</text><text x='100' y='63'>2</text><text x='100' y='147'>3</text><text x='180' y='105'>4</text><text x='180' y='31'>5</text><text x='180' y='181'>6</text><text x='120' y='212'>Graph K</text></g></svg>",
+      "q": "Which statement about Graph K is true?\nGraph K (directed), each line lists the arrows leaving a vertex:\n```\n1 → 2, 3\n2 → 4\n3 → 4, 6\n4 → 5\n5 → 2\n6 → (none)\n```",
       "t": [
         "0",
         "Lec14",
@@ -374,7 +374,7 @@
     },
     {
       "id": "dsa14_0013",
-      "q": "Matrix X is the adjacency matrix of a graph. How many edges does the graph have?\n<svg viewBox='0 0 172 142' width='172' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><path d='M1 1H171V141H1Z M1 29H171 M1 57H171 M1 85H171 M1 113H171 M35 1V141 M69 1V141 M103 1V141 M137 1V141'/><g fill='#000' stroke='none'><text x='18' y='20' font-weight='bold'></text><text x='52' y='20' font-weight='bold'>A</text><text x='86' y='20' font-weight='bold'>B</text><text x='120' y='20' font-weight='bold'>C</text><text x='154' y='20' font-weight='bold'>D</text><text x='18' y='48' font-weight='bold'>A</text><text x='52' y='48'>0</text><text x='86' y='48'>1</text><text x='120' y='48'>0</text><text x='154' y='48'>1</text><text x='18' y='76' font-weight='bold'>B</text><text x='52' y='76'>1</text><text x='86' y='76'>0</text><text x='120' y='76'>1</text><text x='154' y='76'>1</text><text x='18' y='104' font-weight='bold'>C</text><text x='52' y='104'>0</text><text x='86' y='104'>1</text><text x='120' y='104'>0</text><text x='154' y='104'>0</text><text x='18' y='132' font-weight='bold'>D</text><text x='52' y='132'>1</text><text x='86' y='132'>1</text><text x='120' y='132'>0</text><text x='154' y='132'>0</text></g></svg>",
+      "q": "Matrix X is the adjacency matrix of a graph. How many edges does the graph have?\nMatrix X:\n```\n    A  B  C  D\nA   0  1  0  1\nB   1  0  1  1\nC   0  1  0  0\nD   1  1  0  0\n```",
       "t": [
         "0",
         "Lec14",
@@ -645,7 +645,7 @@
     },
     {
       "id": "dsa14_0022",
-      "q": "BFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "q": "BFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\nGraph H (undirected):\n```\n        C\n      /   \\\n    B       F\n  /   \\   / |\nA       E   |\n  \\   /     |\n    D       H\n      \\   /\n        G\n```",
       "t": [
         "0",
         "Lec14",
@@ -682,7 +682,7 @@
     },
     {
       "id": "dsa14_0023",
-      "q": "DFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "q": "DFS is run on Graph H from A, taking neighbours in alphabetical order. In what order are the vertices visited?\nGraph H (undirected):\n```\n        C\n      /   \\\n    B       F\n  /   \\   / |\nA       E   |\n  \\   /     |\n    D       H\n      \\   /\n        G\n```",
       "t": [
         "0",
         "Lec14",
@@ -777,7 +777,7 @@
     },
     {
       "id": "dsa14_0026",
-      "q": "BFS from A on Graph H records each vertex’s parent, taking neighbours in alphabetical order. Which route does it give from A to H?\n<svg viewBox='0 0 300 220' width='300' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='44' y1='92' x2='81' y2='68'/><line x1='44' y1='108' x2='81' y2='132'/><line x1='109' y1='52' x2='146' y2='32'/><line x1='109' y1='68' x2='146' y2='92'/><line x1='174' y1='31' x2='216' y2='53'/><line x1='109' y1='132' x2='146' y2='108'/><line x1='109' y1='148' x2='146' y2='168'/><line x1='174' y1='92' x2='216' y2='68'/><line x1='230' y1='76' x2='230' y2='124'/><line x1='174' y1='169' x2='216' y2='147'/><circle cx='30' cy='100' r='16'/><circle cx='95' cy='60' r='16'/><circle cx='95' cy='140' r='16'/><circle cx='160' cy='24' r='16'/><circle cx='160' cy='100' r='16'/><circle cx='160' cy='176' r='16'/><circle cx='230' cy='60' r='16'/><circle cx='230' cy='140' r='16'/><g fill='#000' stroke='none'><text x='30' y='105'>A</text><text x='95' y='65'>B</text><text x='95' y='145'>D</text><text x='160' y='29'>C</text><text x='160' y='105'>E</text><text x='160' y='181'>G</text><text x='230' y='65'>F</text><text x='230' y='145'>H</text><text x='150' y='212'>Graph H</text></g></svg>",
+      "q": "BFS from A on Graph H records each vertex’s parent, taking neighbours in alphabetical order. Which route does it give from A to H?\nGraph H (undirected):\n```\n        C\n      /   \\\n    B       F\n  /   \\   / |\nA       E   |\n  \\   /     |\n    D       H\n      \\   /\n        G\n```",
       "t": [
         "0",
         "Lec14",
@@ -909,7 +909,7 @@
     },
     {
       "id": "dsa14_0030",
-      "q": "A program counts the components of Graph M: it goes through the vertices in alphabetical order and starts a new BFS from every vertex not yet visited. How many BFS runs does it start, and from which vertex does the last one start?\n<svg viewBox='0 0 330 160' width='330' fill='none' stroke='#000' stroke-width='2' font-size='14' text-anchor='middle'><rect width='100%' height='100%' fill='#fff' stroke='none'/><line x1='41' y1='30' x2='64' y2='30'/><line x1='96' y1='30' x2='119' y2='30'/><line x1='41' y1='100' x2='64' y2='100'/><line x1='236' y1='30' x2='284' y2='30'/><line x1='229' y1='43' x2='251' y2='77'/><line x1='291' y1='43' x2='269' y2='77'/><circle cx='25' cy='30' r='16'/><circle cx='80' cy='30' r='16'/><circle cx='135' cy='30' r='16'/><circle cx='220' cy='30' r='16'/><circle cx='300' cy='30' r='16'/><circle cx='260' cy='90' r='16'/><circle cx='25' cy='100' r='16'/><circle cx='80' cy='100' r='16'/><circle cx='150' cy='100' r='16'/><g fill='#000' stroke='none'><text x='25' y='35'>P</text><text x='80' y='35'>Q</text><text x='135' y='35'>R</text><text x='220' y='35'>U</text><text x='300' y='35'>V</text><text x='260' y='95'>W</text><text x='25' y='105'>S</text><text x='80' y='105'>T</text><text x='150' y='105'>X</text><text x='165' y='152'>Graph M</text></g></svg>",
+      "q": "A program counts the components of Graph M: it goes through the vertices in alphabetical order and starts a new BFS from every vertex not yet visited. How many BFS runs does it start, and from which vertex does the last one start?\nGraph M (undirected):\n```\nP---Q---R    U---V\n              \\ /\nS---T    X     W\n```",
       "t": [
         "0",
         "Lec14",
